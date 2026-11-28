@@ -170,6 +170,48 @@ ones to the macOS Trash after asking (unread ones never move). Moved files are l
 `transcripts/.archived.json`, so the concall fetcher doesn't download them again, and its own pruning
 now moves files to the Trash — skipping any the tracker hasn't read — instead of deleting them.
 
+## One company, one row · results that arrive · what a filing says (since 2026-11-28)
+
+- **One company, one stock row** (`identity.py`). A company could reach the tracker as its NSE symbol and as its BSE
+  code — Knowledge Marine was KMEW (watchlist, NSE master of 11 Oct still on the pre-split ISIN INE0CJD01029) and
+  543273 (the Kite holding, new ISIN INE0CJD01037), each with its own events, results and profile; SMT and FUSIONCX
+  (new listings the stale master didn't know) were BSE codes only. Now: the NSE master is refreshed every day
+  (`refdata` job, then a universe sync); `universe.resolve` pairs a one-exchange match with the same issuer on the
+  other exchange (the ISIN's issuer part `INE0CJD01`, or the same ticker and name); `upsert_stock` never adds a company
+  already tracked under its other code; and any two rows that are one company are merged into the NSE symbol (every
+  table re-pointed, collisions resolved, duplicate events and orders dropped, the old sid and ISIN kept in
+  `stock_aliases` so old links and filings still land). A move from one sid to the other is no longer an "exit".
+  The research folder is the one that holds the research (TECHERA-SM over a thin TECHERA, ACLD over 544213, INFLAME
+  over 541083 …), and a newly linked folder's old shareholding quarters are history, not alerts.
+- **Results that arrive** (`financials.py`). A results XBRL that NSE hadn't published yet (HTTP 404 at the first try)
+  is retried — 20 min, 1 h, 3 h, 8 h, 1 day, 2 days, alternating the .com / .in archive hosts — instead of being
+  written off (22 quarters were). The history back-fill (v2, every tracked stock once more) takes one filing per
+  quarter on the basis of the company's latest filing (EIMCOELECO files standalone only since FY25 but was held to its
+  last consolidated quarter, Mar 2024). A quarter filed only inside a half-year total ("Half yearly" XBRL: BALUFORGE,
+  DEEPAKFERT, GUJAPOLLO …) is derived — Q2 = H1 − Q1, Q4 = FY − 9M, H2 = FY − H1 — and stored marked `#derived`.
+  A **reconciliation** job (`reconcile`) re-reads NSE's per-company results list for any tracked stock whose latest
+  due quarter / half-year is still missing: daily before the filing deadline, twice a day after it, three stocks a
+  tick, for 120 days. SMEs are half-yearly unless their two latest periods are quarters. A Screener header split
+  over lines is read whole (COSMICCRF, PATELCHEM); an XBRL keyed in the wrong unit no longer blanks the period the
+  results PDF read can fill (RADIOWALLA); a calendar-year company's "Q3" is not a future quarter (RAIN). Companies
+  that trade on NSE but file only with BSE (KIRLFER, WPIL, BPLPHARMA, DHABRIYA, FREDUN, ECORECO) go through the BSE
+  fallback, and their BSE PDFs are read; a Chrome hiccup pauses the fallback for 2 hours, not the whole day.
+- **What a filing says** (`reg30.py`, `extract.brief`). Order filings are read from SEBI's standard Reg 30 annexure
+  (name of the entity awarding, nature, domestic / international, period of execution, broad consideration) and the
+  cover letter, or from NSE's REG30 XBRL twin — value in ₹ Cr (the company's own rupee figure over a converted USD
+  one), duration, customer — with no LLM call: *"₹136 Cr (USD 14.63 Mn) order over 36 months from AI foundation
+  model developer (international) — provision of GPU cloud computing and related services"*, titled
+  "Order win ₹136 Cr · AI foundation model developer". Short filings the keyword gate used to drop (press releases,
+  acquisitions, fund raising, ratings, litigation, management changes, analyst meets) get a one-line brief: a
+  headline in the title and one sentence with every figure in the detail, each figure checked against the filing.
+  The NSE PDF, its .in twin, the BSE copy and the XBRL copy of one filing are **one event** — the others are copies
+  on it (no alert, no order row, no second read) — and a filing that only intimates carries the figures of the filing
+  filed next to it ("… (figures from the filing at 18:27)"). An event created more than three days ago, or a filing
+  dated more than three days back, never alerts, whatever re-reads it later.
+- **Back-fill**: `python -m tracker insights-backfill --since 2026-10-01` (copies, order values, re-queue; the briefs
+  then go through the document queue after live filings) and `python -m tracker repair-financials` (derived quarters,
+  merge tidy-up).
+
 ## Order books, orders, priorities (phase 2)
 
 - **Order books** — every tracked stock with an order book on record: growth over 3M / 6M / 1Y
@@ -269,6 +311,8 @@ python -m tracker bse            # due BSE-only companies via Screener (starts t
 python -m tracker valuations [--all] [--sid X] [--workers 4]   # valuation memos (stale ones, or every company)
 python -m tracker kite-daily [--force]   # save today's holdings for every Kite account (the 16:00 job)
 python -m tracker transcripts [--trash]  # old transcripts: read or not; move the read ones to the Trash
+python -m tracker insights-backfill [--since 2026-10-01]   # past filings: one event per filing, order values, briefs queued
+python -m tracker repair-financials   # derived quarters (Q2 = H1 − Q1 …), tidy merged duplicate stocks
 python -m tracker status
 python -m tracker serve [--no-poll]   # dashboard (also mounts the old workflow launcher at /legacy)
 ```
@@ -279,6 +323,9 @@ python -m tracker serve [--no-poll]   # dashboard (also mounts the old workflow 
 |---|---|
 | `refdata.py` | NSE mainboard + Emerge lists, BSE scrip master |
 | `universe.py` | holdings ∪ watchlist ∪ notes → resolved stocks (ISIN, NSE symbol, BSE code, research folder) |
+| `identity.py` | one company, one row: duplicate detection, merge into the canonical sid, aliases (old sid / ISIN) |
+| `reg30.py` | order facts from SEBI's Reg 30 annexure, the cover letter and NSE's REG30 XBRL; the one-line order summary |
+| `insights_backfill.py` | one-off: past filings get copies grouped, order values and briefs |
 | `prices.py`, `corpactions.py` | bhavcopy download/cache/load; split/bonus-adjusted series |
 | `technicals.py` | indicators, phase rule, crossover events |
 | `feeds.py`, `classify.py` | NSE RSS polling, company matching, filing taxonomy, ₹ value extraction |
