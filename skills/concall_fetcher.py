@@ -76,7 +76,29 @@ def _get_ppt_dir(symbol: str) -> Path:
 
 
 def _already_downloaded(transcripts_dir: Path, filename: str) -> bool:
-    return (transcripts_dir / filename).exists()
+    """On disk, or read by the tracker and moved to the Trash (listed in .archived.json) — not fetched again."""
+    if (transcripts_dir / filename).exists():
+        return True
+    idx = transcripts_dir / ".archived.json"
+    try:
+        return filename in json.loads(idx.read_text()) if idx.exists() else False
+    except ValueError:
+        return False
+
+
+def _tracker_read(path: Path) -> bool:
+    """Whether the tracker's document pipeline has extracted this PDF (its insights are stored)."""
+    import sqlite3
+    db = PROJECT_ROOT / "data" / "tracker" / "tracker.db"
+    if not db.exists():
+        return False
+    try:
+        con = sqlite3.connect(f"file:{db}?mode=ro", uri=True, timeout=5)
+        row = con.execute("SELECT status FROM documents WHERE path=?", (str(path.relative_to(PROJECT_ROOT)),)).fetchone()
+        con.close()
+        return bool(row and row[0] == "extracted")
+    except Exception:
+        return False
 
 
 def _clean_label(symbol: str, anchor_text: str) -> str:
@@ -325,9 +347,21 @@ def _prune_old_files(directory: Path, max_keep: int, label: str, symbol: str) ->
     pdf_files.sort(key=lambda f: _date_key_from_filename(f.name), reverse=True)
     to_remove = pdf_files[max_keep:]
     removed = []
+    import shutil
+    trash = Path.home() / ".Trash" / "equity-assistant pruned" / symbol / label
     for f in to_remove:
-        print(f"[{SKILL_NAME}][{symbol}] Pruning old {label}: {f.name}")
-        f.unlink()
+        if label == "transcript" and not _tracker_read(f):
+            continue                    # the tracker hasn't read it yet: keep it until its insights are stored
+        print(f"[{SKILL_NAME}][{symbol}] Pruning old {label} to the Trash: {f.name}")
+        idx = directory / ".archived.json"            # so the next fetch doesn't download it again
+        try:
+            names = json.loads(idx.read_text()) if idx.exists() else []
+        except ValueError:
+            names = []
+        if f.name not in names:
+            idx.write_text(json.dumps(sorted(names + [f.name]), indent=1))
+        trash.mkdir(parents=True, exist_ok=True)
+        shutil.move(str(f), str(trash / f.name))     # recoverable from the Trash, never deleted outright
         removed.append(f.name)
     return removed
 
