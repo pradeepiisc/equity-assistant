@@ -703,9 +703,11 @@ def run(conn: sqlite3.Connection, http: Http, settings: dict, max_seconds: float
 
     # download (live filings only — disk documents are already local)
     dl = 0
+    dl_old_cut = (now_ist() - timedelta(days=3)).isoformat(timespec="seconds")
     for doc in conn.execute("SELECT * FROM documents WHERE status='queued' AND path IS NULL AND url IS NOT NULL "
-                            "ORDER BY priority DESC, filed_at DESC LIMIT 20").fetchall():
-        if left() <= 0:
+                            "ORDER BY filed_at < ?, priority DESC, filed_at DESC LIMIT 20", (dl_old_cut,)).fetchall():
+        # older filings (the insights back-fill) download in the first half of the tick only: the rest is for live work
+        if left() <= (budget_s * 0.5 if doc["filed_at"] < dl_old_cut else 0):
             break
         try:
             res = download(conn, http, doc)
@@ -747,11 +749,11 @@ def run(conn: sqlite3.Connection, http: Http, settings: dict, max_seconds: float
     llm_on = settings["llm"].get("enabled", True)
     if llm_on:
         out["extracted"] = extract.run_queue(conn, settings, deadline=lambda: left() > 0, which="live")
-    # the XBRL twin of an order / capacity filing states value, counterparty and period as fields (no LLM)
-    if left() > 0:
-        out["xbrl_orders"] = xbrl_order_facts(conn, http, settings, deadline=lambda: left() > 0)
+    # one-line briefs (live ones first: run_briefs goes by priority), then the XBRL twins of order filings (no LLM)
     if llm_on and left() > 0:
         out["briefs"] = extract.run_briefs(conn, settings, deadline=lambda: left() > 0)
+    if left() > 0:
+        out["xbrl_orders"] = xbrl_order_facts(conn, http, settings, deadline=lambda: left() > 0)
     # older filings the insights back-fill re-queued: after every live read, on the back-fill budget
     if llm_on and left() > 0:
         out["extracted_old"] = extract.run_queue(conn, settings, deadline=lambda: left() > 0, which="old")
