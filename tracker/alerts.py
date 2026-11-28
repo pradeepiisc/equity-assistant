@@ -10,7 +10,7 @@ from __future__ import annotations
 
 import sqlite3
 import subprocess
-from datetime import time as dtime
+from datetime import time as dtime, timedelta
 
 from .config import SEVERITY_RANK
 from .db import kv_get, kv_set
@@ -50,10 +50,16 @@ def process(conn: sqlite3.Connection, settings: dict, push: bool = True) -> dict
     min_push = SEVERITY_RANK[cfg["min_push_severity"]]
     stamp = now_ist().isoformat(timespec="seconds")
 
+    # history is not news: an event recorded more than three days ago, or a filing dated more than three days back,
+    # never alerts — whatever later re-reads it (a back-fill of past filings' insights, a merged duplicate's events,
+    # a quarter reconciled weeks after it was filed). It stays on the company's timeline.
+    old = (now_ist() - timedelta(days=3)).isoformat(timespec="seconds")
     candidates = conn.execute(
         "SELECT e.*, s.in_portfolio, s.in_watchlist, s.in_notes FROM events e "
         "LEFT JOIN stocks s ON s.sid = e.sid LEFT JOIN alerts a ON a.event_id = e.id "
-        "WHERE e.backfill = 0 AND a.id IS NULL ORDER BY e.ts"
+        "WHERE e.backfill = 0 AND a.id IS NULL AND COALESCE(e.created_at, e.ts) >= ? "
+        "AND NOT (e.kind = 'filing' AND e.ts < ?) AND (e.data IS NULL OR e.data NOT LIKE '%\"copy_of\"%') "
+        "ORDER BY e.ts", (old, old)
     ).fetchall()
     created = 0
     for e in candidates:

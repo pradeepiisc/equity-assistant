@@ -62,6 +62,12 @@ def main(argv: list[str] | None = None) -> int:
     sv2.add_argument("--workers", type=int, default=4)
     st2 = sub.add_parser("transcripts", help="old concall transcripts: what has been read, and moving them to the Trash")
     st2.add_argument("--trash", action="store_true", help="move the read ones to the Trash (asks first)")
+    sib = sub.add_parser("insights-backfill", help="past filings get what new ones now get: one event per filing, "
+                                                  "order values from the annexure / XBRL, one-line briefs (queued)")
+    sib.add_argument("--since", default="2026-10-01")
+    sib.add_argument("--no-xbrl", action="store_true", help="don't fetch the XBRL twins of order filings")
+    sub.add_parser("repair-financials", help="once: tidy merged duplicate stocks, derive quarters filed only inside a "
+                                             "half-year / year-to-date total, refresh their results events")
     sr = sub.add_parser("reread", help="read documents again with the current pipeline (OCR, tables as rows, number check)")
     sr.add_argument("ids", type=int, nargs="+", help="document ids")
     se = sub.add_parser("eval-nightly", help="comparison week: local reads (17:00-21:00), grading, tonight's eval file")
@@ -104,6 +110,43 @@ def main(argv: list[str] | None = None) -> int:
             print(_json.dumps(backtest.grade(models, arms=arms, config=True), ensure_ascii=False, indent=1, default=str))
         if args.phase in ("report", "all"):
             print(backtest.report(models, config=True))
+        return 0
+    if args.cmd == "insights-backfill":
+        import json as _json
+        from . import config, db, insights_backfill
+        from .config import USER_AGENT
+        from .util import Http
+        settings = config.load_settings()
+        with db.session() as conn:
+            res = insights_backfill.run(conn, settings, args.since,
+                                        http=None if args.no_xbrl else Http(USER_AGENT, min_interval=1.0))
+        print(_json.dumps(res, ensure_ascii=False, indent=1, default=str))
+        return 0
+    if args.cmd == "repair-financials":
+        import json as _json
+        from . import db, financials, identity, results
+        from .util import now_ist
+        out: dict = {"tidied": {}, "derived": {}}
+        with db.session() as conn:
+            identity.ensure(conn)
+            for a in conn.execute("SELECT alias, sid FROM stock_aliases WHERE kind='sid'").fetchall():
+                out["tidied"][f"{a['alias']}→{a['sid']}"] = identity.tidy(conn, a["alias"], a["sid"])
+            recent = (now_ist().date().toordinal() - 120)
+            # derived rows are rebuilt from scratch with the current rule (an earlier one took a 6-month row at 31 Mar
+            # for a year-to-date total)
+            out["derived_dropped"] = conn.execute("DELETE FROM financials_q WHERE url LIKE ?",
+                                                  (f"%{financials.DERIVED}",)).rowcount
+            for (sid,) in conn.execute("SELECT sid FROM stocks").fetchall():
+                d = financials.derive_periods(conn, sid)
+                if d:
+                    out["derived"][sid] = [f"{x['period_end']}/{x['months']}/{x['basis']}" for x in d]
+                    for x in d:
+                        if x["months"] == 3 and financials.date.fromisoformat(x["period_end"]).toordinal() >= recent:
+                            r = conn.execute("SELECT url, filed_at FROM financials_q WHERE sid=? AND period_end=? AND months=3 "
+                                             "AND basis=?", (sid, x["period_end"], x["basis"])).fetchone()
+                            results.from_xbrl(conn, sid, x["period_end"], x["basis"], r["url"], r["filed_at"])
+            conn.commit()
+        print(_json.dumps(out, ensure_ascii=False, indent=1, default=str))
         return 0
     if args.cmd == "reread":
         import json as _json

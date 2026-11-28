@@ -4,6 +4,8 @@ history, individual orders (feed) and orders per company. Read-only; no LLM.
 """
 from __future__ import annotations
 
+import re
+
 import json
 from datetime import date, timedelta
 
@@ -38,14 +40,25 @@ def _point(p: dict) -> dict:
             "doc_title": p.get("doc_title")}
 
 
+PDF_METHODS = ("llm", "reg30")       # an order read from the filing's PDF (AI read, or SEBI's annexure table)
+
+
 def orders_since(conn, sid: str, as_of: str) -> dict:
     """Dated orders announced after the last disclosed order book, each counted once (an order's PDF and its XBRL
     copy, or a re-filing, carry the same customer and value) — the book's running estimate between disclosures."""
     seen, total, n, last = set(), 0.0, 0, None
-    for o in conn.execute("SELECT announced_on, customer, value_cr, method FROM orders WHERE sid=? AND dated=1 "
-                          "AND value_cr > 0 AND announced_on > ? ORDER BY method='llm' DESC, announced_on", (sid, as_of)):
+    pdf_valued = {r[0] for r in conn.execute(
+        f"SELECT DISTINCT event_id FROM orders WHERE sid=? AND event_id IS NOT NULL AND value_cr > 0 "
+        f"AND method IN {PDF_METHODS}", (sid,))}
+    for o in conn.execute("SELECT announced_on, customer, value_cr, method, event_id FROM orders WHERE sid=? AND dated=1 "
+                          "AND value_cr > 0 AND announced_on > ? ORDER BY method='filing_text', announced_on", (sid, as_of)):
         key = round(o["value_cr"], 1)
-        if key in seen:
+        if key in seen or (o["method"] in ("reg30_xbrl", "filing_text") and o["event_id"] in pdf_valued):
+            continue
+        if o["method"] == "reg30_xbrl" and conn.execute(
+                f"SELECT 1 FROM orders WHERE sid=? AND method IN {PDF_METHODS} AND value_cr > 0 AND customer IS NOT NULL "
+                "AND abs(julianday(announced_on) - julianday(?)) <= 3 AND lower(substr(customer, 1, 10)) = lower(substr(?, 1, 10))",
+                (sid, o["announced_on"], o["customer"] or "~")).fetchone():
             continue
         seen.add(key)
         total += o["value_cr"]
@@ -128,6 +141,20 @@ def orderbook(sid: str):
 
 # ── individual orders ───────────────────────────────────────────────────────
 
+def _cust_key(c: str | None) -> str:
+    return re.sub(r"[^a-z0-9]", "", (c or "").lower())[:14]
+
+
+def _same_order_read(r: dict, rows: list[dict]) -> bool:
+    """An order's XBRL row next to a PDF read of it: the same company and customer within three days."""
+    k = _cust_key(r["customer"])
+    if not k:
+        return False
+    d = date.fromisoformat(r["announced_on"])
+    return any(o["sid"] == r["sid"] and o["method"] in PDF_METHODS and o["value_cr"] and _cust_key(o["customer"]) == k
+               and abs((date.fromisoformat(o["announced_on"]) - d).days) <= 3 for o in rows)
+
+
 def _orders(conn, days: int, scope: str, sid: str | None = None, undated: bool = False) -> list[dict]:
     """Orders announced in the window. Undated ones (an order list inside a presentation, dated only by
     the document) are left out of period totals unless `undated`."""
@@ -143,11 +170,18 @@ def _orders(conn, days: int, scope: str, sid: str | None = None, undated: bool =
         f"SELECT o.*, s.name, s.nse_symbol, s.bse_code, d.kind AS doc_kind, d.title AS doc_title, d.path AS doc_path "
         f"FROM orders o JOIN stocks s ON s.sid=o.sid LEFT JOIN documents d ON d.id=o.doc_id "
         f"WHERE {' AND '.join(where)} ORDER BY o.announced_on, o.id", args)]
-    llm_events = {r["event_id"] for r in rows if r["method"] == "llm" and r["event_id"]}
+    read_events = {r["event_id"] for r in rows if r["method"] != "filing_text" and r["event_id"]}
+    pdf_events = {r["event_id"] for r in rows if r["method"] in PDF_METHODS and r["event_id"]}
+    pdf_valued = {r["event_id"] for r in rows if r["method"] in PDF_METHODS and r["value_cr"] and r["event_id"]}
     kept: list[dict] = []
     for r in rows:
-        if r["method"] == "filing_text" and r["event_id"] in llm_events:
-            continue                          # the AI read of the same filing replaces the bare text row
+        if r["method"] == "filing_text" and r["event_id"] in read_events:
+            continue                          # the annexure / XBRL / AI read of the same filing replaces the bare text row
+        if r["method"] == "reg30_xbrl" and r["event_id"] in pdf_events and \
+                (r["event_id"] in pdf_valued or not r["value_cr"]):
+            continue                          # the PDF's own read of that order is shown (the XBRL only fills a gap)
+        if r["method"] == "reg30_xbrl" and _same_order_read(r, rows):
+            continue                          # the same order read from a sibling filing's PDF (an intimation + its letter)
         dup = next((k for k in kept if k["sid"] == r["sid"] and r["value_cr"] and k["value_cr"]
                     and abs(k["value_cr"] - r["value_cr"]) <= 0.01 * k["value_cr"]
                     and abs((date.fromisoformat(r["announced_on"]) - date.fromisoformat(k["announced_on"])).days) <= 120),

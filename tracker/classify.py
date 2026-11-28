@@ -70,6 +70,11 @@ TOP_ROLE = _rx(r"\bCFO\b", r"\bCEO\b", r"managing director", r"\bMD\b", r"chief 
 LITIGATION = _rx(r"litigation", r"actions initiated", r"orders passed", r"penalt", r"show cause", r"demand notice",
                  r"\bGST\b", r"income tax", r"\bsearch(es)?\b", r"\braid\b", r"SEBI order", r"insolvency", r"\bNCLT\b",
                  r"fraud", r"default")
+TAX_ORDER = _rx(r"demand (notice|order)", r"show[- ]cause", r"penalt(y|ies) (imposed|levied)", r"assessment order",
+                r"appellate (authority|tribunal)", r"orders? passed (by|date)", r"(gst|tax|customs) (demand|order)")
+ACTION_SUBJECT = _rx(r"action\(?s\)? (initiated|taken)", r"orders? passed", r"litigation", r"regulatory action")
+ORDER_VALUE = _rx(r"\b(orders?|contracts?|lo[ai]s?|letters? of (award|intent)|work orders?)\b[^.]{0,80}?"
+                  r"(worth|valued|of|for|amounting|aggregating)[^.]{0,30}?(rs\.?|inr|₹|usd)\s*\d")
 CORP_ACTION = _rx(r"\bbonus\b", r"\bsplit\b", r"sub-?division", r"buy-?back", r"dividend", r"record date")
 INSIDER = _rx(r"regulation\s*7\s*\(\s*2\s*\)", r"insider trading", r"\bPIT\b", r"\bSAST\b",
               r"regulation\s*(29|31)", r"encumbrance", r"pledge", r"substantial acquisition")
@@ -108,6 +113,10 @@ def classify_announcement(description: str, *, sales_ttm_cr: float | None, high_
         return Classified("routine", "info", "Monitoring agency report", None, data)
     if ROUTINE.search(blob) and not (ORDER.search(text) or FUND.search(text)):
         return Classified("routine", "info", "Routine filing", None, data)
+
+    # "received communication of order" for a tax demand is litigation, not an order win (RPTECH, Nov 2026)
+    if "bagging/receiving" not in s and (ACTION_SUBJECT.search(s) or (TAX_ORDER.search(text) and not ORDER_VALUE.search(text))):
+        return Classified("litigation", "medium", "Litigation / regulatory action", value, data)
 
     if "bagging/receiving" in s or ORDER.search(text):
         sev = "medium"

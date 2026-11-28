@@ -14,6 +14,7 @@ An item is stored once whichever path sees it first (matched by its attachment U
 from __future__ import annotations
 
 import hashlib
+import json
 import re
 import sqlite3
 import xml.etree.ElementTree as ET
@@ -51,8 +52,10 @@ def parse_ts(s: str) -> str:
 
 
 def fix_link(link: str) -> str:
-    """NSE's RSS sometimes drops the '/corporate/' path ('…nseindia.comSYMBOL_…pdf'): put it back."""
-    return re.sub(r"^(https://nsearchives\.nseindia\.com)(?=[^/])", r"\1/corporate/", link or "")
+    """NSE's RSS sometimes drops the '/corporate/' path ('…nseindia.comSYMBOL_…pdf'): put it back. The archive's .in host
+    (the date-range APIs) is the same file as .com (the RSS): one spelling, so one filing is one feed item."""
+    link = re.sub(r"^https://nsearchives\.nseindia\.in/", "https://nsearchives.nseindia.com/", (link or "").strip())
+    return re.sub(r"^(https://nsearchives\.nseindia\.com)(?=[^/])", r"\1/corporate/", link)
 
 
 def parse_rss(content: bytes) -> list[dict]:
@@ -225,16 +228,157 @@ def _record_shareholding(conn: sqlite3.Connection, sid: str, fields: dict) -> No
     )
 
 
+# ── one filing, one event ────────────────────────────────────────────────────
+# A company files the same announcement on NSE (PDF), on BSE (PDF) and as NSE's machine-readable XBRL twin; each
+# arrives as its own feed item. E2E's ₹136 Cr order (28 Nov 2026) became four events, three inbox alerts and four
+# value-less order rows. The first copy to arrive is the event; the others are attached to it as copies — no alert,
+# no order row, no second AI read — and their links are kept on the event.
+
+_GENERIC = {"update"}
+_XBRL = re.compile(r"/xbrl/.*\.xml$", re.I)
+
+
+def _compatible(a: str, b: str) -> bool:
+    return a == b or a in _GENERIC or b in _GENERIC
+
+
+def root_event(conn: sqlite3.Connection, event_id: int | None) -> int | None:
+    """The primary a copy belongs to (following copy_of to the end; a cycle stops at the first repeat)."""
+    seen: set[int] = set()
+    cur = event_id
+    while cur is not None and cur not in seen:
+        seen.add(cur)
+        r = conn.execute("SELECT data FROM events WHERE id=?", (cur,)).fetchone()
+        nxt = (json.loads(r["data"] or "{}") or {}).get("copy_of") if r is not None and r["data"] else None
+        if nxt is None:
+            return cur
+        cur = nxt
+    return cur
+
+
+def primary_for(conn: sqlite3.Connection, sid: str, feed: str, etype: str, ts: str, link: str) -> sqlite3.Row | None:
+    """The event this feed item is a copy of: the NSE PDF of the same filing on BSE (±15 minutes, a compatible type —
+    BSE's own items often carry no subject, so its 'update' pairs with NSE's order win), or — for an NSE XBRL twin —
+    the latest NSE PDF of the same type filed before it on the same day (an XBRL follows its PDF; never yesterday's
+    filing, never a BSE copy)."""
+    from datetime import timedelta
+    if etype in ("results", "board_meeting", "corporate_action", "shp_filed", "insider_trade"):
+        return None                       # handled by their own pipelines (results.py, holders.py …)
+    t = datetime.fromisoformat(ts)
+    xbrl = bool(_XBRL.search(link or ""))
+    if xbrl:
+        lo, hi = t.replace(hour=0, minute=0, second=0), t + timedelta(minutes=10)
+    elif feed == "bse_announcements":
+        lo, hi = t - timedelta(minutes=15), t + timedelta(minutes=15)
+    else:
+        return None                       # an NSE PDF is a primary (its BSE / XBRL copies attach to it)
+    rows = conn.execute(
+        "SELECT * FROM events WHERE sid=? AND kind='filing' AND ts BETWEEN ? AND ? AND dedupe LIKE 'feed:announcements:%' "
+        "AND (data IS NULL OR data NOT LIKE '%\"copy_of\"%') ORDER BY ts",
+        (sid, lo.isoformat(), hi.isoformat())).fetchall()
+    best = None
+    for r in rows:
+        if _XBRL.search(r["url"] or ""):
+            continue
+        if xbrl:
+            if r["type"] != etype:
+                continue
+            # the latest PDF before the XBRL, one that has no XBRL copy yet first
+            has_x = bool(r["data"] and '"copies"' in r["data"] and "/xbrl/" in r["data"])
+            key = (not has_x, r["ts"])
+            if best is None or key > best[0]:
+                best = (key, r)
+        else:
+            if not _compatible(r["type"], etype):
+                continue
+            d = abs(datetime.fromisoformat(r["ts"]) - t)
+            if best is None or d < best[0]:
+                best = (d, r)
+    best = best[1] if best else None
+    if best is not None and feed == "bse_announcements" and \
+            conn.execute("SELECT 1 FROM events WHERE data LIKE ? AND dedupe LIKE 'feed:bse_announcements:%' LIMIT 1",
+                         (f'%"copy_of": {best["id"]}%',)).fetchone():
+        return None                       # that NSE filing already has its BSE copy: this is another filing
+    return best
+
+
+def mark_copy(conn: sqlite3.Connection, copy_id: int, primary_id: int) -> None:
+    """Attach event `copy_id` to the root of `primary_id`: no alert of its own (an unread one is dropped), its link on
+    the primary. Copies of the copy move to the root too, so there is never a chain or a cycle."""
+    root = root_event(conn, primary_id)
+    if root is None or root == copy_id or root_event(conn, copy_id) != copy_id and root_event(conn, copy_id) == root:
+        return
+    c = conn.execute("SELECT * FROM events WHERE id=?", (copy_id,)).fetchone()
+    p = conn.execute("SELECT * FROM events WHERE id=?", (root,)).fetchone()
+    if c is None or p is None:
+        return
+    cd = json.loads(c["data"] or "{}") if c["data"] else {}
+    cd.pop("pending_ai", None)
+    cd.pop("sev0", None)
+    cd["copy_of"] = root
+    moved = cd.pop("copies", None) or []
+    conn.execute("UPDATE events SET severity='info', data=? WHERE id=?", (json.dumps(cd, default=str), copy_id))
+    conn.execute("DELETE FROM alerts WHERE event_id=? AND read_at IS NULL AND pushed_at IS NULL", (copy_id,))
+    pd = json.loads(p["data"] or "{}") if p["data"] else {}
+    copies = [x for x in pd.get("copies") or [] if x.get("id") != copy_id]
+    copies.append({"id": copy_id, "url": c["url"], "source": c["source"], "ts": c["ts"]})
+    for m in moved:                       # the copy's own copies now point at the root
+        if m.get("id") in (root, copy_id):
+            continue
+        r = conn.execute("SELECT data FROM events WHERE id=?", (m["id"],)).fetchone()
+        if r is not None:
+            md = json.loads(r["data"] or "{}") if r["data"] else {}
+            md["copy_of"] = root
+            conn.execute("UPDATE events SET data=? WHERE id=?", (json.dumps(md, default=str), m["id"]))
+            copies = [x for x in copies if x.get("id") != m["id"]] + [m]
+    pd["copies"] = copies
+    conn.execute("UPDATE events SET data=? WHERE id=?", (json.dumps(pd, default=str), root))
+    if c["value_cr"] is not None and p["value_cr"] is None and c["type"] == p["type"]:
+        conn.execute("UPDATE events SET value_cr=? WHERE id=?", (c["value_cr"], root))
+    # an order row made from the copy's text belongs to the primary (one order, not one per copy)
+    conn.execute("DELETE FROM orders WHERE event_id=? AND method='filing_text'", (copy_id,))
+
+
+def _attach_copies(conn: sqlite3.Connection, sid: str, feed: str, ev_id: int, etype: str, ts: str, link: str) -> None:
+    """A new event and the copies around it: it may be a copy itself, or the NSE PDF an earlier copy belongs to (a BSE
+    filing seconds ahead of NSE's, an XBRL twin ingested before its PDF in the same poll)."""
+    from datetime import timedelta
+    p = primary_for(conn, sid, feed, etype, ts, link)
+    if p is not None and p["id"] != ev_id:
+        mark_copy(conn, ev_id, p["id"])
+        return
+    if feed != "announcements" or _XBRL.search(link or ""):
+        return
+    if etype in ("results", "board_meeting", "corporate_action"):
+        return
+    t = datetime.fromisoformat(ts)
+    day_end = t.replace(hour=23, minute=59, second=59)
+    for r in conn.execute(
+            "SELECT * FROM events WHERE sid=? AND kind='filing' AND id != ? AND ts BETWEEN ? AND ? "
+            "AND (data IS NULL OR data NOT LIKE '%\"copy_of\"%')",
+            (sid, ev_id, (t - timedelta(minutes=15)).isoformat(), day_end.isoformat())).fetchall():
+        r_feed = r["dedupe"].split(":")[1] if (r["dedupe"] or "").startswith("feed:") else ""
+        near = abs(datetime.fromisoformat(r["ts"]) - t) <= timedelta(minutes=15)
+        if r_feed == "bse_announcements" and near and _compatible(r["type"], etype):
+            mark_copy(conn, r["id"], ev_id)
+        elif r_feed == "announcements" and _XBRL.search(r["url"] or "") and r["type"] == etype and \
+                datetime.fromisoformat(r["ts"]) >= t - timedelta(minutes=10):
+            mark_copy(conn, r["id"], ev_id)   # its XBRL twin, ingested first
+
+
 def _ingest(conn: sqlite3.Connection, feed: str, it: dict, matcher: Matcher, settings: dict, stamp: str,
             source: str) -> tuple[bool, bool]:
     """Store one feed item (once) and turn it into an event when it belongs to a tracked stock → (new, tracked)."""
+    raw_link = it["link"]
+    it = {**it, "link": fix_link(it["link"])}
     guid = _guid(feed, it)
     scrip = it.get("scripcode", "")
     seen = conn.execute("SELECT guid, sid FROM feed_items WHERE feed=? AND guid=?", (feed, guid)).fetchone() or \
-        (conn.execute("SELECT guid, sid FROM feed_items WHERE feed=? AND url=?", (feed, it["link"])).fetchone()
-         if it["link"] else None)   # the same filing, already seen by the other path (RSS ↔ API)
+        (conn.execute("SELECT guid, sid FROM feed_items WHERE feed=? AND url IN (?, ?)", (feed, it["link"], raw_link)).fetchone()
+         if it["link"] else None)   # the same filing, already seen by the other path (RSS ↔ API, .com ↔ .in)
     if seen is not None:
-        if seen["sid"] is not None:
+        if seen["sid"] is not None and (feed not in ("announcements", "bse_announcements") or conn.execute(
+                "SELECT 1 FROM events WHERE dedupe=?", (f"feed:{feed}:{seen['guid']}",)).fetchone()):
             return False, False
         # stored while the company wasn't tracked: if it is now (added to the watchlist), it becomes an event
         ref, stock = matcher.match(it["title"], it["link"], it["description"], scripcode=scrip)
@@ -249,9 +393,11 @@ def _ingest(conn: sqlite3.Connection, feed: str, it: dict, matcher: Matcher, set
             ev["severity"] = "low"
         elif feed == "results":
             ev["severity"] = "low"
-        add_event(conn, sid=stock["sid"], ts=ts, kind=ev["kind"], type=ev["type"], severity=ev["severity"],
-                  title=ev["title"], detail=ev.get("detail", ""), value_cr=ev.get("value_cr"),
-                  url=it["link"], source=source, data=ev.get("data"), dedupe=f"feed:{feed}:{guid}")
+        eid = add_event(conn, sid=stock["sid"], ts=ts, kind=ev["kind"], type=ev["type"], severity=ev["severity"],
+                        title=ev["title"], detail=ev.get("detail", ""), value_cr=ev.get("value_cr"),
+                        url=it["link"], source=source, data=ev.get("data"), dedupe=f"feed:{feed}:{guid}")
+        if eid and ev["kind"] == "filing":
+            _attach_copies(conn, stock["sid"], feed, eid, ev["type"], ts, it["link"])
         return False, True
     ref, stock = matcher.match(it["title"], it["link"], it["description"], scripcode=scrip)
     ts = parse_ts(it["pubDate"])
@@ -280,9 +426,11 @@ def _ingest(conn: sqlite3.Connection, feed: str, it: dict, matcher: Matcher, set
         ev["severity"] = "low"
         ev["title"] = f"{ev['title']} (XBRL copy)"
     conn.execute("UPDATE feed_items SET category=? WHERE feed=? AND guid=?", (ev["type"], feed, guid))
-    add_event(conn, sid=stock["sid"], ts=ts, kind=ev["kind"], type=ev["type"], severity=ev["severity"],
-              title=ev["title"], detail=ev.get("detail", ""), value_cr=ev.get("value_cr"),
-              url=it["link"], source=source, data=ev.get("data"), dedupe=f"feed:{feed}:{guid}")
+    eid = add_event(conn, sid=stock["sid"], ts=ts, kind=ev["kind"], type=ev["type"], severity=ev["severity"],
+                    title=ev["title"], detail=ev.get("detail", ""), value_cr=ev.get("value_cr"),
+                    url=it["link"], source=source, data=ev.get("data"), dedupe=f"feed:{feed}:{guid}")
+    if eid and ev["kind"] == "filing" and feed in ("announcements", "bse_announcements"):
+        _attach_copies(conn, stock["sid"], feed, eid, ev["type"], ts, it["link"])
     return True, True
 
 

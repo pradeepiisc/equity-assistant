@@ -34,16 +34,30 @@ FILINGS_DIR = TRACKER_DIR / "filings"
 MAX_SCAN_PAGES = 120
 
 KIND_FOR_TYPE = {"results": "results", "concall_transcript": "transcript", "concall": "presentation",
-                 "order_win": "order_win", "capacity": "capacity", "acquisition": "acquisition", "update": "press_release"}
+                 "order_win": "order_win", "capacity": "capacity", "acquisition": "acquisition", "update": "press_release",
+                 "fund_raising": "fund_raising", "credit_rating": "credit_rating", "litigation": "litigation",
+                 "kmp_resignation": "management", "auditor_resignation": "management", "management_change": "management"}
 KIND_WEIGHT = {"order_win": 30, "presentation": 25, "transcript": 20, "results": 15, "capacity": 12,
-               "acquisition": 10, "press_release": 8}
+               "acquisition": 10, "fund_raising": 10, "credit_rating": 9, "litigation": 9, "press_release": 8,
+               "management": 6}
+# short filings of these kinds are never dropped by the keyword gate: what they announce is the point
+ALWAYS_READ = {"order_win", "capacity", "acquisition", "fund_raising", "credit_rating", "litigation", "management",
+               "press_release", "meet"}
+FULL_READ = {"order_win", "capacity"}      # the full extraction (orders, capex facts) when short
+BRIEF_MAX_PAGES = 8                        # longer, keyword-poor filings are annual reports, notices …: not briefed
 
 # keyword groups → hits per page. "strong" groups decide whether a document is worth an LLM call.
 KEYWORDS = {
     "order_book": re.compile(r"order\s*book|order\s*backlog|un-?executed order|outstanding orders?|order\s*position|"
                              r"orders? in hand|pending orders?|executable orders?", re.I),
     "order_inflow": re.compile(r"order\s*(inflow|intake)|new orders?|orders? (won|received|secured|bagged|worth)|"
-                               r"book[- ]to[- ]bill|letter of (award|intent)|\bL-?1\b|work orders?|purchase orders?", re.I),
+                               r"book[- ]to[- ]bill|letter of (award|intent)|\bL-?1\b|work orders?|purchase orders?|"
+                               r"\b(secur(e|es|ed|ing)|bag(s|ged|ging)?|receiv(e|es|ed|ing)|award(s|ed)?|won|wins?)\b[^.\n]{0,60}"
+                               r"\b(orders?|contracts?|LoAs?|LoIs?|mandates?)\b|orders?\s*/\s*contracts?|bagging\s*/\s*receiving", re.I),
+    # SEBI's standard Reg 30 annexures (orders, acquisitions, capacity): the figures are in the table
+    "reg30_annex": re.compile(r"name of the entity awarding|broad (commercial )?consideration or size|time period by which|"
+                              r"name of the target entity|cost of acquisition|existing capacity|proposed capacity addition|"
+                              r"investment required", re.I),
     "guidance": re.compile(r"guidance|we (expect|target|aim|anticipate|are confident|plan)|outlook|going forward|"
                            r"visibility|targeting|aspir|CAGR|next (year|fiscal|two years)", re.I),
     "capex": re.compile(r"\bcapex\b|capital expenditure|capacity (addition|expansion|utili[sz]ation)|greenfield|"
@@ -52,7 +66,7 @@ KEYWORDS = {
                         r"demand environment|slowdown|geopolitic", re.I),
     "financials": re.compile(r"revenue|ebitda|margin|profit after tax|\bPAT\b|\bEPS\b", re.I),
 }
-STRONG = ("order_book", "order_inflow", "guidance", "capex", "macro")
+STRONG = ("order_book", "order_inflow", "guidance", "capex", "macro", "reg30_annex")
 
 
 def _rel(path: Path) -> str:
@@ -97,9 +111,9 @@ def settle_event(conn: sqlite3.Connection, event_id: int | None, *, severity: st
     data = json.loads(row["data"] or "{}") if row["data"] else {}
     sev0 = data.pop("sev0", None)
     data.pop("pending_ai", None)
+    sev = "info" if data.get("copy_of") else (severity or sev0 or row["severity"])   # a copy never alerts
     conn.execute("UPDATE events SET severity=?, title=?, detail=?, data=? WHERE id=?",
-                 (severity or sev0 or row["severity"], title or row["title"], detail or row["detail"],
-                  json.dumps(data, default=str), event_id))
+                 (sev, title or row["title"], detail or row["detail"], json.dumps(data, default=str), event_id))
 
 
 # ── 1. discover ─────────────────────────────────────────────────────────────
@@ -116,16 +130,25 @@ def _insert(conn: sqlite3.Connection, **f) -> int | None:
     return cur.lastrowid if cur.rowcount else None
 
 
-def discover_nse(conn: sqlite3.Connection, settings: dict) -> int:
+def discover_nse(conn: sqlite3.Connection, settings: dict, since: str | None = None, backfill: bool = False) -> int:
+    """Announcement PDFs of tracked stocks → documents. NSE's always; a BSE filing once it has stood 15 minutes without an
+    NSE twin (BSE-only companies, companies that file only with BSE, the odd BSE-only filing) — a filing with copies
+    on both exchanges is read once (feeds.primary_for)."""
     kinds = set(settings["documents"]["kinds"])
+    bse_after = (now_ist() - timedelta(minutes=15)).isoformat(timespec="seconds")
     rows = conn.execute(
         "SELECT f.*, e.id AS event_id, e.type AS etype, e.title AS etitle FROM feed_items f "
         "JOIN events e ON e.dedupe = 'feed:' || f.feed || ':' || f.guid "
-        "WHERE f.feed IN ('announcements') AND f.sid IS NOT NULL AND f.url LIKE '%.pdf' "
-        "AND NOT EXISTS (SELECT 1 FROM documents d WHERE d.ukey = f.url)").fetchall()
+        "WHERE (f.feed = 'announcements' OR (f.feed = 'bse_announcements' AND f.ts <= ?)) "
+        "AND f.sid IS NOT NULL AND lower(f.url) LIKE '%.pdf' AND f.ts >= ? "
+        "AND (e.data IS NULL OR e.data NOT LIKE '%\"copy_of\"%') "
+        "AND NOT EXISTS (SELECT 1 FROM documents d WHERE d.ukey = f.url)",
+        (bse_after, since or "2000-01-01")).fetchall()
     n = 0
     for r in rows:
         if r["etype"] not in kinds:
+            continue
+        if r["feed"] == "bse_announcements" and _nse_twin(conn, r):
             continue
         kind = KIND_FOR_TYPE.get(r["etype"], "other")
         subj = f"{r['subject'] or ''} {r['description'] or ''}"
@@ -134,11 +157,30 @@ def discover_nse(conn: sqlite3.Connection, settings: dict) -> int:
         if kind == "press_release" and re.search(r"presentation", subj, re.I):
             kind = "presentation"
         filed = r["ts"][:10]
-        n += 1 if _insert(conn, ukey=r["url"], sid=r["sid"], kind=kind, origin="nse", url=r["url"],
+        n += 1 if _insert(conn, ukey=r["url"], sid=r["sid"], kind=kind,
+                          origin="bse" if r["feed"] == "bse_announcements" else "nse", url=r["url"],
                           title=(r["description"] or "").split("|SUBJECT")[0][:300], filed_at=r["ts"],
                           period=quarter_before(date.fromisoformat(filed)),
-                          priority=100 + KIND_WEIGHT.get(kind, 0), backfill=0, event_id=r["event_id"]) else 0
+                          priority=(40 if backfill else 100) + KIND_WEIGHT.get(kind, 0), backfill=0,
+                          event_id=r["event_id"]) else 0
     return n
+
+
+def _nse_twin(conn: sqlite3.Connection, r: sqlite3.Row) -> bool:
+    """A BSE filing of a company that also files on NSE, with an NSE filing of a compatible type within two hours
+    (results included — feeds.primary_for doesn't pair those): read once, from NSE."""
+    st = conn.execute("SELECT nse_symbol FROM stocks WHERE sid=?", (r["sid"],)).fetchone()
+    if st is None or not st["nse_symbol"]:
+        return False
+    t = datetime.fromisoformat(r["ts"])
+    for x in conn.execute("SELECT category FROM feed_items WHERE feed='announcements' AND sid=? AND ts BETWEEN ? AND ? "
+                          "AND lower(url) LIKE '%.pdf'", (r["sid"], (t - timedelta(hours=2)).isoformat(),
+                                                           (t + timedelta(hours=2)).isoformat())).fetchall():
+        c = x["category"] or ""
+        if c == r["etype"] or "update" in (c, r["etype"]):
+            return True
+    return r["etype"] == "results" and bool(conn.execute(
+        "SELECT 1 FROM financials_q WHERE sid=? LIMIT 1", (r["sid"],)).fetchone())   # files its results on NSE
 
 
 _DISK_NAME = re.compile(r"_(PPT|Transcript)_([A-Za-z]{3})(\d{4})", re.I)
@@ -274,23 +316,39 @@ def prepare(conn: sqlite3.Connection, doc: sqlite3.Row) -> str:
     sha = doc["sha256"]
     if not sha:
         sha = hashlib.sha256(path.read_bytes()).hexdigest()
-    twin = conn.execute("SELECT id FROM documents WHERE sha256=? AND id != ? AND status='extracted' LIMIT 1",
+    # the same file under another link (NSE .com / .in, an NSE and a BSE copy): read once, whatever stage the other is at
+    twin = conn.execute("SELECT id, event_id, status FROM documents WHERE sha256=? AND id != ? AND status IN "
+                        "('extracted', 'prepared', 'brief', 'irrelevant', 'no_text') ORDER BY status='extracted' DESC, id LIMIT 1",
                         (sha, doc["id"])).fetchone()
     stamp = now_ist().isoformat(timespec="seconds")
+    from .feeds import mark_copy, root_event
+    if twin and doc["event_id"] and twin["event_id"] and root_event(conn, twin["event_id"]) == doc["event_id"]:
+        twin = None                 # the other copy's event already belongs to this one: read it here, as the primary
     if twin:
         conn.execute("UPDATE documents SET sha256=?, status='duplicate', dup_of=?, updated_at=? WHERE id=?",
                      (sha, twin["id"], stamp, doc["id"]))
-        settle_event(conn, doc["event_id"], severity="low", detail="Same document as one already read — see the earlier filing.")
+        if doc["event_id"] and twin["event_id"] and doc["event_id"] != twin["event_id"]:
+            mark_copy(conn, doc["event_id"], twin["event_id"])
+        else:
+            settle_event(conn, doc["event_id"], severity="low",
+                         detail="Same document as one already read — see the earlier filing.")
         return "duplicate"
     pages = page_texts(path, sha)
     chars = sum(len(p) for p in pages)
     hits = score_pages(pages)
     strong = sum(v for h in hits.values() for k, v in h.items() if k in STRONG)
     fin = sum(h.get("financials", 0) for h in hits.values())
+    kind = doc["kind"]
     if chars < 40 * max(1, len(pages)):
         status = "no_text"          # scanned images that OCR couldn't read either (or tesseract is missing)
-    elif strong >= 2 or (not doc["backfill"] and (doc["kind"] == "results" or (reads_financials(doc["kind"]) and fin >= 3))):
+    elif not doc["backfill"] and apply_order_annexure(conn, doc, pages):
+        status = "extracted"        # SEBI's order annexure gave value, customer and period: no LLM needed
+    elif strong >= 2 or (not doc["backfill"] and (kind == "results" or (reads_financials(kind) and fin >= 3))):
         status = "prepared"         # a plain results statement has only financial tables — still worth the read
+    elif not doc["backfill"] and kind in FULL_READ and len(pages) <= 12:
+        status = "prepared"         # "Secures USD 14.63 Million Order" has no keyword hit — but it is the order
+    elif not doc["backfill"] and kind in ALWAYS_READ and len(pages) <= BRIEF_MAX_PAGES:
+        status = "brief"            # a short update: one line of what it says (extract.brief)
     else:
         status = "irrelevant"
     keep = relevant_pages(pages, hits, 10 ** 9, include_financials=reads_financials(doc["kind"]) and not doc["backfill"])
@@ -305,7 +363,87 @@ def prepare(conn: sqlite3.Connection, doc: sqlite3.Row) -> str:
                                              doc["id"]))
     if status in ("irrelevant", "no_text"):
         settle_unread(conn, doc)                     # nothing for the AI to read: show the filing as it came
+    if status == "extracted":
+        conn.execute("UPDATE documents SET model='reg30' WHERE id=?", (doc["id"],))
     return status
+
+
+# ── order filings: SEBI's annexure, read without the LLM (reg30.py) ─────────
+
+def _order_severity(conn: sqlite3.Connection, sid: str, value: float | None, settings: dict | None = None) -> str:
+    """classify.py's rule, now that the value is known: ≥ 5% of trailing revenue or ≥ ₹100 Cr is high."""
+    from .config import load_settings
+    pct = (settings or load_settings())["orders"]["high_pct_of_revenue"]
+    if value is None:
+        return "medium"
+    st = conn.execute("SELECT sales_ttm_cr FROM stocks WHERE sid=?", (sid,)).fetchone()
+    big = value >= 100 or bool(st and st["sales_ttm_cr"] and value >= pct / 100 * st["sales_ttm_cr"])
+    return "high" if big else "medium"
+
+
+def store_order_facts(conn: sqlite3.Connection, sid: str, event_id: int | None, facts: dict, *, doc_id: int | None,
+                      url: str | None, announced_on: str, method: str = "reg30", settle: bool = True) -> int | None:
+    """One order row from parsed facts (annexure or XBRL), and the event's title / one line / value / importance."""
+    from . import reg30
+    from .config import load_settings
+
+    v = facts.get("value_cr")
+    dur = facts.get("duration_months")
+    annual = round(v / (dur / 12), 2) if v and dur and dur > 12 else v
+    from .feeds import root_event
+    target = root_event(conn, event_id) if event_id else None      # a copy's facts belong to its primary event
+    have = conn.execute("SELECT id, value_cr FROM orders WHERE event_id=? AND method != 'filing_text' AND value_cr IS NOT NULL",
+                        (target,)).fetchone() if target else None
+    oid = None
+    if have is None or (v is not None and have["value_cr"] is None):
+        cur = conn.execute(
+            "INSERT INTO orders(sid, doc_id, event_id, announced_on, customer, order_type, value_cr, duration_months, "
+            "annual_value_cr, description, quote, page, verified, url, method, dated, created_at) "
+            "VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            (sid, doc_id, target, announced_on, facts.get("customer"), facts.get("domestic"), v, dur, annual,
+             (facts.get("nature") or facts.get("terms") or "")[:400], (facts.get("quote") or "")[:400], facts.get("page"),
+             1.0 if v is not None else 0.5, url, method, 1, now_ist().isoformat(timespec="seconds")))
+        oid = cur.lastrowid
+    if settle and target:
+        line = reg30.order_line(facts)
+        ev = conn.execute("SELECT * FROM events WHERE id=?", (target,)).fetchone()
+        if ev is not None and line:
+            who = re.sub(r"\s*\(.*?\)\s*$", "", facts.get("customer") or "").strip()
+            rng = facts.get("range")
+            shown = f"₹{rng[0]:,.0f}–{rng[1]:,.0f} Cr" if rng else reg30.fmt_cr(v)
+            title = (f"Order win {shown}" + (f" · {who[:40]}" if who else "")) if v is not None else ev["title"]
+            data = json.loads(ev["data"] or "{}") if ev["data"] else {}
+            data["insight"] = line
+            data["order"] = {k: facts.get(k) for k in ("value_cr", "duration_months", "customer", "domestic", "nature")}
+            conn.execute("UPDATE events SET data=? WHERE id=?", (json.dumps(data, default=str), target))
+            settle_event(conn, target, severity=_order_severity(conn, sid, v, load_settings()), title=title, detail=line)
+            if v is not None:
+                conn.execute("UPDATE events SET value_cr=? WHERE id=?", (round(v, 2), target))
+    return oid
+
+
+def apply_order_annexure(conn: sqlite3.Connection, doc: sqlite3.Row, pages: list[str]) -> bool:
+    """An order filing (or a press release carrying the order annexure): its value, customer and period from the SEBI
+    table. True when that is enough to skip the LLM (a value and who / what it is for)."""
+    from . import reg30
+    from .config import load_settings
+
+    if doc["kind"] not in ("order_win", "press_release") or not reg30.has_annexure(pages):
+        return False
+    try:
+        facts = reg30.order_facts(pages, load_settings()["orders"]["usd_inr"], date.fromisoformat(doc["filed_at"][:10]))
+    except Exception:
+        return False
+    if not facts:
+        return False
+    complete = facts.get("value_cr") is not None and facts.get("value_source") == "annexure" and \
+        not facts.get("ambiguous") and bool(facts.get("customer") or facts.get("nature"))
+    if complete:
+        store_order_facts(conn, doc["sid"], doc["event_id"], facts, doc_id=doc["id"], url=doc["url"] or file_link(doc["path"]),
+                          announced_on=doc["filed_at"][:10])
+        conn.execute("UPDATE documents SET summary=? WHERE id=?",
+                     (json.dumps([reg30.order_line(facts)], ensure_ascii=False), doc["id"]))
+    return complete
 
 
 def settle_unread(conn: sqlite3.Connection, doc: sqlite3.Row) -> None:
@@ -350,12 +488,175 @@ def relevant_pages(pages: list[str], hits: dict, max_tokens: int, include_financ
     return sorted(out)
 
 
+# ── retries ─────────────────────────────────────────────────────────────────
+
+def retry_failed(conn: sqlite3.Connection, max_tries: int = 3) -> int:
+    """A download or parse that failed (connection error, a truncated PDF, an HTTP error) is tried again after 30
+    minutes, up to three times in its first three days — a failure was final before. The count is kept apart from the
+    error text (every failure rewrites that). An AI read that failed is not re-queued here (run_queue retries it once)."""
+    now = now_ist()
+    n = 0
+    for d in conn.execute("SELECT * FROM documents WHERE status='failed' AND url IS NOT NULL AND created_at >= ? "
+                          "AND updated_at <= ?", ((now - timedelta(days=3)).isoformat(timespec="seconds"),
+                                                  (now - timedelta(minutes=30)).isoformat(timespec="seconds"))).fetchall():
+        err = d["error"] or ""
+        if err.startswith(("retry:", "brief retry")):
+            continue
+        key = f"docretry:{d['id']}"
+        row = conn.execute("SELECT v FROM kv WHERE k=?", (key,)).fetchone()
+        tries = int(json.loads(row["v"])) if row else 0
+        if tries >= max_tries:
+            continue
+        conn.execute("INSERT OR REPLACE INTO kv(k, v, updated_at) VALUES(?,?,?)",
+                     (key, json.dumps(tries + 1), now.isoformat(timespec="seconds")))
+        have_file = bool(d["path"]) and (ROOT / d["path"]).exists()
+        if have_file:                 # the file is here: parse it again (a page OCR'd differently, a fixed parser)
+            conn.execute("UPDATE documents SET status='queued', updated_at=? WHERE id=?",
+                         (now.isoformat(timespec="seconds"), d["id"]))
+        else:
+            conn.execute("UPDATE documents SET status='queued', path=NULL, sha256=NULL, updated_at=? WHERE id=?",
+                         (now.isoformat(timespec="seconds"), d["id"]))
+        n += 1
+    return n
+
+
+# ── XBRL twins of order / capacity filings (no LLM) ─────────────────────────
+
+def xbrl_order_facts(conn: sqlite3.Connection, http: Http, settings: dict, deadline=lambda: True, limit: int = 8,
+                     since_days: int = 30) -> dict:
+    """NSE's REG30_PARA_B XBRL of an order filing: counterparty, amount, period and nature as fields. Its facts go on the
+    filing's event (the PDF's, when the XBRL is its copy) unless the annexure or the AI read already gave the value —
+    and only when it is that order (an AI read that named a different customer keeps its own)."""
+    from . import reg30
+    from .financials import _other_host
+    from .feeds import root_event
+
+    since = (now_ist() - timedelta(days=since_days)).isoformat(timespec="seconds")
+    now_s = now_ist().isoformat(timespec="seconds")
+    out = {"read": 0, "orders": 0}
+    rows = conn.execute(
+        "SELECT e.* FROM events e WHERE e.type='order_win' AND e.sid IS NOT NULL AND e.ts >= ? "
+        "AND e.url LIKE '%/xbrl/REG30_PARA_B%.xml' AND NOT EXISTS (SELECT 1 FROM kv WHERE k = 'reg30x:' || e.id AND "
+        "(v NOT LIKE '{%' OR json_extract(v, '$.done') = 1 OR json_extract(v, '$.next') > ?)) "
+        "ORDER BY e.ts DESC LIMIT ?", (since, now_s, limit)).fetchall()
+    for e in rows:
+        if not deadline():
+            break
+        key = f"reg30x:{e['id']}"
+        prev = conn.execute("SELECT v FROM kv WHERE k=?", (key,)).fetchone()
+        try:
+            tries = int((json.loads(prev["v"]) or {}).get("tries", 0)) if prev else 0
+        except (ValueError, AttributeError):
+            tries = 0
+        status = "ok"
+        try:
+            r = http.get(e["url"])
+            if r.status_code in (403, 429):
+                break                         # NSE throttling: stop, nothing counted
+            if r.status_code != 200:
+                r = http.get(_other_host(e["url"]))
+            if r.status_code != 200:
+                status = f"HTTP {r.status_code}"
+            else:
+                facts = reg30.xbrl_order(r.content, settings["orders"]["usd_inr"])
+                out["read"] += 1
+                if facts and (facts.get("value_cr") is not None or facts.get("customer")):
+                    target = root_event(conn, e["id"])
+                    if facts.get("date"):     # the XBRL's date only when it is this filing's (±7 days)
+                        try:
+                            if abs((date.fromisoformat(facts["date"]) - date.fromisoformat(e["d"])).days) > 7:
+                                facts["date"] = None
+                        except ValueError:
+                            facts["date"] = None
+                    have = conn.execute("SELECT method, value_cr, customer FROM orders WHERE event_id=? AND method != "
+                                        "'filing_text'", (target,)).fetchall()
+                    valued = any(h["value_cr"] is not None for h in have)
+                    other_customer = [h["customer"] for h in have if h["method"] in ("llm", "reg30") and h["customer"]]
+                    ck = re.sub(r"[^a-z0-9]", "", (facts.get("customer") or "").lower())[:10]
+                    same = not other_customer or not ck or any(
+                        re.sub(r"[^a-z0-9]", "", c.lower())[:10] == ck for c in other_customer)
+                    if not valued and same and not any(h["method"] == "reg30_xbrl" for h in have):
+                        store_order_facts(conn, e["sid"], target, facts, doc_id=None, url=e["url"],
+                                          announced_on=facts.get("date") or e["d"], method="reg30_xbrl")
+                        out["orders"] += 1
+        except Exception as exc:
+            status = f"error: {exc.__class__.__name__}"
+        v = {"status": status, "tries": tries + 1, "done": int(status == "ok" or tries + 1 >= 4)}
+        if not v["done"]:
+            v["next"] = (now_ist() + timedelta(minutes=(30, 120, 480)[min(tries, 2)])).isoformat(timespec="seconds")
+        conn.execute("INSERT OR REPLACE INTO kv(k, v, updated_at) VALUES(?,?,?)", (key, json.dumps(v), now_s))
+        conn.commit()
+    return out
+
+
+# ── siblings: the numbers sit in the filing next to this one ─────────────────
+
+_HAS_FIGURE = re.compile(r"(₹|rs\.?|inr|usd|\$)\s*\d|\d[\d,.]*\s*(cr|crore|lakh|mn|million|bn|mw|gw|mtpa|tonnes?|%)", re.I)
+_BOILERPLATE = re.compile(r"informed the exchange|intimated the exchange|has informed", re.I)
+_NO_LEND = ("results", "results_review", "concall", "concall_transcript", "board_meeting", "routine")
+
+
+def link_siblings(conn: sqlite3.Connection, sid: str, ts: str, window_min: int = 30) -> int:
+    """An intimation that says nothing but the exchange's line ("… has informed the Exchange about …") next to a filing
+    OF THE SAME TYPE that states the figures — an order letter and its revised copy minutes later (ROSSTECH: the value
+    came 15 minutes on): the bare event gets a second line pointing to that filing. Never over an event's own read or
+    brief, never a line that was itself borrowed, never a value."""
+    t = datetime.fromisoformat(ts)
+    evs = conn.execute(
+        "SELECT * FROM events WHERE sid=? AND kind='filing' AND ts BETWEEN ? AND ? AND dedupe LIKE 'feed:%' "
+        "AND (data IS NULL OR data NOT LIKE '%\"copy_of\"%') ORDER BY ts",
+        (sid, (t - timedelta(minutes=window_min)).isoformat(), (t + timedelta(minutes=window_min)).isoformat())).fetchall()
+    if len(evs) < 2:
+        return 0
+
+    def data(e) -> dict:
+        return json.loads(e["data"] or "{}") if e["data"] else {}
+
+    def own_line(e) -> str | None:
+        """A line the event's own filing gave it (its read, brief or annexure) with a figure — lendable."""
+        d = data(e)
+        if d.get("sibling"):
+            return None
+        line = d.get("insight") or ((e["detail"] or "").split("\n")[0] if not _BOILERPLATE.search(e["detail"] or "") else "")
+        return line if line and _HAS_FIGURE.search(line) else None
+
+    n = 0
+    for e in evs:
+        d = data(e)
+        if e["type"] in _NO_LEND or d.get("insight") or d.get("sibling") or d.get("pending_ai"):
+            continue
+        if (e["detail"] or "").strip() and not _BOILERPLATE.search(e["detail"] or ""):
+            continue                          # it says something of its own
+        if _HAS_FIGURE.search(e["detail"] or "") or e["value_cr"] is not None:
+            continue
+        doc = conn.execute("SELECT status FROM documents WHERE event_id=? ORDER BY id LIMIT 1", (e["id"],)).fetchone()
+        if doc is not None and doc["status"] in ("queued", "prepared", "brief"):
+            continue                          # its own read hasn't happened yet
+        best = None
+        for o in evs:
+            if o["id"] == e["id"] or o["type"] != e["type"] or not own_line(o):
+                continue
+            if best is None or abs(datetime.fromisoformat(o["ts"]) - t) < abs(datetime.fromisoformat(best["ts"]) - t):
+                best = o
+        if best is None:
+            continue
+        line = own_line(best)
+        when = datetime.fromisoformat(best["ts"]).strftime("%H:%M")
+        d["sibling"] = {"id": best["id"], "ts": best["ts"], "url": best["url"], "line": line}
+        detail = ((e["detail"] or "").strip() + "\n" if (e["detail"] or "").strip() else "") + \
+            f"The filing at {when} gives the figures: {line}"
+        conn.execute("UPDATE events SET detail=?, data=? WHERE id=?", (detail, json.dumps(d, default=str), e["id"]))
+        n += 1
+    return n
+
+
 # ── order rows straight from the announcement text (no LLM) ─────────────────
 
 def orders_from_filings(conn: sqlite3.Connection, usd_inr: float) -> int:
     rows = conn.execute(
-        "SELECT e.* FROM events e WHERE e.type='order_win' AND e.sid IS NOT NULL AND NOT EXISTS "
-        "(SELECT 1 FROM orders o WHERE o.event_id = e.id AND o.method='filing_text')").fetchall()
+        "SELECT e.* FROM events e WHERE e.type='order_win' AND e.sid IS NOT NULL "
+        "AND (e.data IS NULL OR e.data NOT LIKE '%\"copy_of\"%') AND NOT EXISTS "
+        "(SELECT 1 FROM orders o WHERE o.event_id = e.id)").fetchall()
     n = 0
     for e in rows:
         text = e["detail"] or e["title"] or ""
@@ -389,6 +690,7 @@ def run(conn: sqlite3.Connection, http: Http, settings: dict, max_seconds: float
     t0 = time.monotonic()
     budget_s = max_seconds if max_seconds is not None else cfg["max_seconds_per_tick"]
     out = {"discovered": discover_nse(conn, settings), "orders_text": orders_from_filings(conn, settings["orders"]["usd_inr"])}
+    out["retried"] = retry_failed(conn)
     if cfg.get("backfill") and not conn.execute("SELECT 1 FROM kv WHERE k='docs_disk_scanned_on' AND v=?",
                                                 (json.dumps(now_ist().date().isoformat()),)).fetchone():
         out["discovered_disk"] = discover_disk(conn, settings)
@@ -424,9 +726,10 @@ def run(conn: sqlite3.Connection, http: Http, settings: dict, max_seconds: float
     # prepare (text + keywords), live first; back-fill gets at most half of what is left
     prep: dict[str, int] = {}
     reserve = left() * 0.5
+    old_cut = (now_ist() - timedelta(days=3)).isoformat(timespec="seconds")
     for doc in conn.execute("SELECT * FROM documents WHERE status='queued' AND path IS NOT NULL "
-                            "ORDER BY backfill, priority DESC, filed_at DESC LIMIT 400").fetchall():
-        if left() <= (reserve if doc["backfill"] else 0):
+                            "ORDER BY backfill, filed_at < ?, priority DESC, filed_at DESC LIMIT 400", (old_cut,)).fetchall():
+        if left() <= (reserve if doc["backfill"] or doc["filed_at"] < old_cut else 0):
             break
         try:
             res = prepare(conn, doc)
@@ -444,6 +747,14 @@ def run(conn: sqlite3.Connection, http: Http, settings: dict, max_seconds: float
     llm_on = settings["llm"].get("enabled", True)
     if llm_on:
         out["extracted"] = extract.run_queue(conn, settings, deadline=lambda: left() > 0, which="live")
+    # the XBRL twin of an order / capacity filing states value, counterparty and period as fields (no LLM)
+    if left() > 0:
+        out["xbrl_orders"] = xbrl_order_facts(conn, http, settings, deadline=lambda: left() > 0)
+    if llm_on and left() > 0:
+        out["briefs"] = extract.run_briefs(conn, settings, deadline=lambda: left() > 0)
+    # older filings the insights back-fill re-queued: after every live read, on the back-fill budget
+    if llm_on and left() > 0:
+        out["extracted_old"] = extract.run_queue(conn, settings, deadline=lambda: left() > 0, which="old")
     if llm_on and settings.get("notes", {}).get("backfill", True) and left() > 0:
         # notes first: while companies still wait for theirs, old PDFs are not read (both share the back-fill cap)
         try:        # never let the notes back-fill stop the old-PDF back-fill and the pending-event settle below
@@ -467,6 +778,14 @@ def run(conn: sqlite3.Connection, http: Http, settings: dict, max_seconds: float
             settle_unread(conn, doc)
         else:
             settle_event(conn, ev["id"])
+    conn.commit()
+
+    # a filing that only intimates, next to one that states the figures: it carries the sibling's line
+    recent = (now_ist() - timedelta(days=2)).isoformat(timespec="seconds")
+    out["siblings"] = sum(link_siblings(conn, r["sid"], r["ts"]) for r in conn.execute(
+        "SELECT DISTINCT sid, ts FROM events WHERE kind='filing' AND ts >= ? AND dedupe LIKE 'feed:%' "
+        "AND (data IS NULL OR (data NOT LIKE '%\"copy_of\"%' AND data NOT LIKE '%\"sibling\"%' "
+        "AND data NOT LIKE '%\"insight\"%'))", (recent,)).fetchall())
     conn.commit()
 
     out["secs"] = round(time.monotonic() - t0, 1)

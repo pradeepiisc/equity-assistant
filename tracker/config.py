@@ -77,7 +77,9 @@ DEFAULTS: dict[str, Any] = {
     "documents": {
         "enabled": True,
         # NSE announcement types whose attachment is downloaded for tracked stocks
-        "kinds": ["results", "concall_transcript", "concall", "order_win", "capacity", "acquisition", "update"],
+        "kinds": ["results", "concall_transcript", "concall", "order_win", "capacity", "acquisition", "update",
+                  "fund_raising", "credit_rating", "litigation", "kmp_resignation", "auditor_resignation",
+                  "management_change"],
         "max_seconds_per_tick": 60,        # PDF text extraction + LLM time a single tick may spend
         "backfill": True,                  # also read PDFs already under data/companies/*/ (newest first)
         "backfill_since": "2023-01-01",

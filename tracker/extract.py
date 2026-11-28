@@ -30,10 +30,12 @@ from .documents import file_link, page_texts, relevant_pages, settle_event
 from . import numcheck
 from .util import now_ist
 
-BACKFILL_PURPOSES = ("backfill", "notes_backfill")
+BACKFILL_PURPOSES = ("backfill", "notes_backfill", "brief_backfill")
 KIND_TITLE = {"results": "Results", "transcript": "Concall transcript", "presentation": "Investor presentation",
               "press_release": "Press release", "order_win": "Order win", "capacity": "Capacity / expansion",
-              "acquisition": "Acquisition / restructuring", "meet": "Analyst / investor meet"}
+              "acquisition": "Acquisition / restructuring", "meet": "Analyst / investor meet",
+              "fund_raising": "Fund raising", "credit_rating": "Credit rating", "litigation": "Litigation / regulatory",
+              "management": "Management change"}
 CONTEXT_KINDS = ("results", "transcript", "presentation", "press_release")
 
 BASE_SCHEMA = """  "document": {"type": "investor_presentation|earnings_call_transcript|results|order_win|press_release|other",
@@ -413,7 +415,7 @@ def build_prompt(conn: sqlite3.Connection, doc: sqlite3.Row, settings: dict) -> 
     return prompt, keep, pages
 
 
-def call_llm(conn: sqlite3.Connection, doc: sqlite3.Row, prompt: str, settings: dict) -> dict:
+def call_llm(conn: sqlite3.Connection, doc: sqlite3.Row, prompt: str, settings: dict, purpose: str | None = None) -> dict:
     """The extraction call for one document, cached by PDF hash + model + prompt version. Live filings
     carry earlier-quarter context, so their cache key also includes a short hash of the prompt."""
     import hashlib
@@ -426,7 +428,7 @@ def call_llm(conn: sqlite3.Connection, doc: sqlite3.Row, prompt: str, settings: 
     if doc["backfill"] and old.exists():
         return json.loads(old.read_text())
     name = f"{doc['sha256']}_{model}_{PROMPT_VERSION}" + ("" if doc["backfill"] else f"_{ph}")
-    return llm_json(conn, settings, prompt, purpose="backfill" if doc["backfill"] else "filing", sid=doc["sid"],
+    return llm_json(conn, settings, prompt, purpose=purpose or ("backfill" if doc["backfill"] else "filing"), sid=doc["sid"],
                     doc_id=doc["id"], cache_name=name)
 
 
@@ -559,6 +561,11 @@ def persist(conn: sqlite3.Connection, doc: sqlite3.Row, data: dict, pages: list[
                 (ORDER_BOOK_TERM.search(pages[page - 1]) or re.search(r"\borders?\b", pages[page - 1], re.I))
             if not on_order_page:
                 continue         # e.g. "business of ₹260 Cr this year" — revenue, not an order
+        if v and quote and len(_MONEY_RX.findall(quote)) == 1:
+            from .util import money_to_crore
+            qv = money_to_crore(quote, usd)
+            if qv and abs(qv / v - 1) > 0.05 and any(abs(qv * f / v - 1) <= 0.02 for f in (10, 100)):
+                v = round(qv, 2)      # "Rs. 3171.22 Lacs" stored as ₹317 Cr: the quote's own unit decides (₹31.7 Cr)
         dur = _f(o.get("duration_months"))
         annual = round(v / (dur / 12), 2) if v and dur and dur > 12 else v
         own_date = _date(o.get("date")) or stated_date(quote)
@@ -624,6 +631,188 @@ def persist(conn: sqlite3.Connection, doc: sqlite3.Row, data: dict, pages: list[
     return counts
 
 
+# ── the one-line brief of a short filing ────────────────────────────────────
+# Most filings are a page or two that the keyword gate used to drop as "irrelevant", so the inbox showed only the
+# exchange's "has informed the Exchange about …" line. One small call says what the filing actually announces.
+
+BRIEF_VERSION = "brief_v2"
+BRIEF_PROMPT = """You read one short exchange filing of an Indian listed company for an investor's alert feed.
+Company: {company} ({sid}). Filing: {label}{subject}, filed {filed}. Pages are marked "=== Page N ===".
+
+Return ONE JSON object:
+{{"headline": "at most 12 words: what happened, with its key number, e.g. 'Buys 30% of KGraph AI for ₹45.4 Cr'",
+  "insight": "one sentence, at most 35 words: what was announced, with every key figure (₹ Cr, %, MW, tonnes, dates), the counterparty and the timeline",
+  "amounts": [{{"value_cr": number, "what": "short", "quote": "verbatim text with the number", "page": n}}],
+  "counterparty": "who is on the other side, or null",
+  "materiality": "high|medium|low|none",
+  "routine": true|false}}
+
+Rules:
+- Only what the filing states. No filler ("the company has informed", "pursuant to Regulation 30", "we wish to inform"),
+  and never what it leaves out ("no counterparty named", "value not disclosed").
+- If a figure is printed, the headline and the insight carry it. Never invent or estimate one.
+- Money in ₹ crore: ₹ X lakh = X/100 Cr; ₹ X million = X/10 Cr; ₹ X billion = X*100 Cr; a bare rupee amount
+  (Rs. 45,38,85,993) = that amount / 1,00,00,000 Cr; USD at ₹{usd_inr}.
+- materiality, for a small-cap investor: high = changes the earnings outlook (a large order or acquisition, a fund
+  raise, a rating downgrade, an auditor / CFO / MD exit, a large penalty or tax demand); medium = notable; low = minor;
+  none = procedural.
+- routine = true for procedural notices: newspaper advertisements, trading window, AGM / postal ballot notices,
+  ESOP grants, a meeting intimation that says nothing else.
+- An analyst / investor meeting: the headline says with whom and when ("Meets Kotak and Nomura investors on 27 Nov").
+
+DOCUMENT
+{pages}"""
+_BRIEF_LEAD = re.compile(r"^(the company|[A-Z][\w&.\- ]{0,60} (limited|ltd\.?))\s+has\s+(informed|intimated)[^,;:]*[,;:]\s*", re.I)
+_NUM_TOKEN = re.compile(r"\d[\d,]*(?:\.\d+)?")
+_MONEY_RX = re.compile(r"(?:rs\.?|inr|₹|usd|us\$|\$)\s*\d|\d[\d,.]*\s*(?:crores?|cr\b|lakhs?|lacs?|million|mn\b|billion|bn\b)", re.I)
+
+
+def _figure(line: str) -> bool:
+    return bool(re.search(r"\d", line or ""))
+
+
+def _figures_present(line: str, pages: list[str]) -> bool:
+    """Every number of the line (2+ digits) is printed in the filing, digits split by spaces or commas joined."""
+    if not line:
+        return False
+    joined = re.sub(r"(?<=\d)[\s,]+(?=\d)", "", " ".join(p or "" for p in pages))
+    nums = [n.replace(",", "").rstrip(".") for n in _NUM_TOKEN.findall(line)]
+    nums = [n for n in nums if len(n.replace(".", "")) >= 2]
+    return all(n in joined or n.rstrip("0").rstrip(".") in joined for n in nums)
+
+
+_MAT = {"none": 0, "low": 1, "medium": 2, "high": 3}
+_SEV = ["low", "low", "medium", "high"]
+
+
+def brief(conn: sqlite3.Connection, doc: sqlite3.Row, settings: dict, purpose: str = "brief") -> dict:
+    """One line for a short filing (documents.status 'brief'): stored as the document's summary and the event's
+    detail, its headline in the title, its figures checked against the filing's text."""
+    from llm.client import get_model_name
+
+    from .documents import _order_severity, link_siblings
+
+    usd = settings["orders"]["usd_inr"]
+    pages = page_texts(ROOT / doc["path"], doc["sha256"])
+    body = "\n\n".join(f"=== Page {i} ===\n{(p or '').strip()}" for i, p in enumerate(pages[:4], 1))[:12000]
+    st = conn.execute("SELECT name, sales_ttm_cr FROM stocks WHERE sid=?", (doc["sid"],)).fetchone()
+    ev = conn.execute("SELECT * FROM events WHERE id=?", (doc["event_id"],)).fetchone() if doc["event_id"] else None
+    evd = json.loads(ev["data"] or "{}") if ev is not None and ev["data"] else {}
+    subj = evd.get("subject") or (ev["title"] if ev is not None else "") or ""
+    label = KIND_TITLE.get(doc["kind"], "Filing")
+    prompt = BRIEF_PROMPT.format(company=st["name"] if st else doc["sid"], sid=doc["sid"], label=label,
+                                 subject=f' — "{subj[:120]}"' if subj else "", filed=doc["filed_at"][:10],
+                                 usd_inr=usd, pages=body)
+    model = get_model_name(settings["llm"]["client"])
+    data = llm_json(conn, settings, prompt, purpose=purpose, sid=doc["sid"], doc_id=doc["id"],
+                    cache_name=f"{doc['sha256']}_{model}_{BRIEF_VERSION}", max_tokens=600)
+    data = data if isinstance(data, dict) else {}
+    headline = _BRIEF_LEAD.sub("", str(data.get("headline") or "").strip())[:120]
+    insight = _BRIEF_LEAD.sub("", str(data.get("insight") or "").strip())[:300]
+    lines = [x for x in (insight, headline) if x]
+    chk = numcheck.check(lines, None, pages, period=str(doc["period"] or ""), conn=conn, sid=doc["sid"], usd_inr=usd,
+                         company=st["name"] if st else "")
+    kept = list(chk.summary or [])
+    # every figure of a line must be in the filing; a PDF whose text layer splits digits ("₹ 4 12.47 crore") still
+    # has the figure — the line is kept whole rather than cut to its figure-less clauses
+    dropped = set(str(x) for x in (chk.dropped or []))
+    def ok(x: str) -> bool:           # numcheck's verdict stands when it dropped the line (a lakh read as crore …)
+        return bool(x) and (x in kept or (x not in dropped and _figures_present(x, pages)))
+    insight = insight if ok(insight) else next((x for x in kept if x != headline and _figure(x)), "")
+    headline = headline if ok(headline) else ""
+    amounts = []
+    for a in data.get("amounts") or []:
+        v = _f(a.get("value_cr")) if isinstance(a, dict) else None
+        if not v or v <= 0:
+            continue
+        q = str(a.get("quote") or "")[:400]
+        score, page = verify(q, int(_f(a.get("page"))) if _f(a.get("page")) else None, pages)
+        if not score:
+            continue
+        from .util import money_to_crore
+        qv = money_to_crore(re.sub(r"(?<=\d)\s+(?=\d)", "", q), usd)
+        if qv is None:
+            continue                  # no unit in the quote: the crore figure can't be confirmed
+        if abs(qv / v - 1) > 0.02:
+            if any(abs(qv * f / v - 1) <= 0.02 for f in (100, 10)) and len(_MONEY_RX.findall(q)) == 1:
+                v = qv                # the model's crore is the quote's lakh: the quote's unit wins
+            else:
+                continue
+        amounts.append({"value_cr": round(v, 2), "what": str(a.get("what") or "")[:80], "page": page, "verified": score})
+    routine = bool(data.get("routine"))
+    mat = _MAT.get(str(data.get("materiality") or "").lower(), 1)
+    top = max((a["value_cr"] for a in amounts), default=None)
+    sev = _SEV[mat] if not routine else "low"
+    if top is not None and not routine:
+        floor = _order_severity(conn, doc["sid"], top, settings)
+        sev = floor if _SEV.index(floor) > _SEV.index(sev) else sev
+    stamp = now_ist().isoformat(timespec="seconds")
+    summary = [x for x in (insight,) if x] or ([headline] if headline else [])
+    conn.execute("UPDATE documents SET summary=?, numcheck=?, status='extracted', model=?, error=NULL, updated_at=? WHERE id=?",
+                 (json.dumps(summary, ensure_ascii=False) if summary else None,
+                  json.dumps({"source": chk.source, "fixes": chk.fixes, "dropped": chk.dropped, "brief": True}, ensure_ascii=False),
+                  f"{model}:brief", stamp, doc["id"]))
+    if ev is not None and summary:
+        sev0 = evd.get("sev0") or ev["severity"]
+        if not routine and sev0 in _SEV and _SEV.index(sev0) > _SEV.index(sev):
+            sev = sev0                        # never below what the classifier gave the filing
+        head = headline or insight
+        generic = doc["kind"] in ("press_release",)
+        title = (head[:1].upper() + head[1:]) if generic else f"{label}: {head}"
+        evd["insight"] = summary[0]
+        if amounts:
+            evd["amounts"] = amounts
+        if data.get("counterparty"):
+            evd["counterparty"] = str(data["counterparty"])[:120]
+        conn.execute("UPDATE events SET data=? WHERE id=?", (json.dumps(evd, default=str), ev["id"]))
+        settle_event(conn, ev["id"], severity=sev, title=title[:160], detail="\n".join(summary))
+        if top is not None and ev["value_cr"] is None and doc["kind"] in ("acquisition", "fund_raising", "capacity", "order_win"):
+            conn.execute("UPDATE events SET value_cr=? WHERE id=?", (top, ev["id"]))
+        link_siblings(conn, doc["sid"], ev["ts"])
+    elif ev is not None:
+        settle_event(conn, ev["id"])
+    return {"summary": summary, "severity": sev, "amounts": amounts}
+
+
+def run_briefs(conn: sqlite3.Connection, settings: dict, deadline=lambda: True, limit: int = 30,
+               purpose: str = "brief") -> dict:
+    out = {"done": 0, "deferred_budget": 0, "failed": 0}
+    for doc in conn.execute("SELECT * FROM documents WHERE status='brief' ORDER BY priority DESC, filed_at DESC LIMIT ?",
+                            (limit,)).fetchall():
+        if not deadline():
+            break
+        # a filing more than three days old (the back-fill of past filings) is back-fill spend, capped separately
+        p = "brief_backfill" if doc["filed_at"] < (now_ist() - timedelta(days=3)).isoformat() else purpose
+        if not can_spend(conn, settings, 3500, 400, p):
+            out["deferred_budget"] += 1
+            if p != purpose:
+                continue              # the back-fill's share is spent; live briefs further down still run
+            settle_event(conn, doc["event_id"])
+            conn.commit()
+            break
+        try:
+            try:              # llm_json commits the spend itself; what brief() writes after the call is all or nothing
+                brief(conn, doc, settings, purpose=p)
+            except Exception:
+                conn.rollback()
+                raise
+            out["done"] += 1
+        except BudgetExceeded:
+            out["deferred_budget"] += 1
+            settle_event(conn, doc["event_id"])
+            break
+        except Exception as exc:
+            out["failed"] += 1
+            err = doc["error"] or ""
+            conn.execute("UPDATE documents SET error=?, status=CASE WHEN ? LIKE 'brief retry%' THEN 'irrelevant' ELSE status END, "
+                         "updated_at=? WHERE id=?", (f"brief retry: {exc.__class__.__name__}: {exc}"[:300], err,
+                                                     now_ist().isoformat(timespec="seconds"), doc["id"]))
+            if err.startswith("brief retry"):
+                settle_event(conn, doc["event_id"])
+        conn.commit()
+    return out
+
+
 def refresh_view_after(conn: sqlite3.Connection, sid: str, settings: dict) -> None:
     """The company view is a separate LLM call — run it only after the document's writes are committed,
     so the SQLite write lock is never held across a network call."""
@@ -641,6 +830,18 @@ def refresh_view_after(conn: sqlite3.Connection, sid: str, settings: dict) -> No
 def _recent(conn: sqlite3.Connection, sid: str, type_: str, ts: str, days: int = 3) -> list[sqlite3.Row]:
     since = (datetime.fromisoformat(ts) - timedelta(days=days)).isoformat()
     return conn.execute("SELECT * FROM events WHERE sid=? AND type=? AND ts >= ?", (sid, type_, since)).fetchall()
+
+
+def own_order(conn: sqlite3.Connection, doc_id: int, stated: float | None) -> sqlite3.Row | None:
+    """The order a filing announces among those its text names: the one matching the value the announcement itself
+    states (its subject line), else the one on its first pages, the larger on the same page."""
+    rows = conn.execute("SELECT value_cr, customer, page FROM orders WHERE doc_id=? AND value_cr > 0 "
+                        "ORDER BY COALESCE(page, 99), value_cr DESC", (doc_id,)).fetchall()
+    if stated:
+        hit = next((r for r in rows if abs(r["value_cr"] / stated - 1) <= 0.03), None)
+        if hit is not None:
+            return hit
+    return rows[0] if rows else None
 
 
 def _gfmt(g) -> str:
@@ -728,8 +929,9 @@ def _events(conn: sqlite3.Connection, doc: sqlite3.Row, url: str, summary: list[
         label = KIND_TITLE.get(kind, src["title"])
         if kind == "order_win" and src["value_cr"]:
             label = src["title"]
-        top = conn.execute("SELECT value_cr, customer FROM orders WHERE doc_id=? AND value_cr > 0 ORDER BY value_cr DESC LIMIT 1",
-                           (doc["id"],)).fetchone() if kind == "order_win" else None
+        # the order this filing announces: the one on its first pages (a letter often recalls earlier orders — JYOTISTRUC's
+        # ₹272 Cr LOI was titled with an October ₹1,598 Cr order), the larger one on the same page
+        top = own_order(conn, doc["id"], src["value_cr"]) if kind == "order_win" else None
         if top:                  # the read found the order: its value and customer in the title, and on the event
             who = re.sub(r"\s*\(.*?\)\s*$", "", top["customer"] or "").strip()
             label = f"Order win ₹{top['value_cr']:,.1f} Cr" + (f" · {who[:40]}" if who else "")
@@ -1042,16 +1244,20 @@ def run_queue(conn: sqlite3.Connection, settings: dict, deadline=lambda: True, l
     """Extract prepared documents: new filings first. `which` = 'live' | 'backfill' limits to one kind."""
     cfg = settings["llm"]
     out = {"done": 0, "deferred_budget": 0, "failed": 0}
-    only = {"live": "AND backfill=0", "backfill": "AND backfill=1"}.get(which or "", "")
+    old_cut = (now_ist() - timedelta(days=3)).isoformat(timespec="seconds")
+    # 'live' = filings of the last three days; 'old' = older live-kind filings (the insights back-fill re-queues them:
+    # read after the live work, on the back-fill budget); 'backfill' = PDFs already on disk
+    only, args = {"live": ("AND backfill=0 AND filed_at >= ?", [old_cut]), "old": ("AND backfill=0 AND filed_at < ?", [old_cut]),
+                  "backfill": ("AND backfill=1", [])}.get(which or "", ("", []))
     for doc in conn.execute(f"SELECT * FROM documents WHERE status='prepared' {only} "
-                            "ORDER BY backfill, priority DESC, filed_at DESC LIMIT ?", (limit,)).fetchall():
+                            "ORDER BY backfill, priority DESC, filed_at DESC LIMIT ?", (*args, limit)).fetchall():
         if not deadline():
             break
         est_in = min(doc["est_tokens"] or 0, cfg["max_input_tokens"]) + (2500 if not doc["backfill"] else 900)
-        if not can_spend(conn, settings, est_in, cfg["max_output_tokens"] * 0.6,
-                         "backfill" if doc["backfill"] else "filing"):
+        old_doc = bool(doc["backfill"]) or doc["filed_at"] < old_cut
+        if not can_spend(conn, settings, est_in, cfg["max_output_tokens"] * 0.6, "backfill" if old_doc else "filing"):
             out["deferred_budget"] += 1
-            if doc["backfill"]:
+            if old_doc:
                 break           # everything after this is back-fill too
             settle_event(conn, doc["event_id"])   # the day's cap is spent: show the filing as it came (read tomorrow)
             conn.commit()
@@ -1059,7 +1265,7 @@ def run_queue(conn: sqlite3.Connection, settings: dict, deadline=lambda: True, l
         counts = None
         try:
             prompt, keep, pages = build_prompt(conn, doc, settings)
-            data = call_llm(conn, doc, prompt, settings)
+            data = call_llm(conn, doc, prompt, settings, purpose="backfill" if old_doc else None)
             conn.commit()                         # the spend is recorded; the response is cached on disk
             conn.execute("SAVEPOINT persist_doc")
             try:
