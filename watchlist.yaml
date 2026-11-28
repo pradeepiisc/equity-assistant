@@ -1,140 +1,196 @@
 stocks:
-- symbol: PERMAGNET
-  name: Permanent Magnets Ltd
+- symbol: YAAP
+  name: Yaap Digital Limited
   exchange: NSE
-  sector: Industrial Manufacturing - Magnets
-  screener_url: https://www.screener.in/company/PERMAGNET/
-  bse_code: '504132'
+  kite_symbol: YAAP-SM
+  bse_code: null
+  sector: ''
+  screener_url: https://www.screener.in/company/YAAP/
   watch_reason: ''
-  peers: []
-- symbol: GEOJITFSL
-  name: Geojit Financial Services Ltd
+- symbol: CONNPLEX
+  name: Connplex Cinemas Limited
   exchange: NSE
-  sector: Financial Services - Broking
-  screener_url: https://www.screener.in/company/GEOJITFSL/
-  bse_code: '532285'
+  kite_symbol: CONNPLEX-SM
+  bse_code: null
+  sector: ''
+  screener_url: https://www.screener.in/company/CONNPLEX/
   watch_reason: ''
-  peers:
-  - ANGELONE
-  - MOTILALOFS
-- symbol: SDBL
-  name: Som Distilleries and Breweries Ltd
+- symbol: RELTD
+  name: Ravindra Energy Limited
   exchange: NSE
-  sector: Beverages - Alcohol & Brewing
-  screener_url: https://www.screener.in/company/SDBL/
-  bse_code: '507514'
+  kite_symbol: RELTD
+  bse_code: '504341'
+  sector: ''
+  screener_url: https://www.screener.in/company/RELTD/
   watch_reason: ''
-  peers:
-  - UNITDSPR
-  - RADICO
-- symbol: KAYNES
-  name: Kaynes Technology India Ltd
+- symbol: KIRLFER
+  name: Kirloskar Ferrous Industries Limited
   exchange: NSE
-  sector: Electronics Manufacturing Services
-  screener_url: https://www.screener.in/company/KAYNES/
-  bse_code: '543664'
+  kite_symbol: KIRLFER
+  bse_code: '500245'
+  sector: Iron & Steel - Castings
+  screener_url: https://www.screener.in/company/KIRLFER/
   watch_reason: ''
-  peers:
-  - CYIENTDLM
-  - SYRMA
-  - AVALON
-  - PGEL
-- symbol: '543619'
-  name: Concord Control Systems Ltd
-  exchange: BSE
-  sector: Defence Electronics - Control Systems
-  screener_url: https://www.screener.in/company/543619/
-  bse_code: '543619'
-  watch_reason: ''
-  peers:
-  - ZENTEC
-  - BEL
-  - PARAS
-- symbol: ROSSTECH
-  name: Rossell Techsys Ltd
-  exchange: NSE
-  sector: Aerospace and Defence
-  screener_url: https://www.screener.in/company/ROSSTECH/
-  bse_code: '544294'
-  watch_reason: Make in india;Aerospace and Defence tailwinds
-  peers: []
 - symbol: SHEEL
-  name: Sheel Biotech Ltd
+  name: Sheel Biotech Limited
   exchange: NSE
+  kite_symbol: SHEEL-SM
+  bse_code: null
   sector: ''
   screener_url: https://www.screener.in/company/SHEEL/
-  bse_code: ''
   watch_reason: ''
-  peers: []
-- symbol: '544531'
-  name: True Colors Ltd
-  exchange: NSE
+- symbol: '544354'
+  name: Solarium Green Energy Limited
+  exchange: BSE
+  kite_symbol: SOLARIUM
+  bse_code: '544354'
   sector: ''
-  screener_url: https://www.screener.in/company/544531/
-  bse_code: ''
+  screener_url: https://www.screener.in/company/544354/
   watch_reason: ''
-  peers: []
-- symbol: '544611'
-  name: Mahamaya Lifesciences Ltd
-  exchange: NSE
-  sector: ''
-  screener_url: https://www.screener.in/company/544611/
-  bse_code: ''
-  watch_reason: ''
-  peers: []
-- symbol: IBULLSLTD
-  name: Indiabulls Ltd
-  exchange: NSE
-  sector: ''
-  screener_url: https://www.screener.in/company/IBULLSLTD/
-  bse_code: ''
-  watch_reason: ''
-  peers: []
-- symbol: CPCL
-  name: Chennai Petroleum Corp Ltd
-  exchange: NSE
-  sector: ''
-  screener_url: https://www.screener.in/company/CPCL/
-  bse_code: ''
-  watch_reason: ''
-  peers: []
-- symbol: TSFINV
-  name: Tsf Investments Ltd
-  exchange: NSE
-  sector: ''
-  screener_url: https://www.screener.in/company/TSFINV/
-  bse_code: ''
-  watch_reason: ''
-  peers: []
-- symbol: TIPSMUSIC
-  name: Tips Music Ltd
-  exchange: NSE
-  sector: ''
-  screener_url: https://www.screener.in/company/TIPSMUSIC/
-  bse_code: '532375'
-  watch_reason: ''
-  peers: []
 - symbol: VIVIDEL
-  name: Vivid Electromech Ltd
+  name: Vivid Electromech Limited
   exchange: NSE
+  kite_symbol: VIVIDEL-SM
+  bse_code: null
   sector: Electric Vehicle Charging Infrastructure
   screener_url: https://www.screener.in/company/VIVIDEL/
-  bse_code: ''
-  watch_reason: Electrification of transportation
-  peers: []
-- symbol: ZELIO
-  name: Zelio E-mobility Ltd
+  watch_reason: ''
+- symbol: '544531'
+  name: True Colors Limited
+  exchange: BSE
+  kite_symbol: TRUECOLORS
+  bse_code: '544531'
+  sector: ''
+  screener_url: https://www.screener.in/company/544531/
+  watch_reason: ''
+- symbol: SARDAEN
+  name: Sarda Energy & Minerals Limited
   exchange: NSE
-  sector: Transportation Services
-  screener_url: https://www.screener.in/company/544563/
-  bse_code: '544563'
-  watch_reason: Electrification of transportation
-  peers: []
-- symbol: CRYOGENIC
-  name: Cryogenic OGS Ltd
+  kite_symbol: SARDAEN
+  bse_code: '504614'
+  sector: ''
+  screener_url: https://www.screener.in/company/SARDAEN/
+  watch_reason: ''
+- symbol: RAYMONDLSL
+  name: Raymond Lifestyle Limited
   exchange: NSE
-  sector: Gas Equipments
-  screener_url: https://www.screener.in/company/544440/
-  bse_code: '544440'
-  watch_reason: Cryogenic Gas
-  peers: []
+  kite_symbol: RAYMONDLSL
+  bse_code: '544240'
+  sector: ''
+  screener_url: https://www.screener.in/company/RAYMONDLSL/
+  watch_reason: ''
+- symbol: IFBIND
+  name: IFB Industries Limited
+  exchange: NSE
+  kite_symbol: IFBIND
+  bse_code: '505726'
+  sector: ''
+  screener_url: https://www.screener.in/company/IFBIND/
+  watch_reason: ''
+- symbol: DBREALTY
+  name: Valor Estate Limited
+  exchange: NSE
+  kite_symbol: DBREALTY
+  bse_code: '533160'
+  sector: ''
+  screener_url: https://www.screener.in/company/DBREALTY/
+  watch_reason: ''
+- symbol: ADVENTHTL
+  name: Advent Hotels International Limited
+  exchange: NSE
+  kite_symbol: ADVENTHTL
+  bse_code: '544446'
+  sector: ''
+  screener_url: https://www.screener.in/company/ADVENTHTL/
+  watch_reason: ''
+- symbol: '544213'
+  name: Aelea Commodities Limited
+  exchange: BSE
+  kite_symbol: ACLD
+  bse_code: '544213'
+  sector: Unknown
+  screener_url: https://www.screener.in/company/544213/
+  watch_reason: ''
+  group: Kacholia
+- symbol: CARYSIL
+  name: Carysil Limited
+  exchange: NSE
+  kite_symbol: CARYSIL
+  bse_code: '524091'
+  sector: ''
+  screener_url: https://www.screener.in/company/CARYSIL/
+  watch_reason: ''
+  group: Kacholia
+- symbol: '541083'
+  name: Inflame Appliances Limited
+  exchange: BSE
+  kite_symbol: INFLAME
+  bse_code: '541083'
+  sector: ''
+  screener_url: https://www.screener.in/company/541083/
+  watch_reason: ''
+  group: Kacholia
+- symbol: TAC
+  name: TAC Infosec Limited
+  exchange: NSE
+  kite_symbol: TAC-ST
+  bse_code: null
+  sector: ''
+  screener_url: https://www.screener.in/company/TAC/
+  watch_reason: ''
+- symbol: MHRIL
+  name: Mahindra Holidays & Resorts India Limited
+  exchange: NSE
+  kite_symbol: MHRIL
+  bse_code: '533088'
+  sector: ''
+  screener_url: https://www.screener.in/company/MHRIL/
+  watch_reason: ''
+- symbol: TECHD
+  name: TechD Cybersecurity Limited
+  exchange: NSE
+  kite_symbol: TECHD-SM
+  bse_code: null
+  sector: ''
+  screener_url: https://www.screener.in/company/TECHD/
+  watch_reason: ''
+- symbol: SIYSIL
+  name: Siyaram Silk Mills Limited
+  exchange: NSE
+  kite_symbol: SIYSIL
+  bse_code: '503811'
+  sector: ''
+  screener_url: https://www.screener.in/company/SIYSIL/
+  watch_reason: ''
+- symbol: REPRO
+  name: Repro India Limited
+  exchange: NSE
+  kite_symbol: REPRO
+  bse_code: '532687'
+  sector: ''
+  screener_url: https://www.screener.in/company/REPRO/
+  watch_reason: ''
+- symbol: IEX
+  name: Indian Energy Exchange Limited
+  exchange: NSE
+  kite_symbol: IEX
+  bse_code: '540750'
+  sector: ''
+  screener_url: https://www.screener.in/company/IEX/
+  watch_reason: ''
+- symbol: PANACEABIO
+  name: Panacea Biotec Limited
+  exchange: NSE
+  kite_symbol: PANACEABIO
+  bse_code: '531349'
+  sector: ''
+  screener_url: https://www.screener.in/company/PANACEABIO/
+  watch_reason: ''
+- symbol: EVERESTIND
+  name: Everest Industries Limited
+  exchange: NSE
+  kite_symbol: EVERESTIND
+  bse_code: '508906'
+  sector: ''
+  screener_url: https://www.screener.in/company/EVERESTIND/
+  watch_reason: ''

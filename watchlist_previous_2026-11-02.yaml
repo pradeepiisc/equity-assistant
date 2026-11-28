@@ -1,0 +1,132 @@
+stocks:
+- symbol: PERMAGNET
+  name: Permanent Magnets Ltd
+  exchange: NSE
+  sector: Industrial Manufacturing - Magnets
+  screener_url: https://www.screener.in/company/PERMAGNET/
+  bse_code: '504132'
+  watch_reason: ''
+  peers: []
+- symbol: GEOJITFSL
+  name: Geojit Financial Services Ltd
+  exchange: NSE
+  sector: Financial Services - Broking
+  screener_url: https://www.screener.in/company/GEOJITFSL/
+  bse_code: '532285'
+  watch_reason: ''
+  peers:
+  - ANGELONE
+  - MOTILALOFS
+- symbol: SDBL
+  name: Som Distilleries and Breweries Ltd
+  exchange: NSE
+  sector: Beverages - Alcohol & Brewing
+  screener_url: https://www.screener.in/company/SDBL/
+  bse_code: '507514'
+  watch_reason: ''
+  peers:
+  - UNITDSPR
+  - RADICO
+- symbol: KAYNES
+  name: Kaynes Technology India Ltd
+  exchange: NSE
+  sector: Electronics Manufacturing Services
+  screener_url: https://www.screener.in/company/KAYNES/
+  bse_code: '543664'
+  watch_reason: ''
+  peers:
+  - CYIENTDLM
+  - SYRMA
+  - AVALON
+  - PGEL
+- symbol: '543619'
+  name: Concord Control Systems Ltd
+  exchange: BSE
+  sector: Defence Electronics - Control Systems
+  screener_url: https://www.screener.in/company/543619/
+  bse_code: '543619'
+  watch_reason: ''
+  peers:
+  - ZENTEC
+  - BEL
+  - PARAS
+- symbol: ROSSTECH
+  name: Rossell Techsys Ltd
+  exchange: NSE
+  sector: Aerospace and Defence
+  screener_url: https://www.screener.in/company/ROSSTECH/
+  bse_code: '544294'
+  watch_reason: Make in india;Aerospace and Defence tailwinds
+  peers: []
+- symbol: SHEEL
+  name: Sheel Biotech Ltd
+  exchange: NSE
+  sector: ''
+  screener_url: https://www.screener.in/company/SHEEL/
+  bse_code: ''
+  watch_reason: ''
+  peers: []
+- symbol: '544531'
+  name: True Colors Ltd
+  exchange: NSE
+  sector: ''
+  screener_url: https://www.screener.in/company/544531/
+  bse_code: ''
+  watch_reason: ''
+  peers: []
+- symbol: '544611'
+  name: Mahamaya Lifesciences Ltd
+  exchange: NSE
+  sector: ''
+  screener_url: https://www.screener.in/company/544611/
+  bse_code: ''
+  watch_reason: ''
+  peers: []
+- symbol: IBULLSLTD
+  name: Indiabulls Ltd
+  exchange: NSE
+  sector: ''
+  screener_url: https://www.screener.in/company/IBULLSLTD/
+  bse_code: ''
+  watch_reason: ''
+  peers: []
+- symbol: CPCL
+  name: Chennai Petroleum Corp Ltd
+  exchange: NSE
+  sector: ''
+  screener_url: https://www.screener.in/company/CPCL/
+  bse_code: ''
+  watch_reason: ''
+  peers: []
+- symbol: TSFINV
+  name: Tsf Investments Ltd
+  exchange: NSE
+  sector: ''
+  screener_url: https://www.screener.in/company/TSFINV/
+  bse_code: ''
+  watch_reason: ''
+  peers: []
+- symbol: VIVIDEL
+  name: Vivid Electromech Ltd
+  exchange: NSE
+  sector: Electric Vehicle Charging Infrastructure
+  screener_url: https://www.screener.in/company/VIVIDEL/
+  bse_code: ''
+  watch_reason: Electrification of transportation
+  peers: []
+- symbol: ZELIO
+  name: Zelio E-mobility Ltd
+  exchange: NSE
+  sector: Transportation Services
+  screener_url: https://www.screener.in/company/544563/
+  bse_code: '544563'
+  watch_reason: Electrification of transportation
+  peers: []
+- symbol: CRYOGENIC
+  name: Cryogenic OGS Ltd
+  exchange: NSE
+  sector: Gas Equipments
+  screener_url: https://www.screener.in/company/544440/
+  bse_code: '544440'
+  watch_reason: Cryogenic Gas
+  peers: []

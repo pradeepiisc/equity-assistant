@@ -15,7 +15,7 @@ technicals:
 
 alerts:
   # notify_macos: true
-  # min_push_severity: high           # pushed as macOS notifications: high
+  # min_push_severity: medium           # pushed as macOS notifications: high
   # min_inbox_severity: medium        # shown in the dashboard inbox: medium and high
   # quiet_hours: ["23:00", "07:00"]   # held, then sent as one summary
   # max_push_per_run: 4               # more than this → a single summary notification

@@ -19,6 +19,9 @@ tracked_investors:
     - "Dar'S Business Finance Pvt Ltd"
     - "Sanshi Fund-I"
     - "Param Capital"
+    - "Rba Finance And Investment Company"
+    - "Abakkus Growth Fund"
+    - "Abakkus venture opportunities fund"
 
   anchor_public:
     - "Radhakishan Damani"
@@ -55,7 +58,9 @@ tracked_investors:
     "Vanaja Sundar Iyer": "https://www.screener.in/people/392/vanjana-sundar-iyer/"
     "Sanshi Fund-I": "https://www.screener.in/people/168570/sanshi-fund-i/"
     "Suryavanshi Commotrade Private Limited": "https://www.screener.in/people/19205/suryavanshi-commotrade-private-limited/"
-
+    "Rba Finance And Investment Company": "https://www.screener.in/people/105953/rba-finance-and-investment-company/"
+    "Abakkus Growth Fund": "https://www.screener.in/people/63145/abakkus-growth-fund-2/"
+    "Abakkus Venture Opportunities Fund": "https://www.screener.in/people/201836/abakkus-venture-opportunities-fund/"
 
 
 # Alert thresholds

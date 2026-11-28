@@ -14,10 +14,9 @@ Data is saved under `ZV3899/{YYYY-MM-DD}/` with 4 files:
 |---|---|---|---|---|
 | 1 | Daily portfolio health — P&L, sizing, overview | ✅ Built | `portfolio_daily_report.py` | Daily |
 | 2 | DMA-based reduce / average-up signals | ✅ Built | `portfolio_daily_report.py` | Daily |
-| 3 | Tax loss harvesting candidates (₹ ranked) | ✅ Built | `portfolio_daily_report.py` | Daily |
-| 4 | Sector over-concentration alerts | ✅ Built | `portfolio_daily_report.py` | Daily |
-| 5 | High conviction SIP signals (🟢/🔵/🟡/⚠️) | ✅ Built | `portfolio_daily_report.py` | Daily |
-| 6 | Top 20 holdings + cumulative concentration table | ✅ Built | `portfolio_daily_report.py` | Daily |
+| 3 | Sector over-concentration alerts | ✅ Built | `portfolio_daily_report.py` | Daily |
+| 4 | High conviction SIP signals (🟢/🔵/🟡/⚠️) | ✅ Built | `portfolio_daily_report.py` | Daily |
+| 5 | Top 20 holdings + cumulative concentration table | ✅ Built | `portfolio_daily_report.py` | Daily |
 | 7 | **Daily movers** — today's % move per stock | ✅ Built | `portfolio_daily_report.py` | Daily |
 | 8 | Watchlist entry price alerts (stocks not yet held) | ✅ Built | `watchlist_alerts.py` | Daily |
 | 9 | News headlines for top holdings + watchlist | ✅ Built | `news_digest.py` | Daily |
