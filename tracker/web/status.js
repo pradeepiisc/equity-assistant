@@ -153,7 +153,8 @@ function LlmCard({ llm }) {
 }
 
 const KITE_STATUS = { saved: ['up', 'saved today'], 'not signed in': ['down', 'waiting for you to sign in'], 'no keys': ['down', 'not set up'],
-                      'login failed': ['down', 'sign-in failed'], 'save failed': ['down', 'save failed'] };
+                      'login failed': ['down', 'sign-in failed'], 'save failed': ['down', 'save failed'],
+                      'market holiday': ['muted', 'market holiday — nothing to save'] };
 
 const istToday = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(new Date());
 

@@ -13,6 +13,9 @@ Per account:
 
 The tracker's next tick sees the new holdings: prices, DMAs, phases and the portfolio picture across all
 accounts refresh from them, and a stock that left every account is recorded as exited (universe.py).
+
+On an NSE market holiday nothing runs: the holiday calendar (fetched once, cached in kv) is checked first
+and every account is recorded as "market holiday" for the day instead of nagging for a sign-in.
 """
 from __future__ import annotations
 
@@ -22,11 +25,44 @@ import subprocess
 import sys
 from datetime import date, datetime
 
-from .config import ROOT, load_settings
+from .config import ROOT, USER_AGENT, load_settings
 from .db import kv_get, kv_set, session
 from .util import now_ist
 
 PY = sys.executable
+
+
+def _is_market_holiday(today: date) -> bool | None:
+    """Today in NSE's holiday calendar? The calendar is fetched once and cached in kv for the year.
+    None = the calendar could not be fetched (unknown), so the job runs as before."""
+    try:
+        from .util import Http
+
+        key = f"nse_holidays:{today.year}"
+        cal = _kv(key, read=True)
+        if not cal:
+            http = Http(USER_AGENT, min_interval=1.0)
+            http.get("https://www.nseindia.com")            # sets the session cookies
+            r = http.get(f"https://www.nseindia.com/api/holiday-master?type=trading&year={today.year}",
+                         headers={"Referer": "https://www.nseindia.com/resources/exchange-communication-holidays",
+                                  "Accept": "application/json, text/javascript, */*; q=0.01"})
+            data = r.json()
+            seg = data.get("CM") if isinstance(data, dict) else None   # CM = the cash market
+            if not isinstance(seg, list):          # unexpected shape: try every list in the payload
+                seg = next((v for v in (data or {}).values() if isinstance(v, list)), None)
+            if not seg:
+                return None
+            cal = [x.get("tradingDate") for x in seg if isinstance(x, dict)]
+            _kv(key, cal)
+        for s in cal:
+            try:
+                if datetime.strptime(s, "%d-%b-%Y").date() == today:
+                    return True
+            except (ValueError, TypeError):
+                continue
+        return False
+    except Exception:
+        return None
 
 
 def _keys(acct: str) -> tuple[str, str]:
@@ -101,6 +137,18 @@ def attempt(force: bool = False, wait_s: int = 120) -> dict:
     settings = load_settings()
     today = now_ist().date().isoformat()
     out: dict = {"at": now_ist().isoformat(timespec="seconds"), "accounts": {}}
+    if _is_market_holiday(now_ist().date()):
+        out["skipped"] = "NSE market holiday"
+        for acct in settings["accounts"]:
+            st = _kv(f"kite_daily:{acct}", read=True) or {}
+            if st.get("day") == today and st.get("status") == "market holiday":
+                out["accounts"][acct] = "market holiday"
+                continue
+            _kv(f"kite_daily:{acct}", {"status": "market holiday", "day": today,
+                                       "msg": "market closed — no holdings save today",
+                                       "tries": 1, "at": out["at"]})
+            out["accounts"][acct] = "market holiday"
+        return out
     for acct in settings["accounts"]:
         try:
             out["accounts"][acct] = _one(acct, today, force, wait_s, kc)

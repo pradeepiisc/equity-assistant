@@ -158,7 +158,8 @@ importance follows its size (≥ 5% of TTM revenue or ≥ ₹100 Cr → high).
   for the day at the first sign of a block.
 - **Daily Kite save** for ZV3899, WN5759 and CQN676: weekdays 16:00, then every 30 minutes until
   21:00, until each account has saved today's holdings and written its daily report
-  (`bash scripts/kite_daily_schedule.sh install|status|logs`). An account whose token expired gets the
+  (`bash scripts/kite_daily_schedule.sh install|status|logs`). Skipped on NSE market holidays
+  (the holiday calendar is fetched once and cached for the year). An account whose token expired gets the
   Kite login page opened in your browser — you sign in; nothing here sees your password. An account
   without `KITE_API_KEY_<ID>` / `KITE_API_SECRET_<ID>` in `.env` gets one notification a day.
 
