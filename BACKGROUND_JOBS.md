@@ -77,3 +77,14 @@ What changes the heat:
 - **After 7 weekdays** (`com.equity-assistant.llm-eval-final`, `python -m tracker eval-final`): runs once and writes
   `data/tracker/evals/final-eval.md` with the overall table and the decision.
 - Install / remove: `bash scripts/evening_schedule.sh install|uninstall|status|logs`.
+
+## 5. Local-model configuration decision (2026-11-27)
+
+A configuration back-test (`tracker/backtest.py`, 75 filings graded blind) picked how the local model reads filings
+(`extract.shadow_read`): **thinking mode first** (medium effort, card sampling temp 0.6 / top_p 0.95 — 4.0% wrong
+figures, 0.54 misleading statements per filing, 88% checklist coverage), falling back to the card's instruct sampling
+(temp 0.7 / top_p 0.8) plus a verify-and-repair pass when the thinking trace runs out of the answer budget
+(7.6% wrong, 0.69 misleading). Both beat gpt-4.1 on accuracy (12.5% wrong on the same hard subset) at ₹0 cost,
+at ~4–8 minutes per filing instead of ~20 seconds. Greedy decoding (temp 0) and the q8_0 quant were tested and
+rejected. Full table: `data/tracker/evals/backtest/config-report.md`. gpt-4.1 remains the primary filing reader
+(the dashboard's alerts stay fast); the local read is the free second opinion on each filing's event.

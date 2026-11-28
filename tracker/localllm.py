@@ -50,12 +50,17 @@ def chat_json(conn: sqlite3.Connection | None, settings: dict, prompt: str, *, p
               doc_id: int | None = None, cache_name: str | None = None, max_tokens: int = 4000,
               system: str = "You are a careful financial-document extraction engine. Output one strict JSON object only — "
                             "no prose, no code fences.",
-              examples: list[tuple[str, str]] | None = None, num_ctx: int = 32768, model: str | None = None) -> dict:
-    """`examples`: (user, assistant) turns placed before the prompt (one-shot). `model`: instead of llm.local_model."""
+              examples: list[tuple[str, str]] | None = None, num_ctx: int = 32768, model: str | None = None,
+              sampling: dict | None = None, think: bool | str = False, timeout: float | None = None) -> dict:
+    """`examples`: (user, assistant) turns placed before the prompt (one-shot). `model`: instead of llm.local_model.
+    `sampling`: extra ollama options (temperature, top_p, top_k, presence_penalty …) over the greedy default.
+    `think`: False, True, or a model-defined thinking level ("medium") for reasoning models.
+    `timeout`: overrides llm.local_timeout_s (a thinking trace needs a bigger answer budget and more time)."""
     from .extract import RESPONSE_DIR, json_repair
 
-    url, default, timeout = _cfg(settings)
+    url, default, default_timeout = _cfg(settings)
     model = model or default
+    timeout = timeout or default_timeout
     cached = RESPONSE_DIR / f"{cache_name}.json" if cache_name else None
     if cached and cached.exists():
         return json.loads(cached.read_text())
@@ -65,8 +70,11 @@ def chat_json(conn: sqlite3.Connection | None, settings: dict, prompt: str, *, p
     messages.append({"role": "user", "content": prompt})
     # no "format": "json" — qwen3.8 under ollama 0.40 answers 501 "structured output is unavailable"; the prompt asks
     # for one JSON object and the reply is parsed leniently below
-    body = {"model": model, "messages": messages, "stream": False, "think": False, "keep_alive": "2m",
-            "options": {"temperature": 0, "num_ctx": num_ctx, "num_predict": max_tokens}}
+    options = {"temperature": 0, "num_ctx": num_ctx, "num_predict": max_tokens}
+    if sampling:
+        options.update(sampling)
+    body = {"model": model, "messages": messages, "stream": False, "think": think, "keep_alive": "2m",
+            "options": options}
     t0 = time.monotonic()
     stamp = now_ist().isoformat(timespec="seconds")
     day = now_ist().date().isoformat()
@@ -92,7 +100,7 @@ def chat_json(conn: sqlite3.Connection | None, settings: dict, prompt: str, *, p
     content = re.sub(r"^\s*<think>.*?</think>", "", content, flags=re.S)
     content = re.sub(r"^\s*```(?:json)?\s*|\s*```\s*$", "", content.strip())
     data = _first_object(content, json_repair)
-    if cached:
+    if cached and data:          # an empty reply (the answer budget went to the thinking trace) is not a result
         RESPONSE_DIR.mkdir(parents=True, exist_ok=True)
         cached.write_text(json.dumps(data, ensure_ascii=False))
     return data

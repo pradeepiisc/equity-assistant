@@ -68,6 +68,15 @@ def main(argv: list[str] | None = None) -> int:
     se.add_argument("--force", action="store_true", help="read even outside the evening window")
     sf = sub.add_parser("eval-final", help="comparison week: the overall table and the decision (once)")
     sf.add_argument("--force", action="store_true", help="decide now, with however many evenings are graded")
+    bt = sub.add_parser("backtest", help="prompt / config back-test: re-read the eval filings and re-grade blind")
+    bt.add_argument("phase", nargs="?", choices=["reads", "grade", "report", "all"], default="all")
+    bt.add_argument("--models", default="qwen3.8:27b", help="comma-separated local models")
+    bt.add_argument("--arms", default="s1,s1r,think,q8", help="configuration arms to run (see backtest.ARMS)")
+    bt.add_argument("--limit", type=int, default=None, help="only the first N filings")
+    bt.add_argument("--subset", choices=["errors", "all"], default=None,
+                   help="errors = the filings the base config got wrong, plus --controls clean ones")
+    bt.add_argument("--controls", type=int, default=10, help="clean filings added to the errors subset")
+    bt.add_argument("--no-repair", action="store_true", help="skip the verify-and-repair second pass")
     sub.add_parser("priority", help="tonight's priority list: held and watched stocks with new filings, add more → exit")
     args = p.parse_args(argv)
 
@@ -82,6 +91,19 @@ def main(argv: list[str] | None = None) -> int:
         settings = config.load_settings()
         fn = llm_eval.nightly if args.cmd == "eval-nightly" else llm_eval.final
         print(_json.dumps(fn(settings, force=args.force), ensure_ascii=False, indent=1, default=str))
+        return 0
+    if args.cmd == "backtest":
+        import json as _json
+        from . import backtest
+        models = [m.strip() for m in args.models.split(",") if m.strip()]
+        arms = [a.strip() for a in args.arms.split(",") if a.strip()]
+        if args.phase in ("reads", "all"):
+            print(_json.dumps(backtest.reads(models, arms=arms, limit=args.limit, subset=args.subset,
+                                             controls=args.controls), ensure_ascii=False, indent=1, default=str))
+        if args.phase in ("grade", "all"):
+            print(_json.dumps(backtest.grade(models, arms=arms, config=True), ensure_ascii=False, indent=1, default=str))
+        if args.phase in ("report", "all"):
+            print(backtest.report(models, config=True))
         return 0
     if args.cmd == "reread":
         import json as _json

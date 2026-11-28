@@ -824,11 +824,63 @@ Management expects sequential margin improvement in H2 FY27, with gross margins 
     )
 ]
 
+# The back-test prompt for the local models: the base prompt plus the accuracy rules below (the failure
+# modes the comparison week caught) and a third worked example. shadow_read moves to these once the
+# back-test (backtest.py) shows they beat the current prompt.
+LOCAL_RULES = """
+ACCURACY RULES — a wrong number is worse than a missing one:
+- Compare only like periods: quarter vs the same quarter a year ago (YoY), quarter vs the preceding quarter
+  (QoQ), H1 vs H1, 9M vs 9M, FY vs FY. Never use a full-year figure as the comparison for a quarter or
+  half-year figure, and never call a half-year-vs-half-year change "QoQ".
+- Write a % change only if the document states it, or both figures for the two like periods are printed in
+  the pages and you compute it from them. Otherwise give the figures without a %.
+- "up" / "down" / "rose" / "fell" must match the sign of the change.
+- Check the unit header (₹ in Lakhs / Millions / Crores) on the page each figure comes from and convert to
+  ₹ crore: lakhs ÷ 100, millions ÷ 10. A figure printed in lakhs is never ₹ Cr as-is.
+- EBITDA / operating margin: only from EBITDA and revenue printed for the same period and basis. A bps
+  change only when both margins follow that way. Never quote a growth % as a margin, and never write a
+  margin the document does not support (no "derived", no "~").
+- Keep consolidated and standalone apart: give each figure the basis its own statement shows. PAT is the
+  profit attributable to the owners when the statement splits it. EPS must be the same basis and period as
+  the PAT it sits beside.
+- Exceptional items: the amount as printed — PBT is not the exceptional amount.
+- Capacities and volumes (MW, tons, units, MT) are never ₹ amounts.
+- CONTEXT FROM EARLIER QUARTERS is background, not this filing: a figure taken from it must name its own
+  period ("Q1 FY27: …") and is never this quarter's or this half-year's figure."""
+
+FEW_SHOT_EXAMPLES_V2: list[tuple[str, str]] = FEW_SHOT_EXAMPLES + [
+    (
+        """(example 3) Company: Precision Fabrics Limited. Document: presentation. Pages are marked "=== Page N ===".
+=== Page 1 ===
+H1 FY27 Performance Review (₹ in Lakhs)
+Particulars | H1 FY27 | H1 FY26 | FY26 (Full Year)
+Revenue from operations | 29,025 | 21,150 | 64,800
+EBITDA | 3,550 | 2,460 | 6,480
+Net profit | 1,403 | 935 | 3,090
+EPS (₹) | 11.13 | 7.42 | 15.90
+Order book stands at ₹1,430 Cr as of 30 September 2026. Management targets system integration to contribute ~10% of revenue by FY27.""",
+        json.dumps({
+            "summary": [
+                "H1 FY27 consolidated revenue ₹290.3 Cr, up 37.2% YoY (H1 FY26 ₹211.5 Cr); FY26 full-year revenue was ₹648 Cr",
+                "H1 FY27 EBITDA ₹35.5 Cr (12.2% margin), up 44.3% YoY; FY26 full-year EBITDA ₹64.8 Cr",
+                "H1 FY27 PAT ₹14.0 Cr, up 50.1% YoY; EPS ₹11.13 vs ₹7.42 in H1 FY26",
+                "Order book ₹1,430 Cr as of 30 Sep 2026",
+                "Management targets system integration ~10% of revenue by FY27"
+            ]
+        }, ensure_ascii=False)
+    )
+]
+
 
 def shadow_read(conn: sqlite3.Connection, doc: sqlite3.Row, settings: dict, model: str | None = None) -> dict:
-    """The local model reads the filing with the same pages and prompt (plus the worked examples) and the same number
-    check; its lines go on the filing's event and its results card beside gpt-4.1's. Nothing else is stored from it.
-    Every model's read is kept in eval_reads (llm_eval.py); only llm.local_model's goes on the dashboard."""
+    """The local model reads the filing with the same pages plus the accuracy rules (LOCAL_RULES) and three worked
+    examples; its lines go on the filing's event and its results card beside gpt-4.1's. Nothing else is stored from it.
+    Every model's read is kept in eval_reads (llm_eval.py); only llm.local_model's goes on the dashboard.
+
+    Config chosen by the configuration back-test (data/tracker/evals/backtest/config-report.md, 2026-11-27):
+    thinking mode (medium effort, card sampling temp 0.6 / top_p 0.95) graded best on every measure — but its
+    answer budget can run out on long filings, so an empty reply falls back to the card's instruct sampling
+    (temp 0.7 / top_p 0.8) plus the verify-and-repair pass, which graded next best on wrong figures."""
     import hashlib
 
     from . import localllm, results
@@ -836,23 +888,76 @@ def shadow_read(conn: sqlite3.Connection, doc: sqlite3.Row, settings: dict, mode
 
     t0 = time.monotonic()
     model = model or settings["llm"]["local_model"]
-    prompt, keep, pages = build_prompt(conn, doc, settings)
-    name = f"{doc['sha256']}_local-{model.replace(':', '-')}-fewshot_{PROMPT_VERSION}_{hashlib.sha256(prompt.encode()).hexdigest()[:10]}"
-    data = localllm.chat_json(conn, settings, prompt, purpose="shadow", sid=doc["sid"], doc_id=doc["id"], cache_name=name,
-                              examples=FEW_SHOT_EXAMPLES, model=model)
+    prompt0, keep, pages = build_prompt(conn, doc, settings)
+    prompt = prompt0.replace("\nDOCUMENT\n", "\n" + LOCAL_RULES + "\nDOCUMENT\n", 1)
+    ph = hashlib.sha256(prompt.encode()).hexdigest()[:10]
+    tag = f"local-{model.replace(':', '-')}-v7"
+    data = localllm.chat_json(conn, settings, prompt, purpose="shadow", sid=doc["sid"], doc_id=doc["id"],
+                              cache_name=f"{doc['sha256']}_{tag}-think_{ph}", examples=FEW_SHOT_EXAMPLES_V2,
+                              model=model, think="medium", max_tokens=10000, timeout=1800,
+                              sampling={"temperature": 0.6, "top_p": 0.95, "top_k": 20})
+    if not _summary(data):          # the thinking trace used up the answer budget: the fallback config
+        data = localllm.chat_json(conn, settings, prompt, purpose="shadow", sid=doc["sid"], doc_id=doc["id"],
+                                  cache_name=f"{doc['sha256']}_{tag}_{ph}", examples=FEW_SHOT_EXAMPLES_V2,
+                                  model=model, sampling={"temperature": 0.7, "top_p": 0.8, "top_k": 20,
+                                                         "presence_penalty": 1.5})
+        res_f = data.get("results") if _wants(doc)[0] and isinstance(data.get("results"), dict) else None
+        lines_f, meta_f = _fallback_repair(conn, doc, settings, _summary(data), res_f, pages, keep)
+        return _store_read(conn, doc, settings, model, lines_f, meta_f, t0, fallback=True)
     want_res, _ = _wants(doc)
     res = data.get("results") if want_res and isinstance(data.get("results"), dict) else None
+    lines, meta = _numchecked(conn, doc, settings, _summary(data), res, pages)
+    return _store_read(conn, doc, settings, model, lines, meta, t0)
+
+
+def _numchecked(conn: sqlite3.Connection, doc: sqlite3.Row, settings: dict, lines: list, res, pages):
+    """numcheck over summary lines, the same way every read is stored."""
+    from .company_notes import context_block
+    from . import numcheck
+
     stock = conn.execute("SELECT name FROM stocks WHERE sid=?", (doc["sid"],)).fetchone()
-    period = (data.get("document") or {}).get("period") or doc["period"]
-    chk = numcheck.check(_summary(data), res, pages, period=str(period or ""), conn=conn, sid=doc["sid"],
-                         usd_inr=settings["orders"]["usd_inr"],
+    chk = numcheck.check(lines, res, pages, period=str(doc["period"] or (res or {}).get("period") or ""),
+                         conn=conn, sid=doc["sid"], usd_inr=settings["orders"]["usd_inr"],
                          context=context_block(conn, doc["sid"]) if doc["kind"] == "transcript" else "",
                          company=stock["name"] if stock else "")
-    lines = list(chk.summary) + ([DROPPED_NOTE] if chk.dropped else [])
+    return list(chk.summary) + ([DROPPED_NOTE] if chk.dropped else []), \
+        {"source": chk.source, "fixes": chk.fixes, "dropped": chk.dropped}
+
+
+def _fallback_repair(conn: sqlite3.Connection, doc: sqlite3.Row, settings: dict, lines: list, res, pages, keep):
+    """The verify-and-repair second pass for the fallback read (backtest.py's REPAIR_PROMPT)."""
+    from .company_notes import context_block
+    from .backtest import REPAIR_PROMPT
+
+    if not lines:
+        return [], {"fixes": [], "dropped": []}
+    body = "\n\n".join(f"=== Page {p} ===\n{pages[p - 1].strip()}" for p in keep)[:90000]
+    if doc["kind"] == "transcript":
+        ctx = context_block(conn, doc["sid"])
+        if ctx:
+            body += "\n\nCONTEXT FROM EARLIER QUARTERS\n" + ctx
+    from . import localllm
+
+    rdata = localllm.chat_json(conn, settings, REPAIR_PROMPT.format(pages=body, lines="\n".join(f"- {x}" for x in lines)),
+                               purpose="shadow_repair", sid=doc["sid"], doc_id=doc["id"],
+                               model=settings["llm"]["local_model"], max_tokens=2000,
+                               sampling={"temperature": 0.7, "top_p": 0.8, "top_k": 20, "presence_penalty": 1.5})
+    rlines = [str(x).strip()[:240] for x in (rdata.get("lines") or []) if str(x).strip()]
+    return _numchecked(conn, doc, settings, rlines or lines, res, pages)
+
+
+def _store_read(conn: sqlite3.Connection, doc: sqlite3.Row, settings: dict, model: str, lines: list, meta: dict,
+                t0: float, fallback: bool = False) -> dict:
+    from . import localllm, results
+    from .company_notes import context_block
+
     secs = round(time.monotonic() - t0, 1)
+    period = str(doc["period"] or "")
+    chk_note = dict(meta)
+    if fallback:
+        chk_note["config"] = "fallback (card sampling + repair)"
     row = (doc["id"], localllm.LOCAL_PREFIX + model, json.dumps(lines, ensure_ascii=False),
-           json.dumps({"source": chk.source, "fixes": chk.fixes, "dropped": chk.dropped}, ensure_ascii=False), secs,
-           now_ist().isoformat(timespec="seconds"))
+           json.dumps(chk_note, ensure_ascii=False), secs, now_ist().isoformat(timespec="seconds"))
     conn.execute("INSERT OR REPLACE INTO eval_reads(doc_id, model, summary, numcheck, secs, created_at) VALUES(?,?,?,?,?,?)", row)
     if model != settings["llm"]["local_model"]:
         conn.commit()
