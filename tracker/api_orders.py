@@ -12,6 +12,7 @@ from fastapi import APIRouter, HTTPException
 from . import metrics
 from .db import connect
 from .documents import file_link
+from .identity import canonical
 from .util import now_ist
 
 router = APIRouter()
@@ -97,6 +98,7 @@ def orderbooks(scope: str = "all"):
 def orderbook(sid: str):
     conn = connect()
     try:
+        sid = canonical(conn, sid)            # a merged duplicate's old sid (bookmarks, earlier links)
         s = conn.execute("SELECT s.*, t.close FROM stocks s LEFT JOIN technicals t USING(sid) WHERE s.sid=?",
                          (sid,)).fetchone()
         if s is None:
@@ -285,6 +287,7 @@ def score_one(sid: str):
 
     conn = connect()
     try:
+        sid = canonical(conn, sid)
         s = conn.execute("SELECT s.*, t.close, t.phase, t.dma200, t.dma40 FROM stocks s LEFT JOIN technicals t USING(sid) "
                          "WHERE s.sid=?", (sid,)).fetchone()
         if s is None:
@@ -323,6 +326,7 @@ def notes_company(sid: str):
 
     conn = connect()
     try:
+        sid = canonical(conn, sid)
         s = conn.execute("SELECT sid, name, sector, nse_symbol, bse_code FROM stocks WHERE sid=?", (sid,)).fetchone()
         if s is None:
             raise HTTPException(404, f"{sid} is not tracked")

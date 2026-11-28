@@ -143,6 +143,8 @@ def company_model(sid: str):
 
     conn = connect()
     try:
+        from .identity import canonical
+        sid = canonical(conn, sid)            # a merged duplicate's old sid
         s = conn.execute(ROW_SQL.format(where="s.sid=?"), (sid,)).fetchone()
         if s is None:
             raise HTTPException(404, f"{sid} is not tracked")

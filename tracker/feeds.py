@@ -81,22 +81,45 @@ class Matcher:
         for r in conn.execute("SELECT * FROM refdata WHERE exch='BSE'"):
             self.by_norm.setdefault(r["norm_name"], r)
             self.by_code[r["code"]] = r
-        self.tracked = {r["isin"]: r for r in conn.execute("SELECT * FROM stocks") if r["isin"]}
-        self.tracked_bse = {r["bse_code"]: r for r in conn.execute("SELECT * FROM stocks WHERE bse_code IS NOT NULL")}
+        # members last (in_portfolio / in_watchlist): the last row wins a shared key, so a stray row never does
+        rows = conn.execute("SELECT * FROM stocks ORDER BY (in_portfolio OR in_watchlist OR in_notes), added_at").fetchall()
+        self.tracked = {r["isin"]: r for r in rows if r["isin"]}
+        self.tracked_bse = {r["bse_code"]: r for r in rows if r["bse_code"]}
         self.tracked_norm = {norm_name(r["name"]): r for r in self.tracked.values() if r["name"]}
+        # the same issuer under an older / newer ISIN (a split or face-value change), and retired identifiers
+        from .identity import issuer
+        from .identity import ambiguous_issuers
+        amb = ambiguous_issuers(conn)
+        self.tracked_issuer = {issuer(r["isin"]): r for r in rows if issuer(r["isin"]) and issuer(r["isin"]) not in amb}
+        by_sid = {r["sid"]: r for r in rows}
+        try:
+            for a in conn.execute("SELECT alias, sid, kind FROM stock_aliases"):
+                st = by_sid.get(a["sid"])
+                if st is None:
+                    continue
+                if a["kind"] == "isin":
+                    self.tracked.setdefault(a["alias"], st)
+                elif str(a["alias"]).isdigit():
+                    self.tracked_bse.setdefault(a["alias"], st)
+        except sqlite3.OperationalError:
+            pass
+
+    def _by_isin(self, isin: str | None):
+        from .identity import issuer
+        return self.tracked.get(isin) or (self.tracked_issuer.get(issuer(isin)) if issuer(isin) else None)
 
     def match(self, title: str, link: str, description: str, scripcode: str = "") -> tuple[sqlite3.Row | None, sqlite3.Row | None]:
         """(refdata row, tracked stock row) — either may be None."""
         if scripcode:
             ref = self.by_code.get(scripcode)
-            stock = self.tracked_bse.get(scripcode) or (self.tracked.get(ref["isin"]) if ref is not None else None)
+            stock = self.tracked_bse.get(scripcode) or (self._by_isin(ref["isin"]) if ref is not None else None)
             if stock is not None:
                 return ref, stock
         bm = re.search(r"\((\d{6})\)", title)
         if bm:
             code = bm.group(1)
             ref = self.by_code.get(code)
-            stock = self.tracked_bse.get(code) or (self.tracked.get(ref["isin"]) if ref is not None else None)
+            stock = self.tracked_bse.get(code) or (self._by_isin(ref["isin"]) if ref is not None else None)
             if stock is not None:
                 return ref, stock
         company = re.split(r"\s+-\s+Ex-Date", title)[0].strip()
@@ -108,7 +131,7 @@ class Matcher:
         if ref is None and link:
             token = link.rsplit("/", 1)[-1].split("_", 1)[0].upper()
             ref = self.by_code.get(token)
-        stock = self.tracked.get(ref["isin"]) if ref is not None else None
+        stock = self._by_isin(ref["isin"]) if ref is not None else None
         if stock is None and ref is None:
             # by name only when the exchange master doesn't know the company
             stock = self.tracked_norm.get(norm_name(company))

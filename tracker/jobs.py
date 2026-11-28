@@ -65,6 +65,7 @@ def _universe(conn, http: Http | None = None) -> dict:
     if not conn.execute("SELECT 1 FROM refdata WHERE exch='NSE' LIMIT 1").fetchone():
         http = http or _http()
         refdata.refresh_nse(conn, http)
+        kv_set(conn, "nse_refdata_on", now_ist().date().isoformat())
     if http is not None:
         _ensure_bse_refdata(conn, http)
     from . import notes
@@ -258,6 +259,21 @@ def universe_job():
     return _run("universe", lambda conn: _universe(conn, _http()))
 
 
+def refdata_job():
+    """NSE's equity master (symbols, ISINs, series) once a day. ISINs change on splits and face-value changes and new
+    listings arrive; a stale master makes the NSE and BSE rows of one company disagree (KMEW, Nov 2026). The universe
+    is re-synced right after, which merges any company that became two stock rows."""
+    def _ref(conn):
+        kv_set(conn, "nse_refdata_tried_at", now_ist().isoformat(timespec="seconds"))
+        conn.commit()                 # a failed download retries an hour later, not on every tick
+        n = refdata.refresh_nse(conn, _http())
+        kv_set(conn, "nse_refdata_on", now_ist().date().isoformat())
+        conn.commit()                 # the master is its own transaction; the universe sync below is another
+        s = _universe(conn)
+        return {"nse_refdata": n, **{k: v for k, v in s.items() if k in ("merged", "total")}}
+    return _run("refdata", _ref)
+
+
 # ── single-instance lock ────────────────────────────────────────────────────
 # The dashboard's poll loop, the LaunchAgent and a manual "Refresh now" may all try to tick;
 # an OS file lock (released automatically if the process dies) lets exactly one run.
@@ -411,11 +427,17 @@ def _tick(push: bool, force: bool) -> list[str]:
         holiday_checked = conn.execute(
             "SELECT 1 FROM trading_days WHERE d=? AND rows=0 GROUP BY d HAVING COUNT(*)=2", (exp,)).fetchone() is not None
         feeds_due = due_feeds(conn, now, sch)
+        tried = kv_get(conn, "nse_refdata_tried_at")
+        refdata_due = kv_get(conn, "nse_refdata_on") != now.date().isoformat() and \
+            (not tried or (now - datetime.fromisoformat(tried)).total_seconds() >= 3600)
 
     if holdings_changed or notes_changed:
         universe_job()
         signals_job()
         ran += ["universe", "signals"]
+    if refdata_due and (_after(now, sch["feeds_from"]) or force):
+        res = refdata_job()
+        ran.append("refdata" + (f":merged {','.join(res['merged'])}" if res and res.get("merged") else ""))
 
     if force:
         from .feeds import FEEDS

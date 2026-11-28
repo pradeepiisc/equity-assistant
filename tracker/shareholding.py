@@ -14,7 +14,7 @@ from __future__ import annotations
 import calendar
 import re
 import sqlite3
-from datetime import date
+from datetime import timedelta, date
 from pathlib import Path
 
 import yaml
@@ -136,9 +136,14 @@ def sync(conn: sqlite3.Connection, settings: dict) -> dict:
             continue
         parsed = parse_file(files[-1])
         sig = f"{files[-1].name}:{files[-1].stat().st_mtime}"
-        if kv_get(conn, f"sh_sig:{s['sid']}") == sig:
+        prior_sig = kv_get(conn, f"sh_sig:{s['sid']}")
+        if prior_sig == sig:
             continue
         kv_set(conn, f"sh_sig:{s['sid']}", sig)
+        # a company seen for the first time (new stock, or its research folder newly linked) brings years of quarters:
+        # history, not news — only a quarter of the last four months alerts
+        old_news = first_run or prior_sig is None
+        recent_from = (now_ist().date() - timedelta(days=120)).isoformat()
 
         series = []
         for q, vals in parsed["quarters"].items():
@@ -172,7 +177,7 @@ def sync(conn: sqlite3.Connection, settings: dict) -> dict:
                     type=f"{key}_{'up' if up else 'down'}", severity=sev,
                     title=f"{label} holding {'up' if up else 'down'} {abs(b - a):.2f} pp ({a:.2f}% → {b:.2f}%)",
                     detail=f"{q0} → {q1}", source="Screener shareholding",
-                    dedupe=f"sh:{s['sid']}:{key}:{d1}", backfill=first_run,
+                    dedupe=f"sh:{s['sid']}:{key}:{d1}", backfill=old_news or d1 < recent_from,
                     data={"from": a, "to": b, "quarter": q1},
                 )
                 n_events += 1 if eid else 0

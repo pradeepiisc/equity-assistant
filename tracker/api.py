@@ -175,6 +175,11 @@ def stocks(scope: str = Query("all")):
 def _stock(conn, sid: str) -> sqlite3.Row:
     """Look up by sid, or by any alias (NSE symbol, BSE code / ticker, research folder name)."""
     s = conn.execute("SELECT * FROM stocks WHERE sid=?", (sid,)).fetchone()
+    if s is None:                 # a sid merged into another (two identifiers of one company): the canonical one
+        from .identity import canonical
+        alt = canonical(conn, sid)
+        if alt and alt != sid:
+            s = conn.execute("SELECT * FROM stocks WHERE sid=?", (alt,)).fetchone()
     if s is None:
         key = universe.strip_suffix(sid)
         s = conn.execute(

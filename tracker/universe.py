@@ -10,7 +10,7 @@ from __future__ import annotations
 import json
 import re
 import sqlite3
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 
 import yaml
@@ -60,8 +60,11 @@ def resolve(
             rows = refdata.by_isin(conn, found[0]["isin"]) or {found[0]["exch"]: found[0]}
     if not rows:
         return None
+    rows = _pair(conn, rows, sym if not sym.isdigit() else "")
     nse, bse = rows.get("NSE"), rows.get("BSE")
     any_row = nse or bse
+    if isin and any(r["isin"] == isin for r in rows.values()):
+        any_row = next(r for r in rows.values() if r["isin"] == isin)      # the ISIN we were given is the current one
     sme = bool(
         (nse is not None and nse["series"] in SME_SERIES["NSE"])
         or (nse is None and bse is not None and bse["series"] in SME_SERIES["BSE"])
@@ -79,7 +82,71 @@ def resolve(
     }
 
 
+def _same_company(a: sqlite3.Row, b: sqlite3.Row, amb: frozenset | set = frozenset()) -> bool:
+    """One company listed on both exchanges, even when their ISINs differ (one master file not yet updated after a
+    split / face-value change): the same issuer part of the ISIN, or the same ticker and a matching name."""
+    from .identity import issuer
+
+    if a["isin"] and a["isin"] == b["isin"]:
+        return True
+    if issuer(a["isin"]) and issuer(a["isin"]) == issuer(b["isin"]) and a["exch"] != b["exch"] and \
+            issuer(a["isin"]) not in amb:
+        return True                       # one company on both exchanges (a DVR is a second row on the same exchange)
+    na, nb = a["norm_name"] or norm_name(a["name"] or ""), b["norm_name"] or norm_name(b["name"] or "")
+    return bool(na and nb and (na.startswith(nb) or nb.startswith(na)) and
+                (a["symbol"] or "").upper() == (b["symbol"] or "").upper())
+
+
+def _pair(conn: sqlite3.Connection, rows: dict, sym: str = "") -> dict:
+    """Complete a one-exchange match with the same company's row on the other exchange.
+
+    The ISIN found only one exchange when the two masters disagree (KMEW: NSE's file still had the pre-split ISIN, BSE's
+    the new one), which made the BSE code a second sid for a company tracked by its NSE symbol."""
+    out = dict(rows)
+    from .identity import ambiguous_issuers
+    amb = ambiguous_issuers(conn)
+    if "NSE" not in out and "BSE" in out:
+        b = out["BSE"]
+        cands = []
+        for code in {strip_suffix(b["symbol"] or ""), sym} - {""}:
+            r = refdata.lookup(conn, "NSE", code)
+            if r is not None:
+                cands.append(r)
+        from .identity import issuer
+        iss = issuer(b["isin"])
+        if iss:
+            cands += conn.execute("SELECT * FROM refdata WHERE exch='NSE' AND substr(isin, 1, 9)=?", (iss,)).fetchall()
+        for r in cands:
+            if _same_company(r, b, amb):
+                out["NSE"] = r
+                break
+    elif "BSE" not in out and "NSE" in out:
+        n = out["NSE"]
+        from .identity import issuer
+        iss = issuer(n["isin"])
+        cands = conn.execute("SELECT * FROM refdata WHERE exch='BSE' AND (substr(isin, 1, 9)=? OR symbol=?)",
+                             (iss or "-", n["code"])).fetchall()
+        for r in cands:
+            if _same_company(n, r, amb):
+                out["BSE"] = r
+                break
+    return out
+
+
+_RESEARCH_DIRS = ("financials", "insights", "transcripts", "ppt", "shareholding", "reports", "news")
+
+
+def _richness(folder: str) -> int:
+    """How much research a company folder holds (the tracker's own filings/ downloads don't count)."""
+    base = COMPANIES_DIR / folder
+    n = sum(sum(1 for _ in (base / d).iterdir()) for d in _RESEARCH_DIRS if (base / d).is_dir())
+    return n + (20 if (base / "reports" / "master_report.json").exists() else 0)
+
+
 def find_folder(*candidates: str) -> str | None:
+    """The research folder of the company these identifiers name. One company often has two (TECHERA and TECHERA-SM,
+    544213 and ACLD — one made by an earlier workflow, one by the BSE fallback): the one with the research wins,
+    so the company page doesn't show a thin profile while the reports sit in the other folder."""
     seen = []
     for c in candidates:
         c = str(c or "").strip()
@@ -89,10 +156,19 @@ def find_folder(*candidates: str) -> str | None:
         for cand in (c, base, *[base + s for s in SUFFIXES]):
             if cand and cand not in seen:
                 seen.append(cand)
-    for cand in seen:
-        if (COMPANIES_DIR / cand).is_dir():
-            return cand
-    return None
+    found = [cand for cand in seen if (COMPANIES_DIR / cand).is_dir()]
+    if not found:
+        return None
+    return max(found, key=lambda f: (_richness(f), -found.index(f)))
+
+
+def _registry_for(registry: dict, *keys) -> dict:
+    """portfolio_companies.yaml entry by its symbol (suffix or not), Screener symbol or BSE code."""
+    for k in keys:
+        k = strip_suffix(str(k or "").strip())
+        if k and k in registry:
+            return registry[k]
+    return {}
 
 
 def _sector_map() -> dict[str, str]:
@@ -110,9 +186,25 @@ def _yaml_stocks(name: str) -> list[dict]:
 
 
 def upsert_stock(conn: sqlite3.Connection, res: dict, **extra) -> str:
+    """Insert or update the company's one stocks row. A retired sid maps to the one it was merged into, and a company
+    already tracked under its other exchange's code (or a pre-split ISIN) is not added a second time."""
+    from . import identity
+
+    identity.ensure(conn)
     stamp = now_ist().isoformat(timespec="seconds")
-    sid = res["sid"]
+    sid = identity.canonical(conn, res["sid"])
     existing = conn.execute("SELECT * FROM stocks WHERE sid=?", (sid,)).fetchone()
+    twin = None
+    if existing is None:
+        iss = identity.issuer(res.get("isin"))
+        if iss in identity.ambiguous_issuers(conn):
+            iss = None                        # two securities share the prefix (a DVR): match on codes only
+        twin = conn.execute(
+            "SELECT * FROM stocks WHERE (? IS NOT NULL AND substr(isin, 1, 9)=?) OR (? IS NOT NULL AND bse_code=?) "
+            "OR (? IS NOT NULL AND nse_symbol=?) LIMIT 1",
+            (iss, iss, res.get("bse_code"), res.get("bse_code"), res.get("nse_symbol"), res.get("nse_symbol"))).fetchone()
+        if twin is not None and not (res.get("nse_symbol") and str(twin["sid"]).isdigit()):
+            sid, existing, twin = twin["sid"], twin, None      # already tracked under that sid
     fields = {k: res.get(k) for k in ("isin", "name", "nse_symbol", "nse_series", "bse_code",
                                       "bse_symbol", "price_exch", "is_sme")}
     fields.update({k: v for k, v in extra.items() if v is not None})
@@ -125,6 +217,9 @@ def upsert_stock(conn: sqlite3.Connection, res: dict, **extra) -> str:
         fields["updated_at"] = stamp
         conn.execute(f"UPDATE stocks SET {','.join(f'{k}=?' for k in fields)} WHERE sid=?",
                      [*fields.values(), sid])
+    if twin is not None:          # tracked so far by its BSE code, now listed on NSE too: one row, under the NSE symbol
+        if identity.merge(conn, twin["sid"], sid, "listed on NSE"):
+            print(f"  merged duplicate stock {twin['sid']} → {sid} (listed on NSE)")
     return sid
 
 
@@ -169,8 +264,15 @@ def _financial_summary(folder: str | None) -> tuple[float | None, float | None]:
 def sync_universe(conn: sqlite3.Connection, accounts: list[str], log=print) -> dict:
     """Rebuild membership flags from holdings, watchlist and notes; resolve identifiers."""
     stamp = now_ist().isoformat(timespec="seconds")
+    from .identity import ensure
+    ensure(conn)
     sectors = _sector_map()
-    registry = {strip_suffix(s.get("symbol", "")): s for s in _yaml_stocks("portfolio_companies.yaml")}
+    registry: dict[str, dict] = {}
+    for r in _yaml_stocks("portfolio_companies.yaml"):
+        for k in (r.get("symbol"), r.get("screener_symbol"), r.get("bse_code")):
+            k = strip_suffix(str(k or "").strip())
+            if k:
+                registry.setdefault(k, r)
     unresolved: list[str] = []
 
     # ── holdings ──
@@ -191,8 +293,9 @@ def sync_universe(conn: sqlite3.Connection, accounts: list[str], log=print) -> d
                 unresolved.append(f"{acct}:{h.get('symbol')}")
                 continue
             sym = h.get("symbol", "")
-            reg = registry.get(strip_suffix(sym), {})
-            folder = find_folder(sym, res["sid"], res.get("bse_code"), reg.get("screener_symbol"))
+            reg = _registry_for(registry, sym, res["sid"], res.get("bse_code"), res.get("nse_symbol"))
+            folder = find_folder(sym, res["sid"], res.get("bse_code"), res.get("nse_symbol"), reg.get("symbol"),
+                                 reg.get("screener_symbol"))
             meta = _meta(folder)
             mcap, sales = _financial_summary(folder)
             sid = upsert_stock(
@@ -212,8 +315,9 @@ def sync_universe(conn: sqlite3.Connection, accounts: list[str], log=print) -> d
         "UPDATE stocks SET in_portfolio=1 WHERE sid IN (SELECT sid FROM holdings WHERE quantity > 0)"
     )
     held_now = {r[0] for r in conn.execute("SELECT DISTINCT sid FROM holdings WHERE quantity > 0")}
+    from .identity import canonical
     for (acct, sid), r in before.items():
-        if acct in refreshed and sid not in held_now:     # gone from every account → an exit
+        if acct in refreshed and sid not in held_now and canonical(conn, sid) not in held_now:     # gone from every account → an exit
             conn.execute("INSERT OR IGNORE INTO exits(sid, account, exited_on, quantity, avg_price) VALUES(?,?,?,?,?)",
                          (sid, acct, refreshed[acct], r["quantity"], r["avg_price"]))
 
@@ -224,17 +328,31 @@ def sync_universe(conn: sqlite3.Connection, accounts: list[str], log=print) -> d
         if res is None:
             unresolved.append(f"watchlist:{w.get('symbol')}")
             continue
-        folder = find_folder(str(w.get("symbol", "")), res["sid"], res.get("bse_code") or "")
+        reg = _registry_for(registry, w.get("symbol"), res["sid"], res.get("bse_code"), res.get("nse_symbol"))
+        folder = find_folder(str(w.get("symbol", "")), res["sid"], res.get("bse_code") or "", res.get("nse_symbol"),
+                             reg.get("symbol"), reg.get("screener_symbol"))
         meta = _meta(folder)
         mcap, sales = _financial_summary(folder)
-        upsert_stock(
+        sid = upsert_stock(
             conn, res,
             name=w.get("name") or meta.get("name") or res["name"],
             sector=w.get("sector") or meta.get("sector"),
             folder=folder, watch_reason=w.get("watch_reason") or None,
             mcap_cr=mcap, sales_ttm_cr=sales,
         )
-        conn.execute("UPDATE stocks SET in_watchlist=1 WHERE sid=?", (res["sid"],))
+        conn.execute("UPDATE stocks SET in_watchlist=1 WHERE sid=?", (sid,))
+
+    # ── one company, one row: merge any stock tracked under two identifiers (exchange codes, pre-split ISIN) ──
+    from .identity import merge_all
+    merged = merge_all(conn, log=log)
+
+    # feed items that arrived before their company was tracked (a stock added on the 17th, its results filed on the
+    # 12th — NEPHROCARE): linked now, so their results XBRL is read
+    since = (now_ist() - timedelta(days=60)).isoformat(timespec="seconds")
+    # only the feeds read by sid alone: announcements become events when the feed serves them again (feeds._ingest)
+    conn.execute("UPDATE feed_items SET sid=(SELECT s.sid FROM stocks s WHERE s.isin=feed_items.isin) "
+                 "WHERE sid IS NULL AND feed IN ('results', 'shareholding') AND ts >= ? "
+                 "AND isin IN (SELECT isin FROM stocks WHERE in_portfolio=1 OR in_watchlist=1)", (since,))
 
     # ── exited in the last year: stays watched (results, filings, signals) unless bought back ──
     conn.execute("UPDATE stocks SET exited_on=NULL")
@@ -253,6 +371,10 @@ def sync_universe(conn: sqlite3.Connection, accounts: list[str], log=print) -> d
     vals = list(counts.values())
     summary = {"portfolio": vals[0] or 0, "watchlist": vals[1] or 0, "notes": vals[2] or 0,
                "total": vals[3] or 0, "unresolved": unresolved}
+    merged_now = [f"{r[0]}→{r[1]}" for r in conn.execute(
+        "SELECT alias, sid FROM stock_aliases WHERE kind='sid' AND created_at >= ?", (stamp,))]
+    if merged or merged_now:              # merge_all's and those upsert_stock made (a BSE code now listed on NSE)
+        summary["merged"] = sorted(set(merged_now) | {f"{m['dup']}→{m['canon']}" for m in merged})
     if unresolved:
         log(f"  unresolved: {', '.join(unresolved)}")
     return summary
