@@ -198,6 +198,15 @@ def history_job(limit: int = 3):
     return _run("history", _h, record=lambda r: bool(r.get("stocks")))
 
 
+def reconcile_job(limit: int = 3):
+    """Tracked NSE stocks whose latest due quarter / half-year is missing: NSE's per-company results list again."""
+    from . import financials
+
+    def _rc(conn):
+        return financials.reconcile(conn, _http(), limit=limit)
+    return _run("reconcile", _rc, record=lambda r: bool(r.get("checked")))
+
+
 def documents_job(max_seconds: float | None = None, llm: bool | None = None):
     """Filings → PDFs → relevant pages → LLM extraction within the daily budget."""
     from . import documents
@@ -230,9 +239,10 @@ def bse_job():
 
 
 def _pending_results(conn) -> int:
+    from .financials import xbrl_due_sql
     return conn.execute(
         "SELECT COUNT(*) FROM feed_items f WHERE f.feed='results' AND f.sid IS NOT NULL AND f.url LIKE '%.xml' "
-        "AND NOT EXISTS (SELECT 1 FROM kv WHERE k = 'xbrl:' || f.url)").fetchone()[0]
+        f"AND {xbrl_due_sql('f')}").fetchone()[0]
 
 
 def _pending_shp(conn) -> int:
@@ -478,12 +488,22 @@ def _tick(push: bool, force: bool) -> list[str]:
         results_job()
         ran.append(f"results:{res_pending}")
     with session() as conn:
+        from .financials import HIST_KEY
         hist_pending = conn.execute(
             "SELECT COUNT(*) FROM stocks WHERE nse_symbol IS NOT NULL AND (in_portfolio=1 OR in_watchlist=1) "
-            "AND NOT EXISTS (SELECT 1 FROM kv WHERE k='xbrl_hist:' || sid)").fetchone()[0]
+            f"AND NOT EXISTS (SELECT 1 FROM kv WHERE k='{HIST_KEY}' || sid AND (v NOT LIKE '%retry_after%' OR "
+            "json_extract(v, '$.retry_after') > ?))", (now.isoformat(timespec="seconds"),)).fetchone()[0]
     if hist_pending:
         res = history_job()
         ran.append(f"history:{(res or {}).get('stocks', 0)}")
+    elif _after(now, sch["feeds_from"]) and not _after(now, sch["feeds_to"]):
+        with session() as conn:
+            from .financials import reconcile_candidates
+            rc_due = bool(reconcile_candidates(conn))
+        if rc_due:
+            res = reconcile_job()
+            if res and res.get("filings"):
+                ran.append(f"reconcile:{res['filings']}")
 
     alerts_job(push=push)
 

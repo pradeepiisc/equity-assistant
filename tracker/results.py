@@ -80,6 +80,16 @@ def period_end(period: str | None) -> str | None:
     return {1: f"{fy - 1}-06-30", 2: f"{fy - 1}-09-30", 3: f"{fy - 1}-12-31", 4: f"{fy}-03-31"}[n]
 
 
+def plausible(period: str | None, filed: str | None) -> bool:
+    """A period a filing dated `filed` can report on: ended by the filing date and not more than 15 months before it.
+    A calendar-year company's "Q3" (Jul–Sep, RAIN) read as Q3 FY27 would end on 31 Dec 2026, after its own filing."""
+    pe = period_end(period)
+    if not pe or not filed:
+        return True
+    d, f = date.fromisoformat(pe), date.fromisoformat(str(filed)[:10])
+    return d <= f and (f.year - d.year) * 12 + f.month - d.month <= 15
+
+
 def _pct(a, b):
     return round((a / b - 1) * 100, 1) if a is not None and b not in (None, 0) and b > 0 else None
 

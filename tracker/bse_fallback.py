@@ -63,8 +63,14 @@ def launch_chrome(conn: sqlite3.Connection) -> bool:
 
 
 def candidates(conn: sqlite3.Connection) -> list[sqlite3.Row]:
-    return conn.execute("SELECT * FROM stocks WHERE nse_symbol IS NULL AND bse_code IS NOT NULL AND "
-                        "(in_portfolio=1 OR in_watchlist=1 OR in_notes=1)").fetchall()
+    """BSE-only companies, and companies that trade on NSE but file only with BSE (KIRLFER, WPIL, BPLPHARMA …: NSE's
+    results list is empty for them, so nothing else ever brings their quarters in)."""
+    from .financials import HIST_KEY
+    return conn.execute(
+        "SELECT * FROM stocks WHERE bse_code IS NOT NULL AND (in_portfolio=1 OR in_watchlist=1 OR in_notes=1) AND "
+        "(nse_symbol IS NULL OR (NOT EXISTS (SELECT 1 FROM financials_q f WHERE f.sid = stocks.sid) "
+        f"AND EXISTS (SELECT 1 FROM kv WHERE k = '{HIST_KEY}' || stocks.sid AND json_extract(kv.v, '$.filings') = 0)))"
+    ).fetchall()
 
 
 def _latest_file(folder: str | None, sub: str, kind: str):
@@ -171,6 +177,11 @@ class Blocked(Exception):
     pass
 
 
+class ChromeHiccup(Exception):
+    """The local Chrome debug session gave no page — not Screener refusing us: a short pause, never the whole day
+    (a day-long pause on this left 32 BSE-only stocks unchecked from 24 to 28 Nov 2026)."""
+
+
 def _gap(conn: sqlite3.Connection, cfg: dict) -> None:
     last = kv_get(conn, "scr_last_request")
     if last:
@@ -189,7 +200,7 @@ def _page(conn: sqlite3.Connection, url: str, cfg: dict) -> str:
     _gap(conn, cfg)
     html = cdp_helper.fetch_page_html(url)
     if not html:
-        raise Blocked("Chrome returned nothing")
+        raise ChromeHiccup("Chrome returned nothing")
     if BLOCK_RX.search(html[:20000]) and 'id="quarters"' not in html:
         raise Blocked("rate-limit / verification page")
     if 'id="quarters"' not in html and 'id="shareholding"' not in html:
@@ -219,8 +230,8 @@ def _screener_url(s: sqlite3.Row) -> str:
     meta = COMPANIES_DIR / (s["folder"] or "") / "meta.json"
     if s["folder"] and meta.exists():
         try:
-            u = json.loads(meta.read_text()).get("screener_url")
-            if u:
+            u = re.sub(r"[\s\"'“”‘’]", "", json.loads(meta.read_text()).get("screener_url") or "")
+            if u.startswith("https://www.screener.in/company/"):     # RECODE's had curly quotes around it
                 return u.rstrip("/") + "/"
         except ValueError:
             pass
@@ -413,25 +424,9 @@ _MON = {m: i for i, m in enumerate(["Jan", "Feb", "Mar", "Apr", "May", "Jun", "J
 
 
 def _table(text: str) -> tuple[list[str], dict[str, list]]:
-    part = text.split("## Quarterly Results", 1)
-    if len(part) < 2:
-        return [], {}
-    lines = [ln for ln in part[1].split("\n---", 1)[0].splitlines() if "|" in ln]
-    if not lines:
-        return [], {}
-    cols = [c.strip() for c in lines[0].split("|") if c.strip()]
-    rows = {}
-    for ln in lines[1:]:
-        cells = [c.strip() for c in ln.split("|")]
-        name = cells[0].rstrip(" +").replace(" %", "").strip()
-        vals = []
-        for c in cells[1:1 + len(cols)]:
-            try:
-                vals.append(float(c.replace(",", "").rstrip("%")))
-            except ValueError:
-                vals.append(None)
-        rows[name] = vals
-    return cols, rows
+    """The Quarterly Results table — the same parser as the model's (a header split over lines is one header)."""
+    from .model import _section
+    return _section(text, "Quarterly Results")
 
 
 def screener_results(prev_text: str, new_text: str) -> dict | None:
@@ -484,6 +479,9 @@ def run(conn: sqlite3.Connection, settings: dict) -> dict:
         return {"skipped": "outside the fetch window"}
     if kv_get(conn, "screener_blocked_on") == today:
         return {"skipped": f"paused for today: {kv_get(conn, 'screener_block_reason')}"}
+    pause = kv_get(conn, "screener_paused_until")
+    if pause and now.isoformat() < pause:
+        return {"skipped": f"Chrome gave no page — retrying after {pause[11:16]}"}
     if (kv_get(conn, f"scr_pages:{today}") or 0) >= cfg["daily_pages"]:
         return {"skipped": f"daily cap of {cfg['daily_pages']} Screener pages reached"}
     due_list = [(due(conn, s, now.date(), cfg), s) for s in candidates(conn)]
@@ -505,6 +503,12 @@ def run(conn: sqlite3.Connection, settings: dict) -> dict:
             done.append({"sid": s["sid"], "error": str(exc)})
             conn.commit()
             continue
+        except ChromeHiccup as exc:
+            kv_set(conn, "screener_paused_until", (now + timedelta(hours=2)).isoformat(timespec="seconds"))
+            if cfg.get("launch_chrome", True):
+                launch_chrome(conn)
+            conn.commit()
+            return {"paused": f"{exc} — 2 h", "sid": s["sid"], "done": done}
         except Blocked as exc:
             kv_set(conn, "screener_blocked_on", today)
             kv_set(conn, "screener_block_reason", str(exc))

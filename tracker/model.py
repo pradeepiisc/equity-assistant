@@ -76,8 +76,23 @@ def _section(text: str, title: str) -> tuple[list[str], dict[str, list]]:
     part = text.split(f"## {title}", 1)
     if len(part) < 2:
         return [], {}
-    lines = [ln for ln in part[1].split("\n---", 1)[0].splitlines() if "|" in ln]
-    if not lines:
+    body = part[1].split("\n---", 1)[0]
+    # a header split over several lines (Screener's "(S)" standalone markers under each column: COSMICCRF, PATELCHEM)
+    # is one header row: join it until the first data row
+    raw = body.splitlines()
+    while raw and not raw[0].strip():
+        raw.pop(0)
+    head, i = [], 0
+    while i < len(raw) and (not head or not re.match(r"^\s*[A-Za-z][^|]*\|\s*-?[\d(]", raw[i])):
+        if raw[i].strip():
+            head.append(raw[i].strip())
+        i += 1
+        if head and "|" in head[0] and i < len(raw) and re.match(r"^\s*[A-Za-z][^|]*\|", raw[i]) and \
+                not re.match(r"^\s*\(?[A-Z]\)?\s*\|", raw[i]):
+            break
+    header = re.sub(r"\(\s*[SC]\s*\)", "", " ".join(head))
+    lines = [header] + [ln for ln in raw[i:] if "|" in ln] if head else [ln for ln in raw if "|" in ln]
+    if not lines or "|" not in lines[0]:
         return [], {}
     cols = [c.strip() for c in lines[0].split("|") if c.strip()]
     rows: dict[str, list] = {}
@@ -152,27 +167,39 @@ def _set(p: dict, vals: dict, source: str) -> None:
         p["opm"] = round(p["ebitda"] / p["sales"] * 100, 1)
 
 
+def _screener_half(ends: list) -> bool:
+    """Half-yearly by the latest Screener columns (older, pre-listing columns can be irregular)."""
+    gaps = [(b.year * 12 + b.month) - (a.year * 12 + a.month) for a, b in zip(ends, ends[1:]) if a and b]
+    return len(gaps) >= 2 and all(g == 6 for g in gaps[-2:]) or (len(gaps) == 1 and gaps[0] == 6)
+
+
+def is_half(conn: sqlite3.Connection, s) -> bool:
+    """Does the company report half-years? Its filings decide (main-board companies also file half-year totals); when
+    they don't say (no XBRL, or a stray old quarter next to a recent half: ZTECH), Screener's columns do."""
+    from .financials import reports_half_yearly
+    recent = date(now_ist().year - 2, now_ist().month, 1).isoformat()
+    x = reports_half_yearly(conn, s) if conn.execute(
+        "SELECT 1 FROM financials_q WHERE sid=? AND months IN (3, 6) AND period_end >= ? LIMIT 1",
+        (s["sid"], recent)).fetchone() else None
+    if x is not None:
+        return x
+    qcols, _ = screener(s["folder"]).get("quarterly") or ([], {})
+    ends = [_col_end(c) for c in qcols]
+    return _screener_half(ends) if len([e for e in ends if e]) >= 2 else bool(s["is_sme"])
+
+
 def history(conn: sqlite3.Connection, s) -> dict:
     sc = screener(s["folder"])
     qcols, qrows = sc.get("quarterly") or ([], {})
     ends = [_col_end(c) for c in qcols]
-    gaps = [(b.year * 12 + b.month) - (a.year * 12 + a.month) for a, b in zip(ends, ends[1:]) if a and b]
-    recent = date(now_ist().year - 2, now_ist().month, 1).isoformat()
-    has_q = conn.execute("SELECT 1 FROM financials_q WHERE sid=? AND months=3 AND period_end >= ? LIMIT 1",
-                         (s["sid"], recent)).fetchone()
-    has_h = conn.execute("SELECT 1 FROM financials_q WHERE sid=? AND months=6 AND period_end >= ? LIMIT 1",
-                         (s["sid"], recent)).fetchone()
-    if has_q:                     # quarterly filings decide (main-board companies also file half-year totals)
-        half = False
-    elif has_h:
-        half = True
-    else:                         # no XBRL: the latest Screener columns (older, pre-listing columns can be irregular)
-        half = len(gaps) >= 2 and all(g == 6 for g in gaps[-2:]) or (len(gaps) == 1 and gaps[0] == 6)
+    half = is_half(conn, s)
     periods: dict[str, dict] = {}
 
     for i, end in enumerate(ends):
         if not end:
             continue
+        if half and end.month not in (3, 9):
+            continue                  # a quarter column in a half-yearly series is not a half (it would relabel)
         p = periods.setdefault(end.isoformat()[:7], _blank(end, half))
         vals = {}
         for f in ("sales", "ebitda", "opm", "pat", "eps", "pbt", "other_income"):
@@ -182,20 +209,34 @@ def history(conn: sqlite3.Connection, s) -> dict:
 
     months = 6 if half else 3
     basis = sc.get("basis")
-    if not basis:
-        counts = dict(conn.execute("SELECT basis, COUNT(*) FROM financials_q WHERE sid=? AND months=? GROUP BY basis",
-                                   (s["sid"], months)).fetchall())
-        basis = "consolidated" if counts.get("consolidated") else "standalone"
+    latest = dict(conn.execute("SELECT basis, MAX(period_end) FROM financials_q WHERE sid=? AND months=? GROUP BY basis",
+                               (s["sid"], months)).fetchall())
+    if not basis or basis not in latest:
+        basis = "consolidated" if latest.get("consolidated") else ("standalone" if latest else (basis or "standalone"))
+    other = "standalone" if basis == "consolidated" else "consolidated"
+    if latest.get(other) and conn.execute(
+            "SELECT COUNT(DISTINCT period_end) FROM financials_q WHERE sid=? AND months=? AND basis=? AND period_end > ?",
+            (s["sid"], months, other, latest.get(basis) or "")).fetchone()[0] >= 2:
+        # the company stopped filing this basis (EIMCOELECO: consolidated until FY24, standalone only since): the
+        # basis it files now leads, or its latest quarters would never show
+        basis, other = other, basis
     rows = conn.execute("SELECT * FROM financials_q WHERE sid=? AND months=? AND basis=? ORDER BY period_end",
-                        (s["sid"], months, basis)).fetchall() or \
-        conn.execute("SELECT * FROM financials_q WHERE sid=? AND months=? ORDER BY period_end", (s["sid"], months)).fetchall()
-    for r in rows:
+                        (s["sid"], months, basis)).fetchall()
+    first = rows[0]["period_end"] if rows else "9999"
+    # the other basis only for the history before the leading series starts (a basis switch) — never a gap inside it:
+    # a lost consolidated quarter must not show its standalone figure as the company's
+    others = [r for r in conn.execute("SELECT * FROM financials_q WHERE sid=? AND months=? AND basis=? AND period_end < ? "
+                                      "ORDER BY period_end", (s["sid"], months, other, first)).fetchall()]
+    for r in list(rows) + others:
         end = date.fromisoformat(r["period_end"])
         p = periods.setdefault(end.isoformat()[:7], _blank(end, half))
+        if r["basis"] != basis and p["sales"] is not None:
+            continue                  # Screener has the period; the other basis doesn't override it
         _set(p, {"sales": r["revenue_cr"], "ebitda": r["ebitda_cr"], "pat": r["pat_cr"], "eps": r["eps"],
                  "pbt": r["pbt_cr"], "other_income": r["other_income_cr"]}, f"NSE XBRL ({r['basis']})")
+        p["basis"] = r["basis"]
     # a filing carries its own period and the year to date: the period before = year-to-date difference
-    used = rows[0]["basis"] if rows else basis
+    used = basis
     cum = {(r["period_end"], r["months"]): r for r in conn.execute(
         "SELECT * FROM financials_q WHERE sid=? AND basis=?", (s["sid"], used)).fetchall()}
     step = 6 if half else 3
@@ -222,13 +263,25 @@ def history(conn: sqlite3.Connection, s) -> dict:
         if diff["sales"] is not None and diff["sales"] > 0:
             _set(p, {k: (round(v, 2) if v is not None else None) for k, v in diff.items()}, f"NSE XBRL ({used}, year-to-date less the period)")
 
+    # a filing keyed in the wrong unit (100× – 10⁵× its neighbours) is dropped, not modelled — before the reads below,
+    # so the results filing's own read can fill the period (RADIOWALLA H1 FY27: XBRL keyed 10⁵× too large)
+    vals = sorted(p["sales"] for p in periods.values() if p["sales"] and p["sales"] > 0)
+    if len(vals) >= 3:
+        med = statistics.median(vals)
+        for p in periods.values():
+            if p["sales"] and med > 0 and (p["sales"] / med > 30 or p["sales"] / med < 1 / 30):
+                for f in ("sales", "ebitda", "opm", "pat", "eps", "pbt", "other_income"):
+                    p[f] = None
+                p["source"] = "dropped: out of scale with the other periods"
+
     from . import results as results_mod
+    today = now_ist().date().isoformat()
     for rr in conn.execute("SELECT period, numbers FROM results_reviews WHERE sid=?", (s["sid"],)).fetchall():
         nums = json.loads(rr["numbers"] or "{}")
         pdf = nums.get("pdf")
         pe = results_mod.period_end(rr["period"])
-        if not pdf or not pe:
-            continue
+        if not pdf or not pe or str(pe) > today:
+            continue                  # a period that hasn't ended is a mislabelled read (RAIN's calendar "Q3")
         end = date.fromisoformat(pe) if isinstance(pe, str) else pe
         p = periods.get(end.isoformat()[:7])
         if p is not None and p["sales"] is not None:
@@ -246,9 +299,8 @@ def history(conn: sqlite3.Connection, s) -> dict:
         _set(p, {"sales": pdf.get("revenue_cr"), "ebitda": pdf.get("ebitda_cr"), "pat": pdf.get("pat_cr"),
                  "eps": pdf.get("eps")}, "Screener (BSE)" if pdf.get("source") == "screener" else "results filing (AI read)")
 
-    # a filing keyed in the wrong unit (100× – 10⁵× its neighbours) is dropped, not modelled
     vals = sorted(p["sales"] for p in periods.values() if p["sales"] and p["sales"] > 0)
-    if len(vals) >= 3:
+    if len(vals) >= 3:                # and once more, for a read in the wrong unit
         med = statistics.median(vals)
         for p in periods.values():
             if p["sales"] and med > 0 and (p["sales"] / med > 30 or p["sales"] / med < 1 / 30):
@@ -259,6 +311,8 @@ def history(conn: sqlite3.Connection, s) -> dict:
     by = {(p["fy"], p["idx"]): p for p in plist}
     for p in plist:
         prev = by.get((p["fy"] - 1, p["idx"]))
+        if prev and p.get("basis") and prev.get("basis") and p["basis"] != prev["basis"]:
+            prev = None               # consolidated against standalone is no growth figure
         p["sales_yoy"] = _pct(p["sales"], prev["sales"] if prev else None)
         p["pat_yoy"] = _pct(p["pat"], prev["pat"] if prev else None)
 
@@ -272,6 +326,18 @@ def history(conn: sqlite3.Connection, s) -> dict:
         for f in FIELDS:
             r = _row(arows, f)
             a[f] = r[i] if r and i < len(r) else None
+    for r in conn.execute("SELECT * FROM financials_q WHERE sid=? AND months=12 ORDER BY basis = ? DESC",
+                          (s["sid"], basis)).fetchall():
+        end = date.fromisoformat(r["period_end"])
+        if end.month != 3:
+            continue
+        a = annual.get(end.year)
+        if a is None or a.get("sales") is None:     # no Screener column for the year: the exchange filing's own total
+            annual[end.year] = {"fy": end.year, "label": f"FY{end.year % 100:02d}", "est": False,
+                                "source": f"NSE XBRL ({r['basis']})", "sales": r["revenue_cr"], "ebitda": r["ebitda_cr"],
+                                "pat": r["pat_cr"], "eps": r["eps"],
+                                "opm": round(r["ebitda_cr"] / r["revenue_cr"] * 100, 1)
+                                if r["ebitda_cr"] is not None and r["revenue_cr"] else None}
     per = 2 if half else 4
     for fy in sorted({p["fy"] for p in plist}):
         ps = [p for p in plist if p["fy"] == fy]

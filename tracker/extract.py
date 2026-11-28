@@ -485,6 +485,9 @@ def persist(conn: sqlite3.Connection, doc: sqlite3.Row, data: dict, pages: list[
     stamp = now_ist().isoformat(timespec="seconds")
     meta = data.get("document") or {}
     period = meta.get("period") if isinstance(meta, dict) and meta.get("period") else doc["period"]
+    from .results import plausible
+    if not plausible(str(period or ""), doc["filed_at"]):
+        period = doc["period"]          # a label that ends after the filing (a calendar-year "Q3") or long before it
     if period and period != doc["period"]:
         conn.execute("UPDATE documents SET period=? WHERE id=?", (str(period)[:40], did))
     filed = doc["filed_at"][:10]
@@ -709,6 +712,8 @@ def _events(conn: sqlite3.Connection, doc: sqlite3.Row, url: str, summary: list[
                   "checked": {"table": 2, "xbrl": 1}.get(res.get("numbers_check") or "", 0),
                   "verdict": verdict, "headline": res.get("headline")}
         rper = results.norm_period(res.get("period")) or per
+        if not results.plausible(rper, ts):
+            rper = results.norm_period(doc["period"]) or per
         prev = conn.execute("SELECT doc_id FROM results_reviews WHERE sid=? AND period=?", (sid, rper)).fetchone()
         results.upsert(conn, sid, rper, numbers=n, review=review, doc_id=doc["id"], url=url, ts=ts,
                        replace=bool(prev and prev["doc_id"] == doc["id"]), revised=revised)
