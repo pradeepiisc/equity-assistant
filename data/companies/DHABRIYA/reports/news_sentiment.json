@@ -1,0 +1,74 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Ashish Kacholia stock jumps 6% after announcing 82% YoY increase in net profit",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article reports a sharp profit growth and stock price move in a company associated with investor Ashish Kacholia, without clearly attributing the results to Dhabriya Polywood Ltd."
+    },
+    {
+      "title": "Ashish Kacholia stock jumps 6% after announcing 82% YoY increase in net profit",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Duplicate report highlighting strong YoY profit growth in an Ashish Kacholia-linked stock, with no explicit confirmation that it refers to Dhabriya Polywood Ltd."
+    },
+    {
+      "title": "Dhabriya Polywood Targets Revenue Doubling by FY29, Outlines Expansion Strategy",
+      "type": "management_statement",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "Management outlined a growth strategy targeting revenue doubling by FY29 through expansion initiatives."
+    },
+    {
+      "title": "Dhabriya Polywood Targets Revenue Doubling by FY29, Outlines Expansion Strategy",
+      "type": "management_statement",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "Duplicate coverage of management’s stated plan to double revenues by FY29 via expansion."
+    },
+    {
+      "title": "Dhabriya Polywood spurts after arm bags Rs 25-cr orders from Godrej Group",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "A subsidiary of Dhabriya Polywood secured Rs 25 crore worth of orders from the Godrej Group."
+    },
+    {
+      "title": "Dhabriya Polywood Ltd is Rated Hold by MarketsMOJO",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "MarketsMOJO assigned a Hold rating to Dhabriya Polywood based on its analytical framework."
+    },
+    {
+      "title": "Dhabriya Polywood Ltd is Rated Hold by MarketsMOJO",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Repeat of MarketsMOJO’s Hold rating on Dhabriya Polywood with no new company developments."
+    }
+  ],
+  "key_themes": [
+    "order win from large corporate client",
+    "revenue growth strategy",
+    "business expansion plans"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [
+    {
+      "person": "Company management (unspecified)",
+      "statement_summary": "Management stated that the company is targeting revenue doubling by FY29 and outlined an expansion-led growth strategy.",
+      "signal": "bullish"
+    }
+  ],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "MarketsMOJO Hold rating (Mar 2026) — analyst opinion with no new confirmed company event",
+    "MarketsMOJO Hold rating (Mar 2026 duplicate) — analyst opinion, no incremental information"
+  ],
+  "summary": "The most significant recent development for Dhabriya Polywood is the Rs 25 crore order win from the Godrej Group, which is a clear positive and provides near-term revenue visibility. Management has also articulated an ambitious plan to double revenues by FY29, indicating confidence in expansion, though this remains forward-looking. Other news flow is largely analyst opinion or ambiguous market commentary without confirmed company-specific facts. Overall, the news is driven by one strong operational win supplemented by strategic intent statements."
+}

@@ -1,0 +1,216 @@
+{
+  "investment_thesis": "Aptus Value Housing Finance (APTUS) is a high-quality affordable housing NBFC delivering steady AUM growth (21–25% YoY) with best-in-class profitability (ROA ~7.9%, ROE ~20%+) through disciplined underwriting and granular, secured lending in Tier 3/4 markets. Management has consciously moderated growth—exiting sub-₹7 lakh tickets—to protect asset quality, revising FY26 AUM growth to 22–24% (Q3FY26), which enhances long-term compounding credibility. Margins remain resilient with spreads ~8.9% and cost of funds declining to ~8.3% aided by AA rating (Q3FY26), supporting stable earnings despite selective rate pass-through (<10 bps NIM impact). Branch-led scaling (335 branches as of Q3FY26; +40 in FY26 guided) and productivity gains underpin visibility toward ~20% AUM CAGR into FY27 (Q3FY26). While promoter dilution is a governance overhang, strong FII/DII accumulation offsets confidence risk (shareholding_analysis). At ₹287, the stock trades below base-case fair value (~₹340; valuation_agent), offering ~18% upside with downside supported by profitability leadership. Lifecycle is accelerating-to-maturing growth with quality-first recalibration; valuation does not fully price sustained ROE near 20% (valuation_agent; Q3FY26).",
+  "industry_and_market_position": {
+    "industry_overview": "India’s affordable housing finance benefits from structural demand in Tier 3/4 towns, self-employed income formalization, and policy support for housing. Growth is moderately cyclical, sensitive to rates, but secured collateral and long tenors provide resilience. Competition from banks/SFBs is intensifying, compressing growth for higher-risk segments.",
+    "company_position": "APTUS positions as a leading affordable HFC with conservative underwriting, high ROA/ROE, and deep local presence. Centralized credit and in-house collections create barriers to entry and support low GNPA (~1.56% Q3FY26).",
+    "export_and_global": "Primarily domestic; no international exposure (transcript_analysis market_landscape).",
+    "competitive_threats": "Banks and SFBs with lower cost of funds are aggressive in affordable housing (Q1FY26, Q3FY26). Technology-led sourcing and pricing pressure could cap growth; execution risk in new states persists."
+  },
+  "forward_revenue_path": {
+    "fy_current": {
+      "period": "FY26",
+      "revenue_cr": 2192,
+      "basis": "Reported FY26 revenue growth of ~24.86% YoY (news_sentiment; financial_snapshot)."
+    },
+    "fy_next": {
+      "period": "FY27E",
+      "revenue_cr": 2600,
+      "basis": "Assumes ~19% growth aligned with 18–22% AUM growth guidance and stable spreads (valuation_agent; Q3FY26)."
+    },
+    "fy_next2": {
+      "period": "FY28E",
+      "revenue_cr": 3100,
+      "basis": "Continuation of ~18–20% growth from branch expansion and productivity (Q3FY26 guidance)."
+    },
+    "earnings_trajectory": "PAT/EPS expected to compound ~20% with stable margins; ROE sustained near 20–21% from operating leverage and cost-of-funds advantage (Q1FY26; valuation_agent). Credit cost normalizes around 50 bps steady-state (Q3FY26).",
+    "key_assumptions": [
+      "AUM growth ~20% driven by branch additions (40 in FY26; 60–70 in FY27) and higher ATS (Q3FY26).",
+      "NIM stable with <10 bps compression due to selective rate pass-through (Q3FY26).",
+      "GNPA contained <2% with credit cost ~50 bps (Q3FY26).",
+      "No adverse regulatory shocks; funding access remains strong post AA rating (Q1FY26)."
+    ],
+    "risk_to_estimates": "Sharper competition or macro stress in self-employed borrowers could slow disbursements or raise credit costs beyond guidance."
+  },
+  "sector_kpi_dashboard": [
+    {
+      "metric": "AUM",
+      "value": "₹12,330 Cr",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Stable ~21% YoY growth despite deliberate moderation (Q3FY26)."
+    },
+    {
+      "metric": "ROE",
+      "value": "20.2%",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Among the highest in sector, supports premium valuation (Q3FY26)."
+    },
+    {
+      "metric": "ROA",
+      "value": "7.7–7.9%",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "Best-in-class profitability indicates underwriting edge (valuation_agent)."
+    },
+    {
+      "metric": "Spread",
+      "value": "~8.9%",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Cost of funds down ~40 bps aided by rating upgrade (Q3FY26)."
+    },
+    {
+      "metric": "GNPA",
+      "value": "1.56%",
+      "assessment": "adequate",
+      "trend": "stable",
+      "comment": "Seasonal uptick but controlled; quality-first strategy (Q3FY26)."
+    },
+    {
+      "metric": "Leverage",
+      "value": "1.56x",
+      "assessment": "adequate",
+      "trend": "stable",
+      "comment": "Manageable for an HFC; supports growth runway (financial_snapshot)."
+    },
+    {
+      "metric": "Collection Efficiency",
+      "value": "101.2%",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "Reflects tight collections discipline (Q4FY25)."
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Promoter dilution",
+      "detail": "Promoter stake fell from 62.21% (Jun 2023) to 23.86% (Mar 2026), raising governance and overhang concerns.",
+      "severity": "high",
+      "source": "shareholding_analysis",
+      "mitigation": "Institutional ownership by FIIs/DIIs has absorbed supply; monitor further sales."
+    },
+    {
+      "risk": "Growth moderation",
+      "detail": "Repeated guidance cuts from ~30% to 22–24% AUM growth reflect strategic exits that may cap near-term upside.",
+      "severity": "medium",
+      "source": "transcript_analysis Q3FY26",
+      "mitigation": "Focus on productivity-led scaling and branch expansion."
+    },
+    {
+      "risk": "Asset quality in MSME/self-employed",
+      "detail": "Temporary MSME stress and seasonal volatility could push GNPA higher.",
+      "severity": "medium",
+      "source": "transcript_analysis Q3FY26, financial_snapshot",
+      "mitigation": "Tighter write-off policy and centralized underwriting."
+    },
+    {
+      "risk": "Competition from banks/SFBs",
+      "detail": "Lower cost of funds peers may pressure pricing and growth.",
+      "severity": "medium",
+      "source": "transcript_analysis Q1FY26, Q3FY26",
+      "mitigation": "Maintain niche focus and yield discipline."
+    },
+    {
+      "risk": "Negative operating cash flows",
+      "detail": "Structurally negative OCF due to lending model increases reliance on funding markets.",
+      "severity": "low",
+      "source": "financial_snapshot",
+      "mitigation": "Diversified borrowings and strong rating."
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "AUM re-acceleration",
+      "detail": "Evidence of >22% YoY AUM growth without GNPA slippage would rerate valuation.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "valuation_agent; Q3FY26"
+    },
+    {
+      "catalyst": "Further cost of funds decline",
+      "detail": "Additional rate cuts or rating upgrades expanding spreads.",
+      "timeline": "near-term (0–3 months)",
+      "probability": "medium",
+      "source": "transcript_analysis Q3FY26"
+    },
+    {
+      "catalyst": "Branch productivity uptick",
+      "detail": "New branches maturing lift disbursements and operating leverage.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "high",
+      "source": "transcript_analysis Q3FY26"
+    }
+  ],
+  "technical_position": {
+    "price_vs_50dma": "DMA data not available — only 40 DMA provided",
+    "price_vs_200dma": "DMA data not available — only 100 DMA provided",
+    "dma_crossover": "not available",
+    "momentum_assessment": "Current price ₹287 is above 40 DMA (₹234.5) and 100 DMA (₹252.8), indicating positive momentum and intermediate-term uptrend. Timing favors accumulation on dips.",
+    "price_vs_52w": "Not available"
+  },
+  "decision_framework": {
+    "invest_more_triggers": [
+      "Price falls below ₹260 (near fair value low ₹240–₹260) with GNPA ≤2%.",
+      "Quarterly AUM growth >22% YoY confirming re-acceleration.",
+      "Cost of funds declines below 8.0% with spreads maintained.",
+      "No further promoter stake sale for two consecutive quarters."
+    ],
+    "stay_invested_reasons": [
+      "ROE sustained ~20% with improving spreads (Q3FY26).",
+      "Asset quality stable despite growth moderation (GNPA 1.56% Q3FY26).",
+      "Strong institutional ownership trend (shareholding_analysis).",
+      "Valuation below base-case fair value (~₹340; valuation_agent)."
+    ],
+    "partial_exit_triggers": [
+      "GNPA rises above 2.5% for two consecutive quarters.",
+      "AUM growth drops below 15% YoY.",
+      "Promoter stake falls below 20%.",
+      "Price trades above ₹425 (bull-case fair value)."
+    ],
+    "complete_exit_triggers": [
+      "GNPA exceeds 3% with falling collection efficiency.",
+      "Material regulatory tightening impacting HFC economics.",
+      "Governance red flag or auditor qualification."
+    ]
+  },
+  "monitoring_triggers": [
+    "Quarterly AUM YoY growth vs 18–22% guidance.",
+    "GNPA/NNPA trends with threshold 2%.",
+    "Cost of funds movement vs 8.3% baseline.",
+    "Branch count additions vs plan.",
+    "Promoter/FII/DII shareholding changes QoQ.",
+    "Collection efficiency below 98%.",
+    "Credit cost above 70 bps."
+  ],
+  "overall_rating": "Accumulate",
+  "action_recommendation": "Hold existing positions and accumulate on dips toward ₹260–₹270. Add aggressively closer to ₹240 if fundamentals remain intact. Begin trimming above ₹380 and materially above ₹425. Reassess if next 1–2 quarters show GNPA >2.5% or AUM growth <15%. Base-case fair value is ~₹340 (valuation_agent).",
+  "fair_value_summary": "Fair value range ₹240–₹425 using P/B on FY27E BVPS (~₹121). Base case ~₹340 implies ~18% upside from ₹287.",
+  "transcript_evidence_map": [
+    {
+      "conclusion": "Growth moderated for quality protection",
+      "supporting_evidence": "Exit from sub-₹7 lakh loans; guidance cut to 22–24%",
+      "quarter_source": "Q3FY26"
+    },
+    {
+      "conclusion": "Margin leadership intact",
+      "supporting_evidence": "Spread expanded to ~8.9%; cost of funds ~8.3%",
+      "quarter_source": "Q3FY26"
+    },
+    {
+      "conclusion": "High profitability sustainable",
+      "supporting_evidence": "ROE ~20.2%, ROA ~7.9%",
+      "quarter_source": "Q3FY26"
+    },
+    {
+      "conclusion": "Institutional conviction strong",
+      "supporting_evidence": "FII 30.34%, DII 29.43% ownership",
+      "quarter_source": "shareholding_analysis"
+    },
+    {
+      "conclusion": "Valuation attractive vs growth",
+      "supporting_evidence": "Base-case fair value ₹340 vs price ₹287",
+      "quarter_source": "valuation_agent"
+    }
+  ]
+}

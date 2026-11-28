@@ -1,0 +1,68 @@
+{
+  "investment_thesis": "Sona Machinery Ltd offers exposure to agro-processing machinery with demonstrated execution capability, evidenced by successful commissioning of turnkey rice mill and parboiling dryer projects in Nepal. The company scaled revenues sharply from FY21–FY24, building an asset-backed manufacturing base with very low leverage (net D/E ~0.03x) and high promoter commitment (73.6% holding, unchanged). While margins and cash flows deteriorated in FY25, valuation already reflects these stresses, with the stock trading near base-case fair value. Forward estimates assume modest margin recovery and steady ~12% revenue CAGR, yielding a fair value range of ₹24–42. At current levels, risk-reward is balanced, favouring accumulation on dips rather than aggressive buying.",
+  "key_risks": [
+    {
+      "risk": "Margin compression risk",
+      "detail": "EBITDA margins have fallen sharply from ~15.8% in FY24 to ~3.3% TTM, indicating weak pricing power and execution inefficiencies.",
+      "severity": "high",
+      "source": "financial_snapshot"
+    },
+    {
+      "risk": "Weak cash flow quality",
+      "detail": "Operating cash flow was -₹18.7 Cr in FY25 despite reported profits, driven by stretched working capital (~125+ days).",
+      "severity": "high",
+      "source": "financial_snapshot"
+    },
+    {
+      "risk": "Low institutional ownership",
+      "detail": "Combined FII and DII holding is below 3%, reflecting weak smart-money participation and raising volatility and valuation discount risks.",
+      "severity": "medium",
+      "source": "shareholding_analysis"
+    },
+    {
+      "risk": "Lumpy project-based revenues",
+      "detail": "Turnkey rice mill and ethanol projects lead to uneven revenue recognition and cash flows, increasing earnings volatility.",
+      "severity": "medium",
+      "source": "valuation_agent"
+    },
+    {
+      "risk": "Limited competitive moat",
+      "detail": "The business lacks clear differentiation versus larger machinery peers with stronger margins and capital efficiency.",
+      "severity": "medium",
+      "source": "peer_comparison"
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Margin stabilisation above 5%",
+      "detail": "Sustained improvement in operating margins would signal easing cost pressures and better execution discipline.",
+      "timeline": "near-term (0–3 months)"
+    },
+    {
+      "catalyst": "Operating cash flow turnaround",
+      "detail": "Reduction in inventory and receivable days leading to positive OCF would materially improve earnings quality.",
+      "timeline": "medium-term (3–12 months)"
+    },
+    {
+      "catalyst": "New export or ethanol project wins",
+      "detail": "Additional international or ethanol-related turnkey orders could improve revenue visibility and sentiment.",
+      "timeline": "medium-term (3–12 months)"
+    },
+    {
+      "catalyst": "Re-entry of institutional investors",
+      "detail": "Any increase in FII/DII ownership would provide external validation and support valuation re-rating.",
+      "timeline": "long-term (12+ months)"
+    }
+  ],
+  "monitoring_triggers": [
+    "Quarterly EBITDA margin sustains above 5% — strengthens recovery thesis",
+    "Operating cash flow turns positive on a trailing 12-month basis",
+    "Working capital days fall below 100 days",
+    "Price falls below ₹28 — valuation becomes attractive for adding",
+    "Price exceeds ₹42 without earnings upgrade — consider trimming",
+    "Any evidence of promoter stake reduction"
+  ],
+  "overall_rating": "Accumulate",
+  "action_recommendation": "For a personal investor, accumulate the stock gradually on declines rather than chase at current levels. Add meaningfully below ₹28, where downside appears protected by asset value and base-case valuation. Hold or trim positions if the price approaches ₹42 without visible margin or cash-flow improvement. Closely track quarterly margins, operating cash flow, and working capital discipline.",
+  "fair_value_summary": "Fair value estimated at ₹24–42 per share, with a base-case around ₹33. Valuation is derived from a weighted Forward P/E (14–18× FY27E EPS) and EV/EBITDA (6–8× FY27E) approach."
+}

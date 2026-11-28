@@ -1,0 +1,67 @@
+{
+  "overall_sentiment": "negative",
+  "news_breakdown": [
+    {
+      "title": "Websol Energy System Limited shares slammed 26%",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "An opinion-led article discussing the sharp share price fall and valuation considerations without reporting any new company-specific event."
+    },
+    {
+      "title": "Websol Energy Systems zooms 143% from March low; here's why",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A market-movement focused piece explaining the recent stock rally, with no confirmed announcement of orders, results, or capacity changes by the company."
+    },
+    {
+      "title": "Vijay Kedia-backed Websol Energy shares jump 45% in six days",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "An article attributing recent share price gains to investor interest and market sentiment, without citing any disclosed company event."
+    },
+    {
+      "title": "Websol Energy System Company Secretary resigns effective May 31",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "Websol Energy System Ltd disclosed that its Company Secretary has resigned, effective May 31, 2026."
+    },
+    {
+      "title": "Websol Energy System Ltd is Rated Hold",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A brokerage-style rating update assigning a 'Hold' view, without any new factual development from the company."
+    }
+  ],
+  "key_themes": [
+    "management change",
+    "heightened share price volatility"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    {
+      "item": "Simplywall.st article on 26% share price fall",
+      "note": "Valuation and price-movement commentary only, no confirmed company event."
+    },
+    {
+      "item": "Business Standard article on 143% rally from March low",
+      "note": "Explains stock performance without reporting any disclosed operational or financial trigger."
+    },
+    {
+      "item": "Economic Times article on 45% jump in six days",
+      "note": "Market sentiment-driven coverage, no new announcement by Websol Energy."
+    },
+    {
+      "item": "Markets Mojo 'Hold' rating",
+      "note": "Brokerage opinion without new factual information."
+    }
+  ],
+  "summary": "The recent news flow for Websol Energy System Ltd is dominated by opinion-driven articles explaining sharp share price movements, which do not constitute confirmed business developments. The only material, high-weight event is the resignation of the Company Secretary effective May 31, 2026, representing a negative management change signal. There are no reported order wins, financial results, capacity expansions, or regulatory developments in this batch. Overall sentiment is therefore slightly negative, driven by the confirmed management departure rather than fundamentals or sector news."
+}

@@ -1,0 +1,103 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The core growth thesis is under pressure as FY26 annual ROCE has dropped sharply to 17.0% from 21.5% in FY25, breaching the >21% assumption, while the latest quarter (Mar 2026) delivered a YoY PAT decline despite revenue growth. Although margins remain within the guided band and revenue growth is intact, profitability momentum has slowed and capital efficiency has weakened during the capex phase. The thesis is not broken, but conviction has reduced until ROCE and earnings growth re-accelerate.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — revenue ₹1,173 Cr vs ₹1,037 Cr in Mar 2025 (+13% YoY), broadly in line with ~20–25% annual growth trajectory but not accelerating",
+    "margin_trend": "stable — OPM 10% in Mar 2026 vs 9% in Mar 2025 and 10% in Dec 2025, within guided 9–11% band",
+    "profit_growth_yoy": "decline — PAT ₹92 Cr in Mar 2026 vs ₹95 Cr in Mar 2025 (‑3% YoY); EPS ₹12.45 vs ₹12.89",
+    "profit_growth_qoq": "decline — PAT ₹92 Cr in Mar 2026 vs ₹97 Cr in Dec 2025 (‑5% QoQ)",
+    "surprise_factor": "Negative — YoY PAT decline despite double‑digit revenue growth and stable margins",
+    "commentary": "Topline growth remains healthy, but earnings failed to translate proportionately due to higher depreciation and normalization of arbitrage-led gains. The lack of operating leverage in this quarter is a concern given ongoing capex."
+  },
+  "annual_metrics": {
+    "roce_trend": "declining — FY26 ROCE 17.0% vs FY25 ROCE 21.5% (annual)",
+    "roe_trend": "declining — FY26 ROE 16.8% vs FY25 ROE ~21.2%",
+    "debt_equity": "0.30x (FY26), higher than prior year as borrowings rose to ₹736 Cr",
+    "working_capital_days": "not explicitly disclosed for FY26; prior FY25 ~90 days (structurally high)",
+    "cash_flow_from_operations": "positive — FY26 CFO not fully disclosed, but prior FY25 CFO ₹282 Cr; higher debt suggests cash absorption by capex",
+    "commentary": "Annual metrics show visible stress on capital efficiency with ROCE/ROE falling below thesis comfort levels, reflecting heavy capex and slower ramp‑up benefits."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Maintain EBITDA margins in 9–11% band",
+        "quarter_promised": "Multiple (Q2FY24–Q2FY26)",
+        "status": "delivered",
+        "evidence": "Mar 2026 OPM at 10%, consistent with historical range"
+      },
+      {
+        "promise": "~25% volume CAGR supported by capacity ramp",
+        "quarter_promised": "Q2FY23 onwards",
+        "status": "on_track",
+        "evidence": "Revenue grew 13% YoY in Mar 2026; capacity expansions ongoing but benefits yet to fully reflect"
+      },
+      {
+        "promise": "Sustain ROCE >21–25% through capex",
+        "quarter_promised": "FY25 commentary",
+        "status": "missed",
+        "evidence": "FY26 ROCE declined to 17.0%"
+      }
+    ],
+    "new_developments": [
+      "Continued commissioning of Mundra and Phagi brownfield expansions (as per FY26 commentary)",
+      "Lithium‑ion pilot and rubber recycling projects progressing, but no revenue contribution yet"
+    ],
+    "red_flags": [
+      "ROCE deterioration below management’s own long‑term target",
+      "Earnings growth lagging revenue growth in latest quarter"
+    ],
+    "inconsistencies": [
+      "Management emphasis on ROCE discipline contrasts with FY26 outcome"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 55.88% in Mar 2026",
+    "institutional_trend": "neutral to mildly bearish — FIIs declined to 13.94% from 15.75% in Dec 2025; DIIs increased to 5.15%",
+    "anchor_activity": "No major new anchor entry; some FII trimming observed",
+    "overall_signal": "Smart money signal is mixed, with DIIs adding but FIIs reducing exposure."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "EBITDA margins can be sustained around 9–11% despite commodity volatility",
+      "Revenue growth continues at double‑digit levels supported by capacity additions"
+    ],
+    "at_risk_assumptions": [
+      "ROCE sustaining above 21% during expansion phase",
+      "PAT/EPS compounding at ~25% CAGR without interim dips"
+    ],
+    "new_positives": [
+      "OPM improved YoY to 10% in Mar 2026 despite normalization",
+      "Revenue crossed ₹1,170 Cr quarterly run‑rate, closer to FY26 targets"
+    ],
+    "new_negatives": [
+      "YoY PAT decline in Mar 2026",
+      "Rising leverage and depreciation dragging returns"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": "6",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "While the long‑term recycling formalisation story remains intact, the near‑term drop in ROCE and earnings growth reduces risk‑reward at current valuations (~33x P/E). Capital efficiency must recover before adding meaningfully.",
+    "price_levels": {
+      "add_below": "1450",
+      "trim_above": "2500",
+      "stop_loss": "1200"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Expect mid‑teens YoY revenue growth with margins around 9–10%; earnings recovery depends on volume ramp‑up from newly commissioned capacities.",
+    "key_monitorables": [
+      "ROCE recovery toward >18% in FY27",
+      "Quarterly PAT growth returning to positive YoY",
+      "Net debt trend post major capex phase"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of YoY PAT growth with ROCE moving back above 20%",
+    "thesis_downgrade_trigger": "EBITDA margin <8.5% or ROCE <17% sustained for another year"
+  },
+  "one_line_summary": "Mar 2026 delivered 13% YoY revenue growth but PAT declined and FY26 ROCE fell to 17%; thesis weakening — hold and await capital efficiency recovery."
+}

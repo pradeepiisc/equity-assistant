@@ -1,0 +1,15 @@
+{
+  "symbol": "GAUDIUMIVF",
+  "name": "Gaudium IVF and Women Health Ltd",
+  "exchange": "NSE",
+  "screener_url": "https://www.screener.in/company/GAUDIUMIVF/",
+  "industry_tag": "",
+  "business_description": "Gaudium IVF · Mkt Cap: 852 Crore · Revenue: 71.6 Cr · Profit: 22.3 Cr · Though the company is reporting repeated profits, it is not paying out dividend · Company has high debtors of 217 days. · Promoter Holding: 71.3%",
+  "key_products": [],
+  "input_sensitivity": "(skipped — run without --no-llm)",
+  "output_industries": [
+    "Unclassified"
+  ],
+  "output_note": "",
+  "fetched_date": "2026-05-31T21:36:46.661250"
+}

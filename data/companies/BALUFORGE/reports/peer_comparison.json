@@ -1,0 +1,33 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "No peer valuation data has been provided, so relative valuation positioning cannot be quantitatively assessed. At ~21x P/E, BALUFORGE trades at a reasonable multiple in absolute terms given its strong ROE (25.4%) and ROCE (31.3%), suggesting valuation is not stretched on fundamentals alone."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available (no peers disclosed)",
+    "earnings_growth_rank": "not available (no peers disclosed)",
+    "commentary": "In the absence of peer data, growth comparison is not possible. On a standalone basis, BALUFORGE has delivered very strong growth, with revenue rising from ₹142 Cr in FY21 to ₹924 Cr in FY25 and PAT from ₹8 Cr to ₹204 Cr, indicating a high-growth phase."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available (no peers disclosed)",
+    "pat_margin_rank": "not available (no peers disclosed)",
+    "roe_rank": "not available (no peers disclosed)",
+    "commentary": "Peer margin benchmarking is unavailable. However, BALUFORGE’s operating margins have expanded sharply from 9% in FY21 to ~27–28% recently, alongside ROE of 25.4%, pointing to strong operational efficiency on an absolute basis."
+  },
+  "competitive_position": {
+    "moat_assessment": "moderate moat",
+    "key_differentiators": [
+      "Rapid scale-up in revenues with consistent margin expansion",
+      "High ROCE and ROE indicating efficient capital deployment",
+      "Improving product mix and operating leverage reflected in rising OPM"
+    ],
+    "threats_from_peers": [
+      "Larger forging players with greater scale and diversified customer bases",
+      "Commodity-oriented peers competing aggressively on pricing"
+    ]
+  },
+  "summary": "A formal peer comparison is constrained by the absence of disclosed peer data, limiting relative rankings on valuation, growth, and margins. On a standalone basis, Balu Forge Industries stands out for its exceptional revenue and profit growth, sharp margin expansion, and strong return ratios. The current valuation of ~21x P/E appears reasonable given the company’s growth profile and capital efficiency. Investors may prefer BALUFORGE for its growth momentum and improving economics, though peer benchmarking would be essential to fully validate relative attractiveness."
+}

@@ -1,0 +1,33 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "No explicit sector peers or peer valuation data has been provided, limiting direct relative valuation analysis. On an absolute basis, IRM Energy trades at ~20.4x P/E and 6.7x EV/EBITDA, which appears reasonable for a regulated gas distribution business with modest growth. However, low ROE (5.5%) constrains justification for any valuation premium."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available (no peers provided)",
+    "earnings_growth_rank": "not available (no peers provided)",
+    "commentary": "IRM Energy has delivered strong long-term revenue expansion (5-year sales CAGR implied by 41% cumulative growth), but recent 3-year sales growth is muted at ~2.9% and profit growth has been volatile. Without peer data, its growth profile can only be described as moderate and uneven rather than sector-leading."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available (no peers provided)",
+    "pat_margin_rank": "not available (no peers provided)",
+    "roe_rank": "not available (no peers provided)",
+    "commentary": "Operating margins have compressed materially from peak levels (OPM ~37–39% in FY21–22 to ~10–11% in FY25–26), indicating pressure on profitability. ROE at 5.5% and ROCE below 10% suggest suboptimal capital efficiency. In absence of peer benchmarks, margins appear weak for an infrastructure-style utility."
+  },
+  "competitive_position": {
+    "moat_assessment": "moderate moat",
+    "key_differentiators": [
+      "City gas distribution model with localized regulatory protection",
+      "Low leverage balance sheet (debt-to-equity ~0.07) reducing financial risk",
+      "Negative cash conversion cycle supporting working capital efficiency"
+    ],
+    "threats_from_peers": [
+      "Other city gas distribution players bidding aggressively for new geographical areas",
+      "Larger incumbents with better scale and higher returns on capital"
+    ]
+  },
+  "summary": "Due to the absence of specified peers, a definitive peer-relative ranking is not possible. On a standalone basis, IRM Energy appears fairly valued, supported by reasonable EV/EBITDA and a strong balance sheet, but constrained by low ROE, declining margins, and volatile earnings. Growth has moderated in recent years, raising questions on scalability and return potential. Investors may prefer peers with stronger and more stable profitability metrics, unless IRM Energy demonstrates sustained margin recovery and improved capital efficiency."
+}

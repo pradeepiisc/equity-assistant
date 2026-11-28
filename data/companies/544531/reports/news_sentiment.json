@@ -1,0 +1,113 @@
+{
+  "overall_sentiment": "neutral",
+  "news_breakdown": [
+    {
+      "title": "True Colors IPO Review: 3x Revenue Growth, High Margins, Fastest-Growing Textile Printer Worth A Bet?",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "An IPO review discussing historical growth and margins without reporting any new confirmed company event."
+    },
+    {
+      "title": "True Colors IPO (GMP: 24%) - 9 SME IPOs currently open for investors",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Reports grey market premium expectations for the IPO, reflecting market sentiment rather than company actions."
+    },
+    {
+      "title": "True Colors IPO - India IPO",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Basic IPO information listing with no new operational or strategic developments."
+    },
+    {
+      "title": "True Colors Lists at ₹191 on BSE SME; Stock Hits 5% Lower Circuit on Debut",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "negative",
+      "one_line": "The company listed on the BSE SME platform and hit the 5% lower circuit on its first trading day."
+    },
+    {
+      "title": "TRUECOLORS Stock Price and Chart — BSE:TRUECOLORS",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Provides live stock price and charting data without any news or corporate developments."
+    },
+    {
+      "title": "True Colors Ltd. Share Price Today - CNBC TV18",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Live share price coverage with no incremental company-specific information."
+    },
+    {
+      "title": "True Colors Limited: Building India’s integrated digital textile platform",
+      "type": "management_statement",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "A feature article outlining the company’s business model and long-term vision without announcing new decisions."
+    },
+    {
+      "title": "True Colors Limited Faces Compliance Issue Over IPO Proceeds Placement in Q3FY26",
+      "type": "regulatory",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "The company disclosed a compliance issue related to the placement or use of IPO proceeds during Q3FY26."
+    },
+    {
+      "title": "True Colors Board Approves Plan for New Business Lines, Higher Borrowing",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "The board approved entry into new business lines along with an increase in borrowing limits."
+    },
+    {
+      "title": "True Colors Limited Files SEBI Compliance Certificate for Q4FY26",
+      "type": "regulatory",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The company filed its mandatory SEBI compliance certificate for Q4FY26."
+    }
+  ],
+  "key_themes": [
+    "IPO and post-listing performance",
+    "Regulatory and compliance scrutiny",
+    "Strategic expansion into new business lines",
+    "Increase in leverage and borrowing capacity"
+  ],
+  "regulatory_mentions": [
+    {
+      "topic": "Compliance issue related to IPO proceeds placement",
+      "implication": "Raises governance and disclosure concerns and could attract regulatory scrutiny if not resolved.",
+      "source_hint": "scanx.trade, Feb 14 2026"
+    },
+    {
+      "topic": "SEBI compliance certificate filing",
+      "implication": "Indicates routine regulatory compliance for Q4FY26 with no adverse remarks reported.",
+      "source_hint": "scanx.trade, Apr 10 2026"
+    }
+  ],
+  "management_mentions": [
+    {
+      "person": "Board of Directors",
+      "statement_summary": "Approved plans to launch new business lines and increase borrowing limits to fund growth.",
+      "signal": "neutral"
+    }
+  ],
+  "sector_tailwinds": [
+    "Continued adoption of digital textile printing in India"
+  ],
+  "sector_headwinds": [
+    "Heightened regulatory scrutiny on SME IPOs and use of proceeds"
+  ],
+  "analyst_opinions_ignored": [
+    "IPO Central IPO review — analyst opinion without new company events",
+    "Economic Times GMP-based IPO article — market sentiment indicator only",
+    "India IPO listing page — informational, no confirmed developments",
+    "TradingView and CNBC TV18 share price coverage — market data only"
+  ],
+  "summary": "Recent news flow for True Colors Ltd is dominated by IPO-related commentary and market data, which carries low evidentiary weight. The most material development is a disclosed compliance issue concerning IPO proceeds in Q3FY26, which is a clear negative from a governance perspective. This is partly offset by the board’s approval of new business lines and routine SEBI compliance filings. Overall, the factual news points to a neutral investment stance with elevated regulatory watchfulness rather than clear operational momentum."
+}

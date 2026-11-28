@@ -1,0 +1,210 @@
+{
+  "investment_thesis": "Northern Arc Capital is an institutionally owned NBFC focused on MSME, consumer, and diversified retail credit, with a differentiated model combining balance-sheet lending and capital-light fee income. After navigating FY25 microfinance stress, the company has entered a visible earnings recovery phase with AUM growth re-accelerating to >20% run-rate and ROA improving from 2.4% to 2.7% by Q3FY26 (transcript_analysis Q3FY26). Management credibility has strengthened as guidance on credit costs (2.6–2.8%) and growth has largely been delivered (Q2FY26 vs Q3FY26). Structural moat lies in its D2C and tech-enabled credit solutions, with D2C mix rising from 53% to 56% YoY and growing ~30% YoY (Q3FY26). The business is in an accelerating growth phase post-stress, supported by declining cost of funds (~90 bps YoY to 8.5%) and stabilising asset quality (Q3FY26). At ~₹257, the stock trades at ~1.1x P/B and ~12.6x P/E, which undervalues the improving ROE trajectory toward 14–15% by FY27E (valuation_agent). The market still prices in legacy MFI risk despite evidence of normalisation, creating an attractive risk-reward for long-term compounding.",
+  "industry_and_market_position": {
+    "industry_overview": "The Indian NBFC and retail credit industry is estimated at ~₹75 trillion and growing at 15–18% CAGR, driven by MSME under-penetration, consumption recovery, and financial inclusion (transcript_analysis Q2FY25, Q3FY26). Structural tailwinds include formalisation via GST, digital lending adoption, and easing interest rate cycle. Headwinds remain from regulatory tightening in MFI and unsecured lending segments post FY25 stress.",
+    "company_position": "Northern Arc operates as a diversified NBFC with exposure across MSME, consumer, and microfinance, differentiated by integrated credit solutions and proprietary underwriting platforms. While market share is undisclosed, management claims AUM growth has outpaced industry averages (Q3FY26).",
+    "export_and_global": "Primarily domestic; offshore borrowings exist but are fully hedged with muted foreign participation noted (Q3FY26).",
+    "competitive_threats": "Key risks include competition from banks with lower cost of funds, fintech lenders targeting MSMEs, and potential margin compression from aggressive pricing. Regulatory changes in digital lending and MFI guardrails remain an overhang (FY25–FY26 commentary)."
+  },
+  "forward_revenue_path": {
+    "fy_current": {
+      "period": "FY26E",
+      "revenue_cr": 2800,
+      "basis": "20–22% AUM growth guidance with stable yields (Q2FY26 transcript, financial_snapshot FY25 base)"
+    },
+    "fy_next": {
+      "period": "FY27E",
+      "revenue_cr": 3400,
+      "basis": "Sustained ~22% AUM CAGR, higher MSME and D2C mix, fee income scaling (valuation_agent assumptions)"
+    },
+    "fy_next2": {
+      "period": "FY28E",
+      "revenue_cr": 4100,
+      "basis": "Operating leverage and steady balance sheet expansion; no major stress cycle assumed (valuation_agent)"
+    },
+    "earnings_trajectory": "PAT is expected to compound faster than revenue as credit costs normalise toward ~1.7–2.0% and operating leverage kicks in. ROA is guided toward ~2.8% with ROE expanding to 14–15% by FY27E (Q2FY26 transcript, valuation_agent).",
+    "key_assumptions": [
+      "AUM growth sustains above 20% annually",
+      "NIM remains near 9.5–10% supported by lower cost of funds",
+      "Credit costs trend down from ~2.9% to <2.0% by FY27",
+      "No renewed MFI or MSME stress cycle"
+    ],
+    "risk_to_estimates": "Slower rate transmission or renewed unsecured credit stress could keep margins and credit costs elevated, delaying ROE expansion."
+  },
+  "sector_kpi_dashboard": [
+    {
+      "metric": "AUM",
+      "value": "₹15,121 Cr",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Crossed ₹15k Cr milestone with growth outpacing industry (Q3FY26)."
+    },
+    {
+      "metric": "AUM Growth",
+      "value": "20–22% guided",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Reflects recovery from FY25 stress and MSME momentum (Q2FY26)."
+    },
+    {
+      "metric": "NIM",
+      "value": "9.9%",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Supported by 90 bps YoY decline in cost of funds (Q3FY26)."
+    },
+    {
+      "metric": "Credit Cost",
+      "value": "2.9%",
+      "assessment": "adequate",
+      "trend": "improving",
+      "comment": "Within guided range but still above mid-cycle levels (Q3FY26)."
+    },
+    {
+      "metric": "ROA",
+      "value": "2.7%",
+      "assessment": "adequate",
+      "trend": "improving",
+      "comment": "Approaching guided 2.8% exit rate (Q3FY26)."
+    },
+    {
+      "metric": "Leverage",
+      "value": "~2.9x",
+      "assessment": "adequate",
+      "trend": "stable",
+      "comment": "High but typical for NBFC; manageable if asset quality holds (financial_snapshot)."
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Renewed MSME/MFI stress",
+      "detail": "Unsecured MSME and MFI segments remain vulnerable to macro shocks; management flagged borrower stress risks earlier (Q3FY26).",
+      "severity": "high",
+      "source": "transcript_analysis Q3FY26",
+      "mitigation": "Tighter underwriting, calibrated growth, and conservative provisioning."
+    },
+    {
+      "risk": "Margin compression",
+      "detail": "Financing margins have structurally declined from ~26–28% to ~16–17% TTM, limiting profitability upside.",
+      "severity": "medium",
+      "source": "financial_snapshot",
+      "mitigation": "Mix shift to D2C and lower cost of funds."
+    },
+    {
+      "risk": "High leverage",
+      "detail": "Net debt/equity of ~2.9x increases sensitivity to liquidity tightening.",
+      "severity": "medium",
+      "source": "financial_snapshot",
+      "mitigation": "Diversified funding sources and improving spreads."
+    },
+    {
+      "risk": "Negative operating cash flows",
+      "detail": "Growth remains debt-funded with consistently negative operating and free cash flows.",
+      "severity": "medium",
+      "source": "financial_snapshot",
+      "mitigation": "Expected to normalise as growth moderates over cycle."
+    },
+    {
+      "risk": "Shareholding volatility",
+      "detail": "High public shareholding (~85%) can amplify price volatility during corrections.",
+      "severity": "low",
+      "source": "shareholding_analysis",
+      "mitigation": "Stable anchor and FII ownership."
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Credit cost normalisation",
+      "detail": "Sustained credit costs trending below 2.5% would materially lift ROE and valuation.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "Q2FY26, Q3FY26 transcripts"
+    },
+    {
+      "catalyst": "ROE expansion visibility",
+      "detail": "Demonstrated ROE >13% would support P/B re-rating toward 1.6x+.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "high",
+      "source": "valuation_agent"
+    },
+    {
+      "catalyst": "D2C mix expansion",
+      "detail": "D2C share moving toward 60%+ improves margins and fee income visibility.",
+      "timeline": "long-term (12+ months)",
+      "probability": "medium",
+      "source": "Q3FY26 transcript"
+    }
+  ],
+  "technical_position": {
+    "price_vs_50dma": "Above short-term DMA (40 DMA at ₹234.99) — bullish",
+    "price_vs_200dma": "DMA data not available — run daily portfolio report to compute",
+    "dma_crossover": "not available",
+    "momentum_assessment": "Price at ₹257 is above both 40 DMA and 100 DMA (₹249), indicating positive near-term momentum. Technicals support accumulation on dips rather than chasing sharp rallies.",
+    "price_vs_52w": "Below 52-week high; ~mid-range of annual band"
+  },
+  "decision_framework": {
+    "invest_more_triggers": [
+      "Price dips below ₹230 (≈20% below base fair value trajectory) with AUM growth >20% intact",
+      "Quarterly credit cost reported below 2.5%",
+      "ROA exits above 2.8% for two consecutive quarters",
+      "AUM growth exceeds 22% YoY with stable GNPA"
+    ],
+    "stay_invested_reasons": [
+      "AUM growth re-accelerated to >20% with ₹15,121 Cr milestone achieved (Q3FY26)",
+      "Credit costs stabilised within guided range (Q3FY26)",
+      "Cost of funds declined ~90 bps YoY supporting margins (Q3FY26)",
+      "Valuation at ~1.1x P/B does not reflect improving ROE outlook (valuation_agent)"
+    ],
+    "partial_exit_triggers": [
+      "Credit cost rises above 3.5% for two consecutive quarters",
+      "AUM growth falls below 15% YoY",
+      "ROE stagnates below 12% despite normalised credit costs",
+      "Price trades above ₹550 without earnings upgrade"
+    ],
+    "complete_exit_triggers": [
+      "Management misses AUM or ROA guidance by >25%",
+      "GNPA rises above 4.5% with sequential deterioration",
+      "Major governance or regulatory action impacting core lending model"
+    ]
+  },
+  "monitoring_triggers": [
+    "Quarterly AUM growth (%) vs 20% guidance",
+    "Credit cost (%) trend vs 2.6–2.8% band",
+    "ROA and ROE progression quarter-on-quarter",
+    "Cost of funds and NIM movement",
+    "GNPA/NNPA disclosures and PAR trends",
+    "D2C mix percentage",
+    "FII holding changes >1% QoQ",
+    "Liquidity indicators and borrowing cost spreads"
+  ],
+  "overall_rating": "Strong Buy",
+  "action_recommendation": "Add/accumulate Northern Arc Capital at current levels (~₹257) with a 12–24 month horizon. Aggressively add on dips toward ₹230–240. Begin trimming only if price approaches ₹550–600 without commensurate earnings upgrades. A downgrade would be triggered if credit costs re-accelerate above 3.5% or AUM growth drops below 15% in the next two quarters. Base fair value range of ₹470 offers substantial upside.",
+  "fair_value_summary": "Fair value estimated at ₹350–590 using FY27E P/B multiple approach. Base-case fair value ~₹470 assumes ~14–15% ROE and 1.6x P/B (valuation_agent).",
+  "transcript_evidence_map": [
+    {
+      "conclusion": "Earnings recovery underway with stabilised asset quality",
+      "supporting_evidence": "ROA improved to 2.7% and credit cost guided at 2.7–3.0%",
+      "quarter_source": "Q3FY26 transcript"
+    },
+    {
+      "conclusion": "Management guidance credibility improved",
+      "supporting_evidence": "Credit cost and growth guidance largely delivered vs Q2FY26 promises",
+      "quarter_source": "Q2FY26 vs Q3FY26"
+    },
+    {
+      "conclusion": "Cost of funds tailwind supporting margins",
+      "supporting_evidence": "Cost of funds declined ~90 bps YoY to 8.5%",
+      "quarter_source": "Q3FY26 transcript"
+    },
+    {
+      "conclusion": "D2C as structural growth driver",
+      "supporting_evidence": "D2C mix increased to 56%, growing ~30% YoY",
+      "quarter_source": "Q3FY26 transcript"
+    },
+    {
+      "conclusion": "Valuation does not reflect improving ROE",
+      "supporting_evidence": "Current ~1.1x P/B vs FY27E ROE 14–15%",
+      "quarter_source": "valuation_agent"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "fair_value_low": 70,
+  "fair_value_high": 125,
+  "current_price": 81.7,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 53,
+  "valuation_method": "Forward EV/EBITDA FY27E",
+  "sector_kpis": {
+    "operational_beds": "N/A (non-hospital events & hospitality company)",
+    "pipeline_beds": "N/A",
+    "occupancy_rate_pct": "N/A",
+    "arpob_per_day": "N/A",
+    "ip_revenue_pct": "N/A",
+    "ebitda_margin_pct": "13–15% (normalized FY27E)",
+    "ebitda_per_bed_lakh": "N/A",
+    "high_yield_specialties": "N/A (weddings, destination events, live concerts, artist management)",
+    "fy27e_revenue_cr": "175–185",
+    "fy27e_ebitda_cr": "24–27",
+    "ev_ebitda_multiple_applied": "10–14x (mid-cap asset-light services business)"
+  },
+  "key_assumptions": [
+    "Revenue CAGR of ~20–22% over FY25–FY27 driven by franchise rollout, destination weddings, and live events scale-up",
+    "EBITDA margin stabilizes and improves to ~14% as operating leverage offsets recent margin compression",
+    "No material dilution beyond historical promoter stake reduction; debt remains modest"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 125,
+      "probability": "30%",
+      "description": "Franchise expansion executes well (50+ partners), wedding and live events demand remains strong, EBITDA margin rebounds to ~15%, valuation re-rates to ~14x EV/EBITDA."
+    },
+    {
+      "name": "Base",
+      "fair_value": 100,
+      "probability": "50%",
+      "description": "Steady execution with moderate margin recovery to ~13–14%, revenue CAGR ~20%, valuation at ~12x EV/EBITDA."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 70,
+      "probability": "20%",
+      "description": "Growth slows due to discretionary spending weakness, margins stay near 11–12%, limited re-rating with ~10x EV/EBITDA."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Sustained EBITDA margin compression as scale increases",
+    "Execution risk in franchise-led expansion and new divisions",
+    "Event business cyclicality tied to discretionary consumer spending",
+    "Promoter stake reduction impacting market confidence"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Evidence of margin stabilization/improvement over 2–3 quarters",
+      "Disclosure of franchise count growth and repeat business traction"
+    ],
+    "exit": [
+      "EBITDA margin falls below 10% for multiple quarters",
+      "Promoter selling exceeds 5% in a 12-month period",
+      "Revenue growth drops below 10% YoY"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY25 revenue ₹116 Cr, EBITDA ₹13 Cr; FY27E EBITDA estimated at ₹24–27 Cr",
+      "Current EV ~₹92–95 Cr implies ~3.5–4x FY27E EV/EBITDA, well below fair mid-cycle multiples of 10–12x",
+      "ROE 22% and ROCE 31% support valuation re-rating if margins stabilize"
+    ],
+    "qualitative": [
+      "Asset-light event management and franchise model offers scalable growth without heavy capex",
+      "Strong post-COVID wedding and experiential events tailwind in India",
+      "Management ambition visible but limited quantitative guidance keeps valuation conservative",
+      "Lack of institutional ownership implies scope for re-rating if execution consistency improves"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-03-16T20:22:47",
+  "sector_prompt_used": "hospital"
+}

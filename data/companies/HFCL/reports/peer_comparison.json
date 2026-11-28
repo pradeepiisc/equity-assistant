@@ -1,0 +1,34 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "not available",
+    "commentary": "No sector peer valuation data has been provided, so relative valuation cannot be assessed. On an absolute basis, HFCL trades at a very high P/E (206–270x) despite low ROE (4.4%) and ROCE (7.6%), suggesting rich expectations. Whether this premium is justified cannot be concluded without peer benchmarks."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available",
+    "earnings_growth_rank": "not available",
+    "commentary": "Peer growth data is unavailable, preventing a relative ranking. Standalone, HFCL’s revenue has stagnated over FY23–FY25 (₹4,743 Cr to ₹4,065 Cr), while PAT has declined sharply (₹338 Cr to ₹173 Cr). Recent quarterly volatility, including losses in FY25, weakens its growth profile."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available",
+    "pat_margin_rank": "not available",
+    "roe_rank": "not available",
+    "commentary": "No peer margin data is provided for comparison. HFCL’s operating margins have been moderate (OPM ~11–13% long term) but PAT margins and returns are weak, reflected in low ROE (4.4%). Rising interest and depreciation have constrained net profitability."
+  },
+  "competitive_position": {
+    "moat_assessment": "weak moat",
+    "key_differentiators": [
+      "Presence across telecom equipment, optical fiber, and defense communications",
+      "Long operating history and established relationships with government/PSU clients",
+      "Manufacturing footprint in optical fiber and telecom gear"
+    ],
+    "threats_from_peers": [
+      "Larger telecom equipment players with stronger balance sheets and higher ROE",
+      "Aggressive pricing from domestic and Chinese equipment manufacturers",
+      "Peers with superior execution and more consistent free cash flow generation"
+    ]
+  },
+  "summary": "A peer comparison is constrained by the absence of peer data, limiting definitive relative conclusions. Based on standalone metrics, HFCL appears fundamentally stretched: earnings have weakened, returns are low, and leverage has increased, yet valuation multiples are extremely high. Unless peers are even more expensively valued or structurally weaker, HFCL’s current pricing looks difficult to justify. Investors would need strong conviction in a sharp earnings turnaround to prefer HFCL over sector alternatives."
+}

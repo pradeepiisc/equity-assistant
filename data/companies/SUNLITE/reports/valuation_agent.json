@@ -1,0 +1,77 @@
+{
+  "fair_value_low": 850,
+  "fair_value_high": 1750,
+  "current_price": 443,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 124,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "~22%",
+    "ebitda_margin_pct": "~2.0–2.2%",
+    "roce_pct": "36%",
+    "roe_pct": "36%",
+    "net_de_ratio": "~0.15x",
+    "ocf_to_pat_ratio": "~0.55",
+    "working_capital_days": "~12",
+    "order_book_or_visibility": "High – ~88% utilisation, long-term B2B contracts, ATC capacity commissioned by Dec-25",
+    "fy27e_revenue_cr": "~3,600",
+    "fy27e_eps": "₹50",
+    "pe_applied": "25x (base)",
+    "ev_ebitda_applied": "14x (base)"
+  },
+  "key_assumptions": [
+    "FY26 revenue accelerates sharply on back of 76% YoY H1 growth; FY27 revenue grows ~30% YoY as ATC and busbar capacities ramp up",
+    "EBITDA margin expands gradually to ~2.2% by FY27 driven by operating leverage, lower finance costs, and higher value-added mix",
+    "No major adverse regulatory or tax shocks beyond disclosed ₹21 Cr demand"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 1750,
+      "probability": "30%",
+      "description": "ATC and busbar ramp-up ahead of schedule, margins reach ~2.5%, institutional interest revives, and copper demand tailwinds remain strong."
+    },
+    {
+      "name": "Base",
+      "fair_value": 1250,
+      "probability": "50%",
+      "description": "Volume-led growth sustains, ATC ramps as guided, margins improve gradually, and balance sheet remains comfortable."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 850,
+      "probability": "20%",
+      "description": "Growth slows materially due to execution delays or margin pressure; valuation derates to low-end P/E despite earnings growth."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Structurally thin margins amplify sensitivity to execution errors and commodity volatility",
+    "Execution risk in scaling ATC and future copper cathode project",
+    "Regulatory and tax overhang impacting earnings visibility and sentiment"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock trades below ₹500 with no deterioration in earnings momentum",
+      "Positive surprise in ATC utilisation or EBITDA margin expansion"
+    ],
+    "exit": [
+      "Price exceeds ₹1,700 without commensurate earnings upgrade",
+      "Clear evidence of margin compression or promoter selling"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EPS of ~₹50 implies 2.5x growth over TTM EPS of ₹19.8, driven by ~30% revenue CAGR and modest margin expansion",
+      "At current price ₹443, stock trades at ~9x FY27E EPS, well below sector-adjusted growth multiple of 20–25x",
+      "EV/EBITDA on FY27E of ~14x is reasonable for a high-ROCE, high-turnover recycling business with strong volume visibility"
+    ],
+    "qualitative": [
+      "Management has largely delivered on near-term operational guidance, particularly in ATC ramp-up, supporting credibility",
+      "Strong sector tailwinds from renewables, EVs, and grid expansion favour sustained copper demand and recycling",
+      "High promoter ownership and improving balance sheet offset concerns around thin margins and institutional exits"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-24T00:36:58",
+  "sector_prompt_used": "generic"
+}

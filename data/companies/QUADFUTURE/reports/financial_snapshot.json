@@ -1,0 +1,40 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~19% CAGR (FY21–FY25)",
+    "commentary": "Revenue grew strongly from ₹73 Cr in FY21 to ~₹150 Cr by FY25/TTM, indicating good topline traction. Growth appears largely organic, but recent quarters show volatility and stagnation. Sales have plateaued since FY23, suggesting execution or demand challenges."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "compressing",
+    "ebitda_margin_direction": "compressing",
+    "pat_margin_direction": "compressing",
+    "latest_ebitda_margin": "-21%",
+    "commentary": "Operating margins peaked in FY24 (OPM 24%) but collapsed to 1% in FY25 and negative in TTM. Rising expenses, higher depreciation, and weak operating leverage have eroded profitability. Sustained quarterly losses indicate structural margin pressure."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.3x",
+    "assessment": "manageable",
+    "commentary": "Reported borrowings of ~₹85 Cr in FY25 against a strengthened equity base post capital infusion keep leverage moderate. However, weak operating profits and negative ROCE raise concerns on debt servicing comfort. Recent reduction in borrowings by Sep-25 is a positive."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "negative",
+    "commentary": "Operating cash flows have swung sharply, turning deeply negative in FY25 (-₹72 Cr) despite revenue stability. Free cash flow has been consistently weak or negative, driven by working capital build-up. Profitability is not backed by cash generation."
+  },
+  "key_ratios": {
+    "pe_ratio": "N/A",
+    "pb_ratio": "~4.7x",
+    "roe": "-11.4%",
+    "roce": "-7.01%",
+    "debt_to_equity": "~0.3x",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Sustained net losses in recent quarters and TTM",
+    "Sharp margin collapse from FY24 to FY25",
+    "Negative operating and free cash flows in FY25",
+    "Deteriorating working capital cycle (CCC 261 days)",
+    "Negative ROE and ROCE indicating value destruction"
+  ],
+  "summary": "Quadrant Future Tek has delivered strong historical revenue growth, but financial health has deteriorated meaningfully over the last year. Margins have collapsed, profitability has turned negative, and cash flows are weak with rising working capital stress. While balance sheet leverage remains manageable due to equity infusion, returns metrics are deeply negative. Investors should closely watch margin recovery, cash flow normalization, and sustainability of revenues before considering a buy; current financials lean toward high risk."
+}

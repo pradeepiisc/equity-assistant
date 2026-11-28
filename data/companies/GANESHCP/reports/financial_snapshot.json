@@ -1,0 +1,38 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~11% CAGR (FY20–FY25)",
+    "commentary": "Revenue recovered strongly after a dip in FY21–FY22, driven by steady volume growth rather than inorganic jumps. Growth from FY23 onward has been consistent, indicating improving core demand. No evidence of one-off or lumpy revenue."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "stable",
+    "pat_margin_direction": "stable",
+    "latest_ebitda_margin": "9%",
+    "commentary": "Operating margins have largely stayed in a narrow 8–11% band over the last six years. Recent quarterly volatility (6–13%) suggests some input cost or pricing pressures, but no structural margin erosion. PAT margins mirror EBITDA stability."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.53x (Sep 2025)",
+    "assessment": "manageable",
+    "commentary": "Borrowings have increased sharply to ₹194 Cr by Sep 2025, likely funding capex or working capital. Despite this, D/E remains moderate due to a strong reserve base. Rising interest costs (TTM ₹12 Cr) warrant monitoring of coverage ratios."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "moderate",
+    "commentary": "Operating cash flows have been uneven, including a negative year in FY23, but improved materially in FY24–FY25. CFO/OP has normalized to 79% in FY25, indicating reasonable cash backing of profits. Working capital cycle has shortened versus FY23 highs."
+  },
+  "key_ratios": {
+    "pe_ratio": "21.2",
+    "pb_ratio": "~2.2",
+    "roe": "15.8%",
+    "roce": "19.0%",
+    "debt_to_equity": "~0.53",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Sharp increase in borrowings between Mar 2025 and Sep 2025",
+    "Volatile operating cash flows, including negative CFO in FY23",
+    "Inventory days remain elevated versus pre-FY21 levels"
+  ],
+  "summary": "Ganesh Consumer Products Ltd shows a clear post-FY22 recovery with double-digit revenue CAGR and stable operating margins. Return ratios (ROE ~16%, ROCE ~19%) indicate decent capital efficiency. The balance sheet is still manageable, but rising debt and interest costs are key risks to monitor. Cash flows have improved recently but remain less consistent than profits. Overall, the company appears financially stable with moderate growth, suited more for a hold than an aggressive buy at current valuations."
+}

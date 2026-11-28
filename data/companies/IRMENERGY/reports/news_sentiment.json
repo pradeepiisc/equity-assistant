@@ -1,0 +1,55 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Market Still Lacking Some Conviction On IRM Energy Limited",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article discusses market sentiment and valuation perceptions around IRM Energy without reporting any new company-specific developments."
+    },
+    {
+      "title": "IRM Energy: Why this AI-Picked Indian Small-Cap is surging in April?",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The piece attributes recent share price movement to AI-based stock selection themes rather than to any confirmed corporate event."
+    },
+    {
+      "title": "IRM Energy PAT Surges 190% in Q4FY26, Files Transcript",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "IRM Energy reported a 190% year-on-year surge in profit after tax for Q4FY26 and released its earnings call transcript."
+    },
+    {
+      "title": "The IRM Energy Story: How AI Signaled an Exit on May 1",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article narrates an AI-driven trading signal to exit the stock, without citing any new factual developments at the company."
+    },
+    {
+      "title": "IRM Energy Ltd is Rated Sell",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Markets Mojo issued a sell rating on IRM Energy, reflecting an external opinion rather than a confirmed company event."
+    }
+  ],
+  "key_themes": [
+    "strong quarterly earnings growth",
+    "improved profitability in Q4FY26"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "SimplyWall.st commentary on market conviction — analyst-style sentiment analysis with no new company event",
+    "Investing.com India article on AI-picked small-cap surge — price action explanation, not a confirmed development",
+    "Investing.com India AI exit signal story — trading opinion without factual news",
+    "Markets Mojo sell rating — brokerage-style recommendation with no new information"
+  ],
+  "summary": "The only material confirmed development in the recent news flow is IRM Energy’s Q4FY26 result, which showed a sharp 190% year-on-year increase in PAT, signalling strong earnings momentum. This is a high-weight positive event and supports the near-term investment thesis from a fundamentals perspective. The rest of the coverage is dominated by AI-based trading narratives and sell/buy opinions, which do not add factual insight. Overall, news flow is skewed toward analyst opinion, but the underlying confirmed company performance is clearly positive."
+}

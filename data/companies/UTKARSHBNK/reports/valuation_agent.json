@@ -1,0 +1,86 @@
+{
+  "fair_value_low": 12,
+  "fair_value_high": 27,
+  "current_price": 14.05,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 35,
+  "valuation_method": "P/B multiple on FY27E Book Value",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "loan_book_cr": "₹26,000–27,000 (FY27E)",
+    "loan_growth_guided_pct": "16–18%",
+    "nim_pct": "8.3–8.7%",
+    "casa_ratio_pct": "42–45%",
+    "gnpa_pct": "2.0–2.5%",
+    "nnpa_pct": "0.6–0.8%",
+    "credit_cost_pct": "0.7–0.9%",
+    "roa_pct": "1.3–1.5%",
+    "roe_pct": "14–16%",
+    "car_pct": "~17%",
+    "pcr_pct": "~70%",
+    "fy27e_eps": "₹1.9–2.2",
+    "fy27e_book_value_per_share": "₹15.5–16.0",
+    "pb_multiple_applied": "1.3x (Base), 1.7x (Bull), 0.8x (Bear)"
+  },
+  "key_assumptions": [
+    "JLG portfolio stabilises by FY27 with collections normalising and incremental slippages moderating",
+    "Non-JLG portfolio (MSME, MBBL, secured retail) sustains >20% growth with superior asset quality",
+    "Credit costs fall below 1% by FY27 as legacy stress is largely provisioned",
+    "Cost of funds eases on higher CASA + retail TD mix, supporting NIM stability despite secured mix shift"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 27,
+      "probability": "30%",
+      "description": "Faster-than-expected GNPA reduction (<2%), credit cost <0.5%, RoE >18% driven by strong MSME/MBBL scaling and NIM resilience."
+    },
+    {
+      "name": "Base",
+      "fair_value": 19,
+      "probability": "50%",
+      "description": "Gradual normalisation of asset quality, credit cost ~0.8%, RoE recovery to ~15%, valuation rerates to ~1.3x FY27E BV."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 12,
+      "probability": "20%",
+      "description": "Prolonged microfinance stress keeps GNPA >3%, credit cost ~1.5%, RoE stuck <10%, valuation anchored near book value."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Delayed or incomplete recovery in JLG collections leading to elevated credit costs",
+    "Further promoter dilution or equity raising at depressed valuations",
+    "Geographic concentration risk (UP/Bihar) amplifying regional stress",
+    "Execution risk in scaling secured MSME/MBBL without asset quality dilution"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Two consecutive quarters of declining GNPA and NNPA",
+      "Credit cost guidance sustainably below 1%",
+      "Secured loan mix consistently above 50% of book"
+    ],
+    "exit": [
+      "GNPA re-accelerates above 3% with rising slippages",
+      "Credit cost sustains above 1.5%",
+      "Material adverse management or regulatory developments"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "Current price implies ~0.9x trailing BV (₹13.2), pricing in stress despite FY27E RoE recovery to mid-teens",
+      "Base fair value assumes FY27E BVPS ~₹15.7 and 1.3x P/B, consistent with banks delivering ~15% RoE",
+      "Bull case applies 1.7x P/B on ₹16 BVPS assuming RoE >18% and GNPA <2%",
+      "Bear case values at ~0.8x BV reflecting prolonged stress and sub-10% RoE"
+    ],
+    "qualitative": [
+      "Bank is in a transition phase, not a structural decline, with clear pivot toward secured and granular lending",
+      "Management has acknowledged stress and raised capital, improving balance sheet resilience",
+      "Strong FII/DII absorption post promoter dilution indicates institutional confidence in recovery",
+      "Key rerating catalyst is visible normalization of credit costs rather than headline loan growth"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-24T00:52:33",
+  "sector_prompt_used": "banking"
+}

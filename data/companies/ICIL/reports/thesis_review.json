@@ -1,0 +1,98 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The core thesis of margin recovery and earnings normalization is under pressure as EBITDA margins remain stuck at ~9–10% (Dec 2025 OPM 9%) versus the expected 11–13% trajectory. Revenue growth is modest and QoQ profitability has weakened sharply, indicating operating leverage is not yet kicking in despite scale. While the strategic pivot toward utility bedding and branded businesses is progressing, near-term financial delivery is lagging the thesis assumptions.",
+  "results_assessment": {
+    "quarter": "Dec 2025",
+    "revenue_vs_expectation": "met — ₹1,063 Cr vs ~₹1,050–1,100 Cr implied run-rate",
+    "margin_trend": "compressing — OPM declined to 9% in Dec 2025 from 10% in Sep 2025 and 13% in Dec 2024",
+    "profit_growth_yoy": "PAT down 66% YoY — ₹24 Cr in Dec 2025 vs ₹71 Cr in Dec 2024; EPS ₹1.23 vs ₹3.57",
+    "profit_growth_qoq": "PAT down 38% QoQ — ₹24 Cr in Dec 2025 vs ₹39 Cr in Sep 2025; EPS ₹1.23 vs ₹1.97",
+    "surprise_factor": "Negative — sharp YoY profit erosion despite stable revenues, highlighting margin and cost pressures",
+    "commentary": "Top-line stability masks weak earnings quality. Margin compression from higher interest, depreciation, and tariff-related pressures continues to weigh on profitability, delaying the expected recovery cycle."
+  },
+  "annual_metrics": {
+    "roce_trend": "13.5% in FY25 vs ~15% in FY24 — deterioration",
+    "roe_trend": "11.3% in FY25 vs ~14% in FY24 — deterioration",
+    "debt_equity": "0.54x",
+    "working_capital_days": "236 days — elevated vs prior years, structurally weak",
+    "cash_flow_from_operations": "₹394 Cr in FY25 — positive but under pressure given high working capital",
+    "commentary": "FY25 annual metrics indicate stress on returns and capital efficiency, with leverage and working capital constraining ROE/ROCE improvement."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "cautious",
+    "key_promise_tracker": [
+      {
+        "promise": "EBITDA margin recovery as new businesses scale",
+        "quarter_promised": "FY26",
+        "status": "delayed",
+        "evidence": "EBITDA margins remain at ~9–10% through Dec 2025, below implied trajectory"
+      },
+      {
+        "promise": "Utility bedding and branded business scale-up",
+        "quarter_promised": "FY26",
+        "status": "on_track",
+        "evidence": "New business contribution increased to ~17% of revenue (Q2 FY26 commentary)"
+      }
+    ],
+    "new_developments": [
+      "Utility bedding + US branded business run-rate at ~USD 85 mn per annum",
+      "New US greenfield pillow facility delayed to late Q3/early Q4 FY26"
+    ],
+    "red_flags": [
+      "Sustained margin pressure attributed to tariffs with no near-term resolution",
+      "Repeated reliance on future normalization rather than visible recovery"
+    ],
+    "inconsistencies": [
+      "Earlier expectations of operating leverage not reflected in current margins despite volume growth"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 58.74%",
+    "institutional_trend": "neutral — FIIs flat at ~9.9%, DIIs marginally down QoQ to 5.72%",
+    "anchor_activity": "Mukul Mahavir Agrawal increased stake from 1.26% to 1.51%",
+    "overall_signal": "Smart money is not exiting, but incremental institutional conviction has paused."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Strategic diversification into utility bedding and branded/D2C segments is progressing",
+      "Promoter commitment remains strong with stable ownership"
+    ],
+    "at_risk_assumptions": [
+      "EBITDA margin recovery to 11–13% in near term",
+      "Operating leverage benefits from higher utilization"
+    ],
+    "new_positives": [
+      "Licensing agreements (e.g., Tommy Hilfiger) and Wamsutta relaunch gaining traction",
+      "Tariff insulation for utility bedding manufactured in the US"
+    ],
+    "new_negatives": [
+      "Sharp YoY profit decline",
+      "Delay in US greenfield facility commissioning",
+      "High interest and depreciation burden"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": "5",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "While the long-term strategic direction remains intact, near-term earnings delivery has weakened materially with margins stuck below the exit threshold. With the stock trading at ~50x earnings and limited visibility on margin normalization, risk-reward favors a wait-and-watch stance.",
+    "price_levels": {
+      "add_below": "240",
+      "trim_above": "360",
+      "stop_loss": "210"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue to remain stable with continued pressure on margins; management expects margin stress to persist until tariff structure stabilizes.",
+    "key_monitorables": [
+      "EBITDA margin trajectory — need >11% sustained",
+      "Utility + branded revenue share — progress toward 25%",
+      "Net debt/equity — must stay below 0.6x"
+    ],
+    "thesis_upgrade_trigger": "EBITDA margins sustain above 13% for two consecutive quarters with visible cash flow improvement",
+    "thesis_downgrade_trigger": "Margins remain below 10% for two more quarters or debt/equity rises above 0.8x"
+  },
+  "one_line_summary": "Dec 2025 results show sharp YoY profit decline and margin compression; long-term strategy intact but execution lagging — shift to HOLD and await margin recovery signals."
+}

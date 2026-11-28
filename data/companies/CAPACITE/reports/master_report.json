@@ -1,0 +1,202 @@
+{
+  "investment_thesis": "Capacite Infraprojects Ltd has transitioned into an execution-led urban EPC compounder with multi-year visibility, driven by a ₹11,991–13,188 Cr order book (~5.6–6.0x FY25 revenue) anchored in government and institutional clients (Q2FY26 transcript; valuation_agent). Management has consistently delivered or exceeded revenue and margin guidance post-FY22, with EBITDA structurally improving to ~17–20% versus ~15–16% pre-COVID (Q2FY23, Q2FY25, Q2FY26). Revenue is guided to scale from ~₹2,350 Cr in FY25 to ₹3,400–3,600 Cr in FY26 (Q2FY26) and ~₹4,700–4,900 Cr by FY27E (valuation_agent), supported by execution density rather than geographic sprawl. The company’s niche in super high-rise and design-build EPC provides a moderate moat via execution complexity and client qualification (transcript_analysis market_landscape). While working capital remains elevated and cash flows volatile, leverage is manageable (net debt/equity ~0.25x) and margins have held despite growth (financial_snapshot). At ~₹253/share, the stock trades materially below the base fair value of ~₹830 (16x FY27E EPS), suggesting the market is over-discounting working-capital risks relative to earnings compounding potential (valuation_agent). The company is in an accelerating growth phase, with improving institutional ownership and credible execution momentum (shareholding_analysis; Q2FY26).",
+  "industry_and_market_position": {
+    "industry_overview": "The Indian building construction and urban EPC sector is driven by structural demand from PMAY housing, healthcare infrastructure, and institutional/commercial buildings, supported by government capex (transcript_analysis market_landscape). Growth is moderately cyclical, with execution affected by monsoons, elections, and state funding cycles (Q2FY25, Q2FY26). Input cost volatility exists but is largely mitigated through pass-through clauses (Q4FY19, Q2FY26).",
+    "company_position": "Capacite has built a strong niche in super high-rise and large EPC building projects, increasingly skewed toward government and institutional clients (~60% public sector; valuation_agent). Execution scale has improved with fewer but larger projects, raising revenue per project and margins (Q2FY23 onward).",
+    "export_and_global": "Primarily domestic, with limited overseas exposure (e.g., Maldives EPC projects) and no material global growth dependence (transcript_analysis market_landscape).",
+    "competitive_threats": "Competition from larger EPC players like L&T and Shapoorji Pallonji can pressure bidding margins (market_landscape). Aggressive pricing by peers and labour shortages pose execution risks (Q2FY26). Dependence on state government payments increases receivable concentration risk."
+  },
+  "forward_revenue_path": {
+    "fy_current": {
+      "period": "FY25",
+      "revenue_cr": 2350,
+      "basis": "Reported FY25 revenue per financial_snapshot; guidance reiterated in Q2FY25"
+    },
+    "fy_next": {
+      "period": "FY26",
+      "revenue_cr": 3500,
+      "basis": "Management execution run-rate and order book commentary (Q2FY26)"
+    },
+    "fy_next2": {
+      "period": "FY27E",
+      "revenue_cr": 4800,
+      "basis": "Execution of ~30% of opening order book plus new inflows (valuation_agent)"
+    },
+    "earnings_trajectory": "EBITDA margins are expected to sustain at ~16.5–17.5% with operating leverage and EPC/design-build mix, supporting EPS growth to ~₹50–55 by FY27E (Q2FY25, Q2FY26; valuation_agent). PAT margins should remain stable to mildly expanding if finance costs ease.",
+    "key_assumptions": [
+      "Order book remains above 5x revenue with steady intake (Q2FY26)",
+      "No major margin erosion from labour or competitive bidding",
+      "Gradual improvement in working capital days toward ~150–160",
+      "Interest costs remain stable with net debt/EBITDA <1x"
+    ],
+    "risk_to_estimates": "Delays in government certifications or collections could slow execution and cash conversion, impacting growth realization (Q2FY25, financial_snapshot)."
+  },
+  "sector_kpi_dashboard": [
+    {
+      "metric": "Order Book",
+      "value": "₹11,991–13,188 Cr",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Provides multi-year revenue visibility (~5.6–6.0x FY25 revenue)."
+    },
+    {
+      "metric": "Order Book / Revenue",
+      "value": "5.6–6.0x",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "Supports sustained 20%+ growth runway."
+    },
+    {
+      "metric": "EBITDA Margin",
+      "value": "16–17.5%",
+      "assessment": "adequate",
+      "trend": "stable",
+      "comment": "Structurally higher than pre-COVID levels due to mix and scale."
+    },
+    {
+      "metric": "Net Debt / EBITDA",
+      "value": "~0.7–0.8x",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "Balance sheet risk is contained despite growth capex."
+    },
+    {
+      "metric": "Working Capital Days",
+      "value": "169 days (FY25)",
+      "assessment": "weak",
+      "trend": "declining",
+      "comment": "Key overhang; improvement critical for cash flow re-rating."
+    },
+    {
+      "metric": "ROCE",
+      "value": "18%",
+      "assessment": "adequate",
+      "trend": "stable",
+      "comment": "Reflects reasonable capital efficiency for EPC sector."
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Working capital stress",
+      "detail": "Receivables remain ~45–50% of revenue with repeated deferral of normalization timelines, leading to volatile operating cash flows.",
+      "severity": "high",
+      "source": "transcript_analysis Q2FY23–Q2FY26, financial_snapshot",
+      "mitigation": "Management targets gradual reduction and monetization of stuck receivables (Q2FY24–Q2FY26)."
+    },
+    {
+      "risk": "Government payment delays",
+      "detail": "High exposure to state government clients (PWD Maharashtra) increases certification and payment lag risk.",
+      "severity": "medium",
+      "source": "transcript_analysis Q2FY25, Q2FY26",
+      "mitigation": "Client diversification and selective bidding emphasized."
+    },
+    {
+      "risk": "Labour availability",
+      "detail": "Industry-wide skilled labour shortages could cap execution scalability.",
+      "severity": "medium",
+      "source": "transcript_analysis Q2FY26",
+      "mitigation": "Vendor relationships and phased execution planning."
+    },
+    {
+      "risk": "Promoter dilution overhang",
+      "detail": "Promoter stake fell ~7% in FY24 with no subsequent increase, raising alignment concerns.",
+      "severity": "medium",
+      "source": "shareholding_analysis",
+      "mitigation": "Stable holding since FY24 and rising institutional ownership."
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Order book expansion beyond ₹15,000 Cr",
+      "detail": "Would extend visibility and support FY27–FY28 growth assumptions.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "valuation_agent, Q2FY26"
+    },
+    {
+      "catalyst": "Visible improvement in operating cash flow",
+      "detail": "Two consecutive quarters of positive OCF would trigger valuation re-rating.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "valuation_agent"
+    },
+    {
+      "catalyst": "Sustained margin delivery >17%",
+      "detail": "Confirms structural margin thesis and execution discipline.",
+      "timeline": "near-term (0–3 months)",
+      "probability": "high",
+      "source": "Q2FY26 transcript"
+    }
+  ],
+  "technical_position": {
+    "price_vs_50dma": "Above short-term DMA40 (~11% above) — short-term bullish",
+    "price_vs_200dma": "DMA200 not available",
+    "dma_crossover": "not available",
+    "momentum_assessment": "Price trading above key short-term averages suggests improving momentum, though longer-term trend confirmation requires DMA200.",
+    "price_vs_52w": "Closer to lower end of long-term valuation range"
+  },
+  "decision_framework": {
+    "invest_more_triggers": [
+      "Price remains below ₹400 while order book stays >₹12,000 Cr",
+      "Receivables/revenue ratio falls below 40%",
+      "Two consecutive quarters of positive operating cash flow",
+      "Order book crosses ₹15,000 Cr with margins >16.5%"
+    ],
+    "stay_invested_reasons": [
+      "Management has consistently delivered/exceeded guidance since FY22 (Q2FY23, Q2FY25)",
+      "Order book provides multi-year visibility (Q2FY26)",
+      "Margins structurally higher than pre-COVID levels (Q2FY23–Q2FY26)",
+      "Institutional ownership increasing despite promoter dilution (shareholding_analysis)"
+    ],
+    "partial_exit_triggers": [
+      "EBITDA margin falls below 15% for two consecutive quarters",
+      "Order intake slows for two consecutive quarters",
+      "Price trades above ₹1,000 without cash flow improvement",
+      "Receivables exceed 55% of revenue with rising debt"
+    ],
+    "complete_exit_triggers": [
+      "Revenue miss >25% versus guidance",
+      "Major governance issue or renewed promoter dilution",
+      "Large order cancellation >₹1,000 Cr"
+    ]
+  },
+  "monitoring_triggers": [
+    "Quarterly order intake and order book size",
+    "Receivables/revenue ratio >50%",
+    "Operating cash flow turning negative for two consecutive quarters",
+    "EBITDA margin <15%",
+    "Net debt/EBITDA >1.2x",
+    "Promoter shareholding changes",
+    "Large government client payment delays disclosed"
+  ],
+  "overall_rating": "Strong Buy",
+  "action_recommendation": "Add/accumulate at current levels given deep undervaluation versus base fair value. Add aggressively below ₹300 and on dips caused by transient cash flow concerns if order book remains intact. Start trimming only above ₹1,000 unless fundamentals improve materially. The next 1–2 quarters of operating cash flow and receivable trends are the key swing factors.",
+  "fair_value_summary": "Base fair value ~₹830 with a range of ₹560–₹1,100 using FY27E forward P/E (valuation_agent). Upside driven by execution and cash flow normalization.",
+  "transcript_evidence_map": [
+    {
+      "conclusion": "Margins have structurally improved post-COVID",
+      "supporting_evidence": "EBITDA margin ~17–20% delivered vs ~15–16% pre-COVID",
+      "quarter_source": "Q2FY23, Q2FY25, Q2FY26"
+    },
+    {
+      "conclusion": "Strong multi-year revenue visibility",
+      "supporting_evidence": "Order book ₹11,991–13,188 Cr (~5.6–6.0x revenue)",
+      "quarter_source": "Q2FY26, valuation_agent"
+    },
+    {
+      "conclusion": "Management credibility on guidance",
+      "supporting_evidence": "FY23 revenue and margin guidance exceeded",
+      "quarter_source": "Q2FY23"
+    },
+    {
+      "conclusion": "Working capital remains key risk",
+      "supporting_evidence": "Repeated deferral of WC normalization; 169 days FY25",
+      "quarter_source": "Q2FY23–Q2FY26, financial_snapshot"
+    },
+    {
+      "conclusion": "Institutional confidence improving",
+      "supporting_evidence": "FII holding up ~2.65% with continued accumulation",
+      "quarter_source": "shareholding_analysis"
+    }
+  ]
+}

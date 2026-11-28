@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~45–50% CAGR over FY23–TTM",
+    "commentary": "Revenue has scaled rapidly from ₹553 Cr in FY23 to ₹1,702 Cr TTM, indicating strong underlying business momentum. Growth appears largely organic, supported by consistent quarterly progression rather than one-off spikes. However, the sharp scale-up may also be increasing working capital intensity."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "10%",
+    "commentary": "Operating margins have gradually improved from ~8–9% in FY23 to ~10% TTM, reflecting operating leverage as scale increases. PAT margins have expanded meaningfully due to lower interest costs and rising other income. Margin profile remains moderate and vulnerable to cost or pricing pressure."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.01x",
+    "assessment": "comfortable",
+    "commentary": "Borrowings have reduced sharply from ₹141 Cr in FY23 to ₹18 Cr by Sep-25, leaving the balance sheet nearly debt-free. Interest costs are negligible and declining, indicating no near-term solvency risk. Capital expansion has largely been equity/financing driven."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "weak",
+    "commentary": "Operating cash flows were negative in FY23 and FY24 and turned positive only in FY25, despite strong reported profits. Free cash flow remains negative due to heavy capex and working capital needs. Profitability is not yet consistently translating into cash generation."
+  },
+  "key_ratios": {
+    "pe_ratio": "27.6",
+    "pb_ratio": "~2.7",
+    "roe": "9.46%",
+    "roce": "12.8%",
+    "debt_to_equity": "~0.01",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Weak cash conversion with negative operating cash flow in FY23 and FY24",
+    "Consistently negative free cash flow due to heavy investing",
+    "Elevated working capital days (~97 days in FY25)",
+    "ROE remains modest despite high growth"
+  ],
+  "summary": "Zaggle shows very strong topline growth with improving operating and net margins, supported by a nearly debt-free balance sheet. Financial risk from leverage is low, but cash flow quality is a concern, as profits have not consistently converted into operating or free cash flows. The business appears to be in an aggressive investment and scale-up phase, increasing working capital intensity. Investors should closely track cash conversion and ROE improvement to justify the current valuation multiple."
+}

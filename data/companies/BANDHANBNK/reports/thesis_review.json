@@ -1,0 +1,128 @@
+{
+  "thesis_status": "strengthened",
+  "thesis_status_rationale": "Q4FY26 results provide the first clear evidence that the multi-year recovery thesis is inflecting positively. Asset quality has improved materially with GNPA declining to 3.27% in Mar 2026 from 4.71% in Mar 2025, ahead of the <3.5% trigger in the decision framework. Credit costs are trending down, margins expanded sequentially to 6.2%, and PAT grew 68% YoY, validating management’s claims of stabilization in EEB/MFI stress. While ROE remains low on a full-year basis, the trajectory is now visibly improving, strengthening the medium-term re-rating case.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — Revenue ₹5,428 Cr vs ₹5,434 Cr in Mar 2025 (flat YoY, in line with guided subdued FY26 revenue due to stress and ARC actions)",
+    "margin_trend": "expanding — NIM improved sequentially to ~6.2% in Q4FY26 vs ~5.9% in Q3FY26 (management commentary)",
+    "profit_growth_yoy": "PAT up 68% YoY — ₹534 Cr in Mar 2026 vs ₹318 Cr in Mar 2025; EPS ₹3.32 vs ₹1.97",
+    "profit_growth_qoq": "PAT up 159% QoQ — ₹534 Cr in Mar 2026 vs ₹206 Cr in Dec 2025; EPS ₹3.32 vs ₹1.28",
+    "surprise_factor": "Sharper-than-expected GNPA decline to 3.27% and strong margin rebound despite muted revenue growth",
+    "commentary": "The quarter marks a decisive turnaround in profitability and asset quality. While revenue growth remains muted, the earnings recovery is driven by lower credit costs, better margins, and stable operating performance, indicating quality-led recovery rather than one-off gains."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 6.41% vs FY25 ~7.8% (annual, still depressed due to full-year stress)",
+    "roe_trend": "FY26 ROE 4.91% vs FY25 ~11.9% (annual, bottoming out year)",
+    "debt_equity": "7.15x (banking leverage, stable YoY)",
+    "working_capital_days": "not_applicable_for_bank",
+    "cash_flow_from_operations": "Positive — ₹2,752 Cr in FY26, stable vs prior year",
+    "commentary": "FY26 remains a trough year for return ratios, but balance sheet strength and cash generation remain intact. The sharp Q4 recovery suggests FY27 metrics should improve meaningfully."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Stabilize EEB portfolio and reduce stress indicators",
+        "quarter_promised": "FY26",
+        "status": "delivered",
+        "evidence": "GNPA reduced to 3.27% in Mar 2026 from >5% earlier in FY26; SMA buckets improved (Q4FY26 transcript)"
+      },
+      {
+        "promise": "Improve secured loan mix to ~55%",
+        "quarter_promised": "FY26",
+        "status": "delivered",
+        "evidence": "Management confirmed secured mix achieved earlier than planned (Q4FY26 transcript)"
+      }
+    ],
+    "new_developments": [
+      "Sequential NIM expansion to 6.2% driven by lower cost of funds",
+      "CASA improved to 29% with retail deposits at 74% of total deposits",
+      "Capital adequacy strengthened to 18.0%, Tier 1 at 17.3%"
+    ],
+    "red_flags": [],
+    "inconsistencies": [
+      "Credit cost normalization timelines had slipped earlier, but current delivery reduces credibility risk"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — promoters at 38.98% in Mar 2026 vs 39.74% in Dec 2025",
+    "institutional_trend": "bullish — DIIs increased to 22.33% from 18.76% in Dec 2025, offsetting gradual FII selling",
+    "anchor_activity": "No new anchor entries; LIC and domestic mutual funds continue to hold meaningful stakes",
+    "overall_signal": "Smart money domestically is accumulating, suggesting confidence in recovery despite FII caution."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Secured-led portfolio diversification reduces volatility",
+      "Asset quality normalization is achievable as MFI stress fades",
+      "Capital adequacy remains comfortable with no dilution"
+    ],
+    "at_risk_assumptions": [
+      "Medium-term ROE of 15–16% still depends on sustained low credit costs"
+    ],
+    "new_positives": [
+      "GNPA already below 3.5% trigger",
+      "Margin recovery ahead of expectations"
+    ],
+    "new_negatives": [
+      "Full-year ROE remains weak, may cap near-term valuation re-rating"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "Stock has risen from ~₹160 levels to ₹194, trading closer to mid–upper end of recent range but still below prior cycle highs.",
+    "fundamental_drivers": [
+      {
+        "reason": "Sharp improvement in asset quality",
+        "evidence": "GNPA down to 3.27% in Mar 2026 from 4.71% in Mar 2025",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Earnings inflection after prolonged stress",
+        "evidence": "PAT ₹534 Cr in Mar 2026 vs ₹206 Cr in Dec 2025",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Margin recovery despite rate cuts",
+        "evidence": "NIM improved to 6.2% sequentially in Q4FY26 (management)",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "DII accumulation offsets FII selling",
+        "evidence": "DII stake up ~3.6 ppt QoQ to 22.33%",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Private bank recovery theme regaining favor",
+        "evidence": "Broader market rotation into financials in early 2026",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is beginning to price in normalization but is still discounting full ROE recovery. Fundamentals are slightly ahead of price on asset quality, but ROE improvement is yet to be fully visible."
+  },
+  "updated_conviction": {
+    "score": "8",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Add",
+    "action_rationale": "The key downside risk—prolonged asset quality stress—has reduced materially with GNPA now below 3.5% and margins improving. While ROE recovery will take time, valuation at ~1.23x P/B does not fully reflect normalized earnings power.",
+    "price_levels": {
+      "add_below": "₹180",
+      "trim_above": "₹290",
+      "stop_loss": "₹150"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Q1FY27 should show sequential improvement in profitability with stable revenues, lower credit costs, and sustained margins.",
+    "key_monitorables": [
+      "Credit cost trending toward <1.5%",
+      "ROE moving above 10% on a quarterly annualized basis",
+      "CASA ratio sustaining above 30%"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of credit cost below 1.5% and ROE trending >14%",
+    "thesis_downgrade_trigger": "Reversal in GNPA back above 4% or renewed MFI stress"
+  },
+  "one_line_summary": "Q4FY26 confirms asset-quality and earnings inflection; thesis strengthened — add on dips below ₹180."
+}

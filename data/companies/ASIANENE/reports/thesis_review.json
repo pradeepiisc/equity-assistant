@@ -1,0 +1,98 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "While revenue momentum remains strong, the latest quarter shows continued margin volatility and rising complexity risks. Q3 FY26 (Dec 2025) EBITDA margin at ~12% remains materially below the guided 17–17.5%, marking the third consecutive quarter of sub‑par margins (Q1–Q3 FY26). Additionally, promoter holding has declined sharply to 56.16% by May 2026 from ~61% a year ago, increasing governance and dilution concerns. The thesis is not broken due to a strong >₹2,000 Cr order book, but execution quality and cash flow conversion remain under pressure.",
+  "results_assessment": {
+    "quarter": "Dec 2025 (Q3 FY26)",
+    "revenue_vs_expectation": "met — revenue ₹235 Cr vs ~₹100–110 Cr quarterly run‑rate implied earlier; strong execution catch‑up post weak Q2",
+    "margin_trend": "stable — OPM ~12% in Dec 2025 vs 8% in Sep 2025, but still below Q4 FY25 peak of 15.6%",
+    "profit_growth_yoy": "PAT +125% YoY — ₹18 Cr in Dec 2025 vs ₹8 Cr in Dec 2024; EPS ₹3.90 vs ₹1.84",
+    "profit_growth_qoq": "strong rebound QoQ — PAT ₹18 Cr vs loss of ₹4 Cr in Sep 2025; EPS ₹3.90 vs -₹0.85",
+    "surprise_factor": "Positive surprise on revenue scale-up in Q3, but margins failed to rebound to guided levels despite higher throughput",
+    "commentary": "The quarter reflects execution normalization after monsoon disruptions, with sharp QoQ recovery in profits. However, margins remain structurally lower than management’s medium-term guidance, keeping earnings quality mixed."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE 16.6% vs ~15% in FY24 (improving, but not best-in-class)",
+    "roe_trend": "FY25 ROE 12.4% vs ~8–9% in FY24 (improving off a low base)",
+    "debt_equity": "0.24 (manageable but rising vs near-zero levels 5 years ago)",
+    "working_capital_days": "176 days in FY25 vs elevated levels historically — still weak",
+    "cash_flow_from_operations": "Negative in FY25 due to high receivables and retention money (₹224 Cr receivables including ₹55 Cr retention)",
+    "commentary": "Annual profitability ratios are improving, but cash flow conversion and working capital discipline remain the weakest links in the financial profile."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Deliver FY25 revenue of ₹450–500 Cr",
+        "quarter_promised": "Q4 FY25",
+        "status": "delivered",
+        "evidence": "FY25 revenue reported at ₹465 Cr"
+      },
+      {
+        "promise": "FY26 EBITDA margin of ~17–17.5%",
+        "quarter_promised": "Q4 FY25",
+        "status": "delayed",
+        "evidence": "Q1–Q3 FY26 margins ranged between 8.9% and 12%"
+      }
+    ],
+    "new_developments": [
+      "Q3 FY26 revenue rebound post monsoon disruption",
+      "Order book sustained above ₹2,000 Cr with Vedanta and MCL CHP projects under execution",
+      "Kuiper consolidation continuing to dilute near-term margins"
+    ],
+    "red_flags": [
+      "Repeated reliance on H2 recovery narrative without margin normalization yet",
+      "Limited quantitative disclosure on cash flow improvement timelines"
+    ],
+    "inconsistencies": [
+      "High working capital days at consolidated level contrast with management commentary of 45–75 day cycles"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — promoter stake down to 56.16% (May 2026) from ~61% in FY25",
+    "institutional_trend": "neutral to bearish — FIIs down to 1.18%, DIIs only 0.75%",
+    "anchor_activity": "Mixed — new entries like Ashish Kacholia (~1.18%) offset by trimming from existing public anchors",
+    "overall_signal": "Smart money interest exists but is not broad-based; promoter dilution is a negative overhang."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Large order book (>₹2,000 Cr) continues to provide multi‑year revenue visibility",
+      "Post-monsoon execution recovery visible in Q3 FY26 revenue and profits"
+    ],
+    "at_risk_assumptions": [
+      "EBITDA margins normalising to mid‑teens in FY26",
+      "Improvement in operating cash flows and working capital discipline"
+    ],
+    "new_positives": [
+      "Strong QoQ earnings rebound in Q3 FY26",
+      "Sustained execution on marquee Vedanta and MCL contracts"
+    ],
+    "new_negatives": [
+      "Promoter stake reduction below 57%",
+      "Margins stuck at ~12% despite scale benefits"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": "6",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "The investment case now hinges on margin and cash flow recovery rather than just revenue growth. With the stock trading near base fair value (~₹330) and promoter dilution adding risk, incremental upside requires clearer evidence of sustained >14% EBITDA margins.",
+    "price_levels": {
+      "add_below": "₹280",
+      "trim_above": "₹420",
+      "stop_loss": "₹230"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Stable to improving revenues with EBITDA margin targeting 12–14% if execution remains uninterrupted",
+    "key_monitorables": [
+      "Quarterly EBITDA margin >14%",
+      "Positive operating cash flow in any quarter",
+      "No further promoter stake dilution"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of EBITDA margin >14% with positive operating cash flow",
+    "thesis_downgrade_trigger": "EBITDA margin <11% again or further unexplained promoter stake reduction"
+  },
+  "one_line_summary": "Q3 FY26 delivered strong QoQ profit recovery but margins remain below guidance; thesis weakening — hold and add only on deep dips below ₹280."
+}

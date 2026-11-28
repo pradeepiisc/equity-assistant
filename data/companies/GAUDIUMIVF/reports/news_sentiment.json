@@ -1,0 +1,75 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Gaudium IVF & Women Health IPO Day 2: Check GMP, Subscription Status & Key Highlights",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article tracks grey market premium and subscription trends during the IPO process without reporting any new confirmed company action."
+    },
+    {
+      "title": "Gaudium IVF and Women Health IPO allotment finalised; listing date revealed",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Gaudium IVF and Women Health’s IPO allotment was finalised, with official confirmation of listing on NSE and BSE."
+    },
+    {
+      "title": "Gaudium IVF IPO Allotment Today: Steps To Check Status, Listing Date",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company completed IPO allotment and confirmed the timeline for listing on stock exchanges."
+    },
+    {
+      "title": "Gaudium IVF IPO Allotment Today: How to check status and when shares will list",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "This article reiterates that the IPO allotment process is complete and shares are scheduled to list shortly."
+    },
+    {
+      "title": "Gaudium IVF and Women Health share price: Stock lists at 5% premium on NSE, BSE",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Gaudium IVF and Women Health shares listed on NSE and BSE at a ~5% premium to the IPO issue price."
+    },
+    {
+      "title": "Gaudium IVF & Women Health Shares List At ₹83 On NSE",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The stock made its market debut on NSE at ₹83 per share, confirming successful listing."
+    },
+    {
+      "title": "GAUDIUM IVF N WOMEN H L Financial Statements – NSE:GAUDIUMIVF",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "TradingView published historical financial statement data without announcing any new results or corporate action."
+    },
+    {
+      "title": "EBIT per share of Gaudium IVF & Women Health Ltd. – BSE:GAUDIUMIVF",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "This item presents EBIT-per-share data analytics and does not disclose any new company development."
+    }
+  ],
+  "key_themes": [
+    "IPO allotment completion",
+    "Successful stock market listing",
+    "Positive listing-day price performance"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "IPO GMP and subscription tracking articles — market sentiment indicators, not confirmed company events",
+    "TradingView financial and EBIT-per-share data — analytical data with no new corporate disclosure"
+  ],
+  "summary": "The recent news flow around Gaudium IVF and Women Health Ltd is dominated by confirmed IPO-related milestones. The company has successfully completed IPO allotment and listed on NSE and BSE at a modest premium, indicating reasonable investor demand. There are no reported operational, regulatory, or management developments beyond the listing. Overall sentiment is positive, driven by confirmed capital markets events rather than analyst opinion or forward-looking estimates."
+}

@@ -1,0 +1,120 @@
+{
+  "thesis_status": "strengthened",
+  "thesis_status_rationale": "The core thesis of high-margin growth driven by defence and precision machining has strengthened. Dec 2025 revenue grew 21.6% YoY to ₹311 Cr with OPM sustained at a healthy 27%, well above the 25% monitoring threshold. Management has delivered on key strategic promises (defence line commercialization, NATO supply chain induction), reinforcing long-term earnings visibility despite recent stock price consolidation.",
+  "results_assessment": {
+    "quarter": "Dec 2025",
+    "revenue_vs_expectation": "met — Revenue at ₹311 Cr vs ₹256 Cr in Dec 2024 (+21.6% YoY), broadly in line with management’s ~30% YoY growth trajectory considering capacity ramp-up",
+    "margin_trend": "stable — OPM at 27% vs 26% in Dec 2024 and 28% in Sep 2025",
+    "profit_growth_yoy": "Net Profit +20.3% YoY — ₹71 Cr in Dec 2025 vs ₹59 Cr in Dec 2024; EPS ₹6.18 vs ₹5.39",
+    "profit_growth_qoq": "Net Profit +9.2% QoQ — ₹71 Cr vs ₹65 Cr in Sep 2025; EPS ₹6.18 vs ₹5.71",
+    "surprise_factor": "Positive — margins held despite higher depreciation (₹3 Cr vs ₹2 Cr QoQ) from newly commissioned assets",
+    "commentary": "Quarterly results show steady execution with no signs of margin stress. Growth is now more asset-backed rather than outsourcing-led, improving quality of earnings. No negative surprise on costs or working capital in the quarter."
+  },
+  "annual_metrics": {
+    "roce_trend": "ROCE improved to 31% in FY25 vs 30% in FY24 (annual)",
+    "roe_trend": "ROE improved to 25.4% in FY25 vs 25.0% in FY24",
+    "debt_equity": "0.07x (FY25)",
+    "working_capital_days": "Improved to 114 days in FY25 vs 175 days in FY24",
+    "cash_flow_from_operations": "₹148 Cr in FY25 (positive, sharp recovery from -₹32 Cr in FY24)",
+    "commentary": "FY25 metrics indicate improving capital efficiency and normalization of working capital as growth scales. Balance sheet remains lightly leveraged despite heavy capex."
+  },
+  "management_consistency": {
+    "guidance_delivery": "delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Commercialisation of defence artillery shell production",
+        "quarter_promised": "FY26",
+        "status": "delivered",
+        "evidence": "Management confirmed dedicated 155mm artillery shell line commercialised in Q3 FY26 transcript (Feb 2026)"
+      },
+      {
+        "promise": "Commissioning of advanced 7-axis/11-axis machining facility",
+        "quarter_promised": "FY26",
+        "status": "delivered",
+        "evidence": "Precision machining facility fully commercialised as per Feb 2026 press release"
+      }
+    ],
+    "new_developments": [
+      "Induction into NATO supply chain (Q3 FY26)",
+      "Operationalisation of high-impact strategic assets in defence and precision machining"
+    ],
+    "red_flags": [],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — promoters at 54.39% in Mar 2026 vs 55.25% in Mar 2025",
+    "institutional_trend": "neutral to bearish — FII holding declined to 6.03% in Mar 2026 from 7.94% in Dec 2025; DII remains marginal",
+    "anchor_activity": "Some FII exits/reductions (Ebisu, Sixteenth Street Asian Gems Fund reduced stakes in Mar 2026)",
+    "overall_signal": "Smart money participation has cooled, but no aggressive exit; likely valuation-led profit booking rather than thesis break."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "EBITDA margins sustainably above 25%",
+      "Defence and high-precision machining driving growth and margins",
+      "Strong ROCE despite capex-heavy phase"
+    ],
+    "at_risk_assumptions": [
+      "Rapid institutional accumulation to re-rate valuation"
+    ],
+    "new_positives": [
+      "NATO supply chain induction expands export defence opportunity set",
+      "Successful commissioning of large strategic assets de-risks future growth"
+    ],
+    "new_negatives": [
+      "Continued negative free cash flow due to heavy capex"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock is trading around ₹478, near the investor’s cost, below 200 DMA (₹513) but above 50 DMA (₹461), indicating consolidation after prior sharp rally.",
+    "fundamental_drivers": [
+      {
+        "reason": "Earnings growth remains strong but now well-anticipated",
+        "evidence": "TTM EPS ₹22.6; Dec 2025 YoY PAT growth ~20%",
+        "impact": "neutral"
+      },
+      {
+        "reason": "Heavy capex suppressing free cash flow",
+        "evidence": "FY25 FCF at -₹268 Cr despite CFO ₹148 Cr",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "FII trimming post strong run-up",
+        "evidence": "FII holding fell from 7.94% (Dec 2025) to 6.03% (Mar 2026)",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Defence manufacturing theme still structurally positive",
+        "evidence": "Management commentary on long-term defence programs and NATO supply access",
+        "impact": "bullish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Fundamentals are catching up to earlier optimism; the market is digesting valuation and waiting for defence revenue to visibly scale in reported numbers."
+  },
+  "updated_conviction": {
+    "score": "8",
+    "previous_action_recommendation": "Accumulate on dips",
+    "updated_action": "Hold",
+    "action_rationale": "The business is executing well with no thesis breach, but valuation (22–23x P/E) and muted institutional flows limit near-term upside. Hold existing position and wait for either a price dip or clearer defence-led revenue inflection.",
+    "price_levels": {
+      "add_below": "420",
+      "trim_above": "600",
+      "stop_loss": "360"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Expect mid-20% YoY revenue growth with OPM in the 26–28% band as new capacities ramp and defence orders begin contributing steadily.",
+    "key_monitorables": [
+      "Quarterly EBITDA margin staying ≥25%",
+      "Evidence of defence segment revenue scaling over next 2–3 quarters",
+      "Working capital days sustaining below 120 days"
+    ],
+    "thesis_upgrade_trigger": "Clear disclosure of large multi-year defence/export order wins translating into revenue",
+    "thesis_downgrade_trigger": "Two consecutive quarters of EBITDA margin below 25% or sharp deterioration in working capital"
+  },
+  "one_line_summary": "Dec 2025 results were steady with ~22% YoY growth and resilient margins; thesis strengthened but stock likely range-bound — hold and add only on dips below ₹420."
+}

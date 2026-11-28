@@ -1,0 +1,34 @@
+{
+  "growth_bucket": "high",
+  "growth_score": 8,
+  "trajectory": "accelerating",
+  "bottom_line_outlook": "improving",
+  "revenue_growth_signal": "Revenue momentum is strong, with FY25 revenue growing 40.2% YoY to INR 94.4 crore and management indicating continued acceleration driven by higher execution in creative parks and geotechnical projects in FY26.",
+  "margin_signal": "Margins are expanding due to operating leverage and a shift toward high-margin design-led park projects, reflected in EBITDA growth of 136.8% YoY in FY25 and sustained margin resilience in FY26 commentary.",
+  "visibility_signal": "High visibility supported by a ~INR 200 crore order book and a pipeline of 35+ upcoming creative parks, alongside increasing repeat government-led mandates.",
+  "management_confidence": "high",
+  "guidance_track_record": "mostly_delivers",
+  "key_growth_drivers": [
+    "Rapid scaling of Zing (creative park) annuity-style model",
+    "Strong government infrastructure and urban development spending",
+    "Proprietary wastewater and geotechnical technologies enabling differentiation and repeat orders"
+  ],
+  "key_risks": [
+    "Execution risk in scaling park operations from EPC to annuity model",
+    "Dependence on government approvals and PPP timelines",
+    "Working capital stretch during rapid growth phase"
+  ],
+  "sector_tailwinds": [
+    "Urbanisation-driven demand for public leisure infrastructure",
+    "Policy support for sustainable infrastructure and wastewater recycling"
+  ],
+  "red_flags": [],
+  "screener_insights_summary": "Screener metrics indicate a large and growing order book, increasing number of creative parks developed, and expanding project pipeline, all consistent with a strong forward growth trajectory, though detailed numeric values are gated.",
+  "overall_summary": "Z-Tech India is in a high-growth phase with accelerating earnings momentum, evidenced by 40% YoY revenue growth and more than doubling of PAT to INR 20.18 crore in FY25. The transition toward a capital-light, recurring-revenue creative park model is improving margin structure and earnings visibility, supported by a ~INR 200 crore order book. Management has largely delivered on stated execution milestones, enhancing credibility. Key catalysts are faster park operationalisation and rising annuity revenues, while the main risk lies in execution and working capital discipline during rapid scale-up.",
+  "data_quality": "moderate",
+  "data_sources_used": [
+    "transcripts",
+    "ppts",
+    "screener_insights"
+  ]
+}

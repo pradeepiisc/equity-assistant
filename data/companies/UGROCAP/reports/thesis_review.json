@@ -1,0 +1,136 @@
+{
+  "thesis_status": "strengthened",
+  "thesis_status_rationale": "The core thesis around mix shift, cost rationalisation and funding cost reduction has strengthened post Q4 FY26. While headline RoE remains weak at ~6%, the quarter shows clear early signs of operating leverage: financing margin improved sharply from 7% (Dec 2025) to 12% (Mar 2026) and cost of borrowings declined to 10.16% (management). Asset quality remains controlled (GNPA 2.5%, NNPA 1.6%) despite portfolio churn, validating underwriting discipline. The thesis remains dependent on FY27 delivery, but execution this quarter reduces downside risk.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "beat — revenue rose to ₹607 Cr vs ₹461 Cr in Dec 2025 (+32% QoQ), reflecting consolidation of Profectus and higher on-book income",
+    "margin_trend": "expanding — financing margin improved from 7% (Dec 2025) to 12% (Mar 2026)",
+    "profit_growth_yoy": "not_available — Mar 2025 standalone quarterly PAT not provided in data; YoY comparison not disclosed",
+    "profit_growth_qoq": "PAT up 11% QoQ — ₹51 Cr (Mar 2026) vs ₹46 Cr (Dec 2025); EPS ₹3.29 vs ₹2.99",
+    "surprise_factor": "Positive surprise from sharp QoQ margin expansion despite flat AUM and restructuring costs (~₹25 Cr one-time per management)",
+    "commentary": "Q4 FY26 marks the first clean quarter of the strategic realignment. Profit growth is modest but quality has improved materially, with better margins, lower funding costs and stable credit metrics despite mix churn."
+  },
+  "annual_metrics": {
+    "roce_trend": "not_disclosed — ROCE not reported explicitly for FY26 vs FY25",
+    "roe_trend": "declined — FY26 ROE ~6% vs ~8.3% previously (valuation snapshot)",
+    "debt_equity": "3.71x (FY26)",
+    "working_capital_days": "not_applicable — NBFC",
+    "cash_flow_from_operations": "positive — CFO ₹214 Cr in FY26 vs deeply negative in prior snapshot",
+    "commentary": "FY26 shows weak return ratios but balance sheet health has improved with positive operating cash flow and stable leverage, supporting the no-equity-raise claim through FY29."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Reduce cost of borrowings steadily",
+        "quarter_promised": "FY26",
+        "status": "delivered",
+        "evidence": "Cost of borrowings declined to 10.16% in Q4 FY26; fifth consecutive quarterly improvement (CFO commentary)"
+      },
+      {
+        "promise": "Execute ₹220 Cr annualised cost take-out",
+        "quarter_promised": "FY27",
+        "status": "on_track",
+        "evidence": "Opex base to reduce from ~₹750 Cr to ~₹490 Cr in FY27; Q4 includes one-time ₹25 Cr restructuring cost"
+      },
+      {
+        "promise": "Shift focus to EM-LAP + Embedded Finance",
+        "quarter_promised": "FY26–FY29",
+        "status": "on_track",
+        "evidence": "Focus vertical mix rose from 33% to 38% of AUM in one quarter; EM-LAP AUM ₹3,581 Cr, Embedded Finance ₹2,280 Cr"
+      }
+    ],
+    "new_developments": [
+      "Formal exit from non-focus intermediated/DSA book",
+      "Embedded finance AUM up 27% QoQ to ₹2,280 Cr with yields 24–26%",
+      "Clear FY29 target of 3–3.5% steady-state cash RoA reiterated"
+    ],
+    "red_flags": [
+      "Long-dated RoA targets (FY29) keep shifting further out"
+    ],
+    "inconsistencies": [
+      "Earlier narrative of near-term RoA uplift replaced with longer-dated FY29 targets"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "slightly_increasing — 1.70% (Dec 2025) to 1.99% (Mar 2026)",
+    "institutional_trend": "neutral_to_bearish — FII stake fell from 22.83% to 22.34%; DII marginal uptick",
+    "anchor_activity": "Clearsky Investment Holdings marginally reduced stake (9.77% → 9.73%)",
+    "overall_signal": "Institutional ownership remains meaningful but incremental flows are cautious; no strong accumulation yet."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Cost of funds can trend below 10.5% with scale and diversification",
+      "Asset quality remains stable during portfolio churn",
+      "Embedded finance can scale rapidly without credit blow-up"
+    ],
+    "at_risk_assumptions": [
+      "Near-term RoA expansion to >1.7% — timelines pushed out to FY29"
+    ],
+    "new_positives": [
+      "Financing margin inflection in Q4 FY26",
+      "Positive operating cash flow after years of stress"
+    ],
+    "new_negatives": [
+      "Reported ROE slipped to ~6% despite scale"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "Stock rebounded from ~₹80 lows to ~₹99 but remains well below 52-week high of ₹193, indicating selective optimism capped by profitability concerns.",
+    "fundamental_drivers": [
+      {
+        "reason": "Margin inflection improves earnings quality",
+        "evidence": "Financing margin expanded to 12% in Mar 2026 vs 7% in Dec 2025",
+        "impact": "bullish"
+      },
+      {
+        "reason": "ROE remains sub-par",
+        "evidence": "FY26 ROE ~6% despite AUM ~₹15,500 Cr",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Leverage remains high",
+        "evidence": "Debt/equity at 3.71x in FY26",
+        "impact": "neutral"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "NBFC sector sentiment cautious",
+        "evidence": "MSME lenders facing macro and unsecured credit concerns",
+        "impact": "neutral"
+      },
+      {
+        "reason": "Governance and promoter ownership overhang",
+        "evidence": "Promoter stake still <2%",
+        "impact": "bearish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is pricing in early operational improvements but is not yet willing to re-rate without visible RoA/RoE delivery; fundamentals are improving faster than reported returns."
+  },
+  "updated_conviction": {
+    "score": "8",
+    "previous_action_recommendation": "Accumulate on dips below ₹95",
+    "updated_action": "Add",
+    "action_rationale": "Q4 FY26 materially de-risks the downside by demonstrating margin and funding cost inflection while asset quality holds. With valuation still ~0.53x P/B (₹98 vs BV ₹187), risk–reward remains favourable for patient investors.",
+    "price_levels": {
+      "add_below": "₹100",
+      "trim_above": "₹150",
+      "stop_loss": "₹75"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Gradual improvement in reported profitability as cost savings begin to flow and focus vertical mix increases; AUM likely flattish by design.",
+    "key_monitorables": [
+      "Cost of borrowings trending below 10%",
+      "Quarterly RoA moving toward >1.2% in FY27",
+      "GNPA remaining <3% during run-down of non-focus book"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of RoA >1.5% with stable leverage",
+    "thesis_downgrade_trigger": "Funding costs reverts above 10.5% or GNPA spikes above 4%"
+  },
+  "one_line_summary": "Q4 FY26 shows clear margin and funding-cost inflection with stable asset quality; thesis strengthened — continue adding below ₹100."
+}

@@ -1,0 +1,95 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The core thesis remains intact as the company delivered steady YoY growth in the latest reported quarter (Sep 2025 revenue ₹76 Cr vs ₹68 Cr in Sep 2024, +11.8%) with EBITDA margins holding at ~13%, broadly in line with the long-term 13.5–14% target. While growth is not yet accelerating, management reiterated FY26 revenue ambition (~₹160–175 Cr earlier) and pilots (Uber, intercity buses) are progressing as guided. Balance sheet strength, stable promoter holding (52.24%), and resilient B2B margins continue to provide downside protection, even as execution complexity caps near-term upside.",
+  "results_assessment": {
+    "quarter": "Sep 2025",
+    "revenue_vs_expectation": "met — revenue ₹76 Cr vs ₹68 Cr in Sep 2024 (+11.8% YoY), broadly tracking the run-rate needed for FY26 guidance",
+    "margin_trend": "stable — OPM 13% in Sep 2025 vs 12% in Sep 2024",
+    "profit_growth_yoy": "Net profit flat to marginally lower — ₹5 Cr in Sep 2025 vs ₹5 Cr in Sep 2024 (EPS ₹3.16 vs ₹3.10)",
+    "profit_growth_qoq": "down QoQ — PAT ₹5 Cr vs ₹6 Cr in Mar 2025 (EPS ₹3.16 vs ₹3.62)",
+    "surprise_factor": "No major surprise; margins held up despite seasonal softness, but profit growth lagged revenue due to higher depreciation and operating costs",
+    "commentary": "The quarter reflects typical H1 seasonality with moderate revenue growth and stable margins. While not a breakout quarter, it shows resilience of the core B2B business and discipline in cost control during pilot scaling."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE ~19.7% vs FY24 ~23% — slightly lower but still healthy (annual)",
+    "roe_trend": "FY25 ROE ~16.0% vs FY24 ~17–18% — marginal moderation (annual)",
+    "debt_equity": "0.16 (annual, conservative)",
+    "working_capital_days": "41 days in FY25 vs 58 days in FY24 — improvement",
+    "cash_flow_from_operations": "FY25 CFO ₹16 Cr, positive and improved vs ₹4 Cr in FY24",
+    "commentary": "Annual metrics continue to indicate a healthy, conservative financial profile with strong ROCE, improving working capital efficiency, and robust operating cash flows."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Maintain EBITDA margins ~13.5–14% despite new pilots",
+        "quarter_promised": "Jun 2025",
+        "status": "on_track",
+        "evidence": "OPM at 13% in Sep 2025 vs 12% in Sep 2024; TTM OPM ~13%"
+      },
+      {
+        "promise": "Start Uber fleet pilot with ~25–30 vehicles",
+        "quarter_promised": "Jun 2025",
+        "status": "delivered",
+        "evidence": "Management confirmed 25–30 Uber cars live in Nov 2025 transcript"
+      }
+    ],
+    "new_developments": [
+      "Intercity bus operations initiated on Mumbai–Goa route with FlixBus",
+      "Management targeting scale-up of Uber fleet toward 100–200 cars over FY26",
+      "Ongoing discussions for government mobility contracts (e.g., ONGC)"
+    ],
+    "red_flags": [
+      "H1 growth remains modest; heavy reliance on H2 seasonality to meet full-year targets"
+    ],
+    "inconsistencies": [
+      "Revenue ambition reiterated qualitatively, but no precise quarterly guidance given for H2 FY26"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "increasing — 52.24% in Mar 2026 vs 51.90% in Mar 2025",
+    "institutional_trend": "neutral — no FII/DII entry; key public investors largely stable with marginal trims",
+    "anchor_activity": "Ashish Kacholia marginally reduced from 3.63% to 3.60%; Madhulika Agarwal stable at 3.63%",
+    "overall_signal": "Smart money appears patient rather than aggressively accumulating, consistent with a hold/accumulate-on-dips stance."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Core B2B business can sustain ~13%+ EBITDA margins even during seasonal softness",
+      "Balance sheet remains conservative with low leverage and strong liquidity"
+    ],
+    "at_risk_assumptions": [
+      "FY26 revenue acceleration depends heavily on H2 execution and scaling of new pilots"
+    ],
+    "new_positives": [
+      "Promoter stake ticked up slightly, improving alignment",
+      "Improved working capital cycle and operating cash flows"
+    ],
+    "new_negatives": [
+      "QoQ profit decline highlights sensitivity to seasonality and cost absorption"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate on dips",
+    "updated_action": "Hold",
+    "action_rationale": "Results were broadly in line with expectations but lacked upside surprise, while management execution remains credible. With the stock trading at low multiples but growth still back-ended to H2, the prudent action is to hold and add only on meaningful corrections.",
+    "price_levels": {
+      "add_below": "₹60",
+      "trim_above": "₹100",
+      "stop_loss": "₹50"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "H2 quarters should show sequential revenue improvement as seasonal headwinds ease and pilot contributions rise modestly.",
+    "key_monitorables": [
+      "Quarterly revenue >₹45 Cr confirming H2 acceleration",
+      "EBITDA margin sustained above 13%",
+      "Uber fleet scale-up beyond 50+ active cars with stable margins"
+    ],
+    "thesis_upgrade_trigger": "Clear evidence of accelerated H2 growth with margins ≥14% and visible scaling of new verticals",
+    "thesis_downgrade_trigger": "Two consecutive quarters of EBITDA margin <12% or visible slippage from FY26 revenue trajectory"
+  },
+  "one_line_summary": "Sep 2025 results were steady with ~12% YoY revenue growth and stable margins; thesis intact but dependent on H2 execution — hold and accumulate only on dips below ₹60."
+}

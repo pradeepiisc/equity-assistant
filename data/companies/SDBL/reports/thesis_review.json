@@ -1,0 +1,98 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The core long-term thesis of regional scale-up remains intact, but the latest quarter shows a sharp near-term deterioration in earnings delivery. Dec 2025 revenue declined 16.8% YoY (₹250.6 Cr vs ₹301.1 Cr) and PAT collapsed 74% YoY (₹5.5 Cr vs ₹21.5 Cr), materially below normalized expectations. While promoter confidence remains high (39.43% holding), execution volatility and guidance credibility issues are now more pronounced, weakening the risk-reward in the near term.",
+  "results_assessment": {
+    "quarter": "Dec 2025",
+    "revenue_vs_expectation": "missed — revenue ₹250.6 Cr vs implied quarterly run-rate of ~₹400 Cr needed to achieve FY26E ₹1,600 Cr",
+    "margin_trend": "compressing — OPM fell to 7.76% vs 14.87% in Sep 2025 and 12.06% in Dec 2024",
+    "profit_growth_yoy": "PAT down 74% YoY — ₹5.49 Cr (Dec 2025) vs ₹21.52 Cr (Dec 2024); EPS ₹0.22 vs ₹0.97",
+    "profit_growth_qoq": "PAT down 72% QoQ — ₹5.49 Cr vs ₹19.50 Cr in Sep 2025; EPS ₹0.22 vs ₹0.92",
+    "surprise_factor": "Negative — sharp margin collapse and interest cost spike (₹7.52 Cr vs ₹4.91 Cr QoQ)",
+    "commentary": "The quarter reflects acute stress from volume weakness and operating deleverage. Despite stable annual margins, quarterly volatility has increased materially, raising concerns on earnings visibility."
+  },
+  "annual_metrics": {
+    "roce_trend": "ROCE stable at ~18% (FY25 vs FY24)",
+    "roe_trend": "ROE stable at ~16.2% (FY25 vs ~15% FY24)",
+    "debt_equity": "0.24 (annual)",
+    "working_capital_days": "Not explicitly disclosed; CCC ~78 days (unchanged)",
+    "cash_flow_from_operations": "FY25 CFO ₹42 Cr — positive but weak vs PAT (OCF/PAT ~0.4)",
+    "commentary": "Annual return ratios and leverage remain acceptable, but weak cash conversion continues to cap balance-sheet quality improvement."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "defensive",
+    "key_promise_tracker": [
+      {
+        "promise": "H2 FY26 recovery post Karnataka excise disruption",
+        "quarter_promised": "Q2 FY26",
+        "status": "on_track",
+        "evidence": "Management expects ~₹800 Cr H2 revenue; Oct performance in Karnataka improved (Q2 FY26 transcript)"
+      },
+      {
+        "promise": "UP Phase-1 commissioning by June 2026",
+        "quarter_promised": "Q2 FY26",
+        "status": "on_track",
+        "evidence": "Management reiterated June 2026 commissioning timeline (Q2 FY26 transcript)"
+      }
+    ],
+    "new_developments": [
+      "Entry into Tamil Nadu with ~2% overall market share in 6 months",
+      "Launch of new beer brand Sunny Beaches with rapid outlet ramp-up",
+      "IMFL premium focus with Mahavat and single malt plans"
+    ],
+    "red_flags": [
+      "Repeated justification of misses via regulatory factors without quantified mitigation",
+      "Sharp quarter-on-quarter margin volatility"
+    ],
+    "inconsistencies": [
+      "High margin commentary (15% EBITDA in Q2 FY26) not reflected in Dec 2025 quarter numbers"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "increasing — 39.43% as of Mar 2026",
+    "institutional_trend": "neutral — FII holding low at 1.20%, DII absent",
+    "anchor_activity": "Dolly Khanna reduced stake from 2.07% to 1.49%",
+    "overall_signal": "Promoters are accumulating, but smart public money is cautious rather than aggressively adding."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Balance sheet leverage remains comfortable (~0.24 D/E)",
+      "Promoter commitment remains strong via steady stake increase"
+    ],
+    "at_risk_assumptions": [
+      "Smooth earnings compounding with limited quarterly volatility",
+      "EBITDA margin stability at 12–13% on a quarterly basis"
+    ],
+    "new_positives": [
+      "Improved realizations in beer and IMFL in H1 FY26",
+      "Geographic diversification into TN and proposed UP ramp"
+    ],
+    "new_negatives": [
+      "Severe Dec 2025 margin and profit collapse",
+      "Rising interest and depreciation burden impacting PAT"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": "6",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "While long-term capacity and promoter confidence support staying invested, the latest quarter highlights elevated execution and earnings risk. Until revenue growth resumes consistently and margins normalize, incremental capital deployment is not justified.",
+    "price_levels": {
+      "add_below": "80",
+      "trim_above": "130",
+      "stop_loss": "60"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Sequential recovery expected in Q1–Q2 FY27 driven by Karnataka normalization and Odisha strength, per management commentary.",
+    "key_monitorables": [
+      "Two consecutive quarters of YoY revenue growth resumption",
+      "Quarterly EBITDA margin sustain above 12%",
+      "UP Phase-1 commissioning milestone by June 2026"
+    ],
+    "thesis_upgrade_trigger": "Clear evidence of sustained YoY growth with stable margins post-regulatory disruptions",
+    "thesis_downgrade_trigger": "EBITDA margin below 11% for another quarter or material delay in UP commissioning"
+  },
+  "one_line_summary": "Dec 2025 saw a sharp earnings miss with 74% YoY PAT decline; thesis weakening near term — hold and await execution recovery before adding."
+}

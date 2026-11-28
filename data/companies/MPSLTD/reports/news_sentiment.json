@@ -1,0 +1,53 @@
+{
+  "overall_sentiment": "negative",
+  "news_breakdown": [
+    {
+      "title": "TAURIAN MPS LIMITED Share Price Today - Live TAURIAN Stock Price for NSE/BSE",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Provides live share price and trading information for MPS Ltd without reporting any new company-specific development."
+    },
+    {
+      "title": "MPS Ltd Sets May 18 Date for FY26 Earnings Call",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "MPS Ltd announced that it will hold its FY26 earnings call on May 18."
+    },
+    {
+      "title": "MPS Ltd. is Rated Sell by MarketsMOJO",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "MarketsMOJO issued a sell rating on MPS Ltd based on its internal assessment."
+    },
+    {
+      "title": "MPS Limited Company Secretary resigns effective August 28",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "MPS Ltd disclosed that its Company Secretary has resigned, with the resignation effective August 28."
+    },
+    {
+      "title": "MPS Ltd. Valuation Shifts to Very Expensive Amid Mixed Market Returns",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "MarketsMOJO flagged MPS Ltd as very expensive on valuation metrics amid mixed broader market performance."
+    }
+  ],
+  "key_themes": [
+    "management change",
+    "upcoming earnings communication"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "MarketsMOJO sell rating on MPS Ltd — analyst opinion with no new confirmed company event.",
+    "MarketsMOJO valuation commentary labeling MPS Ltd as very expensive — valuation opinion, not a factual company development."
+  ],
+  "summary": "The only material confirmed development for MPS Ltd in the recent news flow is the resignation of the Company Secretary effective August 28, which is a negative management-related signal. The announcement of the FY26 earnings call date is routine and neutral in impact. The remaining news flow is dominated by analyst ratings and valuation commentary, which do not constitute confirmed company events. Overall, factual news is limited and skewed slightly negative due to the management exit."
+}

@@ -1,0 +1,18 @@
+{
+  "symbol": "IVALUE",
+  "name": "Ivalue Infosolutions Ltd",
+  "exchange": "NSE",
+  "screener_url": "https://www.screener.in/company/IVALUE/",
+  "industry_tag": "",
+  "business_description": "Ivalue Infosolutions Ltd operates as a value‑added distributor and solutions provider for enterprise IT, primarily aggregating and reselling technology software and related services. It earns revenue by selling third‑party IT solutions (typically on license or subscription) along with associated implementation, support, and solution enablement services to corporate customers.",
+  "key_products": [
+    "Enterprise software licenses and subscriptions (third‑party IT solutions)",
+    "Implementation, support, and solution enablement services"
+  ],
+  "input_sensitivity": "Cost risks are driven by vendor pricing terms, foreign exchange movements on imported software licenses, and employee costs for pre‑sales and support teams. Revenue demand is directly linked to enterprise IT spending cycles, especially discretionary budgets for technology upgrades and digital infrastructure investments.",
+  "output_industries": [
+    "Enterprise IT Solutions Distribution & Services"
+  ],
+  "output_note": "Mid‑to‑large enterprises pay the company for packaged third‑party IT software licenses along with related implementation and support services.",
+  "fetched_date": "2026-05-11T16:16:28.290329"
+}

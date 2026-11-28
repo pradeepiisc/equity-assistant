@@ -1,0 +1,132 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The Q4 FY26 results materially missed on profitability despite a sharp YoY revenue jump, with OPM slipping to ~5.2% and PAT nearly wiping out, directly contradicting expectations of operating leverage from higher volumes. Annual ROCE has collapsed to ~2% in FY26 (vs ~7% in FY25), confirming that heavy capex is still not translating into returns. While management’s long-term growth ambition remains aggressive, near-term execution (margins, cash flows, returns) has further deteriorated, weakening the original thesis which was already cautious.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — Revenue ₹347.0 Cr vs ₹314.8 Cr in Mar 2025 (+10.2% YoY), broadly in line with management commentary of strong Q4 volumes",
+    "margin_trend": "compressing — OPM fell to 5.20% in Mar 2026 vs 7.64% in Mar 2025",
+    "profit_growth_yoy": "PAT declined sharply — Mar 2026 PAT ₹-0.13 Cr vs Mar 2025 PAT ₹9.87 Cr",
+    "profit_growth_qoq": "QoQ deterioration — Mar 2026 PAT ₹-0.13 Cr vs Dec 2025 PAT ₹-4.75 Cr (loss narrowed but still negative)",
+    "surprise_factor": "Negative — margin erosion due to inventory write-downs, aggressive pricing, and higher depreciation despite higher volumes",
+    "commentary": "Top-line growth was encouraging, but profitability quality was weak. Margin compression and near-zero PAT despite scale-up highlight continued pricing pressure and under-absorption of fixed costs."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE ~2% vs FY25 ~7%",
+    "roe_trend": "FY26 ROE ~0.9% vs FY25 ~3.9%",
+    "debt_equity": "0.15x (FY26)",
+    "working_capital_days": "CCC worsened to ~58 days in FY26 vs ~46 days in FY25",
+    "cash_flow_from_operations": "Positive but weak — FY26 CFO ₹35 Cr vs ₹29 Cr in FY25; still inadequate vs capex",
+    "commentary": "Annual metrics deteriorated meaningfully, with ROCE/ROE collapsing and free cash flow remaining negative, underscoring weak capital efficiency despite balance-sheet leverage remaining manageable."
+  },
+  "management_consistency": {
+    "guidance_delivery": "missed",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Margin recovery with operating leverage",
+        "quarter_promised": "FY26",
+        "status": "missed",
+        "evidence": "OPM declined to ~6% in FY26 vs ~8% in FY25; Q4 FY26 OPM only 5.2%"
+      },
+      {
+        "promise": "Kisan Mouldings margin breakeven",
+        "quarter_promised": "FY26",
+        "status": "delayed",
+        "evidence": "Management admitted Kisan was barely EBITDA positive in FY26"
+      }
+    ],
+    "new_developments": [
+      "Aggressive FY31 target of ₹5,000 Cr revenue (~35% CAGR)",
+      "Renewal of brand ambassador Amitabh Bachchan",
+      "Group Chairman Sanjay Gupta joining the Board"
+    ],
+    "red_flags": [
+      "Repeated deferral of margin normalization",
+      "Dependence on aggressive pricing hurting profitability"
+    ],
+    "inconsistencies": [
+      "Strong confidence in FY27 growth despite FY26 margin and ROCE collapse"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "increasing — 51.72% in Mar 2026 vs ~46.8% in Dec 2025",
+    "institutional_trend": "bearish — FII fell to 2.22%, DII down to 10.77% in Mar 2026",
+    "anchor_activity": "Mukul Mahavir Agrawal continues to hold ~3.4%",
+    "overall_signal": "Promoter confidence has improved, but institutions are reducing exposure, indicating mixed-to-negative smart money sentiment."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Industry demand recovery remains cyclical and volatile",
+      "Low pricing power in a competitive PVC pipes market"
+    ],
+    "at_risk_assumptions": [
+      "Near-term operating leverage from higher utilization",
+      "Timely margin normalization to 8–9%"
+    ],
+    "new_positives": [
+      "Promoter stake increase above 50%",
+      "Visible volume traction in Q4 FY26"
+    ],
+    "new_negatives": [
+      "Sharp ROCE deterioration to ~2%",
+      "Inventory write-downs and aggressive discounting"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "The stock has rallied to ~₹523, near its 52-week high, despite weak profitability, indicating optimism-driven upside but with a valuation ceiling forming.",
+    "fundamental_drivers": [
+      {
+        "reason": "Revenue growth rebound in Q4 FY26",
+        "evidence": "Mar 2026 revenue ₹347 Cr vs ₹315 Cr in Mar 2025 (+10.2% YoY)",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Margin and earnings collapse",
+        "evidence": "OPM 5.2% and PAT ₹-0.13 Cr in Mar 2026",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Weak capital efficiency",
+        "evidence": "FY26 ROCE ~2% vs FY25 ~7%",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Long-term growth narrative and group backing",
+        "evidence": "Management guiding ₹5,000 Cr revenue by FY31; Sanjay Gupta joining Board",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Retail and momentum interest",
+        "evidence": "Stock trading near 52-week high despite P/E >300x",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market is clearly ahead of fundamentals, pricing in a sharp FY27–FY28 recovery in margins and utilization that is not yet visible in earnings or returns."
+  },
+  "updated_conviction": {
+    "score": "4",
+    "previous_action_recommendation": "Reduce",
+    "updated_action": "Trim",
+    "action_rationale": "Despite revenue growth and promoter buying, the collapse in margins, ROCE, and PAT alongside extreme valuation (>300x P/E) materially worsens risk–reward. Capital should be protected until profitability and returns show concrete recovery.",
+    "price_levels": {
+      "add_below": "₹300",
+      "trim_above": "₹480",
+      "stop_loss": "₹360"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Management guides for strong Q1 FY27 revenue (~₹400 Cr), but margins likely to remain under pressure due to aggressive pricing and PVC volatility.",
+    "key_monitorables": [
+      "EBITDA margin >7% in Q1–Q2 FY27",
+      "Kisan Mouldings EBITDA breakeven confirmation",
+      "Working capital cycle improvement below 45 days"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of EBITDA margin above 9% with improving ROCE",
+    "thesis_downgrade_trigger": "Sustained margins below 6% or further ROCE decline despite volume growth"
+  },
+  "one_line_summary": "Q4 FY26 delivered volume growth but profit collapse and ROCE erosion; thesis weakening — trim at current levels and wait for margin proof before re‑entering."
+}

@@ -1,0 +1,33 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "No sector peer valuation data has been provided, so relative P/E, P/B, and EV/EBITDA comparisons cannot be established. On a standalone basis, HCC trades at ~30x P/E despite volatile earnings and negative ROE, suggesting valuation already factors in turnaround expectations."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available",
+    "earnings_growth_rank": "not available",
+    "commentary": "Peer growth data is unavailable, preventing a formal ranking. On an absolute basis, HCC’s revenues have declined steadily from FY22 to FY25, while earnings have turned positive but remain inconsistent, indicating a fragile recovery rather than strong growth."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available",
+    "pat_margin_rank": "not available",
+    "roe_rank": "not available",
+    "commentary": "Without peer margin data, relative efficiency cannot be ranked. Internally, HCC’s operating margins have improved in recent quarters, but PAT margins and ROE remain weak, reflecting high interest burden and a still-stressed balance sheet."
+  },
+  "competitive_position": {
+    "moat_assessment": "weak moat",
+    "key_differentiators": [
+      "Long operating history and experience in complex infrastructure and EPC projects",
+      "Improving operating margins and ROCE following balance sheet deleveraging",
+      "Reduced debt levels compared to historical peak"
+    ],
+    "threats_from_peers": [
+      "Larger EPC players with stronger balance sheets and consistent profitability",
+      "Peers with superior execution track records and access to cheaper capital"
+    ]
+  },
+  "summary": "Due to the absence of peer data, a full relative comparison is limited. Based on available information, HCC appears to be a turnaround-driven investment rather than a clear peer-beater. While operating performance and ROCE have improved, revenue contraction, volatile profits, and negative ROE weaken its relative appeal. The current valuation seems to discount much of the recovery, making HCC a higher-risk choice unless earnings stability improves meaningfully. Investors may prefer peers with stronger balance sheets and consistent growth, if available."
+}

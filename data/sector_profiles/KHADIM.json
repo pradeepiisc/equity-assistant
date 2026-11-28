@@ -1,0 +1,18 @@
+{
+  "symbol": "KHADIM",
+  "name": "Khadim India Ltd",
+  "exchange": "NSE",
+  "screener_url": "https://www.screener.in/company/KHADIM/",
+  "industry_tag": "",
+  "business_description": "Khadim India Ltd designs, manufactures (largely through outsourced vendors), and retails affordable footwear under its own brand. It makes money by selling shoes and sandals directly to consumers through a network of company-owned and franchise retail stores, along with online channels.",
+  "key_products": [
+    "Branded footwear (shoes, sandals, slippers)",
+    "Footwear accessories"
+  ],
+  "input_sensitivity": "Cost risks include prices of leather and synthetic materials, outsourced manufacturing costs, retail rentals, labour expenses, and interest costs given low interest coverage. Revenue demand is directly sensitive to domestic discretionary consumer spending, urban and semi-urban footfall, and overall retail consumption trends in India.",
+  "output_industries": [
+    "Footwear Retail & Branded Footwear"
+  ],
+  "output_note": "Individual consumers pay the company for branded footwear purchased through Khadim-owned stores, franchise outlets, and online platforms.",
+  "fetched_date": "2026-05-06T18:15:34.490034"
+}

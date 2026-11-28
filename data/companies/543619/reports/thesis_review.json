@@ -1,0 +1,128 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The core growth thesis remains intact as Mar 2026 delivered strong YoY revenue growth of 72.6% (₹129 Cr vs ₹75 Cr in Mar 2025) and PAT growth of ~79% (₹25 Cr vs ₹14 Cr), broadly validating the 40–50% CAGR guidance. Margins surprised positively with OPM expanding to 30%, above the guided 22–25% band, strengthening earnings quality. However, worsening working capital (WC days 228 vs 194 in FY25) and sharply negative FY26 CFO (-₹55 Cr) continue to cap conviction despite operational strength.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "beat — ₹129 Cr vs implied quarterly run-rate expectation of ~₹45–50 Cr based on FY26E ₹180 Cr",
+    "margin_trend": "expanding — OPM 30% in Mar 2026 vs 20% in Mar 2025",
+    "profit_growth_yoy": "PAT up ~79% YoY — ₹25 Cr in Mar 2026 vs ₹14 Cr in Mar 2025; EPS ₹23.96 vs ₹14.24",
+    "profit_growth_qoq": "PAT up ~56% QoQ — ₹25 Cr in Mar 2026 vs ₹16 Cr in Sep 2025; EPS ₹23.96 vs ₹15.86",
+    "surprise_factor": "Positive margin surprise with OPM at 30%, well above management’s guided 22–25% range",
+    "commentary": "Results were strong across all operating metrics with clear acceleration in revenue and profits. The quality of earnings improved at the P&L level, but cash conversion remains weak, tempering the overall result quality."
+  },
+  "annual_metrics": {
+    "roce_trend": "ROCE declined to 30.6% in FY26 vs 36.8% in FY25 (annual)",
+    "roe_trend": "ROE moderated to 25.8% in FY26 vs 27.4% in FY25 (annual)",
+    "debt_equity": "0.26 in FY26",
+    "working_capital_days": "228 days in FY26 vs 194 days in FY25",
+    "cash_flow_from_operations": "FY26 CFO at -₹55 Cr vs -₹7 Cr in FY25 — deterioration",
+    "commentary": "While profitability metrics remain healthy, capital efficiency weakened in FY26 due to higher debt and stretched working capital, increasing balance-sheet risk despite growth."
+  },
+  "management_consistency": {
+    "guidance_delivery": "delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Maintain 40–50% revenue CAGR",
+        "quarter_promised": "H1FY26",
+        "status": "on_track",
+        "evidence": "FY26 revenue ₹210 Cr vs ₹124 Cr in FY25 (+69%)"
+      },
+      {
+        "promise": "Sustain EBITDA margin at 22–25%",
+        "quarter_promised": "FY25",
+        "status": "delivered",
+        "evidence": "FY26 OPM at 28%, Mar 2026 quarterly OPM at 30%"
+      }
+    ],
+    "new_developments": [
+      "Order book disclosure of ₹258.27 Cr for Kavach-related orders in H2 & FY26 presentation",
+      "Expansion into Flex PCB via Fusion Electronics with stated ₹400 Cr+ revenue potential"
+    ],
+    "red_flags": [
+      "No concrete timeline shared for working capital normalization despite repeated investor focus"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — promoters at 65.57% in Mar 2026 vs ~70% in Mar 2024",
+    "institutional_trend": "neutral — FIIs negligible at 0.05%, DIIs small at 0.63%",
+    "anchor_activity": "Notable increase by retail anchors Mukul Mahavir Agrawal (to 4.20%) and Ashish Kacholia (to 1.45%)",
+    "overall_signal": "Smart retail money is accumulating, but lack of institutional participation limits rerating confidence."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Revenue growth acceleration supported by strong order execution",
+      "EBITDA margin sustainability above 22%"
+    ],
+    "at_risk_assumptions": [
+      "Improvement in working capital efficiency",
+      "Cash flow turning positive with scale"
+    ],
+    "new_positives": [
+      "OPM expansion to 30% in Mar 2026",
+      "Higher disclosure on Kavach and platform-led strategy"
+    ],
+    "new_negatives": [
+      "Sharp deterioration in cash flow and WC days",
+      "Increase in debt to fund growth"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Despite strong results, the stock is trading below its recent highs (₹2,845 high vs CMP ₹2,578) and appears range-bound as valuation and cash-flow concerns offset earnings momentum.",
+    "fundamental_drivers": [
+      {
+        "reason": "Strong earnings acceleration",
+        "evidence": "Mar 2026 revenue +72.6% YoY and PAT +79% YoY",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Margin expansion beyond guidance",
+        "evidence": "OPM at 30% in Mar 2026 vs guided 22–25%",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Deteriorating cash flow and working capital",
+        "evidence": "FY26 CFO -₹55 Cr; WC days 228 vs 194 in FY25",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Valuation overhang after sharp run-up",
+        "evidence": "Stock P/E still elevated at ~63x despite correction",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Retail-led ownership structure",
+        "evidence": "Public shareholding at 33.76% with minimal FII/DII presence",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Fundamentals remain strong, but the market is discounting cash-flow stress and execution risk, keeping valuation multiples capped despite earnings delivery."
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "While operating performance exceeded expectations, persistent working capital stress and negative cash flows argue against aggressive accumulation at current valuations.",
+    "price_levels": {
+      "add_below": "₹2,300",
+      "trim_above": "₹2,700",
+      "stop_loss": "₹1,800"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue growth to remain strong with execution of existing order book; margins expected to normalize closer to 24–26%.",
+    "key_monitorables": [
+      "Quarterly revenue sustain above ₹120 Cr",
+      "Working capital days trending below 180",
+      "Net operating cash flow turning positive"
+    ],
+    "thesis_upgrade_trigger": "Clear evidence of working capital improvement and positive CFO while maintaining >40% growth",
+    "thesis_downgrade_trigger": "Margin drop below 22% or further deterioration in cash flows"
+  },
+  "one_line_summary": "Mar 2026 results beat expectations with strong growth and margin expansion; thesis intact but cash-flow risks warrant a Hold stance at current levels."
+}

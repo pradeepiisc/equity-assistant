@@ -1,0 +1,97 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The latest quarter (Sep 2025) confirms the core elements of the bearish thesis: revenue recovery post-Amazon remains incomplete, margins are deeply negative, and losses are widening. While management has executed on channel diversification and partial revenue recovery (~75% of lost Amazon run-rate per H1 FY26 commentary), this has not yet translated into stabilised quarterly revenues or margin repair. Valuation risk has reduced with the stock falling to ₹23, but fundamentals remain weak and the turnaround is still fragile rather than proven.",
+  "results_assessment": {
+    "quarter": "Sep 2025",
+    "revenue_vs_expectation": "missed — ₹23.25 Cr vs management aspiration of returning toward ₹5–6 Cr monthly run-rate (~₹30+ Cr per quarter); revenue declined sharply",
+    "margin_trend": "compressing — OPM -16.22% in Sep 2025 vs +14.98% in Sep 2024",
+    "profit_growth_yoy": "Net loss of ₹-4.90 Cr in Sep 2025 vs profit of ₹+3.53 Cr in Sep 2024 (YoY deterioration of ~₹8.4 Cr)",
+    "profit_growth_qoq": "Loss widened marginally — ₹-4.90 Cr vs ₹-4.66 Cr in Mar 2025",
+    "surprise_factor": "Negative — sharper-than-expected YoY revenue decline (-31%) and continued margin erosion despite cost cuts",
+    "commentary": "The quarter shows that revenue recovery is uneven and profitability remains under severe pressure. Cost rationalisation has not offset low utilisation and adverse channel mix, keeping EBITDA and PAT firmly negative."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE -0.44% vs FY24 ROCE 20.95% (sharp deterioration)",
+    "roe_trend": "FY25 ROE -1.70% vs FY24 ROE positive (prior year profitable)",
+    "debt_equity": "0.18x",
+    "working_capital_days": "FY25 ~221 days vs FY24 ~222 days (elevated, no improvement)",
+    "cash_flow_from_operations": "FY25 CFO ₹-6.61 Cr (negative, though improved from FY24 ₹-21.47 Cr)",
+    "commentary": "Annual metrics underline balance-sheet stress: profitability has flipped negative, working capital remains stretched, and cash flows are still negative despite equity funding."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "cautious",
+    "key_promise_tracker": [
+      {
+        "promise": "Recover 65–75% of Amazon-led revenue loss via diversified channels",
+        "quarter_promised": "H1 FY26",
+        "status": "delivered",
+        "evidence": "Management stated ~75% recovery of lost monthly run-rate via D2C, B2B and enterprise channels (H1 FY26 call)"
+      },
+      {
+        "promise": "Control cash burn through cost rationalisation",
+        "quarter_promised": "H1 FY26",
+        "status": "on_track",
+        "evidence": "40%+ workforce reduction and lower employee costs disclosed, but EBITDA remains negative"
+      }
+    ],
+    "new_developments": [
+      "R2 certification received enabling direct sourcing from large corporates",
+      "Inventory reduced by ~₹5 Cr sequentially per management commentary"
+    ],
+    "red_flags": [
+      "Continued inventory write-offs of older-generation products",
+      "High dependence on marketing-led recovery with uncertain ROI"
+    ],
+    "inconsistencies": [
+      "Earlier confidence on margin normalisation contrasts with continued OPM deterioration in Sep 2025"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — 61.03% in Mar 2026 vs 69.35% in Mar 2024",
+    "institutional_trend": "bearish signal — gradual DII trimming, no FII presence",
+    "anchor_activity": "Pegasus Growth Fund marginally increased; Augmenta Value Trust reduced",
+    "overall_signal": "Smart money remains cautious, with no broad-based institutional accumulation."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Business recovery is margin-dilutive due to channel mix and low utilisation",
+      "Inventory intensity remains a structural risk"
+    ],
+    "at_risk_assumptions": [
+      "Assumption of steady quarterly revenue climb back to pre-Amazon levels",
+      "Near-term EBITDA breakeven expectations"
+    ],
+    "new_positives": [
+      "Stock price correction to ₹23 reduces valuation excess",
+      "R2 certification strengthens long-term enterprise sourcing potential"
+    ],
+    "new_negatives": [
+      "Sep 2025 revenue declined 31% YoY, showing recovery is not linear",
+      "Promoter holding continues to drift lower"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": "5",
+    "previous_action_recommendation": "Sell / Reduce",
+    "updated_action": "Hold",
+    "action_rationale": "At ~₹23, the stock now trades within the earlier fair value band (₹18–32), reducing immediate downside from valuation alone. However, weak quarterly execution and lack of margin recovery prevent a positive re-rating case; hence holding with tight monitoring is prudent rather than adding.",
+    "price_levels": {
+      "add_below": "₹18",
+      "trim_above": "₹30",
+      "stop_loss": "₹15"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue likely to remain volatile with gradual improvement driven by D2C and B2B, but EBITDA expected to stay negative due to marketing spend and low utilisation.",
+    "key_monitorables": [
+      "Quarterly revenue stabilisation above ₹25–27 Cr",
+      "OPM improvement toward -5% or better",
+      "Inventory days reducing below 300"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of positive EBITDA with inventory days <200",
+    "thesis_downgrade_trigger": "Further YoY revenue decline or fresh inventory write-offs >₹2 Cr"
+  },
+  "one_line_summary": "Sep 2025 results show sharp YoY decline and deeper losses; valuation risk has eased but turnaround remains unproven — thesis intact, hold and monitor closely."
+}

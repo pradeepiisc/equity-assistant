@@ -1,0 +1,76 @@
+{
+  "fair_value_low": 190,
+  "fair_value_high": 300,
+  "current_price": 401.4,
+  "current_vs_fair": "Overvalued",
+  "upside_pct": -25.3,
+  "valuation_method": "Forward P/E FY27E",
+  "entry_signal": "Trim",
+  "sector_kpis": {
+    "order_book_cr": "Not formally disclosed; management commentary indicates strong visibility with repeat export and liquid-cooling orders",
+    "order_book_to_revenue_x": "~1.5–2.0x (inferred; below ideal 2.5x for project-heavy industrials)",
+    "amc_recurring_revenue_pct": "<5% (business is manufacturing-led; no meaningful AMC/service annuity disclosed)",
+    "ebitda_margin_pct": "~22–23% (FY26 run-rate driven by higher assembly and liquid-cooling mix)",
+    "key_verticals": "Industrial capex, oil & gas, energy, data centres (liquid cooling), general engineering",
+    "customer_retention_pct": "~85–90% repeat orders in value-added/export segments (management commentary)",
+    "working_capital_days": "~125–130 days (FY25; WC-intensive manufacturing/export model)",
+    "fy27e_revenue_cr": "~590",
+    "fy27e_eps": "₹6.8–7.2",
+    "pe_multiple_applied": "Base 28x, Bull 40x, Bear 20x"
+  },
+  "key_assumptions": [
+    "FY27 revenue grows ~25% YoY driven by exports, liquid-cooling scale-up and higher assembly contribution",
+    "EBITDA margins sustain at ~22.5% despite higher depreciation from recent capex",
+    "No material tariff shock or prolonged export disruption in US/EU markets"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 300,
+      "probability": "30%",
+      "description": "Liquid-cooling orders scale faster than expected, exports grow >30%, margins expand to ~24%; market assigns premium 40x FY27E EPS."
+    },
+    {
+      "name": "Base",
+      "fair_value": 240,
+      "probability": "50%",
+      "description": "Management executes stated growth plan, assemblies remain >55% of sales, margins stable; valuation at 28–30x FY27E EPS."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 190,
+      "probability": "20%",
+      "description": "Export volatility or tariff issues slow growth, operating leverage reverses; multiple compresses to ~20x."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "High dependence on export markets exposes earnings to tariff and geopolitical risk",
+    "Limited recurring AMC/service revenue reduces valuation support versus HVAC/service peers",
+    "Working-capital intensity and capex-led depreciation can pressure PAT in a slowdown"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock corrects closer to ₹220–240 with earnings visibility intact",
+      "Clear disclosure of long-term liquid-cooling order book and repeat global customers"
+    ],
+    "exit": [
+      "Sustained order slowdown or margin drop below 20%",
+      "Aggressive pricing or technology displacement by large global hose/flow-solution players"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EPS estimated at ~₹7 based on ~₹590 Cr revenue and ~22.5% EBITDA margin",
+      "Current price implies >55x FY27E EPS, well above justified 28–40x range",
+      "EV/EBITDA at current levels is >30x FY27E, versus fair 18–25x for manufacturing-led industrials"
+    ],
+    "qualitative": [
+      "Aeroflex is a high-quality exporter transitioning to value-added assemblies and liquid cooling, supporting structurally better margins",
+      "However, unlike HVAC/clean-room peers, Aeroflex lacks sticky AMC/service annuity, limiting defensible premium valuation",
+      "Data-centre liquid cooling is a strong tailwind, but still a small base and execution-dependent; current market price discounts near-bull-case outcomes"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T21:32:00",
+  "sector_prompt_used": "industrial_systems"
+}

@@ -1,0 +1,136 @@
+{
+  "thesis_status": "strengthened",
+  "thesis_status_rationale": "Q4 FY26 results materially exceeded the original growth thesis, with revenue at ₹480 Cr (+40% YoY) taking FY26 growth to 46% vs the earlier 28–30% guidance. Margins held within the guided band (Q4 OPM 11.8%, FY26 EBITDA 10.8%) despite rapid scale-up, validating the high-mix EMS strategy. Order book expanded to ₹2,196 Cr (+25% YoY) with ~14 months visibility, while ROCE improved sharply to ~20%, strengthening the quality of growth. The only offset is valuation, which has moved well above base fair value, making incremental returns more execution-dependent.",
+  "results_assessment": {
+    "quarter": "Mar 2026 (Q4 FY26)",
+    "revenue_vs_expectation": "beat — Q4 revenue ₹480 Cr vs ~₹400 Cr implied quarterly run-rate; YoY +40% (₹343 Cr in Mar 2025)",
+    "margin_trend": "stable — Q4 OPM 11.8% vs 12.1% in Mar 2025 (−21 bps), within guided 11–12%",
+    "profit_growth_yoy": "PAT +69.5% YoY — ₹41 Cr in Mar 2026 vs ₹24 Cr in Mar 2025; EPS ₹6.16 vs ₹3.67",
+    "profit_growth_qoq": "PAT +24% QoQ — ₹41 Cr in Mar 2026 vs ₹33 Cr in Dec 2025; EPS ₹6.16 vs ₹4.88",
+    "surprise_factor": "Positive — quarterly revenue crossed ₹450 Cr ahead of expectations; order book higher than previously disclosed ₹2,016 Cr",
+    "commentary": "Results reflect a clean beat on growth with margins holding steady despite rapid execution. Profit growth outpaced revenue, indicating operating leverage beginning to play out."
+  },
+  "annual_metrics": {
+    "roce_trend": "Improved — FY26 ROCE ~19.5–20.6% vs ~13% in FY25 (annual)",
+    "roe_trend": "Improved — FY26 ROE 16.9% vs ~10–11% in FY25",
+    "debt_equity": "0.30x (FY26)",
+    "working_capital_days": "Improved — ~112 days in Mar 2026 vs ~124 days in Mar 2025",
+    "cash_flow_from_operations": "Positive but weak — FY26 CFO ₹57 Cr vs ₹25 Cr in FY25",
+    "commentary": "Annual metrics show sharp improvement in capital efficiency and returns, though free cash flow remains constrained by working capital intensity."
+  },
+  "management_consistency": {
+    "guidance_delivery": "delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Deliver ~28–30% FY26 revenue growth",
+        "quarter_promised": "Q2 FY26",
+        "status": "delivered",
+        "evidence": "FY26 revenue ₹1,603 Cr, +46% YoY"
+      },
+      {
+        "promise": "Maintain gross margin at 33–35%",
+        "quarter_promised": "Q4 FY24 onward",
+        "status": "delivered",
+        "evidence": "FY26 gross margin 34.3%; Q4 FY26 33.7%"
+      },
+      {
+        "promise": "Improve ROCE via operating leverage",
+        "quarter_promised": "Q3 FY25",
+        "status": "delivered",
+        "evidence": "ROCE improved to ~20% in FY26"
+      }
+    ],
+    "new_developments": [
+      "Order book increased to ₹2,196 Cr with ~14-month execution",
+      "Semiconductor equipment program completed project readiness; revenue contribution expected FY27",
+      "Net working capital improved to ~112 days"
+    ],
+    "red_flags": [
+      "US operations still margin-dilutive at consolidated level"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing but stabilising — 44.41% in Mar 2026",
+    "institutional_trend": "bullish — DII holding increased to 26.17% (from 22.01% in Jun 2025)",
+    "anchor_activity": "Nippon India Small Cap Fund increased stake to 5.81% in Mar 2026",
+    "overall_signal": "Domestic institutions are accumulating steadily, offsetting mild FII trimming."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Ability to sustain >30% growth with high-mix EMS focus",
+      "Gross margins stable at 33–35%",
+      "Order book execution at ~45–50% annually"
+    ],
+    "at_risk_assumptions": [
+      "Meaningful free cash flow generation in near term"
+    ],
+    "new_positives": [
+      "ROCE inflection to ~20%",
+      "Order book higher than earlier disclosed level",
+      "Semiconductor equipment program moving closer to revenue phase"
+    ],
+    "new_negatives": [
+      "Valuation stretched at ~78x trailing EPS",
+      "US business still dilutive to margins"
+    ],
+    "growth_trajectory_change": "accelerating"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "Stock has rallied from sub-₹1,100 levels to ₹1,323, trading near the upper half of its 52-week range, with momentum intact but valuation acting as a near-term cap.",
+    "fundamental_drivers": [
+      {
+        "reason": "Sustained earnings acceleration",
+        "evidence": "FY26 PAT ₹113 Cr vs ₹63 Cr in FY25 (+78%); Q4 YoY PAT +69.5%",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Improving capital efficiency",
+        "evidence": "ROCE improved to ~20% in FY26 from ~13% in FY25",
+        "impact": "bullish"
+      },
+      {
+        "reason": "High valuation multiple",
+        "evidence": "Stock P/E ~78x; EV/EBITDA ~44x at CMP ₹1,323",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "China+1 and defence/rail EMS theme in favour",
+        "evidence": "Management cited EMS industry CAGR ~27% and strong rail/aerospace growth",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Domestic institutional accumulation",
+        "evidence": "DII stake increased from ~22% to ~26% over last 3 quarters",
+        "impact": "bullish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is slightly ahead of near-term fundamentals, pricing in flawless execution of FY27 growth and semiconductor optionality not yet visible in earnings."
+  },
+  "updated_conviction": {
+    "score": 8,
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "Operational performance and management execution have exceeded expectations, but the stock now trades above base fair value, limiting upside without fresh earnings upgrades.",
+    "price_levels": {
+      "add_below": "₹1,100",
+      "trim_above": "₹1,350",
+      "stop_loss": "₹900"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Q1 FY27 revenue likely to remain strong with continued order book execution; margins expected in 11–12% EBITDA range.",
+    "key_monitorables": [
+      "Quarterly revenue sustain above ₹450 Cr",
+      "Net working capital days trending below 110",
+      "Disclosure of named semiconductor anchor customer"
+    ],
+    "thesis_upgrade_trigger": "Clear FY27 guidance showing >25% growth with semiconductor revenue contribution",
+    "thesis_downgrade_trigger": "Margin slip below 9% EBITDA or order intake slowdown for two consecutive quarters"
+  },
+  "one_line_summary": "Q4 FY26 delivered a clean growth beat with strong ROCE inflection; thesis strengthened but valuation stretched — hold and add only on meaningful dips."
+}

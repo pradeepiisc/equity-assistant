@@ -1,0 +1,34 @@
+{
+  "growth_bucket": "high",
+  "growth_score": 8,
+  "trajectory": "accelerating",
+  "bottom_line_outlook": "improving",
+  "revenue_growth_signal": "Revenue growth is strong and accelerating, with consolidated revenue up ~33% YoY in Q3 FY26 and ~40% YoY for 9M FY26, driven by domestic demand and expanding exports (UAE, US, Canada, Europe) plus capacity ramp-up at Neemrana.",
+  "margin_signal": "Margins show near-term volatility due to ramp-up costs and higher employee/depreciation expenses, but consolidated EBITDA margin expanded to ~20.3% in Q3 FY26, indicating operating leverage as new capacity scales.",
+  "visibility_signal": "Growth visibility is high with a strong order pipeline, >90% utilization at legacy plants, Neemrana facility ramping toward full utilization, and repeat OEM/export customers across HVAC, railways, and industrial cooling.",
+  "management_confidence": "high",
+  "guidance_track_record": "mostly_delivers",
+  "key_growth_drivers": [
+    "Commissioning and ramp-up of Neemrana plant with ~6x capacity expansion",
+    "Export scale-up with target to raise export mix toward 30–35%",
+    "PLI incentive approval (~₹142 crore) enabling backward integration and cost efficiency"
+  ],
+  "key_risks": [
+    "Margin pressure during capacity ramp-up and higher fixed costs",
+    "Execution risk in scaling new facilities and integrating acquisitions",
+    "Exposure to cyclical HVAC demand and commodity (copper/aluminum) price volatility"
+  ],
+  "sector_tailwinds": [
+    "Structural growth in HVAC&R from infrastructure, data centers, and energy efficiency",
+    "Government support via PLI schemes and railways electrification capex"
+  ],
+  "red_flags": [],
+  "screener_insights_summary": "Screener insights indicate high capacity utilization, expanding production footprint, and diversified customer and geographic presence, supporting a strong multi-year growth trajectory despite limited public numeric disclosure.",
+  "overall_summary": "KRN is in a clear acceleration phase, with 30–60% YoY revenue growth across recent quarters and sharply higher profits (Q3 FY26 net profit +65% YoY). While standalone margins dipped temporarily due to ramp-up costs, consolidated margins improved materially, signaling operating leverage as Neemrana scales. The key catalyst is full utilization of new capacity backed by exports and PLI incentives, while the main risk remains short-term margin volatility during expansion. Overall, bottom-line momentum is improving with strong medium-term visibility.",
+  "data_quality": "rich",
+  "data_sources_used": [
+    "transcripts",
+    "ppts",
+    "screener_insights"
+  ]
+}

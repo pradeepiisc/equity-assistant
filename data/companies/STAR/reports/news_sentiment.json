@@ -1,0 +1,63 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Star Cement Limited Beat Analyst Estimates: See What The Consensus Is Forecasting For Next Year",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article notes that Star Cement reported results above analyst expectations and discusses consensus forecasts for the next year."
+    },
+    {
+      "title": "Star Cement Ltd. Valuation Shifts to Fair Amid Mixed Market Returns",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Markets Mojo revises its valuation view on Star Cement to 'fair' based on market performance, without citing new company actions."
+    },
+    {
+      "title": "STARCEMENT: Robust growth in FY 2026 with strong outlook, major CapEx, and stable margins despite cost headwinds",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "positive",
+      "one_line": "The TradingView piece provides an analytical outlook highlighting growth, capex themes, and margin commentary, not a confirmed company announcement."
+    },
+    {
+      "title": "Star Cement FY26 net profit jumps 131% to ₹39.05 billion",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Star Cement reported a 131% year-on-year increase in FY26 net profit to ₹39.05 billion."
+    },
+    {
+      "title": "Star Cement Ltd Q4 2026 Earnings Call Highlights: Strong Production",
+      "type": "management_statement",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "Management highlighted strong production performance and operational execution during the Q4 FY26 earnings call."
+    }
+  ],
+  "key_themes": [
+    "strong FY26 earnings growth",
+    "operational performance and production strength",
+    "management commentary on business performance"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [
+    {
+      "person": "Star Cement management (Q4 FY26 earnings call)",
+      "statement_summary": "Management highlighted strong production levels and solid operational performance during Q4 FY26.",
+      "signal": "bullish"
+    }
+  ],
+  "sector_tailwinds": [
+    "Strong cement demand reflected in improved production and profitability"
+  ],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Simplywall.st consensus forecast article — analyst expectations and forecasts, no new confirmed company event",
+    "Markets Mojo valuation shift — valuation opinion without new factual developments",
+    "TradingView growth and capex outlook — analytical commentary, not a confirmed company announcement"
+  ],
+  "summary": "The news flow for Star Cement is dominated by a confirmed and materially strong FY26 performance, with net profit surging 131% year-on-year, reinforcing the investment case. Management commentary from the Q4 FY26 earnings call further supports positive momentum through strong production and execution. The remaining articles are largely analyst-driven opinions and valuation views, which do not introduce new factual developments. Overall, confirmed results and management statements point to a positive near-term fundamental outlook."
+}

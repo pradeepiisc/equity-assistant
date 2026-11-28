@@ -1,0 +1,92 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The latest quarter shows strong top-line growth but a clear deterioration in profitability, with OPM falling to 8.19% in Dec 2025 versus 12.27% in Dec 2024. Net profit declined YoY despite 27.4% sales growth, indicating cost pressure and operating leverage failure. Core monitoring triggers around sub-10% margins and weak cash conversion remain unresolved, weakening confidence in the original margin-recovery-led thesis.",
+  "results_assessment": {
+    "quarter": "Dec 2025",
+    "revenue_vs_expectation": "met — revenue ₹226.93 Cr vs ₹178.19 Cr in Dec 2024 (+27.4% YoY), broadly in line with the export-led growth path assumed in the thesis",
+    "margin_trend": "compressing — OPM 8.19% in Dec 2025 vs 12.27% in Dec 2024 and 2.58% in Sep 2025",
+    "profit_growth_yoy": "Net profit ₹6.40 Cr in Dec 2025 vs ₹8.87 Cr in Dec 2024 (‑27.8% YoY); EPS ₹2.63 vs ₹3.65",
+    "profit_growth_qoq": "Net profit ₹6.40 Cr in Dec 2025 vs ‑₹5.20 Cr in Sep 2025 (sequential recovery); EPS ₹2.63 vs ‑₹2.14",
+    "surprise_factor": "Negative — profit declined YoY despite strong revenue growth, highlighting sharp margin pressure",
+    "commentary": "While revenue growth remains robust, the quality of earnings is weak. Margin compression and higher interest and depreciation costs are offsetting scale benefits, keeping profitability volatile."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE 11.9% vs FY24 ~12% (broadly flat, low for a mid-cycle expansion)",
+    "roe_trend": "FY25 ROE 8.69% vs FY24 ~9% (flat to marginally lower)",
+    "debt_equity": "0.55",
+    "working_capital_days": "CCC ~216 days, largely unchanged vs prior year (~210 days)",
+    "cash_flow_from_operations": "FY25 CFO ₹12 Cr — positive but weak and not scaling with profits",
+    "commentary": "Annual returns remain sub-par with no visible improvement in ROCE or working capital efficiency, while leverage continues to rise to fund growth."
+  },
+  "management_consistency": {
+    "guidance_delivery": "no_prior_guidance",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Sustain double-digit operating margins",
+        "quarter_promised": "Earlier FY25 commentary (implicit)",
+        "status": "missed",
+        "evidence": "OPM fell to 8.19% in Dec 2025 and TTM OPM is ~9%"
+      },
+      {
+        "promise": "Improve scale-led profitability",
+        "quarter_promised": "FY24–FY25",
+        "status": "delayed",
+        "evidence": "Revenue up 27.4% YoY but PAT down 27.8% YoY in Dec 2025"
+      }
+    ],
+    "new_developments": [],
+    "red_flags": [
+      "No management transcript or guidance available to explain margin compression",
+      "Rising interest cost (₹4.65 Cr in Dec 2025 vs ₹4.13 Cr in Dec 2024)"
+    ],
+    "inconsistencies": [
+      "Strong export-led revenue growth not translating into profit growth"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "increasing — 58.01% in Mar 2026 vs 57.95% in Dec 2025",
+    "institutional_trend": "neutral — FIIs at 0.14%, DIIs at 0.77% with no sustained accumulation",
+    "anchor_activity": "Ashish Kacholia holding steady at 5.42%, no increase",
+    "overall_signal": "Promoter confidence is positive, but lack of institutional buying limits conviction."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Export-driven revenue growth remains strong with >90% export contribution"
+    ],
+    "at_risk_assumptions": [
+      "Operating margin recovery to >10%",
+      "Improvement in working capital cycle"
+    ],
+    "new_positives": [
+      "Sequential recovery from loss in Sep 2025 to profit in Dec 2025"
+    ],
+    "new_negatives": [
+      "YoY profit decline despite strong sales growth",
+      "OPM slipping below the 10% monitoring threshold"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": "5",
+    "previous_action_recommendation": "Accumulate on dips toward ₹330–360",
+    "updated_action": "Watch",
+    "action_rationale": "The key margin and cash-flow assumptions of the thesis are under pressure, and without management guidance, visibility on recovery is low. Revenue momentum alone is insufficient to justify adding at current valuations.",
+    "price_levels": {
+      "add_below": "₹340",
+      "trim_above": "₹520",
+      "stop_loss": "₹320"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue growth likely to remain healthy, but margins are expected to stay under pressure unless cost pass-through improves.",
+    "key_monitorables": [
+      "OPM recovery above 10% in next 1–2 quarters",
+      "Net debt and interest cost trend",
+      "Working capital days improving below 200 days"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of >10% OPM with positive operating cash flow",
+    "thesis_downgrade_trigger": "Sustained OPM below 8% or further YoY profit declines despite revenue growth"
+  },
+  "one_line_summary": "Dec 2025 results delivered strong revenue growth but weak margins and lower YoY profits; thesis weakening — move to watch and add only on deep dips."
+}

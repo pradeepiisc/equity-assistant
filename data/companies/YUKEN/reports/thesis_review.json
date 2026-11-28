@@ -1,0 +1,77 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The latest quarter (Dec 2025) shows a sharp deterioration in profitability despite modest revenue growth. OPM collapsed to 7.7% from 12.0% YoY, and PAT swung to a loss of ₹-0.58 Cr versus ₹4.50 Cr in Dec 2024. With ROCE still stuck at ~11% and valuation remaining elevated (P/E ~57), the core thesis of gradual profitability improvement is under pressure.",
+  "results_assessment": {
+    "quarter": "Dec 2025",
+    "revenue_vs_expectation": "met — sales ₹111.99 Cr vs ₹106.85 Cr in Dec 2024 (+4.8% YoY), broadly in line with the low-to-mid single-digit growth trend",
+    "margin_trend": "compressing — OPM fell to 7.70% vs 12.01% in Dec 2024 and 11.96% in Sep 2025",
+    "profit_growth_yoy": "Negative — Net Profit ₹-0.58 Cr in Dec 2025 vs ₹4.50 Cr in Dec 2024 (EPS -₹0.38 vs ₹3.46)",
+    "profit_growth_qoq": "Sharp decline — Net Profit ₹-0.58 Cr vs ₹5.12 Cr in Sep 2025 (EPS -₹0.38 vs ₹3.77)",
+    "surprise_factor": "Negative — unexpected loss despite stable revenues, driven by margin compression and high tax rate (133%)",
+    "commentary": "While revenue growth remained positive, the quality of earnings deteriorated materially. Margin volatility and a swing to losses raise concerns on cost control and earnings visibility at current scale."
+  },
+  "annual_metrics": {
+    "roce_trend": "Flat — FY25 ROCE ~11.1% vs ~11% in FY24 (annual)",
+    "roe_trend": "Marginal — FY25 ROE ~8.5% vs ~8% in FY24",
+    "debt_equity": "0.33 (annual)",
+    "working_capital_days": "Not updated in latest annual data; previously elevated at ~157 days",
+    "cash_flow_from_operations": "Positive — FY25 CFO ₹49 Cr, broadly stable vs prior year",
+    "commentary": "Annual metrics show balance sheet stability but no structural improvement in returns. ROCE stagnation despite revenue growth remains a key thesis risk."
+  },
+  "management_consistency": {
+    "guidance_delivery": "no_prior_guidance",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [],
+    "new_developments": [],
+    "red_flags": [
+      "No management commentary available to explain sharp quarterly margin compression and loss"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "increasing — promoters at 58.05%",
+    "institutional_trend": "neutral — FII at 0.07%, DII at 1.21% with no meaningful accumulation",
+    "anchor_activity": "No notable entry/exit; key public investors stable",
+    "overall_signal": "Promoter stake increase is supportive, but lack of institutional buying limits conviction."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Revenue growth remains intact in low-to-mid single digits"
+    ],
+    "at_risk_assumptions": [
+      "Operating margin expansion",
+      "Sustainable profitability improvement"
+    ],
+    "new_positives": [
+      "Promoter stake increased to 58.05% with zero pledge"
+    ],
+    "new_negatives": [
+      "Quarterly loss",
+      "Sharp OPM compression to 7.7%",
+      "Earnings volatility at high valuation"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": "5",
+    "previous_action_recommendation": "Hold",
+    "updated_action": "Watch",
+    "action_rationale": "The earnings miss and margin collapse materially weaken near-term confidence, especially with ROCE still sub-12% and valuation rich. Promoter buying provides some downside support, but fundamentals need to stabilise before adding.",
+    "price_levels": {
+      "add_below": "550",
+      "trim_above": "750",
+      "stop_loss": "520"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Expect revenue to remain stable, but margins need to recover back above 10% for confidence to return",
+    "key_monitorables": [
+      "OPM recovery above 10%",
+      "Return to positive PAT in next quarter",
+      "Working capital days trending below 150"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive profitable quarters with OPM >11% and improving ROCE",
+    "thesis_downgrade_trigger": "Another loss-making quarter or ROCE slipping below 10%"
+  },
+  "one_line_summary": "Dec 2025 results saw a surprise loss and sharp margin compression; thesis weakening — move to watch mode and only consider adding below ₹550."
+}

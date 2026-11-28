@@ -1,0 +1,100 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Cryogenic OGS IPO opens for subscription",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "Cryogenic OGS launched its IPO with disclosed price band, lot size, objectives and timeline."
+    },
+    {
+      "title": "Cryogenic OGS makes bumper stock market debut; lists at 90% premium",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Shares of Cryogenic OGS listed on the BSE SME platform at around a 90% premium to the IPO price and hit the upper circuit."
+    },
+    {
+      "title": "Bumper listing! Cryogenic OGS shares list at 90% premium over IPO price",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Cryogenic OGS delivered a strong listing gain of roughly 90% over its IPO issue price on BSE SME."
+    },
+    {
+      "title": "Cryogenic OGS Honeywell deal; shares slip 2.38%",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "Cryogenic OGS entered into a deal with Honeywell, while its shares fell 2.38% in immediate market reaction."
+    },
+    {
+      "title": "Cryogenic OGS shares in focus after securing order from Emerson India",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company secured a new order from Emerson India, drawing investor attention."
+    },
+    {
+      "title": "Cryogenic OGS Limited receives ₹2.13 crore order from Emerson Measurement Systems",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Cryogenic OGS won a confirmed ₹2.13 crore order from Emerson Measurement Systems."
+    },
+    {
+      "title": "Cryogenic OGS Limited reports earnings results for FY ended March 31, 2026",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company reported its audited full-year FY26 financial results."
+    },
+    {
+      "title": "Cryogenic OGS Ltd FY26 profit surges 67% on 25% revenue jump",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Cryogenic OGS reported a 67% year-on-year increase in FY26 profit alongside 25% revenue growth."
+    },
+    {
+      "title": "Cryogenic OGS revises FY26 half-year results; full-year profit up 67%",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "The company revised its FY26 half-year numbers and reaffirmed strong full-year profit growth of 67%."
+    },
+    {
+      "title": "Cryogenic OGS Ltd seeks shareholder approval for ₹20 cr group loans, ₹10 cr deal",
+      "type": "regulatory",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "Cryogenic OGS sought shareholder approval for extending ₹20 crore in group loans and entering into a ₹10 crore transaction."
+    }
+  ],
+  "key_themes": [
+    "strong IPO and market debut",
+    "order wins from global industrial clients",
+    "robust FY26 earnings growth",
+    "related-party transactions requiring approval",
+    "strategic engagements with multinational partners"
+  ],
+  "regulatory_mentions": [
+    {
+      "topic": "Shareholder approval for group loans and transaction",
+      "implication": "Indicates related-party funding and transactions that may affect governance perception and capital allocation.",
+      "source_hint": "Whalesbook, May 4, 2026"
+    }
+  ],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Rising demand for cryogenic and gas handling equipment from industrial and energy clients",
+    "Increased capital spending by process and measurement system companies"
+  ],
+  "sector_headwinds": [
+    "Heightened scrutiny of related-party transactions in listed SMEs",
+    "Potential volatility in SME-listed stocks post-listing"
+  ],
+  "analyst_opinions_ignored": [],
+  "summary": "The news flow for Cryogenic OGS is dominated by confirmed positive company events, including a strong IPO debut, multiple order wins, and sharply improved FY26 financial performance. The ₹2.13 crore Emerson order and 67% profit growth underscore operational momentum. The only neutral factor is the request for shareholder approval for group loans and a related transaction, which introduces governance considerations. Overall, the coverage is driven by factual company developments rather than analyst opinion, supporting a constructive near-term investment narrative."
+}

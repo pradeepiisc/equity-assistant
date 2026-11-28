@@ -1,0 +1,68 @@
+{
+  "investment_thesis": "AdCounty Media Ltd presents a small-cap digital advertising growth story with improving operating leverage and a debt-light, asset-light business model. Recent quarters show strong revenue momentum (₹16.3 Cr to ₹21.0 Cr YoY) and EBITDA margin expansion to ~31%, supporting earnings scalability. The launch of the PUB-361 adtech platform and appointment of an experienced board advisor strengthen the strategic narrative, while sector tailwinds from AI-driven and publisher-focused advertising remain supportive. At ₹101.5, the stock trades below the valuation agent’s base-case fair value, implying ~35% upside, with FY27E EPS of ₹11.5–12.0 supporting re-rating potential if execution sustains. However, limited disclosure and weak competitive moat cap near-term multiples, making this a valuation-led accumulation rather than a high-conviction compounder.",
+  "key_risks": [
+    {
+      "risk": "Disclosure and earnings quality risk",
+      "detail": "Absence of balance sheet, cash flow, and return ratio data limits confidence in cash conversion and sustainability of reported profits.",
+      "severity": "high",
+      "source": "financial_snapshot / valuation_agent"
+    },
+    {
+      "risk": "Margin sustainability risk",
+      "detail": "Current ~30% EBITDA margins may face pressure as competition intensifies in digital advertising.",
+      "severity": "medium",
+      "source": "valuation_agent / peer_comparison"
+    },
+    {
+      "risk": "Weak competitive moat",
+      "detail": "Larger adtech and media peers with stronger client relationships could limit long-term pricing power.",
+      "severity": "medium",
+      "source": "peer_comparison"
+    },
+    {
+      "risk": "Small-cap liquidity and volatility",
+      "detail": "Stock has seen prolonged price weakness and remains sensitive to sentiment-driven moves.",
+      "severity": "medium",
+      "source": "news_sentiment / valuation_agent"
+    },
+    {
+      "risk": "Governance or working capital surprises",
+      "detail": "Potential receivables stress or governance issues could materially impact valuation.",
+      "severity": "low",
+      "source": "valuation_agent"
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Sustained quarterly revenue growth",
+      "detail": "Continuation of >15–18% growth with stable margins would validate FY27E estimates and support re-rating.",
+      "timeline": "medium-term (3–12 months)"
+    },
+    {
+      "catalyst": "PUB-361 platform traction",
+      "detail": "Evidence of publisher adoption or monetisation from the new adtech platform could improve growth visibility.",
+      "timeline": "medium-term (3–12 months)"
+    },
+    {
+      "catalyst": "Improved financial disclosures",
+      "detail": "Clear reporting on cash flows, balance sheet, or client concentration could reduce the valuation discount.",
+      "timeline": "near-term (0–3 months)"
+    },
+    {
+      "catalyst": "Institutional or strategic investor interest",
+      "detail": "Further credible investor participation could improve liquidity and market confidence.",
+      "timeline": "long-term (12+ months)"
+    }
+  ],
+  "monitoring_triggers": [
+    "Quarterly EBITDA margin falling below ~25%",
+    "Negative operating cash flow despite reported profitability",
+    "Price crosses ₹165 without earnings upgrades — trim position",
+    "Stock falls below ₹90 with evidence of growth slowdown",
+    "Any adverse governance or promoter-related news",
+    "Sustained revenue growth dropping below low-teens"
+  ],
+  "overall_rating": "Accumulate",
+  "action_recommendation": "Accumulate on dips in the ₹90–100 range, where the stock offers favourable risk–reward versus the ₹130 base-case fair value. Hold with a medium-term horizon, targeting gradual re-rating as growth and margins sustain. Avoid chasing above ₹165 unless earnings visibility materially improves. Closely monitor quarterly growth, margin trends, and any improvement in financial disclosures.",
+  "fair_value_summary": "Fair value range of ₹90–165 based on a weighted Forward P/E and EV/EBITDA approach. Base case centres around ~₹130, assuming mid-teens growth and ~30% EBITDA margins."
+}

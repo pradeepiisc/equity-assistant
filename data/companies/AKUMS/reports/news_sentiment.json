@@ -1,0 +1,97 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Delhi toxic air triggers exit of Akums Drugs and Pharma Finance head",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "Akums Drugs & Pharmaceuticals saw the exit of its finance head, reportedly linked to personal health concerns due to Delhi’s air quality."
+    },
+    {
+      "title": "Akums secures EU GMP certificate for two manufacturing units",
+      "type": "regulatory",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Akums received EU GMP certification for two of its manufacturing units, enabling regulated-market exports to Europe."
+    },
+    {
+      "title": "Akums Drugs and Pharmaceuticals Limited Just Beat Revenue Estimates By 9.0%",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "The company reported revenue that exceeded consensus estimates by about 9%, indicating stronger-than-expected topline performance."
+    },
+    {
+      "title": "Akums Drugs and Pharmaceuticals IPO opens today",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "Akums Drugs & Pharmaceuticals’ IPO opened for subscription with disclosed issue size, price band, and key dates."
+    },
+    {
+      "title": "Akums Drugs & Pharma signs pact with Zambia Govt to supply medicines",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Akums signed an agreement with the Government of Zambia to supply medicines, adding a confirmed international institutional customer."
+    },
+    {
+      "title": "Akums Drugs & Pharmaceuticals Ltd is Rated Sell",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Markets Mojo issued a sell rating on Akums Drugs & Pharmaceuticals based on its internal assessment."
+    },
+    {
+      "title": "Akums Drugs & Pharmaceuticals Ltd Technical Momentum Shifts Amid Mixed Market Signals",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A technical analysis article discussed short-term price momentum without citing new company developments."
+    },
+    {
+      "title": "Auro Pharma, CG Power, Akums Drugs: How to trade these 3 buzzing stocks",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article provided trading strategies and market views on Akums alongside other stocks."
+    },
+    {
+      "title": "Akums Drugs & Pharmaceuticals - Positive Breakout: These 12 stocks cross above their 200 DMAs",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "positive",
+      "one_line": "The Economic Times highlighted Akums as a stock crossing above its 200-day moving average based on technical indicators."
+    }
+  ],
+  "key_themes": [
+    "EU regulatory certification enabling exports",
+    "International government supply contracts",
+    "Senior management exit",
+    "IPO and capital markets activity",
+    "Stronger-than-expected revenue performance"
+  ],
+  "regulatory_mentions": [
+    {
+      "topic": "EU GMP certification for manufacturing units",
+      "implication": "Allows Akums to supply products to regulated European markets, supporting export-led growth.",
+      "source_hint": "ET Pharma, Jan 23 2026"
+    }
+  ],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Rising demand for affordable generic medicines in emerging markets",
+    "Increased outsourcing and contract manufacturing opportunities for Indian pharma companies"
+  ],
+  "sector_headwinds": [
+    "Heightened regulatory scrutiny and compliance costs in regulated markets"
+  ],
+  "analyst_opinions_ignored": [
+    "Markets Mojo sell rating — analyst opinion without any new company-specific event",
+    "Markets Mojo technical momentum article — purely technical analysis",
+    "Business Today / MSN trading strategies — short-term market views, not company events",
+    "Economic Times 200-DMA breakout article — technical indicator, no fundamental development"
+  ],
+  "summary": "The recent news flow for Akums Drugs & Pharmaceuticals is anchored by two high-impact positives: EU GMP certification for two units and a confirmed medicine supply pact with the Zambian government, both strengthening its export and institutional business prospects. These are partly offset by the exit of the finance head, a negative but isolated management event. The IPO opening is neutral from a fundamentals perspective, while revenue beating estimates adds moderate support. Overall, the news is driven more by confirmed operational and regulatory developments than by analyst opinion, resulting in a net positive sentiment."
+}

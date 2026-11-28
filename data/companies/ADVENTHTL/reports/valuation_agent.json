@@ -1,0 +1,78 @@
+{
+  "fair_value_low": 120,
+  "fair_value_high": 210,
+  "current_price": 136.64,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 29,
+  "valuation_method": "Forward EV/EBITDA FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "operational_rooms": "~285 keys (owned + leased resorts, Goa-centric)",
+    "pipeline_rooms": "~80–100 keys over FY27–FY28 (Goa + leisure destinations; phased)",
+    "arr_per_night": "₹11,000–12,000 (premium leisure, improving post-COVID)",
+    "occupancy_pct": "70–72% FY26; ~74% FY27E",
+    "revpar": "₹8,200–8,800 FY27E",
+    "ebitda_per_room_lakh": "₹11–12 lakh",
+    "ebitda_margin_pct": "38–39% FY27E",
+    "asset_light_mgmt_pct": "~20% currently; expected to rise to ~30% with management contracts",
+    "fy27e_revenue_cr": "₹420–440",
+    "fy27e_ebitda_cr": "₹160–170",
+    "ev_ebitda_multiple_applied": "Base: 12.5x; Bull: 15x; Bear: 10x"
+  },
+  "key_assumptions": [
+    "Domestic leisure travel and MICE demand remain strong, with Goa continuing to see high occupancies.",
+    "RevPAR grows ~9% in FY27 driven by ARR increases rather than occupancy alone.",
+    "Limited near-term dilution; debt remains broadly stable with gradual improvement in interest coverage.",
+    "Partial contribution from new rooms (50% year-1 impact) and higher share of management fee income."
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 210,
+      "probability": "30%",
+      "description": "International tourist arrivals normalize faster; RevPAR growth >13%; EBITDA margin crosses 40% as management contracts scale."
+    },
+    {
+      "name": "Base",
+      "fair_value": 165,
+      "probability": "50%",
+      "description": "RevPAR grows ~8–10%; stable occupancies ~74%; margins improve modestly with operating leverage."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 120,
+      "probability": "20%",
+      "description": "Domestic slowdown or oversupply in Goa caps ARR growth; RevPAR <5%; leverage constrains valuation multiple."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "High leverage and weak liquidity (current ratio ~0.03) increase financial risk.",
+    "Geographic concentration in Goa exposes earnings to seasonality and local oversupply.",
+    "Promoter share pledge (~29%) could amplify downside volatility."
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Sustained occupancy >78% for two consecutive peak seasons.",
+      "Announcement of new asset-light management contracts improving ROCE."
+    ],
+    "exit": [
+      "RevPAR growth <5% for two consecutive quarters.",
+      "EBITDA margin falls below 30% due to pricing pressure or cost inflation."
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY26 EBITDA ~₹142 Cr; FY27E EBITDA assumed ₹165 Cr on ~₹430 Cr revenue and ~38% margin.",
+      "Applying 12.5x EV/EBITDA to FY27E gives EV ~₹2,060 Cr; after net debt, equity value implies ~₹165/share.",
+      "Current price implies ~10.4x trailing EV/EBITDA, below mid-scale leisure peer averages (12–15x)."
+    ],
+    "qualitative": [
+      "Strong post-COVID leisure recovery, particularly in premium resort destinations, supports ARR-led growth.",
+      "High operating margins indicate pricing power, but low ROE/ROCE reflect asset-heavy balance sheet.",
+      "Gradual pivot toward asset-light management contracts is a positive long-term catalyst but still early-stage."
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T21:01:24",
+  "sector_prompt_used": "hospitality"
+}

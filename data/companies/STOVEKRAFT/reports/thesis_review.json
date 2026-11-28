@@ -1,0 +1,131 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "Q4 FY26 delivered strong YoY revenue growth (+32.4%) and gross margin stability at ~38.6%, validating the core thesis of margin-led compounding and operating discipline. However, EBITDA margin at 9.5% and PAT margin at 1.5% were below the medium-term aspiration (11–12%), impacted by forex losses and cost intensity. Export ramp-up (IKEA) remains delayed but on track, keeping the thesis intact rather than strengthened.",
+  "results_assessment": {
+    "quarter": "Mar 2026 (Q4 FY26)",
+    "revenue_vs_expectation": "met — ₹414.5 Cr vs ₹313.0 Cr in Mar 2025 (+32.4% YoY), broadly in line with management’s double-digit growth guidance",
+    "margin_trend": "stable — OPM 9.5% in Q4 FY26 vs 9.4% in Q4 FY25; QoQ decline from 11.97% in Dec 2025",
+    "profit_growth_yoy": "PAT ₹6.05 Cr vs ₹1.45 Cr in Mar 2025 (+317.8% YoY); EPS ₹1.83 vs ₹0.44",
+    "profit_growth_qoq": "PAT ₹6.05 Cr vs ₹4.15 Cr in Dec 2025 (+45.8% QoQ); EPS ₹1.83 vs ₹1.25",
+    "surprise_factor": "Positive: sharp YoY revenue growth and debt reduction; Negative: forex loss of ₹5.67 Cr capped PAT margin",
+    "commentary": "Operational performance was strong on revenue and gross profit, but EBITDA and PAT margins remained below the aspirational band due to forex volatility and cost absorption. Quality of earnings is improving but still volatile."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 11.3% vs FY25 ~15–16% (management commentary) — decline due to asset base expansion",
+    "roe_trend": "FY26 ROE 8.6% vs FY25 ~10% — moderation despite profit growth",
+    "debt_equity": "0.12 in FY26 (improved sharply from FY25 ~0.5 incl. leases)",
+    "working_capital_days": "Improved — ~43 days in FY26 vs ~64 days in FY25 (management disclosure)",
+    "cash_flow_from_operations": "Positive — ₹110 Cr in FY26, strong conversion (CFO/OP ~97%)",
+    "commentary": "Balance sheet quality improved materially with sharp debt reduction and better working capital, though return ratios dipped due to recent capex and margin volatility."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Improve gross margin to high-30s via backward integration",
+        "quarter_promised": "FY25",
+        "status": "delivered",
+        "evidence": "FY26 GP margin 38.1%; Q4 FY26 GP margin 38.6%"
+      },
+      {
+        "promise": "Export ramp-up with IKEA starting FY26",
+        "quarter_promised": "FY26",
+        "status": "delayed",
+        "evidence": "Management stated IKEA revenues to start end-Q4 FY26 with meaningful contribution in FY27"
+      }
+    ],
+    "new_developments": [
+      "Added 16 new Pigeon exclusive stores in Q4 FY26; total 313 stores",
+      "Strong induction cooktop growth (+89% YoY value in Q4 FY26)",
+      "Net debt reduced to ~₹27 Cr (ex-lease) by Q4 FY26"
+    ],
+    "red_flags": [
+      "Repeated forex losses impacting PAT (₹8.37 Cr in FY26)"
+    ],
+    "inconsistencies": [
+      "Earlier confidence of faster export growth vs continued delays due to tariff uncertainty"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 55.79%",
+    "institutional_trend": "neutral to mildly bearish — DII holding dipped from 8.34% (Dec 2025) to 7.97% (Mar 2026)",
+    "anchor_activity": "Bandhan Small Cap Fund reduced stake from 4.07% to 3.74%",
+    "overall_signal": "Smart money is cautious; no aggressive accumulation post results."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Structural gross margin improvement to ~38%",
+      "Working capital and debt reduction focus"
+    ],
+    "at_risk_assumptions": [
+      "Near-term EBITDA margin expansion to 11–12%",
+      "Timely export scale-up"
+    ],
+    "new_positives": [
+      "Strong Q4 domestic demand recovery",
+      "Rapid induction and small appliance growth"
+    ],
+    "new_negatives": [
+      "Forex volatility continues to hit PAT",
+      "ROCE/ROE diluted post capex"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock trades around ₹552, well below the 52-week high of ₹814 and near long-term averages, indicating consolidation after prior de-rating.",
+    "fundamental_drivers": [
+      {
+        "reason": "Revenue acceleration in Q4 FY26",
+        "evidence": "Q4 FY26 revenue ₹414.5 Cr vs ₹313.0 Cr in Q4 FY25 (+32.4% YoY)",
+        "impact": "bullish"
+      },
+      {
+        "reason": "EBITDA margin below medium-term guidance",
+        "evidence": "Q4 FY26 EBITDA margin 9.5% vs guided 11–12%",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Balance sheet deleveraging",
+        "evidence": "Net debt reduced from ~₹193 Cr (Q4 FY24) to ~₹27 Cr (Q4 FY26)",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Export uncertainty due to tariffs",
+        "evidence": "Management commentary across FY26 calls highlighting US tariff delays",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Valuation de-rating in small-cap consumer durables",
+        "evidence": "Stock P/E elevated at ~43x despite modest ROE",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is pricing in margin uncertainty and delayed exports despite clear balance sheet improvement; fundamentals are improving but not yet enough to trigger re-rating."
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "The core margin and balance sheet thesis is intact, but lack of sustained EBITDA margin expansion and export delays limit near-term upside. Hold existing position and await clearer earnings inflection.",
+    "price_levels": {
+      "add_below": "₹480",
+      "trim_above": "₹760",
+      "stop_loss": "₹430"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Moderate YoY growth with stable gross margins; EBITDA margin improvement contingent on lower forex impact.",
+    "key_monitorables": [
+      "EBITDA margin sustaining above 10.5%",
+      "Export revenue growth returning to >20% YoY",
+      "Retail store count crossing 350 with profitability disclosure"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of EBITDA margin >11% with visible export traction",
+    "thesis_downgrade_trigger": "EBITDA margin <10% for two consecutive quarters or export growth turning negative"
+  },
+  "one_line_summary": "Q4 FY26 showed strong YoY growth and balance sheet improvement, but margin volatility keeps the thesis intact rather than stronger — hold and add only on dips."
+}

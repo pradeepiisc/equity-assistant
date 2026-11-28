@@ -1,0 +1,59 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Hariom Pipe Industries Ltd leads gainers in 'B' group",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Hariom Pipe Industries’ stock price outperformed peers in the 'B' group during the trading session, indicating short-term market interest."
+    },
+    {
+      "title": "Hariom Pipe Industries to raise ₹51.45 crore via warrants",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Hariom Pipe Industries announced plans to raise ₹51.45 crore through the issuance of warrants, strengthening its capital base."
+    },
+    {
+      "title": "Number of shareholders of Hariom Pipe Industries Ltd – NSE:HARIOMPIPE",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article provides an update on the number of shareholders of Hariom Pipe Industries without reporting any new corporate development."
+    },
+    {
+      "title": "Hariom Pipe Industries Ltd is Rated Hold",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Markets Mojo maintained a ‘Hold’ rating on Hariom Pipe Industries, reflecting its assessment without citing new company actions."
+    },
+    {
+      "title": "If EPS Growth Is Important To You, Hariom Pipe Industries Presents An Opportunity",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Simply Wall St discussed historical and expected EPS growth trends for Hariom Pipe Industries, which are based on analytical estimates rather than new events."
+    }
+  ],
+  "key_themes": [
+    "capital raising via warrants",
+    "balance sheet strengthening"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    {
+      "item": "Markets Mojo ‘Hold’ rating",
+      "note": "Analyst recommendation without any new confirmed company event."
+    },
+    {
+      "item": "Simply Wall St EPS growth commentary",
+      "note": "Analytical opinion based on estimates, not a factual company development."
+    }
+  ],
+  "summary": "The key confirmed development for Hariom Pipe Industries is its decision to raise ₹51.45 crore via warrants, which is a high‑confidence company event and supports balance sheet strengthening, albeit with potential dilution. Other news flow largely consists of stock price movement updates and analyst commentary, which do not materially alter the investment thesis. There are no new regulatory actions, operational announcements, or management statements reported in this batch. Overall sentiment is supported mainly by the capital-raising event rather than operational news."
+}

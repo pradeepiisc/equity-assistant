@@ -1,0 +1,218 @@
+{
+  "investment_thesis": "Khadim India Ltd is a value-focused mass footwear retailer navigating a prolonged demand slowdown, with FY26 marked by sharp revenue contraction but visible operational discipline. Management has stabilized EBITDA margins around ~12.8–14% through aggressive inventory cleanup (inventory days reduced from 131 to 117 in Q3FY26) and cost control, while pivoting toward premium sub-brands (British Walkers ~10% YoY growth in Q3FY26) and partnerships like Skechers (pilot sales doubled sequentially, expanded to 20 stores in Q3FY26). However, topline recovery remains unproven: revenue declined 21.8% YoY in Q3FY26 despite multiple initiatives, and management guidance on growth has been repeatedly missed (Q4FY25–Q2FY26). Forward guidance pegs FY27 revenue at ~₹350 Cr with EBITDA margins of 14–14.5% and PAT margins of 2–2.5% (Q3FY26), implying modest earnings recovery rather than a strong growth cycle. The company appears to be in a fragile turnaround phase, transitioning from defensive margin protection to a hoped-for demand recovery. At ~₹113/share, the stock trades near the valuation agent’s base-case fair value (~₹120), suggesting the market is already pricing in a partial recovery but offering limited margin of safety until revenue growth is clearly visible (valuation_agent, transcript_analysis Q3FY26).",
+  "industry_and_market_position": {
+    "industry_overview": "India’s organized footwear retail industry is structurally large and moderately cyclical, with management citing a pre-COVID growth rate of ~7–8% (Q2FY26). Tailwinds include GST reduction on footwear priced up to ₹2,500 (Q2FY26), premiumization, and gradual shift from unbranded to branded products. Headwinds remain weak discretionary demand, inflationary pressure, and intense price competition from unorganized players.",
+    "company_position": "Khadim is positioned as a value-focused mass footwear brand with emerging premium sub-brands. Its nationwide footprint (864 stores as of Q3FY26) provides reach, but store rationalisation and franchisee stress have constrained growth. Competitive differentiation rests more on brand recall in value segments than on structural moats.",
+    "export_and_global": "Primarily domestic; no export or international expansion strategy discussed in transcripts.",
+    "competitive_threats": "Key risks include aggressive price competition from unorganized and private-label players (Q2FY26), stronger organized peers with healthier balance sheets, and asset-light D2C footwear brands leveraging e-commerce. Limited pricing power in the mass segment heightens vulnerability during demand slowdowns."
+  },
+  "forward_revenue_path": {
+    "fy_current": {
+      "period": "FY26E",
+      "revenue_cr": 380,
+      "basis": "Annualizing weak FY26 run-rate with continued demand pressure; revenue declined sharply in Q3FY26 (transcript_analysis, financial_snapshot)."
+    },
+    "fy_next": {
+      "period": "FY27E",
+      "revenue_cr": 350,
+      "basis": "Management aspiration to stabilize and grow post inventory correction and GST impact (Q3FY26 guidance)."
+    },
+    "fy_next2": null,
+    "earnings_trajectory": "EBITDA margins are expected to normalize at ~14–14.5% in FY27 as guided in Q3FY26, driven by lower discounting and premium mix. PAT margins remain thin at ~2–2.5% due to high leverage and interest costs, implying only modest EPS recovery.",
+    "key_assumptions": [
+      "No further sharp deterioration in discretionary demand in FY27",
+      "Inventory days reduce toward management target of ~105–107 days (Q3FY26)",
+      "Premium sub-brands and Skechers scale without heavy incremental discounting",
+      "Interest costs remain broadly stable with no major debt spike"
+    ],
+    "risk_to_estimates": "If franchisee secondary sales remain weak or store closures accelerate, revenue could undershoot guidance materially, as seen in FY26 (Q1FY26–Q3FY26)."
+  },
+  "sector_kpi_dashboard": [
+    {
+      "metric": "Store Count",
+      "value": "864 stores (Q3FY26)",
+      "assessment": "weak",
+      "trend": "declining",
+      "comment": "Ongoing closure of loss-making stores signals focus on profitability but limits topline growth."
+    },
+    {
+      "metric": "Inventory Days",
+      "value": "117 days",
+      "assessment": "adequate",
+      "trend": "improving",
+      "comment": "Meaningful improvement from 131 days, supporting margin stabilization (Q3FY26)."
+    },
+    {
+      "metric": "EBITDA Margin",
+      "value": "~12.8–14%",
+      "assessment": "adequate",
+      "trend": "stable",
+      "comment": "Margins have stabilized after heavy discounting, forming a floor for earnings."
+    },
+    {
+      "metric": "Net Debt/Equity",
+      "value": "1.54x",
+      "assessment": "weak",
+      "trend": "stable",
+      "comment": "High leverage constrains net profitability and valuation upside (financial_snapshot)."
+    },
+    {
+      "metric": "Interest Coverage",
+      "value": "1.44x",
+      "assessment": "weak",
+      "trend": "stable",
+      "comment": "Limited buffer against earnings volatility, increasing downside risk."
+    },
+    {
+      "metric": "Operating Cash Flow",
+      "value": "₹67 Cr (FY25)",
+      "assessment": "adequate",
+      "trend": "improving",
+      "comment": "Positive OCF reflects better discipline but partly aided by working capital stretch."
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Prolonged Demand Weakness",
+      "detail": "Revenue declined 21.8% YoY in Q3FY26 despite multiple initiatives, indicating fragile consumer demand.",
+      "severity": "high",
+      "source": "transcript_analysis Q3FY26, financial_snapshot",
+      "mitigation": "Management focusing on premiumization and GST-led price rationalisation."
+    },
+    {
+      "risk": "High Leverage",
+      "detail": "Net debt/equity of 1.54x and interest coverage of 1.44x leave limited room for error.",
+      "severity": "high",
+      "source": "financial_snapshot",
+      "mitigation": "Gradual working-capital correction and no aggressive capex planned."
+    },
+    {
+      "risk": "Franchisee Stress",
+      "detail": "Weak secondary sales and slow collections have impacted primary billing (Q1FY26, Q3FY26).",
+      "severity": "medium",
+      "source": "transcript_analysis Q1FY26, Q3FY26",
+      "mitigation": "Store rationalisation and tighter credit control."
+    },
+    {
+      "risk": "Guidance Credibility",
+      "detail": "Repeated misses on revenue and margin recovery since Q4FY25 have eroded confidence.",
+      "severity": "medium",
+      "source": "transcript_analysis guidance_vs_delivery",
+      "mitigation": "More conservative FY27 targets articulated in Q3FY26."
+    },
+    {
+      "risk": "Governance Perception",
+      "detail": "Resignation of an independent director and auditor changes have added to negative sentiment.",
+      "severity": "low",
+      "source": "news_sentiment",
+      "mitigation": "No adverse regulatory findings reported so far."
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Visible Revenue Stabilisation",
+      "detail": "Sequential revenue growth or YoY decline narrowing materially would validate turnaround.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "transcript_analysis Q3FY26"
+    },
+    {
+      "catalyst": "Inventory Days Near 105",
+      "detail": "Achieving management’s inventory target would reduce discounting and support margins.",
+      "timeline": "near-term (0–3 months)",
+      "probability": "high",
+      "source": "transcript_analysis Q3FY26"
+    },
+    {
+      "catalyst": "Scaling of Skechers Partnership",
+      "detail": "Expansion beyond pilot stores could add incremental high-ASP revenue.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "transcript_analysis Q3FY26"
+    },
+    {
+      "catalyst": "GST-led Demand Pickup",
+      "detail": "Sustained benefit from lower GST on sub-₹2,500 footwear improving volumes.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "transcript_analysis Q2FY26"
+    }
+  ],
+  "technical_position": {
+    "price_vs_50dma": "Not available",
+    "price_vs_200dma": "Not available",
+    "dma_crossover": "not available",
+    "momentum_assessment": "DMA data not available — run daily portfolio report to compute. Recent news flow indicates the stock has hit 52-week lows, suggesting weak momentum.",
+    "price_vs_52w": "Trading near 52-week low (~₹80.8 reported in recent news)."
+  },
+  "decision_framework": {
+    "invest_more_triggers": [
+      "Price corrects below ₹95–100 (near valuation agent fair value low) with margins holding above 14%",
+      "Two consecutive quarters of YoY revenue growth confirming demand recovery",
+      "Inventory days fall below 110 with stable gross margins",
+      "Net debt/equity reduces below 1.3x via working-capital improvement"
+    ],
+    "stay_invested_reasons": [
+      "EBITDA margins have stabilised around 12.8–14% despite revenue pressure (Q3FY26)",
+      "Inventory correction is tangible, with days reduced from 131 to 117 (Q3FY26)",
+      "Premium sub-brands and Skechers showing early traction (Q3FY26)",
+      "Valuation is near base-case fair value, limiting immediate downside (valuation_agent)"
+    ],
+    "partial_exit_triggers": [
+      "EBITDA margin falls below 12% for two consecutive quarters",
+      "Revenue declines >15% YoY persist beyond FY26",
+      "Net debt/equity rises above 1.6x",
+      "Price exceeds ₹165 without earnings upgrade (valuation_agent fair value high)"
+    ],
+    "complete_exit_triggers": [
+      "Management misses FY27 revenue guidance by >25%",
+      "Material promoter stake reduction or adverse governance event",
+      "Sharp liquidity stress or covenant breach due to leverage"
+    ]
+  },
+  "monitoring_triggers": [
+    "Quarterly YoY and QoQ revenue growth rates",
+    "EBITDA margin vs guided 14–14.5%",
+    "Inventory days trend toward 105–107",
+    "Net debt and interest coverage each quarter",
+    "Store count changes (COCO vs franchise)",
+    "Franchisee receivable days and collections",
+    "Promoter/FII/DII shareholding changes",
+    "Any auditor or board-level governance updates"
+  ],
+  "overall_rating": "Hold",
+  "action_recommendation": "Hold the stock at current levels (~₹113) as the turnaround thesis is not yet validated by revenue recovery. Accumulate only on sharp dips below ₹95–100 if margins and balance sheet remain stable. Begin trimming if the stock approaches ₹160–165 without earnings upgrades. The next 1–2 quarters’ revenue trend and inventory metrics will be decisive in changing the view. Upside exists toward the valuation agent’s bull case, but probability-weighted returns currently favour patience.",
+  "fair_value_summary": "Fair value range estimated at ₹80–165 per share using a weighted forward P/E and EV/EBITDA approach (valuation_agent). Current price is near base-case fair value, implying balanced risk-reward.",
+  "transcript_evidence_map": [
+    {
+      "conclusion": "Revenue recovery remains unproven",
+      "supporting_evidence": "21.8% YoY revenue decline in Q3FY26 despite multiple initiatives",
+      "quarter_source": "Q3FY26 transcript"
+    },
+    {
+      "conclusion": "Margins have stabilised after heavy discounting",
+      "supporting_evidence": "EBITDA margin ~12.8% in Q3FY26; FY27 guidance 14–14.5%",
+      "quarter_source": "Q3FY26 transcript"
+    },
+    {
+      "conclusion": "Inventory correction is a key positive",
+      "supporting_evidence": "Inventory days reduced from 131 to 117; target ~105",
+      "quarter_source": "Q3FY26 transcript"
+    },
+    {
+      "conclusion": "Premium sub-brands offer optionality",
+      "supporting_evidence": "British Walkers ~10% YoY growth and higher margins",
+      "quarter_source": "Q3FY26 transcript"
+    },
+    {
+      "conclusion": "Guidance credibility has weakened",
+      "supporting_evidence": "Missed FY26 volume and margin expectations set in Q4FY25 and Q1FY26",
+      "quarter_source": "Q4FY25–Q2FY26 transcripts"
+    },
+    {
+      "conclusion": "High leverage constrains valuation",
+      "supporting_evidence": "Net debt/equity 1.54x; interest coverage 1.44x",
+      "quarter_source": "financial_snapshot FY25"
+    }
+  ]
+}

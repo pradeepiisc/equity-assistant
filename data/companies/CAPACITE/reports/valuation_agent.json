@@ -1,0 +1,82 @@
+{
+  "fair_value_low": 560,
+  "fair_value_high": 1100,
+  "current_price": 253.51,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 165,
+  "valuation_method": "Forward P/E FY27E",
+  "entry_signal": "Buy Now",
+  "sector_kpis": {
+    "order_book_cr": "₹13,188 Cr (Dec 2025)",
+    "order_book_to_revenue_x": "5.6–6.0x FY25 revenue",
+    "quarterly_order_intake_trend": "Strong and accelerating; FY26 intake ₹3,909 Cr already above full-year guidance",
+    "ebitda_margin_pct": "16–17% (guided and sustained)",
+    "net_debt_ebitda_x": "~0.7–0.8x (comfortable)",
+    "working_capital_days": "169 days (FY25) — elevated, gradual improvement expected",
+    "receivables_to_revenue_pct": "~45–50% (key monitorable risk)",
+    "order_mix_segments": "Urban infra, public housing (CIDCO/MHADA/NBCC), hospitals, institutional buildings; ~60% public sector",
+    "roce_pct": "18%",
+    "fy27e_revenue_cr": "₹4,700–4,900 Cr",
+    "fy27e_eps": "₹50–55",
+    "pe_multiple_applied": "Base 16x (range 12x–20x)"
+  },
+  "key_assumptions": [
+    "FY27 execution at ~30% of opening order book plus partial execution of new FY26–FY27 inflows",
+    "EBITDA margins sustained at ~16.5% driven by EPC/design-build mix and operating leverage",
+    "Interest costs broadly stable to mildly declining; tax rate ~25%",
+    "No major deterioration in working capital or balance sheet leverage"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 1100,
+      "probability": "30%",
+      "description": "Order book scales beyond ₹15,000 Cr, execution accelerates, receivables normalize, margins sustain ~17%+, leading to re-rating to ~20x FY27E EPS."
+    },
+    {
+      "name": "Base",
+      "fair_value": 830,
+      "probability": "50%",
+      "description": "20%+ revenue CAGR maintained, margins stable, working capital improves gradually; valuation at ~16x FY27E EPS."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 560,
+      "probability": "20%",
+      "description": "Execution delays and WC stress persist, margins slip to ~15.5%, market assigns lower multiple of ~12x FY27E EPS."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Sustained high receivables and weak operating cash flow delaying balance sheet normalization",
+    "Execution disruptions from monsoon, elections, or regulatory delays",
+    "Margin compression due to labour inflation or aggressive competitive bidding",
+    "Promoter dilution or governance concerns resurfacing"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Order book crosses ₹15,000 Cr with healthy margins",
+      "Visible reduction in receivable / revenue ratio below 40%",
+      "Two consecutive quarters of strong operating cash flow"
+    ],
+    "exit": [
+      "Order intake slowdown for two consecutive quarters",
+      "Receivables exceed 55% of revenue with rising debt",
+      "EBITDA margins fall below 15% sustainably"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "₹13,188 Cr order book (~6x FY25 revenue) provides multi-year visibility, supporting FY27E revenue of ~₹4,800 Cr",
+      "FY27E EPS estimated at ₹50–55 based on 16.5% EBITDA margin, stable D&A and interest, and ~25% tax rate",
+      "Applying a mid-tier EPC multiple of 16x FY27E EPS yields base fair value of ~₹830; range ₹560–1,100 across scenarios"
+    ],
+    "qualitative": [
+      "Execution velocity improving with larger, higher-quality public sector and institutional projects",
+      "Management credibility supported by delivery on revenue and margin guidance post-FY22",
+      "Low leverage and declining finance costs enhance earnings visibility, though working capital remains the key overhang"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-23T22:08:37",
+  "sector_prompt_used": "infra"
+}

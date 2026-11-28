@@ -1,0 +1,85 @@
+{
+  "fair_value_low": 300,
+  "fair_value_high": 550,
+  "current_price": 1020.05,
+  "current_vs_fair": "Overvalued",
+  "upside_pct": -46,
+  "valuation_method": "Forward P/E FY27E",
+  "entry_signal": "Exit",
+  "sector_kpis": {
+    "us_revenue_cr": "Not disclosed",
+    "us_revenue_pct": "Not disclosed",
+    "anda_pending_count": "Not disclosed",
+    "complex_anda_count": "None disclosed",
+    "usfda_status": "EIR Pending",
+    "india_revenue_cr": "~300–320 (estimated FY25 domestic-heavy mix)",
+    "ebitda_margin_pct": "~6–8% (normalized FY27E assumption)",
+    "rd_spend_pct_revenue": "Not disclosed (likely <5% based on cost structure)",
+    "net_cash_debt_cr": "Net debt ~₹150–160 Cr (FY25)",
+    "biosimilar_pipeline": "None disclosed",
+    "fy27e_revenue_cr": "~430–460",
+    "fy27e_eps": "₹10–12",
+    "pe_multiple_applied": "12–18x depending on scenario"
+  },
+  "key_assumptions": [
+    "No meaningful US complex ANDA approvals due to lack of disclosed pipeline",
+    "Gradual utilization ramp-up of new capacity with partial margin recovery by FY27",
+    "India formulations grow at ~8–10% CAGR; exports remain modest",
+    "No USFDA import alert, but no positive inspection catalyst either"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 550,
+      "probability": "30%",
+      "description": "Unexpected USFDA clearance plus 1–2 export product wins leading to EBITDA margin recovery to ~10% and EPS ~₹25."
+    },
+    {
+      "name": "Base",
+      "fair_value": 420,
+      "probability": "50%",
+      "description": "Domestic-led growth with modest export contribution, EBITDA margins stabilize at 7–8%, EPS ~₹12."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 300,
+      "probability": "20%",
+      "description": "Sustained margin pressure, high interest burden, weak cash flows, no pipeline monetization."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Absence of disclosed ANDA pipeline or complex product roadmap",
+    "High leverage and weak interest coverage post-capex",
+    "Negative operating cash flows and stretched working capital",
+    "Potential adverse USFDA inspection outcome"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Clear disclosure of US ANDA pipeline with complex products",
+      "Demonstrated EBITDA margin recovery above 12%",
+      "Sustained positive operating cash flow"
+    ],
+    "exit": [
+      "Further debt-funded capex without earnings visibility",
+      "USFDA warning letter or import alert",
+      "Continued quarterly losses beyond FY26"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY25 revenue ₹340 Cr with PAT loss of ₹44 Cr; TTM EBITDA margin ~5%",
+      "Net debt increased to ~₹150+ Cr, ROCE and ROE negative",
+      "FY27E EPS estimated at ₹10–12; applying 12–18x P/E yields ₹300–550 fair value range",
+      "Current price implies >80x normalized earnings, unjustified for stressed generics profile"
+    ],
+    "qualitative": [
+      "No evidence of pipeline optionality: ANDA counts, complex generics, biosimilars all undisclosed",
+      "Business appears domestic-formulation heavy with weak pricing power",
+      "Aggressive capex has preceded profitability, increasing execution risk",
+      "In absence of US specialty/complex exposure, valuation should anchor closer to book value and mid-cycle earnings"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-03-16T20:04:56",
+  "sector_prompt_used": "pharma"
+}

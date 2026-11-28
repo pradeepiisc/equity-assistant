@@ -1,0 +1,18 @@
+{
+  "symbol": "SALZERELEC",
+  "name": "Salzer Electronics Ltd",
+  "exchange": "NSE",
+  "screener_url": "https://www.screener.in/company/SALZERELEC/",
+  "industry_tag": "",
+  "business_description": "Salzer Electronics Ltd manufactures and sells industrial electrical components used for power control and distribution. It earns revenue primarily by supplying standardized and customized electrical switches and switchgear to OEMs, panel builders, and industrial customers.",
+  "key_products": [
+    "Cam-operated and rotary switches",
+    "Low-voltage switchgear and wiring accessories"
+  ],
+  "input_sensitivity": "Cost risks are driven mainly by prices of copper, steel, plastics, and other electrical-grade raw materials, as well as power and labor costs affecting manufacturing margins. Revenue demand is closely linked to industrial capex cycles, machinery production, and electrical panel manufacturing activity, which slow during industrial downturns.",
+  "output_industries": [
+    "Industrial Electrical Switchgear & Components"
+  ],
+  "output_note": "Industrial OEMs, electrical panel builders, and project contractors directly pay the company for electrical switches and switchgear used in power control and distribution systems.",
+  "fetched_date": "2026-05-11T16:01:44.009567"
+}

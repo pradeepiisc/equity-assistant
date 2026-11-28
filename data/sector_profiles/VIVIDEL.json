@@ -1,0 +1,18 @@
+{
+  "symbol": "VIVIDEL",
+  "name": "Vivid Electromech Ltd",
+  "exchange": "NSE",
+  "screener_url": "https://www.screener.in/company/VIVIDEL/",
+  "industry_tag": "",
+  "business_description": "Vivid Electromech Ltd designs and manufactures low-voltage and medium-voltage electrical panels and industrial automation systems. It earns revenue by supplying these engineered electrical control and distribution panels to customers as part of electrical infrastructure and automation projects.",
+  "key_products": [
+    "Low-voltage electrical panels",
+    "Medium-voltage electrical panels and automation systems"
+  ],
+  "input_sensitivity": "Cost risks are driven by prices of copper, steel, electrical components (switchgear, breakers), energy, and skilled labour, which directly affect panel manufacturing margins. Demand is closely linked to industrial capital expenditure, power distribution upgrades, infrastructure projects, and overall investment in factory automation and electrical infrastructure.",
+  "output_industries": [
+    "Power Distribution & Electrical Panels Manufacturing"
+  ],
+  "output_note": "Industrial customers, utilities, and EPC contractors pay the company to supply low- and medium-voltage electrical panels and automation systems for use in electrical distribution and control applications.",
+  "fetched_date": "2026-05-05T22:02:33.348106"
+}

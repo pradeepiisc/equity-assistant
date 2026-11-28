@@ -1,0 +1,83 @@
+{
+  "fair_value_low": 430,
+  "fair_value_high": 780,
+  "current_price": 563.1,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 18.5,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "≈26% (FY23–FY25)",
+    "ebitda_margin_pct": "6% (TTM), normalized 12–15% guided",
+    "roce_pct": "22.9%",
+    "roe_pct": "16.9%",
+    "net_de_ratio": "0.0",
+    "ocf_to_pat_ratio": "-0.2 to -0.3 (weak)",
+    "working_capital_days": "≈150 days",
+    "order_book_or_visibility": "No formal order book; high repeat rates (70–76%) and MAU growth provide visibility",
+    "fy27e_revenue_cr": "₹340–350 Cr",
+    "fy27e_eps": "₹17–18",
+    "pe_applied": "Base 35× | Bull 45× | Bear 25×",
+    "ev_ebitda_applied": "Base 22× | Bull 28× | Bear 16×"
+  },
+  "key_assumptions": [
+    "Revenue growth moderates to ~15% in FY26 and re-accelerates to ~20% in FY27 as execution stabilizes",
+    "EBITDA margins recover to ~12% by FY27 with operating leverage and higher own-brand mix",
+    "No material debt is taken on; equity base broadly stable"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 780,
+      "probability": "30%",
+      "description": "Growth re-accelerates to 25%+, EBITDA margins move toward 15%, Smileworks and acquisitions scale faster than expected, and cash flows turn positive."
+    },
+    {
+      "name": "Base",
+      "fair_value": 600,
+      "probability": "50%",
+      "description": "Moderate growth (18–20%) with gradual margin normalization to ~12%; working capital improves slowly."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 430,
+      "probability": "20%",
+      "description": "Margin recovery is delayed, growth stays sub-15%, inventory remains elevated, leading to valuation derating."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Delayed operating leverage and prolonged negative cash flows",
+    "High working capital intensity stressing returns",
+    "Execution risk in integrating Smileworks and IDS Denmed",
+    "Continued promoter stake reduction impacting sentiment"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock corrects below ₹480 without thesis deterioration",
+      "Clear evidence of EBITDA margin stabilization above 8–9%",
+      "Sustained improvement in operating cash flow"
+    ],
+    "exit": [
+      "Price exceeds ₹780 without commensurate earnings upgrade",
+      "Growth drops below 12–13% with no margin recovery",
+      "Sharp acceleration in promoter selling"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY25 revenue ₹249 Cr growing to FY27E ~₹345 Cr under conservative assumptions",
+      "FY27E EBITDA ~₹41 Cr at 12% margin; FY27E PAT ~₹28–29 Cr",
+      "Implied FY27E EPS ₹17–18 vs TTM EPS ₹7.7, indicating strong earnings leverage",
+      "Base-case valuation uses 35× forward P/E, appropriate for mid-growth platform businesses with execution risk"
+    ],
+    "qualitative": [
+      "Strong structural tailwinds in Indian dental care and digital dentistry",
+      "High repeat purchase rates and expanding SKU/warehouse footprint support long-term moat",
+      "Management is transparent about near-term pain but execution complexity remains elevated",
+      "Debt-free balance sheet limits financial risk but weak cash conversion tempers valuation upside"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-23T22:24:19",
+  "sector_prompt_used": "generic"
+}

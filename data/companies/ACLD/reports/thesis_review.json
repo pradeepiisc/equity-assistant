@@ -1,0 +1,123 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The core turnaround thesis—full utilization of the 140 TPD plant driving revenue scale-up and margin recovery—remains intact, as evidenced by Sep 2025 revenue of ₹174 Cr (+98% YoY) and OPM recovery to 9% from -2% in Mar 2025. Management has delivered on commissioning and ramp-up commitments and guided for full utilization through H2FY26. However, margins are still below the 11–13% steady-state target and valuation remains stretched at ~48x P/E, preventing a thesis upgrade.",
+  "results_assessment": {
+    "quarter": "Sep 2025",
+    "revenue_vs_expectation": "met — revenue ₹174 Cr vs Sep 2024 ₹88 Cr (+98% YoY), in line with management commentary of H1FY26 doubling YoY",
+    "margin_trend": "expanding — OPM 9% in Sep 2025 vs -2% in Mar 2025 QoQ; but lower than 11% in Sep 2024",
+    "profit_growth_yoy": "PAT +50% YoY — ₹9 Cr in Sep 2025 vs ₹6 Cr in Sep 2024",
+    "profit_growth_qoq": "PAT turned positive — ₹9 Cr in Sep 2025 vs -₹4 Cr in Mar 2025",
+    "surprise_factor": "Positive surprise on revenue scale-up speed post commissioning; mild negative surprise on margins not exceeding prior-year 11%",
+    "commentary": "Results confirm operating leverage kicking in post ramp-up with sharp QoQ recovery. Margin recovery is visible but not yet at normalized levels, keeping earnings quality adequate rather than strong."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE 8% vs FY24 ROCE 23% (decline due to capital employed ramp-up ahead of earnings)",
+    "roe_trend": "FY25 ROE ~3% vs FY24 ROE ~8%",
+    "debt_equity": "0.01x (Sep 2025)",
+    "working_capital_days": "FY25 ~70 days vs FY24 ~60 days",
+    "cash_flow_from_operations": "FY25 CFO +₹9 Cr (improved vs FY24 -₹7 Cr)",
+    "commentary": "Balance sheet risk has reduced sharply with near-zero debt, but returns remain sub-optimal as earnings lag the expanded asset base."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Commission and ramp 140 TPD automated plant",
+        "quarter_promised": "H2FY25 / H1FY26",
+        "status": "delivered",
+        "evidence": "Management confirmed full utilization by Sep 2025 call; Sep 2025 revenue ₹174 Cr reflects scale-up"
+      },
+      {
+        "promise": "EBITDA margin recovery toward 11–13% at steady state",
+        "quarter_promised": "FY26",
+        "status": "on_track",
+        "evidence": "EBITDA margin improved to ~9% in Sep 2025 vs sub-5% in FY25, but still below target"
+      }
+    ],
+    "new_developments": [
+      "Acquisition of land for Unit 3 at Vasaravi, Surat for future integrated expansion",
+      "Confirmation that H2FY26 will operate at full 140 TPD capacity"
+    ],
+    "red_flags": [
+      "Continued high base inventory of 80–90 days exposes cash flows to commodity price swings"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "increasing — 63.74% in Mar 2026 vs 63.66% earlier",
+    "institutional_trend": "bearish — FII reduced to 0.07%, DIIs exited fully by Sep 2025",
+    "anchor_activity": "Ashish Kacholia disclosed 4.29% holding (Mar 2026)",
+    "overall_signal": "Promoter confidence remains high, but lack of institutional accumulation limits re-rating support."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "140 TPD plant can operate at full utilization",
+      "Revenue growth inflects sharply post ramp-up"
+    ],
+    "at_risk_assumptions": [
+      "EBITDA margins normalizing to >11% in the near term",
+      "Working capital remaining contained below 80 days"
+    ],
+    "new_positives": [
+      "Faster-than-expected revenue scale-up in first full quarter of operations",
+      "Near-zero debt reduces financial risk"
+    ],
+    "new_negatives": [
+      "Margins still below prior-year peak despite automation",
+      "Institutional ownership continues to decline"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock trades at ₹144, ~13% above 50-DMA and near 200-DMA, but remains below the 52-week high, reflecting optimism capped by valuation concerns.",
+    "fundamental_drivers": [
+      {
+        "reason": "Sharp YoY revenue growth post commissioning",
+        "evidence": "Sep 2025 revenue ₹174 Cr vs ₹88 Cr in Sep 2024",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Margins still below normalized target",
+        "evidence": "OPM 9% in Sep 2025 vs management aspiration of 11–13%",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Turnaround narrative and SME growth theme",
+        "evidence": "Retail shareholder count increased to 2,245 by Mar 2026",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Valuation resistance",
+        "evidence": "Stock P/E ~48x with ROE ~3%",
+        "impact": "bearish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is pricing in near-term margin normalization and Phase 2 optionality that are not yet visible in reported numbers."
+  },
+  "updated_conviction": {
+    "score": "6",
+    "previous_action_recommendation": "Reduce",
+    "updated_action": "Hold",
+    "action_rationale": "Execution on capacity ramp-up supports staying invested, but stretched valuation and incomplete margin recovery argue against adding. Risk-reward is balanced at current prices.",
+    "price_levels": {
+      "add_below": "₹90",
+      "trim_above": "₹160",
+      "stop_loss": "₹105"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "H2FY26 should reflect a full quarter of 140 TPD utilization, with revenues sustained at high run-rate and incremental margin improvement if raw cashew prices remain stable.",
+    "key_monitorables": [
+      "EBITDA margin sustained >9.5%",
+      "Working capital days <80",
+      "Progress update on CNSL Phase 2 commissioning"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters with EBITDA margins >10% and positive free cash flow",
+    "thesis_downgrade_trigger": "Margin slippage below 7% or working capital days exceeding 90"
+  },
+  "one_line_summary": "Strong YoY growth validates the scale-up story, but margins and valuation cap upside — thesis intact, hold and wait for better entry or clearer margin normalization."
+}

@@ -1,0 +1,40 @@
+{
+  "revenue_trend": {
+    "direction": "volatile",
+    "cagr_estimate": "insufficient data",
+    "commentary": "Revenue is highly volatile and project-driven, with a sharp spike in FY23–FY24 (₹799 Cr to ₹1,114 Cr) followed by a decline in FY25 (₹713 Cr) and weaker TTM (₹512 Cr). This suggests lumpy execution rather than steady organic growth. Dependence on large infrastructure orders leads to uneven topline visibility."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "compressing",
+    "ebitda_margin_direction": "compressing",
+    "pat_margin_direction": "compressing",
+    "latest_ebitda_margin": "-1%",
+    "commentary": "Operating margins have structurally deteriorated from mid-teens historically to low single digits and negative in TTM. Rising costs, weak operating leverage, and inconsistent execution have pressured profitability. PAT margins remain thin and volatile, amplified by fluctuating tax and other income."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.10x",
+    "assessment": "comfortable",
+    "commentary": "Absolute borrowings have declined materially from ₹149 Cr in FY23 to ~₹71 Cr in FY25, keeping leverage low relative to equity. Interest costs are manageable, though coverage weakens during low-profit quarters. Balance sheet risk is more from working capital than leverage."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "weak",
+    "commentary": "Operating cash flows are inconsistent, with several years of negative or low CFO despite reported profits. Extremely high and erratic working capital cycles drive poor cash conversion. Free cash flow has been negative or weak in multiple years, indicating profits are not reliably backed by cash."
+  },
+  "key_ratios": {
+    "pe_ratio": "32.4",
+    "pb_ratio": "~1.2",
+    "roe": "3.34%",
+    "roce": "4.41%",
+    "debt_to_equity": "~0.10",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Sharp and persistent margin compression, including negative EBITDA in TTM",
+    "Highly volatile revenues indicating lumpy order execution",
+    "Very poor and erratic cash conversion cycle with historically extreme inventory days",
+    "Low ROE and ROCE despite peak revenue years",
+    "Earnings quality reliance on other income and tax fluctuations"
+  ],
+  "summary": "OM Infra Ltd shows weak underlying financial health despite a low-debt balance sheet. Revenues are volatile and project-led, while margins have sharply compressed to near-zero/negative levels. Cash flow quality is poor, with profits not consistently translating into operating or free cash flow due to heavy working capital drag. Returns on capital remain subpar (ROCE ~4–5%), raising concerns on value creation. For investors, margin recovery, cash conversion improvement, and sustained order execution are the key factors to watch before considering a positive stance."
+}

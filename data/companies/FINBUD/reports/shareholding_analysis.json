@@ -1,0 +1,32 @@
+{
+  "promoter_trend": {
+    "direction": "stable",
+    "latest_holding_pct": 48.25,
+    "change_over_period": 0.0,
+    "commentary": "Only one quarter of data is available, so no trend can be established. Promoter holding at 48.25% is reasonably high and indicates continued control. Absence of disclosed reduction or pledging data suggests no immediate promoter confidence concerns, but trend confirmation needs multi-quarter data."
+  },
+  "fii_trend": {
+    "direction": "stable",
+    "latest_holding_pct": 0.75,
+    "change_over_period": 0.0,
+    "commentary": "FII ownership is very low, indicating limited global institutional interest at this stage. With only a single data point, there is no evidence of accumulation or exit. The stock appears to be off the radar for large foreign funds, possibly due to size, liquidity, or sector perception."
+  },
+  "dii_trend": {
+    "direction": "stable",
+    "latest_holding_pct": 5.88,
+    "change_over_period": 0.0,
+    "commentary": "DIIs hold a moderate stake, led by Bandhan Small Cap Fund and Aarth AIF Growth Fund. While trend data is unavailable, the presence of small-cap focused funds suggests selective conviction rather than broad-based institutional ownership. Future increases would be a strong validation signal."
+  },
+  "notable_changes": [],
+  "red_flags": [
+    "Only one quarter of shareholding data available, limiting trend analysis reliability.",
+    "Very low FII participation suggests the stock lacks global institutional validation so far.",
+    "High public shareholding (45.13%) can increase volatility if sentiment turns."
+  ],
+  "positive_signals": [
+    "Promoter holding remains high at 48.25%, indicating continued skin in the game.",
+    "Presence of well-known investor Ashish Kacholia with a 5.36% stake is a positive qualitative signal.",
+    "Multiple DIIs and anchor investors suggest informed investor interest despite low FII presence."
+  ],
+  "summary": "The shareholding picture appears stable but data-limited, with only Mar 2026 available. Promoter commitment is strong, and selective smart money participation is visible through DIIs and marquee individual investors. However, low FII ownership and high public float imply the stock is still in an early or niche institutional adoption phase. Monitoring future quarters for promoter actions and institutional accumulation will be key."
+}

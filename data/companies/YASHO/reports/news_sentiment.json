@@ -1,0 +1,60 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Yasho Industries Rises on ₹150 Cr Global Supply Deal",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Yasho Industries announced a confirmed ₹150 crore global supply agreement, leading to a positive market reaction."
+    },
+    {
+      "title": "Yasho Industries inaugurates R&D Centre in Gujarat",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company inaugurated a new R&D centre in Gujarat to strengthen product development and innovation capabilities."
+    },
+    {
+      "title": "Yasho Industries Releases Q3FY26 Investor Presentation Showcasing Growth Strategy",
+      "type": "management_statement",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "Yasho Industries released its Q3FY26 investor presentation outlining its growth strategy and business priorities."
+    },
+    {
+      "title": "Yasho Industries Ltd Valuation Turns Attractive Amid Specialty Chemicals Sector Dynamics",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Markets Mojo published an analysis stating that Yasho Industries’ valuation appears attractive based on sector dynamics."
+    },
+    {
+      "title": "Yasho Industries Ltd is Rated Hold",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Markets Mojo assigned a ‘Hold’ rating to Yasho Industries without citing any new company-specific event."
+    }
+  ],
+  "key_themes": [
+    "large global supply contract win",
+    "investment in R&D infrastructure",
+    "articulation of long-term growth strategy"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [
+    {
+      "person": "Company management (via investor presentation)",
+      "statement_summary": "Management presented its growth strategy and business direction in the Q3FY26 investor presentation.",
+      "signal": "neutral"
+    }
+  ],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Markets Mojo valuation attractiveness article — analyst opinion with no new confirmed company event",
+    "Markets Mojo ‘Hold’ rating — brokerage view without any fresh factual development"
+  ],
+  "summary": "The recent news flow for Yasho Industries is driven by confirmed positive company events, notably a ₹150 crore global supply deal and the inauguration of a new R&D centre in Gujarat. These developments strengthen revenue visibility and long-term innovation capacity. Additional coverage around valuation and ratings is purely analyst opinion and does not alter the fundamental news-driven outlook. Overall, the factual news flow is constructive for the investment thesis."
+}

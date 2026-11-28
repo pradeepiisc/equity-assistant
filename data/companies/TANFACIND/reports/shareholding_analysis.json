@@ -1,0 +1,32 @@
+{
+  "promoter_trend": {
+    "direction": "stable",
+    "latest_holding_pct": 51.82,
+    "change_over_period": 0.0,
+    "commentary": "Promoter holding has remained unchanged at 51.82% across all tracked quarters, indicating no dilution or creeping acquisition. The absence of increase suggests no incremental confidence signaling, but stability also reduces governance concerns. No evidence of promoter exit or aggressive capital raising."
+  },
+  "fii_trend": {
+    "direction": "increasing",
+    "latest_holding_pct": 0.1,
+    "change_over_period": 0.1,
+    "commentary": "FIIs were completely absent until Mar 2025, after which small positions emerged. The increase is marginal, indicating tentative exploratory interest rather than strong conviction. Global institutional participation remains very low."
+  },
+  "dii_trend": {
+    "direction": "increasing",
+    "latest_holding_pct": 0.39,
+    "change_over_period": 0.32,
+    "commentary": "DIIs have steadily increased exposure from 0.07% to ~0.4% over the period. While absolute ownership is small, the gradual accumulation suggests improving domestic institutional comfort. Movements appear measured and conviction-driven rather than speculative."
+  },
+  "notable_changes": [],
+  "red_flags": [
+    "Overall institutional ownership (FII + DII) remains below 0.5%, indicating limited smart-money participation.",
+    "High and persistent public shareholding (~48%) suggests the stock is still largely retail-driven.",
+    "No promoter buying despite business developments may cap near-term confidence signals."
+  ],
+  "positive_signals": [
+    "Promoter holding has been stable with no dilution, reducing governance and control risk.",
+    "Gradual DII accumulation over multiple quarters indicates improving institutional acceptance.",
+    "Presence and stability of known investors like Ashish Kacholia (1.65%) adds credibility to the shareholder base."
+  ],
+  "summary": "The shareholding structure of Tanfac Industries appears stable but institutionally under-owned. Promoters are steady, which is reassuring, though lack of incremental buying limits bullish signaling. Domestic institutions are slowly increasing exposure, while FIIs are only marginally present. Overall, the picture suggests early-stage institutional interest rather than a mature smart-money accumulation phase."
+}

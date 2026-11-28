@@ -1,0 +1,98 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The core growth thesis remains intact but has weakened post-results due to clear deceleration in quarterly growth and margin compression. Mar 2026 revenue grew just 0.2% YoY (₹93.96 Cr vs ₹93.76 Cr in Mar 2025), far below the implied >20% trajectory needed for FY26E ₹445 Cr. Operating margin declined to 18.82% vs 18.50% last year and below the 23–24% run-rate management has highlighted, while higher interest costs (₹3.94 Cr vs ₹3.29 Cr YoY) continue to cap earnings leverage. Execution risks around exports and working capital are now more visible than in the original thesis.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "missed — revenue ₹93.96 Cr vs ~₹110–115 Cr implied quarterly run-rate for FY26E ₹445 Cr",
+    "margin_trend": "compressing — OPM 18.82% vs 18.50% (Mar 2025) and well below 20.60% (Sep 2025)",
+    "profit_growth_yoy": "Flat — PAT ₹9.05 Cr (Mar 2026) vs ₹9.03 Cr (Mar 2025); EPS ₹8.93 vs ₹8.95",
+    "profit_growth_qoq": "Up marginally — PAT ₹9.05 Cr vs ₹8.52 Cr (Dec 2025); EPS ₹8.93 vs ₹8.40",
+    "surprise_factor": "Negative — sharp slowdown in YoY revenue growth and sustained sub-20% margins despite prior guidance of margin normalisation",
+    "commentary": "The quarter was operationally weak with negligible YoY growth and no visible operating leverage. While QoQ recovery exists, it largely reflects seasonality rather than structural acceleration. Results do not support the FY26 growth assumptions at this stage."
+  },
+  "annual_metrics": {
+    "roce_trend": "Declined — FY26 ROCE 19.2% vs FY25 27.0% (annual)",
+    "roe_trend": "Declined — FY26 ROE 18.8% vs FY25 25.9%",
+    "debt_equity": "0.60 (FY26)",
+    "working_capital_days": "Worsened — FY26 ~97 days vs FY25 ~82 days",
+    "cash_flow_from_operations": "FY25 CFO ₹36 Cr; FY26 CFO not yet reported, but FCF negative in FY25",
+    "commentary": "Annual metrics show clear deterioration in capital efficiency driven by higher debt, rising working capital, and heavier asset base. Balance sheet remains solvent but quality has weakened versus the prior year."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Sustain 23–24% EBITDA margins",
+        "quarter_promised": "FY25–FY26",
+        "status": "delayed",
+        "evidence": "Mar 2026 OPM at 18.82%, FY26 OPM at 20%"
+      },
+      {
+        "promise": "Exports to re-accelerate in H2 FY26",
+        "quarter_promised": "H1 FY26 call",
+        "status": "on_track",
+        "evidence": "Management reiterated H2 acceleration but quarterly numbers have not yet reflected this"
+      }
+    ],
+    "new_developments": [
+      "Successful Mexico (COFEPRIS) and Colombia audits with no critical observations",
+      "Dermatology business turned EBITDA-positive in H1 FY26",
+      "Backward integration facility acquired for intermediates"
+    ],
+    "red_flags": [
+      "Repeated EU-GMP timeline slippages with no concrete audit outcome yet",
+      "Rising interest cost offsetting operating gains"
+    ],
+    "inconsistencies": [
+      "Management confidence on margin normalisation not yet visible in reported quarterly numbers"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — 64.63% in Mar 2026 vs 66.73% stable earlier",
+    "institutional_trend": "mildly bullish — DII stake rose to 2.15%, FII stable at ~1.16%",
+    "anchor_activity": "Large public investors (Ashish Kacholia, Suryavanshi Commotrade) marginally trimmed but broadly stable",
+    "overall_signal": "Smart money is cautious but not exiting; incremental DII buying partially offsets promoter dilution."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Dermatology business achieving EBITDA breakeven",
+      "Regulatory capability improving with multiple emerging-market approvals"
+    ],
+    "at_risk_assumptions": [
+      "Sustained >23% EBITDA margins",
+      "FY26 revenue growth of ~23%"
+    ],
+    "new_positives": [
+      "Completion of key LATAM audits without adverse observations",
+      "Improving institutional (DII) participation"
+    ],
+    "new_negatives": [
+      "Sharp YoY quarterly growth slowdown",
+      "ROCE and ROE compression due to leverage and working capital"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": 6,
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "While long-term export and NDDS optionality remains, near-term execution and margin delivery have disappointed, and FY26 assumptions look optimistic after this quarter. At ~31x earnings with slowing growth, risk-reward is balanced rather than compelling. Fresh capital should wait for clearer growth re-acceleration or better entry points.",
+    "price_levels": {
+      "add_below": "₹1,150",
+      "trim_above": "₹1,750",
+      "stop_loss": "₹1,000"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Sequential improvement expected driven by export dispatches and reduced audit disruptions, but YoY growth may remain modest unless exports scale materially.",
+    "key_monitorables": [
+      "Quarterly revenue crossing ₹110 Cr",
+      "EBITDA margin recovery above 22%",
+      "Net debt stabilisation below ₹150 Cr"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of >20% YoY revenue growth with EBITDA margins >23%",
+    "thesis_downgrade_trigger": "Another flat YoY quarter or margins staying below 20% through H1 FY27"
+  },
+  "one_line_summary": "Mar 2026 results showed flat YoY growth and margin compression; long-term story intact but near-term execution weak — hold and wait for clearer export-led acceleration."
+}

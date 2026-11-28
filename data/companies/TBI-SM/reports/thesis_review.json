@@ -1,0 +1,88 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "While the latest reported quarter (Sep 2025) delivered strong YoY revenue and profit growth, the broader thesis is weakening due to balance sheet stress and continued institutional exit. Operating cash flows remain deeply negative at FY25 (₹-30 Cr) despite profit growth, and borrowings have risen sharply to ₹87 Cr with working capital days deteriorating to ~143. The original thesis hinged on cash-flow improvement and working capital normalization, neither of which has materialized post results.",
+  "results_assessment": {
+    "quarter": "Sep 2025",
+    "revenue_vs_expectation": "met — Sales ₹137 Cr vs ₹94 Cr in Sep 2024 (+45.5% YoY), broadly in line with implied growth trajectory",
+    "margin_trend": "stable — OPM 13% in Sep 2025 vs 14% in Sep 2024 and recovery from 9% in Mar 2025",
+    "profit_growth_yoy": "PAT ₹10 Cr vs ₹8 Cr in Sep 2024 (+25% YoY); EPS ₹5.64 vs ₹4.14",
+    "profit_growth_qoq": "PAT ₹10 Cr vs ₹6 Cr in Mar 2025 (+67% QoQ); EPS ₹5.64 vs ₹3.37",
+    "surprise_factor": "Positive surprise on revenue scale-up and margin recovery QoQ, but no visibility on cash conversion",
+    "commentary": "Quarterly performance was optically strong with sharp YoY growth and margin rebound from the previous quarter. However, results quality remains mixed as growth is balance-sheet funded and not translating into operating cash flows."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE ~19% vs NA in FY24 (first meaningful scale year)",
+    "roe_trend": "FY25 ROE ~18.9% vs NA in FY24",
+    "debt_equity": "0.78",
+    "working_capital_days": "FY25 ~143 days vs ~86 days in FY24",
+    "cash_flow_from_operations": "FY25 CFO ₹-30 Cr, deteriorated from ₹-3 Cr in FY24",
+    "commentary": "Despite healthy ROCE/ROE on paper, FY25 shows clear balance sheet stress with rising leverage, worsening working capital cycle, and sharply negative operating cash flows."
+  },
+  "management_consistency": {
+    "guidance_delivery": "no_prior_guidance",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Capacity expansion of 40 TPD over installed 350 TPD",
+        "quarter_promised": "H1 FY26",
+        "status": "on_track",
+        "evidence": "Investor presentation (Dec 2025) confirms expansion underway but no completion or utilization data disclosed"
+      }
+    ],
+    "new_developments": [
+      "No new disclosures on exports, utilization, customers, or sourcing in latest period"
+    ],
+    "red_flags": [
+      "No commentary on working capital, debt rise, or cash flow stress",
+      "Absence of forward-looking guidance or operational KPIs"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 56.47%",
+    "institutional_trend": "bearish signal — FIIs down from 4.87% (Jun 2024) to 0.01% (Mar 2026); DIIs down from 6.64% to 0.94%",
+    "anchor_activity": "Ashish Kacholia holding stable at 4.22%; no fresh institutional anchors",
+    "overall_signal": "Smart money has exited steadily over the last 6–7 quarters, indicating declining institutional conviction despite earnings growth."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Revenue scale-up is achievable with ~45% YoY quarterly growth",
+      "Operating margins can sustain low-teens levels at higher scale"
+    ],
+    "at_risk_assumptions": [
+      "Operating cash flow turning sustainably positive",
+      "Working capital normalization from elevated levels"
+    ],
+    "new_positives": [
+      "QoQ margin and profit recovery in Sep 2025",
+      "ROCE holding near ~19% despite expansion phase"
+    ],
+    "new_negatives": [
+      "Sharp deterioration in CFO and working capital days",
+      "Continued FII/DII exit with no offsetting institutional entry"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "updated_conviction": {
+    "score": "5",
+    "previous_action_recommendation": "Accumulate on Dips / Watch",
+    "updated_action": "Watch",
+    "action_rationale": "Earnings momentum remains intact, but the thesis was contingent on cash-flow improvement and balance-sheet discipline, both of which have worsened. With institutions exiting and no management guidance to restore confidence, risk-reward no longer justifies fresh allocation.",
+    "price_levels": {
+      "add_below": "55",
+      "trim_above": "95",
+      "stop_loss": "52"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue growth likely to continue given recent scale-up, but margins expected to remain volatile with high working capital intensity",
+    "key_monitorables": [
+      "Quarterly CFO turning positive (≥₹0 Cr)",
+      "Working capital days reducing below 120",
+      "Net debt/EBITDA stabilizing below 2.0x"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of positive operating cash flow with stable margins",
+    "thesis_downgrade_trigger": "Further rise in debt without ROCE improvement or any adverse policy action on maize processing/exports"
+  },
+  "one_line_summary": "Sep 2025 results show strong YoY growth and margin recovery, but persistent cash-flow stress and institutional exit weaken the thesis — remain on Watch."
+}

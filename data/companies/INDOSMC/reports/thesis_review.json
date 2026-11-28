@@ -1,0 +1,106 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "Q3 FY26 results delivered strong QoQ growth with revenue of ₹101 Cr (+35% QoQ) and PAT of ₹12 Cr (+33% QoQ), broadly aligning with management’s guided acceleration path toward ₹280–300 Cr FY26 revenue. Margins stayed within the guided band (OPM 16%, PAT ~11%), and order book visibility remains healthy at ₹142.45 Cr. However, valuation has expanded sharply (P/E ~35x vs ~25x earlier) while operating cash flows remain negative, preventing a clear thesis upgrade.",
+  "results_assessment": {
+    "quarter": "Dec 2025 (Q3 FY26)",
+    "revenue_vs_expectation": "met — ₹101 Cr vs implied ₹80–90 Cr quarterly run-rate needed for FY26 guidance",
+    "margin_trend": "stable — OPM 16% vs 18% in Sep 2025, within guided 16–17% EBITDA band",
+    "profit_growth_yoy": "not_available — comparable Dec 2024 quarterly data not provided",
+    "profit_growth_qoq": "PAT up from ₹9 Cr (Sep 2025) to ₹12 Cr (Dec 2025), +33% QoQ; EPS up from ₹5.40 to ₹7.25",
+    "surprise_factor": "Positive QoQ revenue acceleration and sustained double-digit PAT margin; mild negative was slight OPM compression",
+    "commentary": "The quarter confirms execution momentum with triple-digit quarterly revenue for the first time. Growth quality is reasonable, but margins did not expand materially despite higher utilization."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE 47.7% vs FY24 27% (annual)",
+    "roe_trend": "FY25 ROE 74.5% vs FY24 not explicitly provided (annual)",
+    "debt_equity": "1.00x (FY25)",
+    "working_capital_days": "34 days in FY25 vs 20 days in FY24 (annual)",
+    "cash_flow_from_operations": "Negative ₹-14 Cr in FY25 vs ₹-6 Cr in FY24 — worsening in absolute terms",
+    "commentary": "Annual profitability ratios are strong due to a low equity base, but balance sheet quality remains constrained by leverage and persistently negative operating cash flows."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Achieve ~₹280–300 Cr revenue in FY26",
+        "quarter_promised": "Q3 FY26",
+        "status": "on_track",
+        "evidence": "₹176 Cr revenue in H1+Q3 combined (₹75 Cr + ₹101 Cr) implies credible path to ₹280–300 Cr"
+      },
+      {
+        "promise": "Maintain PAT margin of 10–12%",
+        "quarter_promised": "Q3 FY26",
+        "status": "delivered",
+        "evidence": "Q3 FY26 PAT margin ~11% (₹12 Cr PAT on ₹101 Cr revenue)"
+      },
+      {
+        "promise": "Improve receivable days materially",
+        "quarter_promised": "Q3 FY26",
+        "status": "delivered",
+        "evidence": "Management cited reduction from ~83 days to ~40 days in Q3 FY26"
+      }
+    ],
+    "new_developments": [
+      "Fresh ₹54 Cr orders added in Q3 FY26",
+      "Order book at ₹142.45 Cr",
+      "MSEDCL approval for 11 kV metering cubicles",
+      "Management reiterated FY27 revenue target of minimum ₹450 Cr"
+    ],
+    "red_flags": [
+      "High confidence on growth with limited discussion on cash flow normalization",
+      "No quantified export revenue targets despite repeated mentions"
+    ],
+    "inconsistencies": [
+      "Management talks of sustainable EBITDA of 18–19% but current quarters remain at ~16–17%"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 60.25%",
+    "institutional_trend": "neutral — FIIs low at 0.82%, DIIs modest at 6.79%",
+    "anchor_activity": "Ashish Kacholia continues to hold 2.46%; no change reported",
+    "overall_signal": "Stable promoter holding and presence of marquee individual investors support confidence, but lack of incremental institutional buying limits upside conviction."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Revenue ramp-up is achievable with quarterly run-rate crossing ₹100 Cr",
+      "PAT margin sustains within guided 10–12% band",
+      "Order book replenishment continues above ₹120 Cr"
+    ],
+    "at_risk_assumptions": [
+      "Operating cash flow improvement is still unproven",
+      "Margin expansion from operating leverage remains limited"
+    ],
+    "new_positives": [
+      "Clear QoQ acceleration in revenue and profits",
+      "Additional utility approvals improving addressable market"
+    ],
+    "new_negatives": [
+      "Valuation re-rating to ~35x P/E without cash flow turnaround",
+      "OPM compression from 18% to 16% QoQ"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "Operational execution remains strong and the core growth thesis is intact, but the sharp price appreciation to ₹236 has pulled forward much of the FY26–FY27 optimism. With cash flows still negative and valuation stretched, risk-reward is no longer favorable for aggressive additions.",
+    "price_levels": {
+      "add_below": "₹200",
+      "trim_above": "₹300",
+      "stop_loss": "₹160"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Q4 FY26 revenue likely to remain strong with continued order execution; margins expected to stay in the 15–17% OPM range per management commentary",
+    "key_monitorables": [
+      "Quarterly revenue ≥₹90 Cr sustaining momentum",
+      "Receivable days <60 days for another quarter",
+      "Net operating cash flow turning positive or narrowing loss"
+    ],
+    "thesis_upgrade_trigger": "Sustained quarterly revenue above ₹100 Cr with positive operating cash flow and order book rising above ₹180 Cr",
+    "thesis_downgrade_trigger": "Revenue slowdown below ₹80 Cr per quarter or EBITDA margin falling below 14% for two consecutive quarters"
+  },
+  "one_line_summary": "Q3 FY26 delivered strong QoQ growth and met guidance; thesis intact but valuation stretched — hold and add only on meaningful dips below ₹200."
+}

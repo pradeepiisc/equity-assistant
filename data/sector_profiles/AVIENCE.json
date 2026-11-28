@@ -1,0 +1,18 @@
+{
+  "symbol": "AVIENCE",
+  "name": "Avience Biomedicals Ltd",
+  "exchange": "NSE",
+  "screener_url": "https://www.screener.in/company/AVIENCE/",
+  "industry_tag": "",
+  "business_description": "Avience Biomedicals Ltd manufactures, supplies, and exports molecular diagnostic solutions used for medical testing and disease detection. The company generates revenue by selling diagnostic products and related biomedical solutions to healthcare laboratories, hospitals, distributors, and export customers.",
+  "key_products": [
+    "Molecular diagnostic kits",
+    "Biomedical diagnostic solutions"
+  ],
+  "input_sensitivity": "Margins are sensitive to the cost of laboratory-grade chemicals, reagents, enzymes, packaging materials, imported diagnostic components, skilled technical labour, and currency fluctuations affecting imported inputs and exports. Demand depends on healthcare diagnostic testing volumes, hospital and laboratory spending, disease surveillance activity, and broader growth in molecular diagnostics adoption in domestic and export markets.",
+  "output_industries": [
+    "Molecular Diagnostics & Medical Testing"
+  ],
+  "output_note": "Hospitals, diagnostic laboratories, healthcare distributors, and export buyers pay the company for molecular diagnostic kits and related biomedical testing solutions.",
+  "fetched_date": "2026-07-25T13:08:06.091590"
+}

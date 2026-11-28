@@ -1,0 +1,54 @@
+{
+  "overall_sentiment": "neutral",
+  "news_breakdown": [
+    {
+      "title": "Is GHCL Textiles (NSE:GHCLTEXTIL) A Risky Investment?",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "An opinion piece assessing investment risk in GHCL Textiles without reporting any new company-specific event."
+    },
+    {
+      "title": "Number of shareholders of Ghcl Textiles Ltd.",
+      "type": "company_event",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Reports an update on the number of shareholders in GHCL Textiles, with no operational or financial development disclosed."
+    },
+    {
+      "title": "GHCL Textiles fixes June 20 record date for FY26 dividend",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "GHCL Textiles announced June 20, 2026 as the record date to determine shareholder eligibility for its FY26 dividend."
+    },
+    {
+      "title": "GHCL Textiles Ltd Downgraded to Sell Amid Mixed Technicals and Flat Financials",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Markets Mojo issued a sell downgrade based on technical indicators and past financial performance, not on a new company event."
+    },
+    {
+      "title": "Broad-Based Technical Strength Lifts GHCL Textiles Ltd to 52-Week High of Rs 103.58",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "positive",
+      "one_line": "A technical analysis note highlighting a 52-week high in the stock price without citing any underlying corporate development."
+    }
+  ],
+  "key_themes": [
+    "FY26 dividend record date announcement",
+    "Routine shareholder and corporate actions"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "SimplyWall.st risk assessment — analyst opinion with no new confirmed company event",
+    "Markets Mojo sell downgrade — based on technicals and historical data, not a fresh development",
+    "Markets Mojo 52-week high commentary — technical market observation without fundamental news"
+  ],
+  "summary": "The recent news flow for GHCL Textiles Ltd is largely dominated by analyst commentary and technical market observations, which have been deprioritised. The only confirmed company-specific development is the announcement of the June 20, 2026 record date for the FY26 dividend, a routine but mildly positive corporate action. There are no reported operational, financial, regulatory, or management changes in this period. Overall, the factual news flow points to a stable but uneventful phase for the investment thesis."
+}

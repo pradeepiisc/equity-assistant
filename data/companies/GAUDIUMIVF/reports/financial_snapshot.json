@@ -1,0 +1,38 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~24% 3-year CAGR (FY22–FY25)",
+    "commentary": "Revenue has grown from ₹37 Cr in FY22 to ₹71 Cr in FY25, with a sharp step-up in FY25 indicating capacity expansion or scale-up of centres. Growth appears largely organic, driven by higher patient volumes and clinic additions, but remains somewhat lumpy year-to-year."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "stable",
+    "pat_margin_direction": "stable",
+    "latest_ebitda_margin": "41%",
+    "commentary": "Operating margins have remained robust in the 40–46% range despite revenue volatility, indicating strong pricing power. Minor compression from FY23 peak suggests higher operating costs, but overall margin profile remains healthy."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.45",
+    "assessment": "manageable",
+    "commentary": "Borrowings increased to ₹21 Cr by FY25 to fund asset expansion, but high profitability and ROCE mitigate balance sheet risk. Interest costs remain low, indicating adequate interest coverage."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "moderate",
+    "commentary": "Operating cash flows turned positive after FY22 but remain inconsistent relative to reported profits. Rising debtor and inventory days point to working capital absorption, tempering free cash flow conversion."
+  },
+  "key_ratios": {
+    "pe_ratio": "25.2",
+    "pb_ratio": "N/A",
+    "roe": "52.2%",
+    "roce": "48.6%",
+    "debt_to_equity": "~0.45",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Sharp increase in debtor and inventory days, indicating working capital stress",
+    "Volatile operating cash flow despite high reported profitability",
+    "Rapid balance sheet expansion with rising borrowings"
+  ],
+  "summary": "Gaudium IVF shows strong revenue growth and exceptionally high ROE/ROCE, reflecting a scalable and profitable business model. Margins remain resilient, supporting earnings quality. However, cash flow volatility and stretched working capital metrics warrant monitoring. Overall, the company is financially healthy and improving, but execution on cash conversion and balance sheet discipline will be key for sustaining returns."
+}

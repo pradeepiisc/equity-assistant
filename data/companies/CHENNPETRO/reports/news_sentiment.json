@@ -1,0 +1,62 @@
+{
+  "overall_sentiment": "neutral",
+  "news_breakdown": [
+    {
+      "title": "Indian refiners' April crude processing drops 8.9% from a month earlier",
+      "type": "sector_news",
+      "weight": "medium",
+      "signal": "negative",
+      "one_line": "Indian refiners, including CPCL, processed 8.9% less crude in April compared with March, indicating softer sector throughput."
+    },
+    {
+      "title": "CPCL launches its first company operated outlet in Chennai",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Chennai Petroleum Corporation Ltd has launched its first company-operated fuel outlet in Chennai."
+    },
+    {
+      "title": "Compensation being provided to eligible families affected by CPCL land acquisition: Collector",
+      "type": "regulatory",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The district collector confirmed that compensation is being paid to eligible families impacted by CPCL’s land acquisition."
+    },
+    {
+      "title": "Chennai Petroleum Corporation Ltd Technical Momentum Shifts Signal Mildly Bullish Outlook",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "positive",
+      "one_line": "A technical analysis report suggests CPCL’s stock momentum has turned mildly bullish."
+    },
+    {
+      "title": "Dolly Khanna’s portfolio sees steady gains in CY26; 5 stocks rise up to 25%",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article notes CPCL as part of investor Dolly Khanna’s portfolio performance, without citing any new company development."
+    }
+  ],
+  "key_themes": [
+    "retail fuel outlet expansion",
+    "land acquisition compensation process",
+    "softening refinery throughput"
+  ],
+  "regulatory_mentions": [
+    {
+      "topic": "Compensation for land acquisition",
+      "implication": "Progress on compensation may reduce social and legal friction around CPCL’s land acquisition activities.",
+      "source_hint": "The Hindu, 27 May 2026"
+    }
+  ],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [
+    "Lower crude processing volumes reported across Indian refiners in April"
+  ],
+  "analyst_opinions_ignored": [
+    "Markets Mojo technical momentum article — analyst-driven technical view with no confirmed company event",
+    "Economic Times article on Dolly Khanna’s portfolio — investor holding commentary without new CPCL-specific development"
+  ],
+  "summary": "Recent news flow for CPCL is mixed and largely light on major corporate actions. The key positive is the launch of its first company-operated retail outlet, marking a small but concrete downstream expansion. Regulatory news around land acquisition compensation is neutral and suggests incremental de-risking rather than growth. Broader sector data showing reduced crude processing volumes acts as a headwind, while most other coverage is analyst or investor opinion rather than confirmed company events."
+}

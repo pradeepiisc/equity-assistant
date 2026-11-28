@@ -1,0 +1,68 @@
+{
+  "investment_thesis": "Jyoti Structures Ltd represents a high-risk turnaround play in the power transmission EPC space, benefiting from sector tailwinds such as renewable energy evacuation and increased grid investments. The company has demonstrated tangible recovery with strong Q3FY26 performance, execution of a 400 kV transmission project, and revenue CAGR of ~45–50% from a depressed base, alongside EBITDA margins turning positive (~6%). Valuation at ₹10.49 places the stock within the valuation agent’s fair value band of ₹7–14, implying ~33% upside to the bull case. However, the investment case is driven more by optionality than fundamentals, as leverage remains high (net debt/equity ~3.9x), cash flows are negative, and order book visibility is weak. Gradual FII accumulation suggests selective interest, but absence of promoter holding and heavy retail dominance keep conviction moderate. Overall, the stock suits investors with high risk tolerance seeking exposure to a potential EPC revival rather than stable compounding.",
+  "key_risks": [
+    {
+      "risk": "Working capital stress",
+      "detail": "Operating cash flows remain negative with extremely stretched working capital (~1,400+ days), raising concerns on earnings quality.",
+      "severity": "high",
+      "source": "financial_snapshot / valuation_agent"
+    },
+    {
+      "risk": "High leverage",
+      "detail": "Net debt/equity of ~3.9x and net debt/EBITDA >5x limit balance sheet flexibility and increase sensitivity to execution slippage.",
+      "severity": "high",
+      "source": "financial_snapshot"
+    },
+    {
+      "risk": "Lack of promoter ownership",
+      "detail": "Zero promoter holding reduces alignment and governance comfort, and removes a potential source of capital support.",
+      "severity": "medium",
+      "source": "shareholding_analysis"
+    },
+    {
+      "risk": "Institutional confidence erosion",
+      "detail": "DIIs have exited almost entirely (from ~15.6% to ~0.1%), signalling sustained loss of domestic institutional conviction.",
+      "severity": "medium",
+      "source": "shareholding_analysis"
+    },
+    {
+      "risk": "Opaque order book visibility",
+      "detail": "Management has not disclosed order book size or intake trends, limiting confidence in revenue sustainability.",
+      "severity": "medium",
+      "source": "valuation_agent"
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Order book disclosure or large project wins",
+      "detail": "Formal disclosure of order book size (>3–4x revenue) or announcement of large EPC wins could materially improve visibility and valuation.",
+      "timeline": "medium-term (3–12 months)"
+    },
+    {
+      "catalyst": "Sustained margin expansion",
+      "detail": "EBITDA margin sustaining above 8% would signal operating leverage and stronger execution quality.",
+      "timeline": "medium-term (3–12 months)"
+    },
+    {
+      "catalyst": "Improvement in cash flow conversion",
+      "detail": "Reduction in receivables growth and positive operating cash flow would materially de-risk the balance sheet.",
+      "timeline": "medium-term (3–12 months)"
+    },
+    {
+      "catalyst": "Sector-driven EPC demand uptick",
+      "detail": "Acceleration in power transmission and renewable evacuation projects could support faster revenue scaling.",
+      "timeline": "long-term (12+ months)"
+    }
+  ],
+  "monitoring_triggers": [
+    "Receivables or working capital days continue to rise faster than revenue",
+    "Two consecutive quarters of margin or execution slippage",
+    "Increase in debt without proportional revenue growth",
+    "Formal disclosure of order book size and quarterly order intake",
+    "Price moves above ₹14 (upper fair value) — consider trimming",
+    "Price falls below ₹7 with no fundamental deterioration — reassess accumulation"
+  ],
+  "overall_rating": "Accumulate",
+  "action_recommendation": "Accumulate gradually on dips below ₹9–10 with a high-risk allocation, as the stock trades near base-case fair value but offers turnaround optionality. Avoid aggressive buying at current levels unless order book visibility improves. Track quarterly cash flows, receivables, and leverage closely. Trim positions if price approaches ₹14 without corresponding improvement in cash conversion or balance sheet strength.",
+  "fair_value_summary": "Fair value estimated at ₹7–14 based on 10–15x FY27E forward P/E for a leveraged EPC turnaround. Current price of ₹10.49 implies the stock is fairly valued with upside skewed to execution and transparency improvements."
+}

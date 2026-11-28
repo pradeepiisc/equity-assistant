@@ -1,0 +1,33 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "No peer valuation data has been provided, so a direct premium/discount assessment is not possible. IFB Industries trades at ~34x P/E with ROE of 13.7%, suggesting valuations already price in a recovery but are not clearly excessive or cheap without peer benchmarks."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available",
+    "earnings_growth_rank": "not available",
+    "commentary": "Peer growth data is unavailable, preventing formal ranking. On a standalone basis, IFB has delivered strong revenue expansion (₹1,758 Cr in FY17 to ₹5,092 Cr in FY25) and a sharp earnings recovery post FY22 loss, indicating an improving growth trajectory."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available",
+    "pat_margin_rank": "not available",
+    "roe_rank": "not available",
+    "commentary": "No margin or ROE data for peers has been supplied, so relative efficiency cannot be ranked. IFB’s operating margins remain modest (TTM OPM ~5%) with ROE at 13.7%, indicating average profitability rather than sector-leading efficiency."
+  },
+  "competitive_position": {
+    "moat_assessment": "moderate moat",
+    "key_differentiators": [
+      "Established brand in home appliances with long operating history",
+      "Improving balance sheet with controlled borrowings post FY20 spike",
+      "Negative/low working capital cycle supporting cash efficiency"
+    ],
+    "threats_from_peers": [
+      "Larger appliance players with stronger brand recall and scale advantages",
+      "Peers with consistently higher margins and ROE could outcompete on pricing and profitability"
+    ]
+  },
+  "summary": "A formal peer comparison is constrained by the absence of peer financial and valuation data. On a standalone basis, IFB Industries shows solid revenue growth and a clear earnings turnaround, but profitability metrics remain moderate. The current valuation (~34x P/E) appears to factor in recovery expectations and looks fair rather than compelling without evidence of peer-level outperformance. Investors may prefer IFB for its turnaround and brand presence, but relative attractiveness versus peers cannot be conclusively established from the available data."
+}

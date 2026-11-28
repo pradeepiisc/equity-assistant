@@ -1,0 +1,93 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The recovery thesis remains intact but not strengthened. Dec 2025 delivered strong YoY revenue growth of 18.5% and a sharp margin rebound to 12% OPM, validating operating leverage assumptions. However, ROCE (~6.5%), ROE (~5%), and elevated valuation (P/E ~40 at ₹518) indicate the market is already pricing in much of the recovery, while cash-flow quality and capital efficiency remain weak, limiting upside conviction.",
+  "results_assessment": {
+    "quarter": "Dec 2025",
+    "revenue_vs_expectation": "met — revenue ₹231 Cr vs ₹195 Cr in Dec 2024 (+18.5% YoY), broadly in line with double-digit growth assumptions",
+    "margin_trend": "expanding — OPM 12% vs 9% in Dec 2024 and 9% in Sep 2025",
+    "profit_growth_yoy": "PAT +114% YoY — ₹15 Cr (Dec 2025) vs ₹7 Cr (Dec 2024); EPS ₹5.53 vs ₹2.79",
+    "profit_growth_qoq": "PAT +88% QoQ — ₹15 Cr vs ₹8 Cr in Sep 2025; EPS ₹5.53 vs ₹3.30",
+    "surprise_factor": "Positive margin surprise with OPM hitting 12%, highest in last 9 quarters",
+    "commentary": "Quarterly performance was strong with clear operating leverage kicking in. Revenue growth stayed healthy and margins rebounded sharply, but sustainability beyond one quarter is yet to be proven."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE ~6.5% vs ~6.0% in FY24 (annual, marginal improvement)",
+    "roe_trend": "FY25 ROE ~5.0% vs ~3.0% in FY24 (annual improvement but still weak)",
+    "debt_equity": "0.32 (annual, slightly higher than FY24)",
+    "working_capital_days": "CCC ~42 days (no major improvement YoY)",
+    "cash_flow_from_operations": "FY25 CFO ₹25 Cr — positive but volatile after negative CFO in FY22–FY24",
+    "commentary": "Annual profitability has improved from the trough, but capital efficiency and cash-flow conversion remain structurally weak, keeping return ratios sub-par."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Export-led growth and volume recovery",
+        "quarter_promised": "Q1–Q2 FY18",
+        "status": "on_track",
+        "evidence": "Sustained double-digit YoY revenue growth and quarterly sales run-rate improvement"
+      },
+      {
+        "promise": "Margin recovery via operating leverage and cost controls",
+        "quarter_promised": "Q2 FY18",
+        "status": "on_track",
+        "evidence": "OPM improved to 12% in Dec 2025 vs sub-9% levels last year"
+      }
+    ],
+    "new_developments": [],
+    "red_flags": [
+      "No explicit forward margin or volume guidance in recent disclosures"
+    ],
+    "inconsistencies": [
+      "Long-term margin aspirations (~17% historically) remain far above current sustainable levels"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 42.70%",
+    "institutional_trend": "neutral — FIIs increased to 0.84% but from a very low base; DIIs negligible",
+    "anchor_activity": "Vijay Kedia stake stable at 18.20%",
+    "overall_signal": "No strong institutional accumulation signal; shareholding largely stable."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Revenue recovery with double-digit YoY growth",
+      "Operating leverage leading to margin expansion"
+    ],
+    "at_risk_assumptions": [
+      "Sustained margins above 10% across cycles",
+      "Meaningful improvement in ROCE and cash-flow conversion"
+    ],
+    "new_positives": [
+      "Best quarterly margin (12%) in recent history",
+      "Strong YoY and QoQ earnings momentum"
+    ],
+    "new_negatives": [
+      "Valuation stretched at ~40x P/E despite low ROCE",
+      "Debt levels creeping up vs FY24"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "updated_conviction": {
+    "score": 7,
+    "previous_action_recommendation": "Accumulate on dips / Hold",
+    "updated_action": "Hold",
+    "action_rationale": "Operational recovery is clearly visible, but current valuation already discounts near-term improvements while return ratios remain weak. Incremental upside from here depends on margin sustainability and cash-flow improvement, which are not yet proven.",
+    "price_levels": {
+      "add_below": "₹400",
+      "trim_above": "₹600",
+      "stop_loss": "₹360"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue growth likely to remain in mid-teens YoY with margins normalising toward 9–10% from the Dec peak",
+    "key_monitorables": [
+      "EBITDA margin sustain >10% for another quarter",
+      "OCF turning consistently positive on TTM basis",
+      "Debt reduction or at least no further increase"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters with OPM ≥10% and positive TTM operating cash flow",
+    "thesis_downgrade_trigger": "Margins falling back below 8% or renewed cash-flow deterioration"
+  },
+  "one_line_summary": "Dec 2025 results show strong YoY growth and margin rebound; recovery thesis intact but valuation rich — hold and add only on deep corrections."
+}

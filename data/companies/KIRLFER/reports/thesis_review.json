@@ -1,0 +1,132 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "Q4 FY26 results broadly validate the core transition thesis but do not yet show margin inflection. Revenue and EBITDA were in line with expectations, tube volumes crossed the ~2.1 lakh ton annual level, and casting margins stayed resilient, but blended OPM remains stuck at ~12% due to continued pig iron pressure. Balance sheet and cash flows improved, supporting downside protection, but the upside thesis (margin normalization >13.5%) is still unproven.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — Sales ₹1,817 Cr vs FY26E quarterly run-rate ~₹1,725 Cr",
+    "margin_trend": "stable — OPM 12% in Mar 2026 vs 12% in Mar 2025",
+    "profit_growth_yoy": "PAT up 34% YoY — ₹123 Cr vs ₹92 Cr in Mar 2025; EPS ₹7.46 vs ₹5.61",
+    "profit_growth_qoq": "PAT up 132% QoQ — ₹123 Cr vs ₹53 Cr in Dec 2025",
+    "surprise_factor": "Positive surprise from sharp QoQ PAT recovery driven by higher other income and operating leverage; no margin breakout",
+    "commentary": "The quarter shows earnings recovery but largely from normalization rather than structural margin expansion. Operating performance remains consistent with a mid-cycle outcome."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 13% vs FY25 12% (annual improvement)",
+    "roe_trend": "FY26 ROE 10.3% vs FY25 8.9%",
+    "debt_equity": "0.28 in FY26",
+    "working_capital_days": "48 days in FY26 vs 64 days in FY25",
+    "cash_flow_from_operations": "FY26 CFO ₹942 Cr, sharply higher vs ₹654 Cr in FY25",
+    "commentary": "Annual metrics show balance sheet strengthening, better working capital discipline, and strong cash generation, partially offsetting cyclical margin risk."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Tube volumes to reach ~2 lakh tons annual run-rate",
+        "quarter_promised": "Q2 FY26",
+        "status": "delivered",
+        "evidence": "FY26 tube production 2,16,914 tons (Q4 FY26 call)"
+      },
+      {
+        "promise": "Blended EBITDA margin recovery toward 13–14%",
+        "quarter_promised": "FY26",
+        "status": "delayed",
+        "evidence": "FY26 OPM remained ~12%"
+      }
+    ],
+    "new_developments": [
+      "Oliver Foundry merger expected to complete in coming months",
+      "Additional 70 MW solar + wind projects planned by FY27",
+      "Pig iron international prices improved to ~$475/ton (management commentary)"
+    ],
+    "red_flags": [
+      "Repeated acknowledgment that pig iron remains loss-making"
+    ],
+    "inconsistencies": [
+      "Margin recovery timelines pushed forward despite earlier optimism"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — 50.80% in Mar 2026 vs 56.6% in Jun 2023",
+    "institutional_trend": "bullish signal from DIIs — DII holding rose to 12.57% from 11.95% QoQ",
+    "anchor_activity": "No major exits; Mukul Mahavir Agrawal stake stable at 1.21%",
+    "overall_signal": "Domestic institutions are gradually accumulating, offsetting mild promoter dilution."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Tube volume ramp-up to ~2 lakh tons achieved",
+      "Casting EBITDA margins remained stable despite commodity downturn",
+      "Renewable power savings visible in lower power & fuel cost ratio"
+    ],
+    "at_risk_assumptions": [
+      "Pig iron margin recovery timing",
+      "Tube EBITDA margin improvement to >14%"
+    ],
+    "new_positives": [
+      "Strong FY26 free cash flow of ₹494 Cr",
+      "Working capital cycle improvement to 48 days"
+    ],
+    "new_negatives": [
+      "Blended margins stuck at 12% for another year",
+      "Tube realizations down ~10% YoY"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock trades around ₹447, near its 100–200 DMA zone and mid-point of ₹336–618 range, reflecting balance between earnings recovery and lack of margin breakout.",
+    "fundamental_drivers": [
+      {
+        "reason": "Earnings recovery but no margin expansion",
+        "evidence": "FY26 OPM 12% vs FY25 12%; Q4 FY26 OPM 12%",
+        "impact": "neutral"
+      },
+      {
+        "reason": "Balance sheet and cash flow improvement",
+        "evidence": "FY26 CFO ₹942 Cr; Debt reduced to ₹1,036 Cr from ₹1,278 Cr in FY25",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Pig iron remains loss-making",
+        "evidence": "Management: 'we don’t cover our costs' (Q2 FY26 transcript)",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Cyclical metals sector out of favour",
+        "evidence": "Muted re-rating despite earnings recovery; EV/EBITDA ~9.2x",
+        "impact": "bearish"
+      },
+      {
+        "reason": "DII accumulation provides downside support",
+        "evidence": "DII holding up ~1.9% YoY to 12.57%",
+        "impact": "bullish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is broadly aligned with fundamentals, pricing in mid-cycle earnings but not yet assigning value to a full margin normalization that results have not demonstrated."
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Hold",
+    "updated_action": "Hold",
+    "action_rationale": "Results confirm stability and execution but lack the margin trigger required for re-rating. Strong cash flows reduce downside, but upside requires visible margin expansion.",
+    "price_levels": {
+      "add_below": "360",
+      "trim_above": "520",
+      "stop_loss": "300"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Stable revenues with modest YoY growth; margins likely to remain ~12–12.5% unless pig iron prices sustain recovery.",
+    "key_monitorables": [
+      "Blended EBITDA margin >13% for two consecutive quarters",
+      "Tube EBITDA margin trajectory toward >14%",
+      "Completion and integration of Oliver Foundry merger"
+    ],
+    "thesis_upgrade_trigger": "Sustained blended EBITDA margin >13.5% with stable volumes",
+    "thesis_downgrade_trigger": "OPM falling below 11% for two consecutive quarters or renewed debt build-up"
+  },
+  "one_line_summary": "Q4 FY26 delivered earnings recovery but no margin inflection; thesis intact — continue holding and accumulate only on deep dips below ₹360."
+}

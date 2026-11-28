@@ -1,0 +1,83 @@
+{
+  "fair_value_low": 380,
+  "fair_value_high": 685,
+  "current_price": 497.5,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 12.1,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "≈137%",
+    "ebitda_margin_pct": "12–13%",
+    "roce_pct": "≈52%",
+    "roe_pct": "≈86%",
+    "net_de_ratio": "0.70",
+    "ocf_to_pat_ratio": "-0.28 (FY25)",
+    "working_capital_days": "≈43 days",
+    "order_book_or_visibility": "Revenue visibility via dealer-led retail demand; FY26 guidance ₹260–280 Cr, FY27 target ₹400–450 Cr",
+    "fy27e_revenue_cr": "₹400 Cr",
+    "fy27e_eps": "₹15.2",
+    "pe_applied": "25x (bear) – 45x (bull); 35x base",
+    "ev_ebitda_applied": "18x (base FY27E EBITDA)"
+  },
+  "key_assumptions": [
+    "FY27 revenue reaches ₹400 Cr in line with management guidance, driven by ~1 lakh units and capacity ramp-up",
+    "EBITDA margin sustains at ~12% as scale benefits offset pricing pressure",
+    "No major equity dilution; share count ~2.1 Cr remains stable",
+    "Input cost volatility (battery, imports) remains manageable without sharp margin erosion"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 685,
+      "probability": "30%",
+      "description": "Revenue closer to ₹450 Cr, margins inch toward 13%, strong execution of Odisha/Patan plants, institutional interest returns; valuation at ~45x FY27E EPS."
+    },
+    {
+      "name": "Base",
+      "fair_value": 530,
+      "probability": "50%",
+      "description": "Revenue ~₹400 Cr, stable ~12% EBITDA margin, gradual scale-up with continued retail demand; valuation at ~35x FY27E EPS."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 380,
+      "probability": "20%",
+      "description": "Growth undershoots by ~30%, working capital stress persists, margin pressure from competition; valuation de-rates to ~25x FY27E EPS."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Weak cash flow conversion and rising working capital intensity despite reported profits",
+    "Execution risk in rapid capacity expansion and backward integration",
+    "Potential entry or aggressive pricing by large OEMs in slow-speed EVs",
+    "Continued institutional selling impacting valuation multiples"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock trades below ₹450 without deterioration in growth or margins",
+      "Positive earnings surprise or clear improvement in operating cash flows"
+    ],
+    "exit": [
+      "Price exceeds ₹680 without commensurate earnings upgrade",
+      "Sharp slowdown in volume growth or sustained margin compression",
+      "Promoter selling or significant balance-sheet stress"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E PAT estimated at ~₹32 Cr on ₹400 Cr revenue and ~12% EBITDA margin",
+      "FY27E EPS of ~₹15.2 based on ~2.1 Cr shares outstanding",
+      "Base valuation applies 35x forward P/E, modestly below current ~50x trailing P/E to reflect execution and cash-flow risks",
+      "EV/EBITDA base multiple of ~18x aligns with high-growth small-cap EV OEMs with stable margins"
+    ],
+    "qualitative": [
+      "Strong industry tailwinds in slow-speed EV adoption in Bharat/Tier 2–3 markets",
+      "Pan-India dealer network and affordability-focused positioning provide near-term growth visibility",
+      "Management guidance supports aggressive top-line growth, but limited margin disclosure and weak cash flows temper conviction",
+      "Promoter commitment remains high, partially offset by clear institutional exit risk"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-05T23:04:01",
+  "sector_prompt_used": "generic"
+}

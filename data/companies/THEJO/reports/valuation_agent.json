@@ -1,0 +1,78 @@
+{
+  "fair_value_low": 1350,
+  "fair_value_high": 2050,
+  "current_price": 1578.6,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 15,
+  "valuation_method": "Forward P/E FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "order_book_cr": "Not disclosed; implied ~₹1,300–1,500 Cr (estimate based on revenue visibility, recurring O&M, and capacity expansion commentary)",
+    "order_book_to_revenue_x": "~2.2–2.5x (moderate visibility; lower than large EPC peers but supported by repeat/O&M orders)",
+    "quarterly_order_intake_trend": "Stable to mildly improving; repeat mining and O&M contracts offset by lumpy overseas execution",
+    "ebitda_margin_pct": "14–16% (sustainable band; services mix supports upper end)",
+    "net_debt_ebitda_x": "~0.3x (comfortable, low leverage)",
+    "working_capital_days": "~85–90 days (structurally high but stable)",
+    "receivables_to_revenue_pct": "~40–45% (elevated but not deteriorating)",
+    "order_mix_segments": "Mining, minerals, power, steel, cement, ports; growing share of O&M and technical services; domestic + exports (6 countries)",
+    "roce_pct": "~22%",
+    "fy27e_revenue_cr": "~720–750",
+    "fy27e_eps": "₹60–65",
+    "pe_multiple_applied": "22x (base case)"
+  },
+  "key_assumptions": [
+    "Revenue CAGR of ~10–12% over FY25–FY27 driven by steady mining demand, O&M scale-up, and capacity expansion",
+    "EBITDA margins remain in 14–16% range with services offsetting raw material volatility",
+    "No major deterioration in working capital discipline; overseas execution normalises gradually"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 2050,
+      "probability": "30%",
+      "description": "Order intake accelerates with strong mining capex and overseas normalisation; EBITDA margins trend toward 16–17%; FY27 EPS ~₹65–68 valued at ~30x"
+    },
+    {
+      "name": "Base",
+      "fair_value": 1650,
+      "probability": "50%",
+      "description": "Steady execution, mid-teens margins, FY27 EPS ~₹62 valued at ~22–23x reflecting mid-tier EPC with services mix"
+    },
+    {
+      "name": "Bear",
+      "fair_value": 1350,
+      "probability": "20%",
+      "description": "Capex slowdown or subsidiary disruptions persist; margins slip to ~13%; FY27 EPS ~₹55 valued at ~18–19x"
+    }
+  ],
+  "key_risks_to_valuation": [
+    "High working capital intensity leading to cash flow stress if receivables stretch",
+    "Cyclicality in mining and core industrial capex impacting order inflow",
+    "Volatility in overseas subsidiaries due to logistics or geopolitical disruptions"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Disclosure of materially higher order book (>3x revenue)",
+      "Sustained EBITDA margin above 16% with improving cash conversion"
+    ],
+    "exit": [
+      "Receivables exceed 50% of revenue or WC days rise sharply",
+      "Two to three consecutive quarters of execution or margin miss"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "TTM revenue ₹604 Cr; FY27E revenue ~₹720–750 Cr implies ~10–12% CAGR, consistent with historical growth",
+      "FY27E EPS ₹60–65 vs FY25 EPS ₹46 reflects operating leverage and stable margins",
+      "Applied 22x forward P/E aligns with mid-tier EPC/services peers with ROCE >20% and low debt"
+    ],
+    "qualitative": [
+      "Thejo benefits from a differentiated niche in bulk material handling with repeat mining and O&M contracts, improving earnings visibility despite limited order book disclosure",
+      "Margin resilience is supported by higher share of technical and maintenance services, partially insulating from raw material volatility",
+      "Balance sheet strength and rising institutional ownership justify valuation support, but lack of sharp order book acceleration caps near-term upside"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-03-16T20:37:48",
+  "sector_prompt_used": "infra"
+}

@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~15% CAGR over FY20–FY25",
+    "commentary": "Revenue has more than doubled from ₹441 Cr in FY20 to ₹916 Cr in FY25, with acceleration post FY22. Growth appears largely organic, but quarterly numbers show lumpiness typical of project-based execution. Recent TTM revenue of ₹957 Cr indicates continued scale-up."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "16%",
+    "commentary": "Operating margins recovered strongly from a trough of 7% in FY22 to 18% in FY25, reflecting operating leverage and better execution. PAT margins have also improved, though rising interest costs are capping full translation of operating gains. Quarterly margins remain volatile."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.6x",
+    "assessment": "manageable",
+    "commentary": "Borrowings have increased steadily to ₹274 Cr in FY25, funding growth and working capital. Despite this, leverage remains moderate supported by strong ROCE (~27%). However, interest costs have risen sharply, indicating sensitivity to further debt-funded expansion."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "negative",
+    "fcf_generation": "negative",
+    "commentary": "Operating cash flows have deteriorated sharply, turning deeply negative in FY24 and FY25 despite rising profits. CFO/OP fell to -66% in FY25, driven by stretched receivables and working capital absorption. Reported earnings are not well backed by cash."
+  },
+  "key_ratios": {
+    "pe_ratio": "24.2",
+    "pb_ratio": "~1.5",
+    "roe": "20.5%",
+    "roce": "27.2%",
+    "debt_to_equity": "~0.6",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Persistently negative operating and free cash flows despite profit growth",
+    "Sharp increase in debtor days and working capital days",
+    "Rising interest costs alongside higher borrowings",
+    "High quarterly volatility in margins and earnings"
+  ],
+  "summary": "Vikran Engineering shows strong topline growth and a clear improvement in operating profitability, delivering healthy ROCE and ROE. However, aggressive growth has come at the cost of cash flow discipline, with significant working capital stress and negative free cash flow. Debt levels are currently manageable but rising interest burden is a risk. Investors should closely monitor cash conversion and balance sheet quality alongside continued revenue execution."
+}

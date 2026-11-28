@@ -1,0 +1,38 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~15% CAGR (FY22–FY26)",
+    "commentary": "Revenue has grown from ₹23 Cr in FY22 to ₹41 Cr in FY26, driven primarily by organic growth rather than acquisitions. Growth accelerated in FY25–FY26, though quarterly sales show some lumpiness. Overall trajectory remains healthy with strong 3-year sales growth of ~23%."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "expanding",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "28%",
+    "commentary": "Operating margins improved from 19% in FY22 to 28% in FY26, reflecting operating leverage and cost control. PAT margins have also expanded with minimal interest burden and stable tax rates. Margins remain resilient despite higher working capital intensity."
+  },
+  "debt_situation": {
+    "net_debt_equity": "0.15",
+    "assessment": "comfortable",
+    "commentary": "The balance sheet is lightly leveraged, with debt added only recently (₹8 Cr in FY26). Interest coverage is extremely strong at 112x, indicating negligible servicing risk. Overall debt profile is conservative and well within capacity."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "positive and stable",
+    "fcf_generation": "moderate",
+    "commentary": "Operating cash flows are consistently positive and closely track operating profit, with CFO/OP improving to 101% in FY26. Free cash flow remains positive despite higher capex in FY26. However, rising working capital days suggest increasing cash absorption."
+  },
+  "key_ratios": {
+    "pe_ratio": "30.4",
+    "pb_ratio": "5.1",
+    "roe": "22.1%",
+    "roce": "26.9%",
+    "debt_to_equity": "0.15",
+    "current_ratio": "13.3"
+  },
+  "red_flags": [
+    "Sharp increase in inventory days and cash conversion cycle over FY24–FY26",
+    "Working capital intensity rising despite revenue growth",
+    "Valuation appears rich with P/E above 30x for a small-cap company"
+  ],
+  "summary": "Cryogenic OGS Ltd shows strong financial health with consistent revenue growth, expanding margins, and high returns on capital. The balance sheet is conservative with low leverage and excellent interest coverage. Cash flows broadly support reported profits, though rising inventory and working capital needs warrant monitoring. Key investor focus areas are sustainability of margins, normalization of working capital, and justification of premium valuation."
+}

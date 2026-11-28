@@ -1,0 +1,18 @@
+{
+  "symbol": "RECODE",
+  "name": "RECODE",
+  "exchange": "NSE",
+  "screener_url": "",
+  "industry_tag": "",
+  "business_description": "Based solely on the company name and lack of available descriptive data, RECODE appears to operate as a software or digital services firm. Such companies typically generate revenue by providing software development, technology solutions, or digital services to clients on a project-based or recurring contract basis.",
+  "key_products": [
+    "Custom software development services",
+    "IT consulting / digital solutions"
+  ],
+  "input_sensitivity": "Cost risks are primarily skilled labour availability and wage inflation for software engineers, along with general operating expenses. Revenue demand is directly driven by enterprise and SME IT spending cycles, which are sensitive to broader economic growth and corporate technology budgets.",
+  "output_industries": [
+    "Software Development & IT Services"
+  ],
+  "output_note": "Corporate or institutional clients directly pay the company for software development and related IT or digital services delivered under contracts or projects.",
+  "fetched_date": "2026-05-17T11:38:05.570741"
+}

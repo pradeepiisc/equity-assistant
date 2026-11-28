@@ -1,0 +1,83 @@
+{
+  "fair_value_low": 220,
+  "fair_value_high": 360,
+  "current_price": 267.46,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 20.6,
+  "valuation_method": "Forward P/E FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_mix": "Home textiles (bed linen & quilts) ~80% / Utility bedding + institutional ~15% / Branded & D2C ~5%",
+    "realisation_trend": "Improving",
+    "cotton_cost_trend": "Stable",
+    "ebitda_margin_pct": "FY27E: 14–15%",
+    "export_revenue_pct": "~70%",
+    "branded_revenue_pct": "~8–10% FY27E",
+    "working_capital_days": "~230 days",
+    "capacity_utilisation_pct": "60–65% currently; 75%+ FY27E",
+    "pli_status": "Not applicable (cotton-based home textiles)",
+    "fy27e_revenue_cr": "₹4,900–5,100",
+    "fy27e_eps": "₹17–18",
+    "pe_multiple_applied": "15x (base), 20x (bull), 12x (bear)"
+  },
+  "key_assumptions": [
+    "Utility bedding and U.S. branded businesses scale to ~25% of revenue by FY27 with structurally higher margins",
+    "U.S. tariff impact stabilises with limited further absorption beyond FY26",
+    "Cotton prices remain range-bound with partial pass-through in export contracts",
+    "EU exports benefit from India–EU FTA leading to mid-teens growth in non-U.S. markets"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 360,
+      "probability": "30%",
+      "description": "EBITDA margin expands to ~16% on higher branded/D2C mix and full U.S. capacity utilisation; EPS ~₹18–19 valued at 20x on improved quality perception."
+    },
+    {
+      "name": "Base",
+      "fair_value": 275,
+      "probability": "50%",
+      "description": "Margins recover to ~14–15% by FY27 as tariffs stabilise and new businesses scale; EPS ~₹17 valued at 15–16x, in line with quality export peers."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 220,
+      "probability": "20%",
+      "description": "Tariff pressure persists and margin recovery is delayed; EBITDA stuck near 11–12%, EPS ~₹15 valued at 12x reflecting execution and trade risks."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Prolonged or re-escalating U.S. tariff regime impacting core bed linen margins",
+    "Slower-than-expected ramp-up of U.S. utility bedding capacity",
+    "High working capital intensity leading to cash flow stress",
+    "Execution risk in scaling branded and D2C businesses"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Quarterly EBITDA margin sustains above 13%",
+      "Branded + utility bedding revenue crosses 25% of total",
+      "Evidence of EU-led export growth post-FTA"
+    ],
+    "exit": [
+      "EBITDA margin remains below 11% beyond FY27",
+      "Sharp cotton price spike (>30%) without pricing power",
+      "Material increase in leverage or deterioration in cash flows"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EPS estimated at ₹17–18 based on ₹5,000 Cr revenue and ~14–15% EBITDA margin versus ~9% TTM",
+      "Base valuation applies 15x FY27E P/E, appropriate for an integrated export-focused home textile player with improving mix",
+      "Downside protected by replacement-cost assets and historical mid-cycle P/E of ~12x"
+    ],
+    "qualitative": [
+      "Structural shift toward higher value-added utility bedding and branded/D2C businesses improves earnings quality",
+      "U.S.-based manufacturing mitigates tariff risk and enhances customer stickiness",
+      "EU FTA and China+1 sourcing trends provide medium-term export tailwinds",
+      "Management has demonstrated credible execution on capacity expansion and strategic pivots, though near-term volatility remains"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-23T23:00:14",
+  "sector_prompt_used": "textiles"
+}

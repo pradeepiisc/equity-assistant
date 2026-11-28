@@ -1,0 +1,201 @@
+{
+  "investment_thesis": "Quality Power Electrical Equipments Ltd (QPOWER) is emerging as a high-growth, high-margin HVDC/FACTS-focused electrical equipment supplier, benefitting from a multi-year global grid-modernisation supercycle. Management has consistently delivered ahead of conservative guidance, with FY26 revenue guided at ₹700–800 Cr (Q1FY26) and H1FY26 already at ₹413 Cr with ~25.5% EBITDA margins, indicating strong operating leverage (Q3FY26). The company’s differentiation lies in its niche HVDC coils, limited global competition (especially non-Chinese suppliers), approvals across 100+ utilities, and expanding backward integration (Q2FY26, Q3FY26). Growth is further supported by acquisitions (Mehru ~₹300 Cr run-rate, margins improving to ~16% in Q3FY26) and capacity expansion via the Sangli coil factory, now expected by June 2026 (Q3FY26). QPOWER is in an accelerating growth phase, transitioning from mid-sized to scaled global supplier. However, at ~82x trailing P/E and trading near the base fair value of ~₹1,350 (valuation_agent), the market is already pricing in much of the FY27 growth, limiting near-term upside despite strong fundamentals.",
+  "industry_and_market_position": {
+    "industry_overview": "The HVDC and FACTS equipment industry is in a structural upcycle driven by renewable integration, grid stability requirements, data centers, and long-distance power transmission. Management cites multi-billion dollar global opportunities, including a £59bn UK HVDC program (Q2FY26). Policy support for grid modernisation is a key tailwind, though regulatory bottlenecks like BIS licensing remain a headwind.",
+    "company_position": "QPOWER is positioned as one of the few non-Chinese global suppliers of HVDC coils, with strong technology depth and high entry barriers due to approvals and execution capability (Q2FY26). Capacity utilisation is already at 100%+, indicating strong demand but also near-term constraints (Q2FY26).",
+    "export_and_global": "Exports form ~30–35% of orders with strong traction in Europe, Middle East, Australia, and selective US projects (Q3FY26).",
+    "competitive_threats": "Key risks include aggressive Chinese OEM pricing prioritising scale over profitability (Q2FY26), potential margin pressure from peers expanding capacity, and technology shifts requiring continuous capex."
+  },
+  "forward_revenue_path": {
+    "fy_current": {
+      "period": "FY26E",
+      "revenue_cr": 750,
+      "basis": "Management guidance of ₹700–800 Cr reiterated across Q1FY26–Q3FY26."
+    },
+    "fy_next": {
+      "period": "FY27E",
+      "revenue_cr": 1400,
+      "basis": "Valuation_agent estimate based on execution of ₹830–895 Cr order book and Sangli/Mehru scale-up."
+    },
+    "fy_next2": null,
+    "earnings_trajectory": "EBITDA margins are expected to sustain at ~22% driven by HVDC/FACTS mix and operating leverage (Q3FY26). PAT/EPS should compound faster than revenue due to low leverage and stable tax rates, though working capital may temper cash EPS.",
+    "key_assumptions": [
+      "Order book of ₹830–895 Cr converts largely within FY26–FY27 (Q3FY26).",
+      "Sangli coil factory commissioned by June 2026 without major delays (Q3FY26).",
+      "EBITDA margin sustains above 20% despite commodity volatility (Q3FY26).",
+      "No major disruption from supply-chain bottlenecks in HVDC inputs (Q2FY26)."
+    ],
+    "risk_to_estimates": "Execution delays from supply constraints or regulatory approvals could push revenue recognition beyond FY27 and compress margins."
+  },
+  "sector_kpi_dashboard": [
+    {
+      "metric": "Order Book",
+      "value": "₹830–895 Cr",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Provides ~12 months revenue visibility, supporting near-term growth (Q3FY26)."
+    },
+    {
+      "metric": "Order Book / Revenue",
+      "value": "1.2–1.3x FY26E",
+      "assessment": "adequate",
+      "trend": "stable",
+      "comment": "Balanced order book horizon helps protect margins (valuation_agent)."
+    },
+    {
+      "metric": "EBITDA Margin",
+      "value": "~22%",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Consistently above guided 20% floor due to favorable mix (Q3FY26)."
+    },
+    {
+      "metric": "Capacity Utilisation",
+      "value": "100%+",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "Indicates demand strength but also near-term capacity constraint (Q2FY26)."
+    },
+    {
+      "metric": "Net Debt / Equity",
+      "value": "~0.08x",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "Low leverage supports expansion and downside protection (financial_snapshot)."
+    },
+    {
+      "metric": "Export Order Share",
+      "value": "~30–35%",
+      "assessment": "adequate",
+      "trend": "improving",
+      "comment": "Exports are a key growth engine but add geopolitical risk (Q3FY26)."
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Supply Chain Bottlenecks",
+      "detail": "BIS licensing delays for HVDC magnet wire and global insulator shortages have constrained execution capacity.",
+      "severity": "high",
+      "source": "transcript_analysis Q2FY26",
+      "mitigation": "Inventory stockpiling and backward integration initiatives."
+    },
+    {
+      "risk": "Working Capital Stress",
+      "detail": "Inventory build-up has stretched cash conversion cycle to ~167 days in FY25.",
+      "severity": "medium",
+      "source": "financial_snapshot, transcript_analysis Q3FY26",
+      "mitigation": "Tighter order-book horizon and better milestone-based billing."
+    },
+    {
+      "risk": "Commodity Price Volatility",
+      "detail": "High exposure to copper and aluminum with only partial pass-through.",
+      "severity": "medium",
+      "source": "transcript_analysis Q3FY26",
+      "mitigation": "Short order cycles and pricing discipline."
+    },
+    {
+      "risk": "Valuation Risk",
+      "detail": "Trading at ~82x P/E and ~19x P/B leaves little room for execution slippage.",
+      "severity": "high",
+      "source": "financial_snapshot, peer_comparison",
+      "mitigation": "Sustained earnings growth and margin delivery."
+    },
+    {
+      "risk": "Institutional Selling",
+      "detail": "FII and DII holdings have declined materially over the year.",
+      "severity": "medium",
+      "source": "shareholding_analysis",
+      "mitigation": "Improved liquidity and consistent delivery could attract institutions back."
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Large HVDC Export Order Wins",
+      "detail": "Additional mega orders could extend order book beyond ₹1,000 Cr, improving FY27–FY28 visibility.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "transcript_analysis Q2FY26"
+    },
+    {
+      "catalyst": "Sangli Factory Commissioning",
+      "detail": "On-time commissioning by June 2026 could unlock significant capacity and margin upside.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "high",
+      "source": "transcript_analysis Q3FY26"
+    },
+    {
+      "catalyst": "Margin Surprise",
+      "detail": "Sustained EBITDA margins above 22% could trigger earnings upgrades.",
+      "timeline": "near-term (0–3 months)",
+      "probability": "medium",
+      "source": "transcript_analysis Q3FY26"
+    }
+  ],
+  "technical_position": {
+    "price_vs_50dma": "DMA data not available — run daily portfolio report to compute",
+    "price_vs_200dma": "DMA data not available — run daily portfolio report to compute",
+    "dma_crossover": "not available",
+    "momentum_assessment": "Current price of ₹1,373.85 is significantly above shorter-term averages (DMA40 ~₹907), indicating strong momentum but also overextended conditions.",
+    "price_vs_52w": "Trading close to upper end of 52-week range"
+  },
+  "decision_framework": {
+    "invest_more_triggers": [
+      "Price corrects below ₹1,100 (~20% below fair value high) with order book intact.",
+      "FY26 revenue exceeds ₹800 Cr, confirming guidance beat.",
+      "Sangli factory commissioning confirmed by June 2026 without cost overruns."
+    ],
+    "stay_invested_reasons": [
+      "Consistent guidance delivery and margin outperformance (Q1FY26–Q3FY26).",
+      "Strong order book of ₹830–895 Cr providing revenue visibility (Q3FY26).",
+      "High promoter holding stable at 73.91% indicating confidence (shareholding_analysis)."
+    ],
+    "partial_exit_triggers": [
+      "EBITDA margin falls below 20% for two consecutive quarters.",
+      "Order intake slows for two consecutive quarters.",
+      "Price trades above ₹1,800 (fair value high) without earnings upgrades."
+    ],
+    "complete_exit_triggers": [
+      "Revenue misses management guidance by >25%.",
+      "Promoter stake reduction or governance red flag.",
+      "Major order cancellation exceeding ₹200 Cr."
+    ]
+  },
+  "monitoring_triggers": [
+    "Quarterly order intake <₹150 Cr.",
+    "EBITDA margin <20%.",
+    "Working capital cycle >180 days.",
+    "Delay in Sangli commissioning beyond Q2FY27.",
+    "FII holding falls below 1.5%.",
+    "Net debt/equity rises above 0.3x."
+  ],
+  "overall_rating": "Hold",
+  "action_recommendation": "Hold existing position at current levels (~₹1,374) as the stock is fairly valued relative to FY27 growth. Accumulate only on meaningful corrections below ₹1,100. Consider trimming if price approaches ₹1,800 without corresponding earnings upgrades. Over the next 1–2 quarters, watch for confirmation of FY26 revenue >₹800 Cr and progress on Sangli commissioning, which would justify re-rating.",
+  "fair_value_summary": "Fair value range estimated at ₹900–₹1,800 using forward FY27E P/E methodology. Base-case fair value ~₹1,350 implies the stock is currently fairly valued.",
+  "transcript_evidence_map": [
+    {
+      "conclusion": "Management delivers conservative guidance with upside surprises",
+      "supporting_evidence": "H1FY26 revenue ₹413 Cr vs FY26 guidance ₹700–800 Cr",
+      "quarter_source": "Q1FY26, Q3FY26"
+    },
+    {
+      "conclusion": "Margins structurally above 20%",
+      "supporting_evidence": "Q3FY26 EBITDA margin ~28%, guided floor 20%",
+      "quarter_source": "Q3FY26"
+    },
+    {
+      "conclusion": "Strong order visibility",
+      "supporting_evidence": "Order book ₹830–895 Cr (~12 months)",
+      "quarter_source": "Q3FY26"
+    },
+    {
+      "conclusion": "Capacity expansion is a key growth driver",
+      "supporting_evidence": "Sangli factory commissioning advanced to June 2026",
+      "quarter_source": "Q3FY26"
+    },
+    {
+      "conclusion": "Supply chain is the key operational risk",
+      "supporting_evidence": "BIS licensing delays for HVDC magnet wire",
+      "quarter_source": "Q2FY26"
+    }
+  ]
+}

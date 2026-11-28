@@ -1,0 +1,106 @@
+{
+  "overall_sentiment": "negative",
+  "news_breakdown": [
+    {
+      "title": "Updater Services Reports 7% Revenue Decline in Q2FY26 Despite Strategic Contract Wins",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "Updater Services reported a 7% year-on-year revenue decline in Q2FY26, even as it secured some strategic contract wins."
+    },
+    {
+      "title": "Updater Services Shares Price Drop 13% on Q2FY26 Margin Miss",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "The company reported a Q2FY26 margin miss, triggering a 13% fall in its share price."
+    },
+    {
+      "title": "CEO Raghunandana Tangirala's holdings lose 15% of value after stock decline",
+      "type": "management_statement",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Following the stock price decline, the market value of CEO Raghunandana Tangirala’s shareholding fell by about 15%."
+    },
+    {
+      "title": "Updater Services Q3FY26: Net Profit Drops 70% to ₹92m Despite Revenue Growth",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "In Q3FY26, Updater Services reported a 70% year-on-year drop in net profit to ₹92 million despite reporting revenue growth."
+    },
+    {
+      "title": "Updater Services Just Reported Earnings, And Analysts Cut Their Target Price",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Following the latest earnings release, analysts reduced their target prices for Updater Services."
+    },
+    {
+      "title": "Updater Services Limited Confirms Non-Classification as Large Corporate Under SEBI Framework",
+      "type": "regulatory",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "Updater Services confirmed it does not qualify as a Large Corporate under SEBI’s framework."
+    },
+    {
+      "title": "Updater Services Ltd. Zero Debt Means No Large Corp Status; AA- Rating Holds",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "The company reiterated its zero-debt status, retention of its AA- credit rating, and non-applicability of Large Corporate norms."
+    },
+    {
+      "title": "Updater Services Ltd is Rated Sell",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Markets Mojo issued a sell rating on Updater Services based on its analytical framework."
+    },
+    {
+      "title": "Updater Services Ltd is Rated Sell",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Markets Mojo reiterated a sell rating on the stock."
+    },
+    {
+      "title": "Updater Services Ltd Technical Momentum Shifts Amid Challenging Market Conditions",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Technical indicators tracked by Markets Mojo point to weakening momentum for the stock."
+    }
+  ],
+  "key_themes": [
+    "earnings and margin deterioration",
+    "sharp profit decline",
+    "revenue contraction despite contract wins",
+    "strong balance sheet with zero debt",
+    "SEBI Large Corporate framework clarification"
+  ],
+  "regulatory_mentions": [
+    {
+      "topic": "SEBI Large Corporate classification",
+      "implication": "Non-classification reduces mandatory bond issuance and compliance requirements.",
+      "source_hint": "scanx.trade, 25 Apr 2026"
+    }
+  ],
+  "management_mentions": [
+    {
+      "person": "Raghunandana Tangirala, CEO",
+      "statement_summary": "No forward-looking statement was made; article only highlighted the decline in value of his shareholding following the stock price fall.",
+      "signal": "neutral"
+    }
+  ],
+  "sector_tailwinds": [],
+  "sector_headwinds": [
+    "challenging market conditions impacting service sector margins"
+  ],
+  "analyst_opinions_ignored": [
+    "Simply Wall St target price cuts — analyst opinion following earnings, no new company event",
+    "Markets Mojo sell ratings — brokerage/quant-driven recommendations without fresh company developments",
+    "Markets Mojo technical momentum article — technical analysis, not a confirmed business event"
+  ],
+  "summary": "The recent news flow for Updater Services is dominated by confirmed earnings disappointments, including a revenue decline in Q2FY26 and a sharp 70% drop in net profit in Q3FY26, alongside margin pressure. These operational negatives have driven significant share price weakness. On the positive side, the company maintains a zero-debt balance sheet, an AA- credit rating, and has clarified that it is not classified as a Large Corporate under SEBI norms, reducing regulatory burdens. Overall sentiment remains negative as fundamental performance deterioration outweighs balance-sheet stability, with much of the additional coverage being analyst opinion rather than new company events."
+}

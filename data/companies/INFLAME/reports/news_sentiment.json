@@ -1,0 +1,58 @@
+{
+  "overall_sentiment": "neutral",
+  "news_breakdown": [
+    {
+      "title": "Kitchen Hood System Market | Global Market Analysis Report - 2035",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A long-term global market outlook report on kitchen hood systems without any company-specific developments related to Inflame Appliances."
+    },
+    {
+      "title": "Inflame Appliances Announces CFO Transition: Amit Kaushik Steps Down, Dr. Bindu Bhardwaj Takes the Helm",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "Inflame Appliances confirmed a CFO change with Amit Kaushik stepping down and Dr. Bindu Bhardwaj appointed as the new CFO."
+    },
+    {
+      "title": "Ashish Kacholia's portfolio shines in FY26: 3 stocks turn multibaggers, 5 fresh Q2 picks",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "An investor-focused article discussing Ashish Kacholia’s stock picks and portfolio performance, without announcing any new event at Inflame Appliances."
+    },
+    {
+      "title": "Weekly sector: Trading up, Outsourcing down",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A weekly sector performance commentary that does not mention any specific operational or financial development at Inflame Appliances."
+    },
+    {
+      "title": "Inflame Appliances Limited Appoints Secretarial and Internal Auditors for FY 2025-26",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The company announced the appointment of secretarial and internal auditors for FY2025–26 as part of routine corporate governance compliance."
+    }
+  ],
+  "key_themes": [
+    "management transition",
+    "corporate governance compliance"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [
+    {
+      "person": "Dr. Bindu Bhardwaj, Chief Financial Officer",
+      "statement_summary": "Appointed as CFO following the resignation of Amit Kaushik, as part of a formally disclosed management transition.",
+      "signal": "neutral"
+    }
+  ],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Ashish Kacholia portfolio feature in The Economic Times — investor/analyst-focused commentary with no confirmed company-specific event."
+  ],
+  "summary": "The recent news flow for Inflame Appliances is dominated by governance-related disclosures rather than operational or financial developments. The key confirmed event is a CFO transition, which is neutral in investment impact until execution or strategic direction becomes clear. Appointment of auditors reflects routine compliance and does not alter the business outlook. Overall, the news set contains limited high-impact company events and is largely neutral from an investment perspective."
+}

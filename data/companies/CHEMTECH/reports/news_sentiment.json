@@ -1,0 +1,110 @@
+{
+  "overall_sentiment": "neutral",
+  "news_breakdown": [
+    {
+      "title": "Atam Valves Limited Doing What It Can To Lift Shares",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Article discusses share price actions of Atam Valves and does not involve Chemtech Industrial Valves Ltd."
+    },
+    {
+      "title": "Chemtech Industrial Valves Targets Rs 250 Crore Revenue by FY2030",
+      "type": "management_statement",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "Chemtech Industrial Valves outlined a long-term revenue aspiration of Rs 250 crore by FY2030, citing expected growth in the steel sector."
+    },
+    {
+      "title": "Chemtech Industrial Valves Ltd is Rated Strong Sell",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Markets Mojo issued a Strong Sell rating based on its internal scoring methodology, without citing any new company event."
+    },
+    {
+      "title": "Chemtech Industrial Promoters File SEBI Disclosure After 5 Lakh Share Allotment",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "Company promoters filed a mandatory SEBI disclosure following the allotment of 5 lakh shares."
+    },
+    {
+      "title": "Lined Valve Market Size to Hit USD 8.15 Billion by 2035",
+      "type": "sector_news",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "Industry report projects long-term growth in the lined valve market, which is relevant to Chemtech’s product segment."
+    },
+    {
+      "title": "Chemtech Industrial Valves Ltd Valuation Shifts Signal Heightened Price Risk",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Markets Mojo commentary highlights valuation-related price risk without reference to new operational or financial developments."
+    },
+    {
+      "title": "Chemtech Industrial Valves Limited Receives SEBI Regulation 74(5) Certificate for Q4FY26",
+      "type": "regulatory",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The company received a routine SEBI Regulation 74(5) compliance certificate for Q4 FY26."
+    },
+    {
+      "title": "Hawa Engineers Stays Out of Large Corporate Net With ₹21.78 Cr Debt",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Article focuses on Hawa Engineers’ debt profile and does not pertain to Chemtech Industrial Valves."
+    },
+    {
+      "title": "Chemtech Industrial Valves Ltd is Rated Strong Sell",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Markets Mojo reiterated a Strong Sell rating without any new disclosed company-specific event."
+    },
+    {
+      "title": "Chemtech Industrial Valves Ltd is Rated Strong Sell",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Another repetition of Markets Mojo’s Strong Sell view based on its analytical model."
+    }
+  ],
+  "key_themes": [
+    "promoter share allotment disclosure",
+    "regulatory compliance",
+    "long-term revenue aspirations",
+    "industry growth outlook for lined valves"
+  ],
+  "regulatory_mentions": [
+    {
+      "topic": "SEBI Regulation 74(5) compliance",
+      "implication": "Confirms routine regulatory compliance with depositories, with no adverse impact.",
+      "source_hint": "scanx.trade, 14 Apr 2026"
+    },
+    {
+      "topic": "SEBI disclosure on share allotment",
+      "implication": "Indicates transparency around promoter share changes; no regulatory action implied.",
+      "source_hint": "scanx.trade, 30 Mar 2026"
+    }
+  ],
+  "management_mentions": [
+    {
+      "person": "Company management (unspecified)",
+      "statement_summary": "Management stated an ambition to reach Rs 250 crore in revenue by FY2030, leveraging steel sector demand.",
+      "signal": "neutral"
+    }
+  ],
+  "sector_tailwinds": [
+    "Projected long-term growth in the global lined valve market",
+    "Steel sector expansion supporting industrial valve demand"
+  ],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Markets Mojo Strong Sell ratings — analyst opinion with no new company event or financial disclosure",
+    "Markets Mojo valuation risk commentary — model-based assessment without confirmed developments"
+  ],
+  "summary": "The recent news flow for Chemtech Industrial Valves Ltd is dominated by analyst opinions, which have been deprioritised. Confirmed developments are limited to routine regulatory compliance and a promoter share allotment disclosure, neither of which materially alter the investment thesis. Management has communicated a long-term revenue aspiration, but this remains an outlook rather than a confirmed performance driver. Overall, factual news is neutral, with modest sector-level tailwinds from projected valve market growth."
+}

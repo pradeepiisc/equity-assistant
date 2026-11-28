@@ -1,0 +1,40 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~37% 5-year CAGR",
+    "commentary": "Revenue expanded from ₹786 Cr in FY20 to ₹2,998 Cr in FY26, with acceleration after FY22. Growth appears driven by strong recovery in travel/visa outsourcing demand and scaling of new contracts/geographies. Quarterly revenues have also trended upward consistently since FY24, though the business can remain somewhat contract-driven and dependent on government outsourcing wins."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "expanding",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "27%",
+    "commentary": "Operating margin improved materially from 9-13% levels during FY20-FY22 to 27-30% in FY25-FY26, reflecting operating leverage and a richer service mix. PAT margins have also expanded strongly alongside revenue growth. Quarterly OPM moderated slightly from peak 33% levels but remains structurally higher than historical averages."
+  },
+  "debt_situation": {
+    "net_debt_equity": "0.17",
+    "assessment": "comfortable",
+    "commentary": "Balance sheet leverage remains modest despite borrowings increasing to ₹431 Cr in FY26, likely linked to expansion and acquisitions/investments. Interest coverage of 35.3x indicates strong servicing capacity. Large reserves base of over ₹2,400 Cr provides additional financial flexibility."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "positive and growing",
+    "fcf_generation": "strong",
+    "commentary": "Operating cash flow scaled sharply from ₹185 Cr in FY22 to ₹903 Cr in FY26, consistently exceeding operating profit in recent years. Free cash flow generation is robust despite elevated investing outflows in FY25-FY26. Working capital metrics remain healthy with near-zero working capital days and manageable debtor days around 20-21."
+  },
+  "key_ratios": {
+    "pe_ratio": "15.6",
+    "pb_ratio": "4.36",
+    "roe": "32.7%",
+    "roce": "29.3%",
+    "debt_to_equity": "0.17",
+    "current_ratio": "2.91"
+  },
+  "red_flags": [
+    "Borrowings increased sharply from ₹31 Cr in FY24 to ₹431 Cr in FY26, requiring monitoring despite low leverage ratios.",
+    "Operating margins appear to have peaked and moderated from 33% quarterly highs to ~25-27% recently.",
+    "Business remains exposed to government visa outsourcing contracts and geopolitical/travel-related cyclicality.",
+    "Large jump in fixed assets and investing cash outflows during FY25 may indicate acquisition or expansion execution risk.",
+    "Debtor days increased from single digits to ~20-21 days over the last two years, though still manageable."
+  ],
+  "summary": "BLS International has delivered very strong financial performance over the last five years, with revenue, operating profit and net profit compounding at high rates. Profitability has improved materially, supported by operating leverage and strong cash conversion, resulting in ROE and ROCE consistently above 29%. The balance sheet remains healthy with low leverage and strong liquidity despite a recent rise in borrowings tied to expansion. Investors should primarily monitor sustainability of elevated margins, integration/execution risks from recent expansion, and dependence on large outsourcing contracts."
+}

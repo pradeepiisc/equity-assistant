@@ -1,0 +1,60 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "WPIL Shares End 7.75% Higher on Order Win",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "WPIL Ltd reported a confirmed order win, which drove its shares up by 7.75%."
+    },
+    {
+      "title": "WPIL Limited Completes Registered Office Relocation with Board Approval and Lease Documentation",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "WPIL completed the relocation of its registered office following board approval and execution of lease documents."
+    },
+    {
+      "title": "WPIL Posts Robust Q3 FY26 Growth",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "WPIL reported strong growth in its Q3 FY26 financial results."
+    },
+    {
+      "title": "WPIL Ltd: INR 1,300Cr+ Revenue; Global Push Targets 20% Product Growth",
+      "type": "management_statement",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "Management highlighted that WPIL has crossed INR 1,300 crore in revenue and is pursuing global expansion with a target of 20% product growth."
+    },
+    {
+      "title": "WPIL Ltd is Rated Hold by MarketsMOJO",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "MarketsMOJO assigned a 'Hold' rating to WPIL, reflecting an analyst assessment without new company developments."
+    }
+  ],
+  "key_themes": [
+    "order wins driving growth",
+    "strong quarterly performance",
+    "operational and administrative restructuring",
+    "global expansion strategy"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [
+    {
+      "person": "Company management (as cited in media)",
+      "statement_summary": "Management stated that WPIL has achieved over INR 1,300 crore in revenue and is targeting 20% growth through global product expansion.",
+      "signal": "bullish"
+    }
+  ],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "MarketsMOJO 'Hold' rating — analyst opinion without any new confirmed company event."
+  ],
+  "summary": "Recent news flow for WPIL Ltd is dominated by confirmed positive company events, notably a fresh order win and robust Q3 FY26 results. These developments signal healthy demand and solid execution in the core pumps business. Management commentary also points to continued global expansion ambitions, supporting the growth narrative. Aside from one analyst rating, most news is event-driven rather than opinion-based, resulting in an overall positive sentiment."
+}

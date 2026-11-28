@@ -1,0 +1,38 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~53% 2-year CAGR (FY23–FY25)",
+    "commentary": "Revenue has scaled sharply from ₹3,064 Cr in FY23 to ₹7,126 Cr in FY25 and ₹8,198 Cr TTM, indicating strong growth momentum. Quarterly numbers show some lumpiness but an overall upward trajectory. Growth appears largely organic, supported by improving operating leverage."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "7%",
+    "commentary": "Operating margins have improved from 4% in FY23 to 7% in TTM, reflecting operating leverage from scale. PAT margins have expanded in line with revenue growth despite higher interest costs. Margin gains are gradual but consistent."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.95",
+    "assessment": "manageable",
+    "commentary": "Borrowings increased to ₹1,294 Cr by Sep 2025, broadly in line with equity growth. Interest costs have risen but remain covered by expanding operating profits. Debt appears manageable but warrants monitoring given weak cash flows."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "weak",
+    "commentary": "Operating cash flow has been inconsistent (₹11 Cr in FY23, ₹33 Cr in FY24, ₹4 Cr in FY25) despite rising profits. CFO/OP declined to 21% in FY25, indicating weak cash conversion. Free cash flow has been negative in two of the last three years."
+  },
+  "key_ratios": {
+    "pe_ratio": "42.4",
+    "pb_ratio": "~10.6",
+    "roe": "40.6%",
+    "roce": "26.7%",
+    "debt_to_equity": "~0.95",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Weak and volatile operating cash flows despite strong reported profit growth",
+    "Rising borrowings alongside negative free cash flow",
+    "High valuation multiples (P/E >40, P/B >10) leave limited margin for error"
+  ],
+  "summary": "Jain Resource Recycling Ltd is a high-growth company with rapidly expanding revenues and improving operating margins. ROE and ROCE are strong, indicating efficient use of capital. However, profit growth is not well supported by cash flows, and free cash flow remains weak. Leverage is manageable but increasing, and the stock trades at a demanding valuation. Investors should balance strong growth and profitability against cash flow risks and valuation comfort."
+}

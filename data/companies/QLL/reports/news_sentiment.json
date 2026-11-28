@@ -1,0 +1,65 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Ashish Kacholia buys stake in THIS multibagger SME stock during Q4FY25",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Ace investor Ashish Kacholia disclosed a stake purchase in Qualitek Labs during Q4FY25, reflecting investor interest but no company-driven event."
+    },
+    {
+      "title": "Big Whale’s big moves: Kacholia grabs 1 new stock, cuts stake in another",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Market commentary highlighted Ashish Kacholia’s portfolio changes, including exposure to Qualitek Labs, without any operational update from the company."
+    },
+    {
+      "title": "Microcap stock jumps 4% after receiving ₹10 Cr order from Indian Oil Corp",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Qualitek Labs received a confirmed ₹10 crore order from Indian Oil Corporation, leading to a positive market reaction."
+    },
+    {
+      "title": "Qualitek Labs Approves ₹650 Cr NCD Issuance, Appoints Vistra ITCL as Trustee",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "The board approved issuance of up to ₹650 crore in non-convertible debentures and appointed Vistra ITCL as debenture trustee."
+    },
+    {
+      "title": "Qualitek Labs Limited Schedules Live Investor Relations Interaction for February 21, 2026",
+      "type": "management_statement",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "Qualitek Labs announced a scheduled live investor relations interaction to engage with shareholders and analysts."
+    }
+  ],
+  "key_themes": [
+    "Order win from PSU client",
+    "Debt fundraising via NCDs",
+    "Capital structure strengthening",
+    "Investor engagement and transparency"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [
+    {
+      "person": "Company management (IR team)",
+      "statement_summary": "The company announced a live investor relations interaction scheduled for February 21, 2026.",
+      "signal": "neutral"
+    }
+  ],
+  "sector_tailwinds": [
+    "Continued outsourcing of testing and inspection services by large industrial and PSU clients"
+  ],
+  "sector_headwinds": [
+    "Higher interest rate environment increasing cost of debt for contract labs"
+  ],
+  "analyst_opinions_ignored": [
+    "Mint article on Ashish Kacholia stake purchase — investor activity, no operational or financial event from the company",
+    "Financial Express coverage of Kacholia portfolio moves — market commentary without new company disclosure"
+  ],
+  "summary": "The recent news flow for Qualitek Labs is anchored by a confirmed ₹10 crore order win from Indian Oil Corporation, a clear positive operational signal. The company has also approved a sizeable ₹650 crore NCD issuance, indicating a meaningful financing decision that could support growth but also raises leverage considerations. Other news is largely investor-focused, including shareholding disclosures and an upcoming IR interaction. Overall, the sentiment is positive, driven mainly by tangible company events rather than analyst or market opinion."
+}

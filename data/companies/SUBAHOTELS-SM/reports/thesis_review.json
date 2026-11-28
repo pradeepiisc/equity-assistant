@@ -1,0 +1,94 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The latest reported quarter (Sep 2025) shows ~49% YoY revenue growth (₹44 Cr vs ₹29 Cr) and ~67% YoY PAT growth (₹5 Cr vs ₹3 Cr), broadly validating the growth assumptions embedded in the thesis. Margins remain stable at ~20% OPM despite rapid scaling, consistent with the asset-light narrative. However, cash-flow conversion and rising working capital intensity remain weak, preventing a clear thesis upgrade.",
+  "results_assessment": {
+    "quarter": "Sep 2025",
+    "revenue_vs_expectation": "met — revenue ₹44 Cr vs ₹29 Cr in Sep 2024 (+48.8% YoY), broadly in line with management commentary of strong H1 momentum",
+    "margin_trend": "stable — OPM 20% in Sep 2025 vs 19% in Sep 2024",
+    "profit_growth_yoy": "PAT grew ~67% YoY — ₹5 Cr in Sep 2025 vs ₹3 Cr in Sep 2024; EPS ₹3.00 vs ₹1.90",
+    "profit_growth_qoq": "not_available — immediately preceding quarter data not provided",
+    "surprise_factor": "No major positive or negative surprise; growth largely tracked expectations",
+    "commentary": "The quarter delivered strong YoY growth across revenue and profits with stable operating margins, indicating healthy execution. However, margins remain below FY25 exit levels, suggesting benefits of operating leverage are still playing out."
+  },
+  "annual_metrics": {
+    "roce_trend": "ROCE improved to 24.2% in FY25 vs ~16% in FY24 (annual)",
+    "roe_trend": "ROE increased to 37.9% in FY25 vs ~29.4% over prior 3-year average (annual)",
+    "debt_equity": "1.07x (FY25)",
+    "working_capital_days": "58 days in FY25 vs 46 days in FY24",
+    "cash_flow_from_operations": "₹4 Cr in FY25, down sharply from ₹11 Cr in FY24",
+    "commentary": "Annual profitability ratios have improved materially, but rising working capital days and declining CFO highlight balance-sheet and cash-conversion risks as scale increases."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Deliver strong growth with asset-light expansion post-IPO",
+        "quarter_promised": "Q3 FY26",
+        "status": "delivered",
+        "evidence": "H1 FY26 revenue +49% YoY and ~528 keys added post-IPO with >85% asset-light mix"
+      },
+      {
+        "promise": "Operationalise ~95% of 901-key pipeline within 12 months",
+        "quarter_promised": "Q3 FY26",
+        "status": "on_track",
+        "evidence": "Management reiterated ~850 keys (~94–95%) expected to open in next 12 months"
+      }
+    ],
+    "new_developments": [
+      "Choice Privileges loyalty program launch in India, linking Suba to ~60 million global members",
+      "Two new hotel signings announced (Gurugram and Hyderabad) beyond disclosed pipeline"
+    ],
+    "red_flags": [
+      "No explicit guidance on improving cash-flow conversion despite CFO weakness"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 60.93%",
+    "institutional_trend": "neutral — DIIs reduced to 4.62% from 7.25%, FIIs exited",
+    "anchor_activity": "Munshi Holding reduced stake from 11.02% to 3.01%",
+    "overall_signal": "Institutional participation has softened, signalling wait-and-watch rather than aggressive accumulation."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "High growth trajectory from a small base with ~50% YoY revenue growth",
+      "Asset-light expansion supporting stable margins"
+    ],
+    "at_risk_assumptions": [
+      "Improvement in cash-flow conversion as scale increases",
+      "Contained working capital intensity"
+    ],
+    "new_positives": [
+      "Choice Privileges integration providing potential demand-side uplift",
+      "Additional hotel signings beyond stated pipeline"
+    ],
+    "new_negatives": [
+      "Weak CFO/OP ratio at 34% in FY25",
+      "Rising working capital days to 58"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "Results confirm strong execution and growth visibility, but cash-flow weakness and lack of institutional accumulation cap near-term upside. The risk-reward at ~₹140 appears balanced rather than compelling.",
+    "price_levels": {
+      "add_below": "110",
+      "trim_above": "165",
+      "stop_loss": "95"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Continued strong YoY growth supported by staggered opening of pipeline hotels, with margins gradually trending toward FY25 levels.",
+    "key_monitorables": [
+      "Pipeline commissioning progress — >70% keys operational within two quarters",
+      "ARR growth — sustained >10% YoY",
+      "CFO/EBITDA — improvement toward >50%"
+    ],
+    "thesis_upgrade_trigger": "Demonstrated improvement in cash-flow conversion alongside sustained ARR growth >12% YoY",
+    "thesis_downgrade_trigger": "Margin compression below 25% or material delays in pipeline commissioning"
+  },
+  "one_line_summary": "Sep 2025 results delivered ~49% YoY revenue growth with stable margins; thesis intact but cash-flow weakness warrants holding rather than adding at current levels."
+}

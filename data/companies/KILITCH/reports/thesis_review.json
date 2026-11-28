@@ -1,0 +1,125 @@
+{
+  "thesis_status": "strengthened",
+  "thesis_status_rationale": "The Mar 2026 quarter materially exceeded the growth and margin expectations embedded in the thesis, with revenue of ₹90 Cr (+47% YoY vs Mar 2025 ₹61 Cr) and OPM expanding to 25% (vs 24% in Mar 2025). This confirms acceleration from Ethiopia tender execution and operating leverage, validating the core export-led growth assumption. While working capital and debt have risen, cash flow from operations turned positive for the full year (₹24 Cr in FY26), reducing balance sheet risk versus prior years.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "beat — ₹90 Cr vs implied run-rate expectation of ~₹60–65 Cr per quarter based on FY26 ₹245 Cr guidance",
+    "margin_trend": "expanding — OPM 25% in Mar 2026 vs 24% in Mar 2025",
+    "profit_growth_yoy": "PAT +50% YoY — ₹15 Cr in Mar 2026 vs ₹10 Cr in Mar 2025; EPS ₹4.15 vs ₹2.97",
+    "profit_growth_qoq": "PAT +275% QoQ — ₹15 Cr vs ₹4 Cr in Dec 2025; EPS ₹4.15 vs ₹1.27",
+    "surprise_factor": "Sharp QoQ jump in revenue and margins, indicating lumpiness from Ethiopia tender execution rather than linear growth",
+    "commentary": "This was a high-quality quarter with both top-line acceleration and margin expansion. The results decisively beat prior quarters and reduce doubts around Ethiopia execution capability."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 14.4% vs FY25 ~15.7% — marginal dilution due to heavy CWIP",
+    "roe_trend": "FY26 ROE 12.5% vs FY25 ~12.6% — largely stable",
+    "debt_equity": "0.32x in FY26",
+    "working_capital_days": "Not explicitly disclosed; receivables remain elevated per prior thesis",
+    "cash_flow_from_operations": "₹24 Cr in FY26 vs ₹18 Cr in FY25 — improving and positive",
+    "commentary": "Annual profitability and cash flows are improving, but ROCE is temporarily capped by Khopoli CWIP and rising borrowings."
+  },
+  "management_consistency": {
+    "guidance_delivery": "delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Meaningful Ethiopia government tender execution",
+        "quarter_promised": "Q4 FY24",
+        "status": "delivered",
+        "evidence": "Mar 2026 revenue spike to ₹90 Cr with 25% OPM indicates tender execution impact"
+      },
+      {
+        "promise": "Margin expansion with scale",
+        "quarter_promised": "Q4 FY24",
+        "status": "delivered",
+        "evidence": "OPM improved to 25% in Mar 2026 vs 16% FY25 average"
+      }
+    ],
+    "new_developments": [
+      "Ethiopia tender revenue visibility translating into quarterly numbers",
+      "Operating leverage visible despite ongoing capex phase"
+    ],
+    "red_flags": [],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — stable at 63.77% after Sep 2025 dilution",
+    "institutional_trend": "neutral — no visible FII/DII accumulation",
+    "anchor_activity": "Mukul Mahavir Agrawal holding steady at 1.34%",
+    "overall_signal": "Smart money is not aggressively adding yet, but there is no exit signal post-results."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Ethiopia tender execution drives step-up in revenue",
+      "Margins expand sharply with utilization"
+    ],
+    "at_risk_assumptions": [
+      "Working capital normalization",
+      "ROCE improvement before Khopoli commissioning"
+    ],
+    "new_positives": [
+      "Quarterly revenue crossed ₹65 Cr decisively",
+      "OPM already at upper end of guided band (25%)"
+    ],
+    "new_negatives": [
+      "Debt increased to ₹89 Cr with CWIP at ₹140 Cr"
+    ],
+    "growth_trajectory_change": "accelerating"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Despite strong results, the stock is range-bound around ₹150–160, trading below 200 DMA (₹164.6) and near investor cost, indicating skepticism on sustainability.",
+    "fundamental_drivers": [
+      {
+        "reason": "Earnings acceleration not yet reflected in trailing valuation",
+        "evidence": "Mar 2026 EPS ₹4.15 vs ₹1.27 in Dec 2025",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Rising debt and CWIP cap ROCE optics",
+        "evidence": "Borrowings ₹89 Cr; CWIP ₹140 Cr in FY26",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Lumpy Africa-led revenue reduces predictability",
+        "evidence": "Revenue jumped from ₹54 Cr in Dec 2025 to ₹90 Cr in Mar 2026",
+        "impact": "neutral"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Small-cap pharma not in strong thematic favour",
+        "evidence": "No sector re-rating signals; limited institutional flows",
+        "impact": "neutral"
+      },
+      {
+        "reason": "Past promoter dilution overhang",
+        "evidence": "Promoter stake fell from 69.23% to 63.77% in Sep 2025",
+        "impact": "bearish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market is behind fundamentals, pricing in execution and cash-flow risk despite clear earnings acceleration in the latest quarter."
+  },
+  "updated_conviction": {
+    "score": 8,
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Add",
+    "action_rationale": "The Mar 2026 quarter decisively confirms the earnings inflection from Ethiopia and margin scalability, while valuation remains undemanding at ~18x trailing EPS.",
+    "price_levels": {
+      "add_below": "₹150",
+      "trim_above": "₹260",
+      "stop_loss": "₹120"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue likely moderates sequentially but should remain above ₹60 Cr with OPM >18% if Ethiopia execution continues",
+    "key_monitorables": [
+      "Quarterly revenue consistency above ₹65 Cr",
+      "Operating cash flow remaining positive",
+      "Khopoli commissioning progress vs FY27 timeline"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of ₹65+ Cr revenue with positive CFO",
+    "thesis_downgrade_trigger": "Sharp margin drop below 15% or renewed working capital stress"
+  },
+  "one_line_summary": "Mar 2026 was a breakout quarter with 47% YoY revenue growth and 25% OPM; thesis strengthened — add on dips below ₹150."
+}

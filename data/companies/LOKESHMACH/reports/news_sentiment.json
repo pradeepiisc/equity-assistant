@@ -1,0 +1,54 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "There's Been No Shortage Of Growth Recently For Lokesh Machines' Returns On Capital",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Simplywall.st highlights historical improvement in Lokesh Machines' returns on capital based on past financial metrics."
+    },
+    {
+      "title": "Lokesh Machines Details Promoter & KMP Plans for Preferential Issue Ahead of EGM",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "The company disclosed plans for a preferential issue involving promoters and key management personnel, to be approved at an upcoming EGM."
+    },
+    {
+      "title": "Lokesh Machines FY26 net profit surges to ₹386.15 crore",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Lokesh Machines reported a sharp increase in FY26 net profit to ₹386.15 crore, indicating strong earnings performance."
+    },
+    {
+      "title": "Lokesh Machines Ltd Valuation Shifts Signal Renewed Price Attractiveness",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Markets Mojo suggests improved valuation attractiveness based on its proprietary scoring and metrics."
+    },
+    {
+      "title": "Lokesh Machines Q4 FY26: Strong Revenue Growth Masks Profitability Concerns",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "Q4 FY26 results showed strong revenue growth but highlighted pressure on margins and profitability."
+    }
+  ],
+  "key_themes": [
+    "strong full-year earnings growth",
+    "preferential issue and equity dilution",
+    "margin pressure despite revenue growth"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Simplywall.st analysis on returns on capital — backward-looking analytical commentary with no new company event",
+    "Markets Mojo valuation attractiveness article — valuation opinion without any confirmed corporate action or event"
+  ],
+  "summary": "The recent news flow for Lokesh Machines is anchored by confirmed company events rather than analyst commentary. FY26 results show a sharp surge in net profit, a clear positive for the investment thesis, although Q4 performance indicates some margin pressure. The announcement of a preferential issue involving promoters and KMPs is a significant capital-structure event but is neutral in isolation pending terms and use of proceeds. Overall, factual developments point to strong earnings momentum tempered by near-term profitability considerations."
+}

@@ -1,0 +1,17 @@
+{
+  "symbol": "MRTX",
+  "name": "Merritonix Ltd",
+  "exchange": "BSE",
+  "screener_url": "https://www.screener.in/company/544773/",
+  "industry_tag": "",
+  "business_description": "Merritonix Ltd is an Indian manufacturing company with strong revenue growth and improving operating margins. The company operates in a manufacturing/components segment with high inventory days indicating a make-to-stock or project-based manufacturing model. Backed by institutional investors including Sanshi Fund-I (Mukul Agarwal group) and Founders Collective Fund.",
+  "key_products": [
+    "Manufactured components / products"
+  ],
+  "input_sensitivity": "Cost risks include raw material prices, labour costs, and interest rates on working capital borrowings. Revenue demand is driven by end-industry volumes and order pipeline.",
+  "output_industries": [
+    "Manufacturing / Industrial Components"
+  ],
+  "output_note": "Revenue comes from sale of manufactured products to industrial and commercial customers.",
+  "fetched_date": "2026-06-26T21:41:52.057628"
+}

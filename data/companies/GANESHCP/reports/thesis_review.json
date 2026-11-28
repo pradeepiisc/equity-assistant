@@ -1,0 +1,126 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The core profitability-led reset thesis remains intact: despite weak topline (-2.9% YoY in Dec 2025 quarter), operating margins improved to 11% vs 8% in Dec 2024, validating the exit from low-margin B2B volumes. PAT grew strongly YoY (+50% vs Dec 2024), aligning with management’s stated focus on earnings quality over scale. However, revenue re-acceleration has not yet materialised, preventing a thesis upgrade.",
+  "results_assessment": {
+    "quarter": "Dec 2025",
+    "revenue_vs_expectation": "missed — revenue declined 2.9% YoY (₹212 Cr vs ₹218 Cr in Dec 2024) versus single-digit growth guidance",
+    "margin_trend": "expanding — OPM improved to 11% vs 8% in Dec 2024 and 10% in Sep 2025",
+    "profit_growth_yoy": "Net profit ₹12 Cr vs ₹8 Cr in Dec 2024 (+50% YoY); EPS ₹3.02 vs ₹2.15",
+    "profit_growth_qoq": "Net profit ₹12 Cr vs ₹11 Cr in Sep 2025 (+9% QoQ); EPS ₹3.02 vs ₹2.75",
+    "surprise_factor": "Positive surprise on margins and PAT despite revenue contraction",
+    "commentary": "Quarter reflects clear margin-led execution with EBITDA resilience despite topline pressure. Revenue softness was expected due to B2B pruning, but the pace of B2C recovery remains slower than hoped."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE 19% vs FY24 15% — improving (annual)",
+    "roe_trend": "FY25 ROE 15.8% vs FY24 15.2% — stable to improving",
+    "debt_equity": "0.53 (latest annual)",
+    "working_capital_days": "29 days in FY25 vs 25 days in FY24 — marginally higher",
+    "cash_flow_from_operations": "FY25 CFO ₹46 Cr — positive but lower than FY24 ₹88 Cr",
+    "commentary": "Annual return ratios have improved meaningfully post profitability reset, though rising debt and slightly higher working capital reflect the spices scale-up phase."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Exit low-margin B2B volumes to improve margins",
+        "quarter_promised": "Q3 FY26",
+        "status": "delivered",
+        "evidence": "B2B revenue down ~12% YoY in Q3 FY26; OPM up to 10.8% (Q3 FY26 transcript)"
+      },
+      {
+        "promise": "Scale spices and digital channels >20% growth",
+        "quarter_promised": "Q2 FY26",
+        "status": "delivered",
+        "evidence": "Spices +31% YoY and digital +58% YoY in 9M FY26 (Q3 FY26 transcript)"
+      }
+    ],
+    "new_developments": [
+      "Management reiterated surplus cash of ~₹1,100 mn and debt-free status post repayments",
+      "Continued focus on West Bengal-centric spices portfolio expansion"
+    ],
+    "red_flags": [
+      "No clear timeline given for revenue growth re-acceleration",
+      "Limited commentary on competitive pricing intensity easing"
+    ],
+    "inconsistencies": [
+      "Earlier FY26 growth guidance of 12–15% cut to single digit within one quarter"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 64.08%",
+    "institutional_trend": "bearish signal — FII holding fell from 8.17% (Sep 2025) to 2.78% (Mar 2026)",
+    "anchor_activity": "Subhkam Ventures reduced stake from 4.33% to 3.42%",
+    "overall_signal": "Smart money is cautious; DIIs stable but FII exit is a valuation overhang."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Margins can sustain above 10% despite low revenue growth",
+      "Spices and digital channels are structurally faster-growing segments"
+    ],
+    "at_risk_assumptions": [
+      "B2C growth will quickly offset B2B exit",
+      "Revenue growth re-accelerates to 6–8% by FY27"
+    ],
+    "new_positives": [
+      "OPM reached 11% in Dec 2025, highest in last 7 quarters",
+      "PAT growth visibility improved despite muted sales"
+    ],
+    "new_negatives": [
+      "YoY revenue contraction in latest quarter",
+      "Continued FII exit reduces near-term rerating probability"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock trades near cost (₹195 vs avg ₹196), above 50-DMA but below 200-DMA, indicating consolidation with limited upside momentum.",
+    "fundamental_drivers": [
+      {
+        "reason": "Margin expansion offsets revenue weakness",
+        "evidence": "OPM 11% in Dec 2025 vs 8% in Dec 2024",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Revenue growth remains muted",
+        "evidence": "Qtr Sales Var -2.94% YoY (Dec 2025)",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "FII selling pressure",
+        "evidence": "FII stake down to 2.78% in Mar 2026",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Mid-cap FMCG valuation de-rating",
+        "evidence": "Sector-wide preference for large caps",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is pricing in sustained low growth and ignoring margin durability; fundamentals are slightly ahead of price but lack a growth trigger."
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "While profitability execution is strong and validates the core thesis, lack of revenue recovery and continued FII exit argue against aggressive adds at current price.",
+    "price_levels": {
+      "add_below": "180",
+      "trim_above": "300",
+      "stop_loss": "160"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Likely stable-to-low single digit revenue growth with margins sustaining around 10.5–11% as per management commentary.",
+    "key_monitorables": [
+      "Quarterly revenue growth turning positive YoY (>5%)",
+      "Spices segment maintaining >25% growth",
+      "EBITDA margin staying above 10%"
+    ],
+    "thesis_upgrade_trigger": "Clear revenue re-acceleration above 8% YoY with margins intact",
+    "thesis_downgrade_trigger": "OPM falling below 9.5% or another YoY revenue decline"
+  },
+  "one_line_summary": "Margins surprised positively but revenue lagged; thesis intact but patience required — hold and add only on dips below ₹180."
+}

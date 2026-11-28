@@ -1,0 +1,67 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Texel Industries Ltd. to start commercial operations of its 10,080 MT geosynthetics products facility at Kheda",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Texel Industries announced the commencement of commercial operations at its 10,080 MT geosynthetics manufacturing facility in Kheda."
+    },
+    {
+      "title": "Technical textiles sector likely to be the next sunshine industry: Texel Industries",
+      "type": "management_statement",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "Texel Industries highlighted strong long-term growth prospects for the technical textiles sector in a media interaction."
+    },
+    {
+      "title": "4 Stocks under ₹150 held by Ashish Kacholia, and 3 other ace investors to keep on your watchlist",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article lists Texel Industries among low-priced stocks held by well-known investors, without any new company-specific development."
+    },
+    {
+      "title": "6 Penny stocks in which Ashish Kacholia holds up to 8.53% stake; Do you own any?",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article references Texel Industries as part of a list of penny stocks held by Ashish Kacholia, with no fresh corporate update."
+    },
+    {
+      "title": "Texel Industries Profit Skyrockets Amidst Revenue Decline; New CFO Appointed",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Texel Industries reported a sharp increase in profits despite a decline in revenue and announced the appointment of a new Chief Financial Officer."
+    }
+  ],
+  "key_themes": [
+    "capacity addition and commissioning",
+    "profit growth despite revenue pressure",
+    "management strengthening",
+    "long-term technical textiles growth outlook"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [
+    {
+      "person": "Texel Industries management (unspecified)",
+      "statement_summary": "Management stated that the technical textiles sector is poised for strong growth and could emerge as a major industry.",
+      "signal": "bullish"
+    }
+  ],
+  "sector_tailwinds": [
+    "Rising adoption of technical textiles and geosynthetics across infrastructure and industrial applications"
+  ],
+  "sector_headwinds": [
+    "Revenue volatility in textile and technical fabric businesses"
+  ],
+  "analyst_opinions_ignored": [
+    {
+      "item": "Trade Brains articles on stocks held by Ashish Kacholia",
+      "note": "Investor holding lists reflect market interest and opinion, with no confirmed new company event."
+    }
+  ],
+  "summary": "The key confirmed news for Texel Industries is the commissioning of a new geosynthetics facility and the reporting of sharply higher profits alongside the appointment of a new CFO. These events point to capacity-led growth and improved profitability, even as revenue remains under pressure. Most other recent coverage is investor-focused or opinion-based and does not materially change the investment thesis. Overall, the factual news flow is modest but skewed positive due to operational expansion and earnings improvement."
+}

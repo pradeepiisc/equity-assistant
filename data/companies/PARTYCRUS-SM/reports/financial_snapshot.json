@@ -1,0 +1,38 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~70% 2-year CAGR (FY23–FY25)",
+    "commentary": "Revenue has grown sharply from ₹40 Cr in FY23 to ₹116 Cr in FY25, indicating strong topline momentum. Growth appears largely organic, supported by improving quarterly sales, though quarterly numbers show some lumpiness. The jump in FY25 suggests scaling of operations rather than one-off income."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "compressing",
+    "ebitda_margin_direction": "compressing",
+    "pat_margin_direction": "stable",
+    "latest_ebitda_margin": "11%",
+    "commentary": "Operating margins have steadily declined from 20% in FY23 to ~11% in TTM, indicating cost pressures as the business scales. EBITDA margin compression suggests higher operating expenses relative to revenue. Net profit margins have remained broadly stable due to low interest costs and controlled depreciation."
+  },
+  "debt_situation": {
+    "net_debt_equity": "0.10",
+    "assessment": "comfortable",
+    "commentary": "The company is lightly leveraged with a debt-to-equity ratio of 0.10 and negligible interest costs. Interest coverage is extremely strong at 92x, indicating no near-term solvency risk. Recent increase in borrowings to ₹5 Cr (Sep 2025) should be monitored but remains manageable."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "positive and stable",
+    "fcf_generation": "moderate",
+    "commentary": "Operating cash flows have remained positive (₹4–6 Cr annually) and broadly track reported profits. Free cash flow is moderate due to consistent investing outflows, likely linked to growth and working capital needs. Improving debtor days and cash conversion cycle indicate better cash efficiency."
+  },
+  "key_ratios": {
+    "pe_ratio": "11.0",
+    "pb_ratio": "2.1",
+    "roe": "22.3%",
+    "roce": "30.8%",
+    "debt_to_equity": "0.10",
+    "current_ratio": "4.07"
+  },
+  "red_flags": [
+    "Consistent decline in operating and EBITDA margins over the last three years",
+    "Quarterly revenue and profit volatility indicating some business lumpiness",
+    "Recent increase in borrowings in Sep 2025, though still low in absolute terms"
+  ],
+  "summary": "Party Cruisers Ltd shows strong revenue growth and high capital efficiency, with ROE above 22% and ROCE above 30%. The balance sheet is healthy with low leverage, high liquidity, and excellent interest coverage. However, operating margins have compressed materially as the company scaled, which is the key financial concern. Cash flows are positive and working capital metrics are improving. Overall, the company is financially healthy and growing, but sustaining margins will be critical for long-term value creation."
+}

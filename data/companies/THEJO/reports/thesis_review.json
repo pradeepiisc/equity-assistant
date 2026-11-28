@@ -1,0 +1,126 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The core business remains intact, but the latest quarter shows a clear earnings and margin miss, marking a second margin compression phase within the last four quarters. Dec 2025 OPM fell to 11.38% vs 17.83% in Dec 2024, and PAT declined 39% YoY despite ~20% revenue growth, indicating operating leverage has turned adverse. While balance sheet and institutional signals remain supportive, the earnings quality weakens the near-term conviction of the thesis.",
+  "results_assessment": {
+    "quarter": "Dec 2025",
+    "revenue_vs_expectation": "met — Revenue ₹162.25 Cr vs ₹135.58 Cr in Dec 2024 (+19.7% YoY), broadly in line with mid-teens growth trajectory",
+    "margin_trend": "compressing — OPM 11.38% vs 17.83% in Dec 2024 and 13.76% in Sep 2025",
+    "profit_growth_yoy": "Net Profit declined 39.4% YoY — ₹8.39 Cr (Dec 2025) vs ₹13.84 Cr (Dec 2024); EPS ₹8.20 vs ₹12.13",
+    "profit_growth_qoq": "Net Profit declined 40.6% QoQ — ₹8.39 Cr vs ₹14.11 Cr in Sep 2025; EPS ₹8.20 vs ₹13.92",
+    "surprise_factor": "Negative surprise on margins and PAT despite strong topline growth; other income turned negative (-₹1.03 Cr)",
+    "commentary": "Topline execution remains strong, but sharp margin erosion and profit decline raise concerns on cost structure, execution mix, or pricing pressure. This is a weak-quality quarter where revenue growth did not translate into earnings growth."
+  },
+  "annual_metrics": {
+    "roce_trend": "ROCE stable at ~22.1% (FY25 vs FY24 broadly similar)",
+    "roe_trend": "ROE ~18.2% in FY25 vs ~20%+ average over last 3–5 years — slight moderation",
+    "debt_equity": "0.12 (low leverage, comfortable)",
+    "working_capital_days": "168 days (elevated; no meaningful improvement vs prior year)",
+    "cash_flow_from_operations": "₹73 Cr (positive; CFO/OP ~105%, indicating good cash conversion at FY level)",
+    "commentary": "Annual balance sheet and return ratios remain healthy, but structurally high working capital continues to cap quality of returns despite low leverage."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Drive higher profitability through increased technical and O&M services mix",
+        "quarter_promised": "Q1 FY25",
+        "status": "on_track",
+        "evidence": "Management highlighted higher services contribution, but Dec 2025 margins suggest execution volatility remains"
+      },
+      {
+        "promise": "Scale international operations with stable execution",
+        "quarter_promised": "FY25–FY26",
+        "status": "partially_delivered",
+        "evidence": "Global footprint expanded, but quarterly profitability remains inconsistent"
+      }
+    ],
+    "new_developments": [
+      "No disclosure of order book size or major new contract wins in Q3 FY26 presentation",
+      "Operational scale reiterated: 45+ O&M sites, 15 technical centres, 2,300+ employees"
+    ],
+    "red_flags": [
+      "No explanation in transcripts for sharp margin decline in latest quarter",
+      "Absence of quantified forward margin or growth guidance"
+    ],
+    "inconsistencies": [
+      "Narrative of recurring, higher-margin services not reflected in Dec 2025 margin outcome"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 53.61%",
+    "institutional_trend": "bullish — gradual DII increase (0.45% Mar 2023 → 3.17% Mar 2026), FIIs inching up to 0.84%",
+    "anchor_activity": "Key public investors and Mukul Mahavir Agrawal holdings stable; no large exits",
+    "overall_signal": "Institutions are slowly accumulating, signaling medium-term confidence despite short-term earnings volatility."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Sustainable revenue growth driven by mining, bulk handling, and O&M services",
+      "Balance sheet strength with low leverage"
+    ],
+    "at_risk_assumptions": [
+      "Sustained EBITDA margin above 16%",
+      "Operating leverage translating growth into profit"
+    ],
+    "new_positives": [
+      "Continued institutional accumulation by DIIs",
+      "Revenue growth acceleration to ~20% YoY"
+    ],
+    "new_negatives": [
+      "Two quarters of sub-14% OPM within last three quarters",
+      "Sharp YoY and QoQ profit decline in latest quarter"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock trades below investor cost and ~30% off 52-week high, but remains above 50DMA and 200DMA, indicating consolidation with downside support.",
+    "fundamental_drivers": [
+      {
+        "reason": "Earnings volatility and margin compression",
+        "evidence": "Dec 2025 OPM 11.38% vs 17.83% YoY; PAT -39% YoY",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Healthy revenue growth and balance sheet",
+        "evidence": "Revenue +19.7% YoY; D/E 0.12; ROCE ~22%",
+        "impact": "neutral"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Institutional accumulation provides downside support",
+        "evidence": "DII holding up to 3.17% by Mar 2026",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Valuation remains demanding",
+        "evidence": "P/E ~37x with PEG 3.79 despite earnings decline",
+        "impact": "bearish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market appears to be pricing in a medium-term recovery in margins that current quarterly results have not yet demonstrated."
+  },
+  "updated_conviction": {
+    "score": "6",
+    "previous_action_recommendation": "Hold / Accumulate on Dips",
+    "updated_action": "Hold",
+    "action_rationale": "Despite revenue growth and institutional support, the sharp earnings and margin miss reduces near-term confidence. At current valuation, risk-reward does not justify adding until margin stability is visible.",
+    "price_levels": {
+      "add_below": "1550",
+      "trim_above": "2050",
+      "stop_loss": "1450"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Expect revenue momentum to continue, but margins need to rebound toward 14–16% range to restore confidence.",
+    "key_monitorables": [
+      "EBITDA margin recovery above 14% for two consecutive quarters",
+      "Working capital days trend — should not exceed 170 days",
+      "Any disclosure of order book size or large contract wins"
+    ],
+    "thesis_upgrade_trigger": "Sustained EBITDA margin >16% with stable YoY profit growth and improved cash conversion.",
+    "thesis_downgrade_trigger": "Another quarter of margin below 12% or YoY profit decline despite revenue growth."
+  },
+  "one_line_summary": "Strong revenue growth but sharp margin and profit miss in Dec 2025 weakens near-term thesis — hold and wait for margin recovery before adding."
+}

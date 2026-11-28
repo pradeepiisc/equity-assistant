@@ -1,0 +1,97 @@
+{
+  "fair_value_low": 225,
+  "fair_value_high": 325,
+  "current_price": 264.75,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 13,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "≈3%",
+    "ebitda_margin_pct": "≈11–12%",
+    "roce_pct": "≈9%",
+    "roe_pct": "≈5–6%",
+    "net_de_ratio": "0.07",
+    "ocf_to_pat_ratio": "≈1.2x",
+    "working_capital_days": "≈ -30 days",
+    "order_book_or_visibility": "High visibility via GA exclusivity; growth driven by CNG station additions (150 vs 111 YoY) and PNG household ramp-up, with Namakkal–Trichy as key pipeline",
+    "fy27e_revenue_cr": "₹1,190–1,210",
+    "fy27e_eps": "₹12.5–13.0",
+    "pe_applied": "18–22x",
+    "ev_ebitda_applied": "7–9x"
+  },
+  "key_assumptions": [
+    "FY27 revenue growth of ~12% driven by CNG volume growth and household PNG additions",
+    "EBITDA margin stabilisation at ~12% as CNG mix improves and one-offs fade",
+    "No major adverse regulatory shock in core GAs; Fatehgarh Sahib remains weak but not worsening"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 325,
+      "probability": "30%",
+      "description": "Faster ramp-up in Namakkal–Trichy, EBITDA/SCM improvement toward management guidance, and re-rating closer to peer CGDs at ~22x forward EPS."
+    },
+    {
+      "name": "Base",
+      "fair_value": 270,
+      "probability": "50%",
+      "description": "Mid-teens revenue growth, stable ~12% EBITDA margin, modest re-rating to ~19–20x FY27E EPS reflecting steady but not exceptional returns."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 225,
+      "probability": "20%",
+      "description": "Industrial PNG remains subdued, margins stay ~10–11%, and valuation compresses to ~14–15x due to low ROCE/ROE."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Continued regulatory delays (NGT order) impacting industrial volumes",
+    "Structurally lower margins versus larger CGD peers limiting valuation re-rating",
+    "Sustained high capex keeping free cash flow negative longer than expected"
+  ],
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "The stock has been range-bound between ₹165 and ₹395, with the current price near the mid-band as earnings growth moderates.",
+    "fundamental_drivers": [
+      {
+        "reason": "Stable but low-return growth profile",
+        "evidence": "ROCE ~9% and ROE ~5.5% despite revenue growth",
+        "impact": "neutral"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Mixed institutional sentiment",
+        "evidence": "Persistent DII selling offset by gradual FII buying",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is broadly pricing in base-case fundamentals, neither materially ahead nor behind."
+  },
+  "entry_exit_triggers": {
+    "buy": [
+      "Price correction below ₹240 without deterioration in volumes or margins",
+      "Evidence of sustained EBITDA/SCM improvement above ₹5.5"
+    ],
+    "exit": [
+      "Price moves above ₹325 without corresponding improvement in ROCE",
+      "Material regulatory setback in key GAs"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EPS of ~₹12.7 implies the stock trades at ~21x forward EPS at current price",
+      "EV/EBITDA on FY27E of ~8x is in line with smaller CGD peers but below large incumbents",
+      "Low leverage (net D/E 0.07) supports downside protection but low ROCE caps upside"
+    ],
+    "qualitative": [
+      "Strong balance sheet and execution capability in CNG infrastructure are clear positives",
+      "However, structurally lower margins, regulatory dependence, and modest return ratios justify only a modest premium",
+      "Valuation comfort improves meaningfully only if Namakkal–Trichy scales faster and margins visibly expand"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T17:53:31",
+  "sector_prompt_used": "generic"
+}

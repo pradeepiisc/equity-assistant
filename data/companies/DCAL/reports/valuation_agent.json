@@ -1,0 +1,79 @@
+{
+  "fair_value_low": 150,
+  "fair_value_high": 270,
+  "current_price": 194.7,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 23,
+  "valuation_method": "Forward P/E FY27E",
+  "entry_signal": "Hold",
+  "sector_kpis": {
+    "us_revenue_cr": "Not disclosed separately (CDMO exports largely to EU/US/Japan)",
+    "us_revenue_pct": "NA (CDMO model, not US generics-led)",
+    "anda_pending_count": "NA",
+    "complex_anda_count": "NA",
+    "usfda_status": "Clean (no import alert; EU/EDQM oversight dominant)",
+    "india_revenue_cr": "~1,200 (est., India CRAMS + intermediates)",
+    "ebitda_margin_pct": "22–23%",
+    "rd_spend_pct_revenue": "~4–5% (process/R&D chemistry; not formulation-led)",
+    "net_cash_debt_cr": "Net Debt ~₹2,300–2,400 Cr (high leverage)",
+    "biosimilar_pipeline": "None (not applicable)",
+    "fy27e_revenue_cr": "₹3,300 Cr",
+    "fy27e_eps": "₹11",
+    "pe_multiple_applied": "18–22x"
+  },
+  "key_assumptions": [
+    "FY27 revenue reaches ~₹3,300 Cr driven by France drug-product breakeven, ADC scale-up, and India CDMO utilization",
+    "EBITDA margin sustains ~22% with operating leverage offsetting higher depreciation and interest",
+    "No major regulatory setbacks at EU or India facilities"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 270,
+      "probability": "30%",
+      "description": "Faster ADC commercialization, stronger late-phase to commercial conversion, EBITDA margin ~25%, deleveraging visibility"
+    },
+    {
+      "name": "Base",
+      "fair_value": 210,
+      "probability": "50%",
+      "description": "Guided growth delivered, France turns profitable, margins ~22%, debt stable"
+    },
+    {
+      "name": "Bear",
+      "fair_value": 150,
+      "probability": "20%",
+      "description": "Biotech funding slowdown persists, delayed scale-up of ADC projects, margin slips to ~18–19%"
+    }
+  ],
+  "key_risks_to_valuation": [
+    "High leverage leading to earnings sensitivity to interest rates",
+    "Biotech funding cyclicality impacting early- and mid-phase CDMO pipeline",
+    "Execution risk in scaling ADC and high-potency commercial manufacturing"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Sustained EBITDA margin >24% for 2–3 quarters",
+      "Clear net-debt reduction trajectory or asset monetization"
+    ],
+    "exit": [
+      "Regulatory warning letter or major client loss",
+      "ROCE stagnating below 5% despite revenue growth"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E PAT ~₹170 Cr on ₹3,300 Cr revenue implies EPS ~₹11 (15.5 Cr shares)",
+      "Applying 18–22x P/E reflects recovery-phase CDMO with high leverage (below global peers)",
+      "Implied EV/EBITDA ~14–16x in base case, in line with mid-tier global CDMOs"
+    ],
+    "qualitative": [
+      "DCAL is not an ANDA/biosimilar play; optionality lies in ADC and late-phase CDMO conversion",
+      "France drug-product facility normalization is the key swing factor for margins and credibility",
+      "Integrated India–Europe platform and Japanese co-investment improve long-term moat, but balance-sheet risk caps valuation"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T21:38:00",
+  "sector_prompt_used": "pharma"
+}

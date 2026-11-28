@@ -1,0 +1,18 @@
+{
+  "symbol": "EXATO",
+  "name": "EXATO",
+  "exchange": "NSE",
+  "screener_url": "",
+  "industry_tag": "",
+  "business_description": "Publicly available information provided here is insufficient to determine EXATO's exact operations. Based on the company name alone, EXATO appears to be a services-oriented business that likely generates revenue through contracted professional or technology-related services.",
+  "key_products": [
+    "Professional services",
+    "Technology or business support services"
+  ],
+  "input_sensitivity": "Cost risks likely include employee expenses and general operating costs if the company is service-led. Demand would primarily depend on corporate spending on outsourced business or technology services.",
+  "output_industries": [
+    "Business / IT Services"
+  ],
+  "output_note": "Clients would directly pay the company for outsourced professional, operational, or technology-related services.",
+  "fetched_date": "2026-07-25T12:56:50.960210"
+}

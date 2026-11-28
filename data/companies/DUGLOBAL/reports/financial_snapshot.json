@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~70% 3-year CAGR (FY22–FY25)",
+    "commentary": "Revenue has rebounded sharply after a collapse in FY21, with strong growth from FY22 onward. However, the trajectory is highly volatile, suggesting lumpy deal flow rather than steady organic compounding. Growth appears execution-driven with limited visibility."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "expanding",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "24.4%",
+    "commentary": "Operating margins have expanded meaningfully from low single digits in FY22–FY23 to mid‑20% levels in FY25, indicating operating leverage. Quarterly margins remain volatile, implying sensitivity to revenue mix and scale effects."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.08",
+    "assessment": "comfortable",
+    "commentary": "Borrowings are modest relative to equity and reserves, with D/E well below 0.1. While debt has risen in absolute terms, interest costs remain manageable and not a material drag on profitability."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "negative",
+    "fcf_generation": "weak",
+    "commentary": "Despite reported profit growth, operating cash flows have been consistently negative in recent years. Sharp deterioration in working capital (debtor days >200) raises concerns on cash conversion and earnings quality."
+  },
+  "key_ratios": {
+    "pe_ratio": "52.7",
+    "pb_ratio": "~2.9",
+    "roe": "7.66%",
+    "roce": "15.2%",
+    "debt_to_equity": "~0.08",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Highly volatile revenues and quarterly earnings",
+    "Persistently negative operating cash flows despite rising profits",
+    "Sharp increase in debtor days and working capital intensity",
+    "High valuation (P/E >50x) relative to modest ROE"
+  ],
+  "summary": "DU Digital Global shows a sharp recovery in revenues and a strong expansion in operating margins over the last three years, indicating improving business economics. The balance sheet is conservatively leveraged, which limits financial risk. However, poor cash flow conversion and rapidly rising receivables materially weaken earnings quality. At a high valuation multiple, the investment case hinges on sustained growth and normalization of cash flows—key risks investors should closely monitor."
+}

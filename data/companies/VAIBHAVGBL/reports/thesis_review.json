@@ -1,0 +1,122 @@
+{
+  "thesis_status": "strengthened",
+  "thesis_status_rationale": "Q3 FY26 results validated the core recovery thesis with revenue of ₹1,066 Cr (+9.1% YoY) slightly ahead of guidance and a sharp EBITDA margin expansion to ~13% (vs ~11% YoY). Germany delivered its first profitable quarter with ~6% EBITDA margin, directly de-risking a key execution assumption. Gross margins sustained at 63% despite tariff pressure, reinforcing the durability of the vertically integrated moat.",
+  "results_assessment": {
+    "quarter": "Dec 2025 (Q3 FY26)",
+    "revenue_vs_expectation": "beat — revenue ₹1,066 Cr vs guidance range implying ~7–9% YoY; actual YoY growth 9.1%",
+    "margin_trend": "expanding — OPM ~13% vs ~11% in Dec 2024",
+    "profit_growth_yoy": "PAT up 41% YoY — ₹90 Cr (Dec 2025) vs ₹64 Cr (Dec 2024); EPS ₹5.38 vs ₹3.84",
+    "profit_growth_qoq": "PAT up 88% QoQ — ₹90 Cr vs ₹48 Cr in Sep 2025; EPS ₹5.38 vs ₹2.85",
+    "surprise_factor": "Positive surprise from Germany turning EBITDA profitable earlier than expected and sharper-than-anticipated margin expansion",
+    "commentary": "Quality of results was strong with broad-based margin improvement, robust cash generation, and delivery ahead of guidance despite weak US/UK discretionary demand."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 TTM ROCE ~14.0% vs ~13% in FY25 (annual)",
+    "roe_trend": "FY26 TTM ROE ~11.7% vs ~10–11% in FY25 (annual)",
+    "debt_equity": "0.16",
+    "working_capital_days": "CCC ~181 days vs ~190+ days in FY25",
+    "cash_flow_from_operations": "TTM CFO ₹165 Cr — positive and improving",
+    "commentary": "Annual metrics show gradual normalization in returns with conservative leverage and steady cash flows, though working capital intensity remains structurally high."
+  },
+  "management_consistency": {
+    "guidance_delivery": "delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Achieve Germany EBITDA breakeven in FY26",
+        "quarter_promised": "Q2 FY26",
+        "status": "delivered",
+        "evidence": "Germany reported ~6% EBITDA margin in Q3 FY26 transcript"
+      },
+      {
+        "promise": "Maintain gross margin above 60%",
+        "quarter_promised": "Multiple quarters",
+        "status": "delivered",
+        "evidence": "Gross margin 63% in Q3 FY26 despite tariff headwinds"
+      }
+    ],
+    "new_developments": [
+      "In-house jewellery casting operations started in the US to mitigate tariffs",
+      "Germany turned EBITDA profitable in Q3 FY26",
+      "FY27 guidance upgraded to 9–11% revenue growth with 10.5–11% EBITDA margin"
+    ],
+    "red_flags": [],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "increasing — 57.43% in Mar 2026 vs 57.11% in Dec 2025",
+    "institutional_trend": "bearish — FIIs reduced from ~18.1% to 16.4% QoQ; DIIs marginally increasing",
+    "anchor_activity": "Nalanda India Fund reduced stake from 7.57% to 6.61%; Vijay Kedia stable at ~2%",
+    "overall_signal": "Smart money remains cautious with continued FII selling despite earnings recovery."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Gross margins sustained above 60%",
+      "Germany execution risk reduced with EBITDA profitability",
+      "Margin-led earnings recovery playing out"
+    ],
+    "at_risk_assumptions": [
+      "Top-line acceleration beyond high single digits in US/UK remains uncertain"
+    ],
+    "new_positives": [
+      "Sharper EBITDA margin expansion to ~13% in Q3 FY26",
+      "US local casting reduces tariff sensitivity"
+    ],
+    "new_negatives": [
+      "US revenue growth muted at ~3% YoY",
+      "Continued institutional selling"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock trades ~6% below 200 DMA and ~4% below cost, oscillating between ₹200–₹230 despite strong results.",
+    "fundamental_drivers": [
+      {
+        "reason": "Margin recovery and Germany profitability",
+        "evidence": "EBITDA margin ~13% and Germany EBITDA ~6% in Q3 FY26",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Muted US/UK demand environment",
+        "evidence": "US growth ~3% YoY; UK -1.8% YoY in Q3 FY26",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Sustained FII selling",
+        "evidence": "FII stake down from ~22% (FY24 peak) to 16.4% (Mar 2026)",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Smallcap retail sector de-rating",
+        "evidence": "Sector-wide valuation compression despite earnings delivery",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market appears behind fundamentals, pricing in prolonged demand weakness and ignoring margin normalization and Germany turnaround."
+  },
+  "updated_conviction": {
+    "score": "8",
+    "previous_action_recommendation": "Accumulate on dips",
+    "updated_action": "Add",
+    "action_rationale": "Clear delivery on margin recovery and Germany profitability strengthens earnings visibility into FY27 while valuation remains reasonable at ~17x earnings.",
+    "price_levels": {
+      "add_below": "₹200",
+      "trim_above": "₹285",
+      "stop_loss": "₹170"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Q4 FY26 likely to see high single-digit revenue growth with EBITDA margin ~10–11% as per guidance",
+    "key_monitorables": [
+      "Germany sustaining positive EBITDA (>0%)",
+      "Group EBITDA margin ≥10%",
+      "Inventory days staying below 220"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of >10% YoY revenue growth with EBITDA margin >11%",
+    "thesis_downgrade_trigger": "EBITDA margin slipping below 9% or Germany reverting to losses"
+  },
+  "one_line_summary": "Q3 FY26 delivered margin-led earnings beat and Germany turnaround; thesis strengthened — add on dips below ₹200."
+}

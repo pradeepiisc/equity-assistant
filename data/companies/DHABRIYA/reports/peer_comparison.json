@@ -1,0 +1,34 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "No explicit sector peers have been provided, limiting direct relative valuation comparison. At ~13x P/E with ~20% ROE and ROCE, Dhabriya appears reasonably priced on an absolute basis. Valuation does not seem stretched given recent earnings acceleration, but peer benchmarking is not possible."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available (no peers specified)",
+    "earnings_growth_rank": "not available (no peers specified)",
+    "commentary": "In the absence of peer data, growth is assessed on a standalone basis. Dhabriya has delivered strong revenue CAGR over the last 3–5 years, with sales rising from ₹171 Cr in FY23 to ₹258 Cr TTM. PAT growth has outpaced revenue, indicating operating leverage."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available (no peers specified)",
+    "pat_margin_rank": "not available (no peers specified)",
+    "roe_rank": "not available (no peers specified)",
+    "commentary": "Standalone margins have improved meaningfully, with OPM expanding to ~19% TTM from low-teens historically. ROE of ~19.8% and ROCE of ~20.4% indicate efficient capital deployment. However, no conclusion can be drawn on relative efficiency without peer margins."
+  },
+  "competitive_position": {
+    "moat_assessment": "moderate moat",
+    "key_differentiators": [
+      "Consistent improvement in operating margins over recent years",
+      "Reasonable capital efficiency with ROE and ROCE around 20%",
+      "Established presence in uPVC profiles, doors, and windows with integrated manufacturing"
+    ],
+    "threats_from_peers": [
+      "Larger building-material players with stronger brands and distribution",
+      "Unorganised/regional manufacturers competing on price",
+      "Input cost volatility impacting margin sustainability"
+    ]
+  },
+  "summary": "Due to the absence of specified peers, a true peer-comparison conclusion is constrained. On a standalone basis, Dhabriya Polywood shows strong earnings momentum, improving margins, and healthy return ratios, while trading at a modest absolute valuation. This suggests the stock is fairly valued given its current fundamentals. Investors may find Dhabriya attractive for its growth and efficiency, but relative attractiveness versus peers cannot be conclusively determined without comparable data."
+}

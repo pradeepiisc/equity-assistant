@@ -1,0 +1,77 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The latest quarter delivered strong YoY revenue and profit growth with stable margins, supporting the core turnaround thesis. However, balance sheet leverage remains high (D/E 4.39) and there is no management commentary or order book disclosure to materially upgrade conviction. Institutional ownership continues to decline, offsetting the operating improvement. Overall, the thesis holds but has not strengthened enough to warrant aggressive action.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — Sales ₹234 Cr vs ₹165 Cr in Mar 2025 (+42% YoY), broadly in line with the implied growth path of recovery",
+    "margin_trend": "stable — OPM 7% in Mar 2026 vs 8% in Mar 2025 and 7% in Dec 2025",
+    "profit_growth_yoy": "PAT grew 50% YoY — ₹18 Cr in Mar 2026 vs ₹12 Cr in Mar 2025; EPS ₹0.15 vs ₹0.10",
+    "profit_growth_qoq": "PAT up 6% QoQ — ₹18 Cr in Mar 2026 vs ₹17 Cr in Dec 2025; EPS ₹0.15 vs ₹0.14",
+    "surprise_factor": "Positive surprise in revenue scale-up (+42% YoY) without margin erosion",
+    "commentary": "Results quality is acceptable with consistent execution, stable margins, and incremental profit growth. However, the quarter does not show any sharp acceleration in profitability or cash flow visibility."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 2.24% vs FY25 ~1.6% — marginal improvement (annual)",
+    "roe_trend": "FY26 ROE 10.8% vs FY25 ~13.3% — slight decline (annual)",
+    "debt_equity": "4.39 (FY26)",
+    "working_capital_days": "Not disclosed in latest annual data",
+    "cash_flow_from_operations": "Not available for FY26; historically negative — remains a concern",
+    "commentary": "Annual metrics show only modest improvement in capital efficiency, with leverage still elevated. Balance sheet risk remains the key structural weakness despite profit recovery."
+  },
+  "management_consistency": {
+    "guidance_delivery": "no_prior_guidance",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [],
+    "new_developments": [],
+    "red_flags": [
+      "No management transcript or formal disclosure on order book or order intake"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — no promoter holding disclosed; pledge at 0%",
+    "institutional_trend": "bearish — DII holding fell from 0.45% (Jun 2025) to 0.13% (Mar 2026); FII flat at 1.36%",
+    "anchor_activity": "No new notable anchor additions; existing public anchors largely unchanged",
+    "overall_signal": "Smart money participation remains low and DIIs continue to exit, capping near-term re-rating potential."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Revenue recovery is sustaining with >40% YoY quarterly growth",
+      "Operating margins are holding in the 6–8% range despite scale-up"
+    ],
+    "at_risk_assumptions": [
+      "Balance sheet repair and cash flow normalization",
+      "Institutional re-entry as confidence signal"
+    ],
+    "new_positives": [
+      "Consistent quarterly profitability with improving EPS trajectory"
+    ],
+    "new_negatives": [
+      "Continued high leverage (D/E 4.39)",
+      "Absence of order book visibility and management communication"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "updated_conviction": {
+    "score": "6",
+    "previous_action_recommendation": "Accumulate on dips; Watch",
+    "updated_action": "Watch",
+    "action_rationale": "While operating performance is improving and validates the turnaround, lack of management guidance, weak institutional participation, and high leverage prevent a conviction upgrade. Stock should be monitored rather than added aggressively at current valuations.",
+    "price_levels": {
+      "add_below": "₹9",
+      "trim_above": "₹14",
+      "stop_loss": "₹7"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Moderate sequential revenue growth with OPM in the 6–8% band, assuming execution continuity",
+    "key_monitorables": [
+      "Quarterly sales growth >20% YoY",
+      "OPM sustained above 7%",
+      "Any formal disclosure on order book or order intake"
+    ],
+    "thesis_upgrade_trigger": "Sustained margin expansion above 8% with clear order book disclosure and reduction in net debt",
+    "thesis_downgrade_trigger": "Two consecutive quarters of margin slippage or renewed debt increase without revenue growth"
+  },
+  "one_line_summary": "Mar 2026 results show 42% YoY revenue growth with stable margins; thesis intact but conviction capped — stay on watch and add only on deep dips."
+}

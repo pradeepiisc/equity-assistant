@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~20% 3-year CAGR (Mar 2022–Mar 2025)",
+    "commentary": "Revenue has rebounded strongly post-FY21, with sales rising from ₹1,340 Cr in FY22 to ₹2,350 Cr in FY25 and ₹2,582 Cr TTM. Growth appears largely organic, driven by execution ramp-up in infrastructure projects. However, revenues remain project-led and inherently lumpy, typical of EPC businesses."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "stable",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "16%",
+    "commentary": "Operating margins have largely remained in the 15–18% band over recent years, indicating disciplined cost control. PAT margins have improved in FY25 due to operating leverage and lower effective tax rate. Interest and depreciation remain meaningful drags, limiting sharp margin expansion."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.25x",
+    "assessment": "manageable",
+    "commentary": "Borrowings stood at ~₹426 Cr against net worth of ~₹1,719 Cr as of Mar 2025, keeping leverage moderate. Interest costs are elevated but covered by operating profits. Absolute debt has risen to support growth, making cash flow execution critical."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "weak",
+    "commentary": "Operating cash flows have been inconsistent, turning negative in FY24 despite reported profits. Free cash flow has been negative in most years due to capex and working capital absorption. Rising working capital days in FY24–FY25 weaken cash conversion quality."
+  },
+  "key_ratios": {
+    "pe_ratio": "10.0–10.6",
+    "pb_ratio": "~1.1",
+    "roe": "12.6%",
+    "roce": "18.0%",
+    "debt_to_equity": "~0.25",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Volatile operating cash flows with weak profit-to-cash conversion",
+    "Consistently negative free cash flow in most years",
+    "Sharp increase in working capital days in FY24–FY25",
+    "Rising absolute debt levels alongside growth"
+  ],
+  "summary": "Capacite Infraprojects shows strong top-line growth and stable operating margins, reflecting solid execution capabilities in its EPC business. Balance sheet leverage remains manageable, with a reasonable ROCE of ~18%. However, cash flow quality is a key concern, as profits are not consistently translating into operating or free cash flow due to working capital intensity. For investors, the stock offers inexpensive valuation support, but sustainability of growth and cash conversion remain the critical monitorables."
+}

@@ -1,0 +1,34 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "No peer valuation data has been provided, so direct relative valuation is not possible. On an absolute basis, Khadim trades at ~21.8x P/E and ~7.0x EV/EBITDA despite weak ROE (2.1%) and modest profitability. Valuation appears balanced but leaves limited margin of safety given leverage and volatile earnings."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available",
+    "earnings_growth_rank": "not available",
+    "commentary": "Peer growth data is unavailable, preventing ranking. Internally, Khadim has seen declining sales over the long term (5-year sales CAGR -11.5%) and volatile profits, with TTM revenue contraction (-21.8% YoY quarterly). Growth recovery remains fragile and inconsistent."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available",
+    "pat_margin_rank": "not available",
+    "roe_rank": "not available",
+    "commentary": "Peer margin comparison is not possible due to lack of data. Khadim’s operating margins have improved recently (TTM OPM ~14%), but high interest and depreciation suppress net margins, reflected in very low ROE (2.1%) and ROA (0.7%)."
+  },
+  "competitive_position": {
+    "moat_assessment": "weak moat",
+    "key_differentiators": [
+      "Established mass-market footwear brand with nationwide presence",
+      "Improving operating margins post restructuring",
+      "Positive and improving operating cash flows in recent years"
+    ],
+    "threats_from_peers": [
+      "Organized footwear retailers with stronger balance sheets and higher ROE",
+      "Unorganized and private-label players competing aggressively on price",
+      "E-commerce-led brands with asset-light models"
+    ]
+  },
+  "summary": "Due to the absence of peer data, Khadim India’s relative positioning cannot be quantitatively benchmarked. On a standalone basis, the company shows operational improvement at the EBITDA level, but this is offset by high leverage, weak return ratios, and declining long-term revenues. Valuation does not appear cheap enough to fully compensate for these risks. Until growth stabilizes and ROE improves materially, Khadim is unlikely to be a clear preferred pick versus sector peers."
+}

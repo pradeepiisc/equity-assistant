@@ -1,0 +1,99 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The latest reported quarter (Dec 2025) shows strong YoY revenue growth of ~29% and further OPM expansion to 31.3%, comfortably above the ~25% margin monitoring trigger. Profitability continues to scale with PAT up ~57% YoY, validating the operating leverage part of the thesis. However, lack of management commentary, missing cash-flow disclosures, and muted institutional participation prevent a thesis upgrade.",
+  "results_assessment": {
+    "quarter": "Dec 2025",
+    "revenue_vs_expectation": "met — Revenue ₹21.0 Cr vs ₹16.3 Cr in Dec 2024 (+28.8% YoY), broadly in line with the thesis assumption of high-teens to 20%+ growth",
+    "margin_trend": "expanding — OPM 31.29% in Dec 2025 vs 26.56% in Dec 2024",
+    "profit_growth_yoy": "PAT up ~57% YoY — ₹5.24 Cr in Dec 2025 vs ₹3.33 Cr in Dec 2024; EPS ₹2.33 vs ₹2.01",
+    "profit_growth_qoq": "PAT up ~20% QoQ — ₹5.24 Cr vs ₹4.35 Cr in Sep 2025; EPS ₹2.33 vs ₹1.93",
+    "surprise_factor": "Positive surprise on margins, with OPM crossing 31% despite revenue scale-up",
+    "commentary": "Overall results quality is strong with healthy revenue acceleration and clear operating leverage. Margins are trending better than expected, indicating improving cost efficiency. Absence of cash-flow data and management guidance limits forward visibility."
+  },
+  "annual_metrics": {
+    "roce_trend": "Not disclosed — latest FY ROCE not available vs prior FY",
+    "roe_trend": "Not disclosed — latest FY ROE not available vs prior FY",
+    "debt_equity": "Not disclosed; interest expense remains negligible (₹0.04 Cr in Dec 2025 quarter)",
+    "working_capital_days": "Not available",
+    "cash_flow_from_operations": "Not available — CFO not disclosed for FY comparison",
+    "commentary": "Annual balance sheet and cash-flow metrics remain a blind spot. While P&L strength is evident, lack of ROCE/CFO data continues to cap conviction."
+  },
+  "management_consistency": {
+    "guidance_delivery": "no_prior_guidance",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [],
+    "new_developments": [],
+    "red_flags": [
+      "No management transcripts or forward guidance provided"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — promoters at 65.52% in Mar 2026",
+    "institutional_trend": "neutral — FIIs marginally up to 0.30%, DIIs down to 1.90%",
+    "anchor_activity": "Ashish Kacholia holding stable at 2.92%",
+    "overall_signal": "Smart money is holding but not adding, indicating steady but not rising conviction."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "EBITDA/OPM sustaining above 25%",
+      "Revenue growth sustaining above low-teens"
+    ],
+    "at_risk_assumptions": [
+      "Visibility on cash-flow conversion and ROCE"
+    ],
+    "new_positives": [
+      "OPM expansion to 31.3% in Dec 2025 quarter"
+    ],
+    "new_negatives": [
+      "No new disclosures on clients, growth drivers, or cash flows"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "The stock trades at ₹120, below 200-DMA (₹126.3) but above 50-DMA (₹117.5), reflecting consolidation after a sharp correction from highs.",
+    "fundamental_drivers": [
+      {
+        "reason": "Strong earnings growth but already reflected in trailing multiples",
+        "evidence": "Dec 2025 PAT +57% YoY; Stock P/E still ~17.3",
+        "impact": "neutral"
+      },
+      {
+        "reason": "Limited forward visibility due to lack of guidance",
+        "evidence": "No management transcripts or outlook provided",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Small-cap digital media segment seeing selective investor interest",
+        "evidence": "Stable anchor investor holdings; rising public shareholder count to 1,200",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Fundamentals are improving faster than the price, but the market is discounting execution and disclosure risks. The stock is not being re-rated despite strong margins."
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate on dips / Reduce",
+    "updated_action": "Hold",
+    "action_rationale": "Strong quarterly execution keeps the thesis intact, but absence of management guidance and incomplete cash-flow data argue against aggressive adding. Hold the position and add only on deeper dips with confirmation on cash flows.",
+    "price_levels": {
+      "add_below": "100",
+      "trim_above": "165",
+      "stop_loss": "90"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Expect continued YoY revenue growth in the 20–30% range with OPM sustaining near 30%, assuming demand remains stable.",
+    "key_monitorables": [
+      "Quarterly OPM staying above 25%",
+      "Disclosure of CFO turning consistently positive",
+      "Any formal management guidance or client/order updates"
+    ],
+    "thesis_upgrade_trigger": "Consistent disclosure of cash flows with positive CFO and management guidance confirming multi-year growth visibility.",
+    "thesis_downgrade_trigger": "Revenue growth falling below low-teens or margins slipping below 25% for consecutive quarters."
+  },
+  "one_line_summary": "Dec 2025 results show ~29% YoY revenue growth and 31% OPM; thesis intact but capped by disclosure gaps — hold and accumulate only on deeper dips."
+}

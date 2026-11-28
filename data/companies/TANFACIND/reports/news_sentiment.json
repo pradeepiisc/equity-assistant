@@ -1,0 +1,59 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Stock Split This Week: Hindustan Urban Infra, TANFAC Industries Stocks To Trade Ex-Date Soon",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The article reports that Tanfac Industries’ stock split will trade ex-date soon, highlighting a corporate action without changing business fundamentals."
+    },
+    {
+      "title": "Tanfac Industries Invests ₹495 Cr in New Plant, Eyes ₹500 Cr Equity Fundraise",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Tanfac Industries has committed ₹495 crore to set up a new manufacturing plant and is exploring a ₹500 crore equity fundraise to support growth."
+    },
+    {
+      "title": "4:1 Bonus + 2:1 Stock Split + Rs. 12 Dividend: 3 Stocks to Watch as They Turn Ex-Date On March 9",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The article notes Tanfac Industries turning ex-date for bonus, stock split, and dividend, reflecting shareholder-friendly capital actions."
+    },
+    {
+      "title": "Tanfac Industries Ltd Faces Technical Momentum Shift Amid Bearish Signals",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Markets Mojo flags bearish technical indicators for Tanfac Industries based on price momentum analysis."
+    },
+    {
+      "title": "Tanfac Industries Ltd Downgraded to Strong Sell Amid Technical and Financial Weakness",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Markets Mojo issues a Strong Sell view citing technical and financial ratios, without announcing any new company event."
+    }
+  ],
+  "key_themes": [
+    "capacity expansion via new plant",
+    "large growth capex commitment",
+    "equity fundraise planning",
+    "capital structure actions (bonus, split, dividend)"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Rising demand for fluorine-based specialty chemicals across industrial and manufacturing applications"
+  ],
+  "sector_headwinds": [
+    "Capital-intensive expansion increasing funding and execution risk in specialty chemicals"
+  ],
+  "analyst_opinions_ignored": [
+    "Markets Mojo bearish technical momentum article — technical analysis opinion, no confirmed company event",
+    "Markets Mojo Strong Sell downgrade — brokerage-style opinion based on indicators, not new factual developments"
+  ],
+  "summary": "The most material development is Tanfac Industries’ confirmed ₹495 crore investment in a new plant, signaling a clear capacity expansion and long-term growth intent, supported by plans for a ₹500 crore equity raise. Recent bonus, stock split, and dividend actions are shareholder-friendly but do not alter fundamentals. Negative news flow is largely driven by technical analyst opinions rather than business events. Overall, current news is dominated by a significant capex-led growth trigger rather than operational or regulatory setbacks."
+}

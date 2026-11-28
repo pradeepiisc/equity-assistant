@@ -1,0 +1,494 @@
+{
+  "MANINDS": {
+    "dma40": 677.59,
+    "dma99": 601.44,
+    "dma100": 600.7,
+    "source": "yfinance (MANINDS.NS)"
+  },
+  "APEX": {
+    "dma40": 380.86,
+    "dma99": 408.75,
+    "dma100": 409.41,
+    "source": "yfinance (APEX.NS)"
+  },
+  "IWARE": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "CYIENTDLM": {
+    "dma40": 774.34,
+    "dma99": 594.82,
+    "dma100": 592.8,
+    "source": "yfinance (CYIENTDLM.NS)"
+  },
+  "FREDUN": {
+    "dma40": 1292.94,
+    "dma99": 1021.15,
+    "dma100": 1017.93,
+    "source": "yfinance (FREDUN.BO)"
+  },
+  "EFFWA": {
+    "dma40": 358.33,
+    "dma99": 334.87,
+    "dma100": 333.98,
+    "source": "yfinance (EFFWA.NS)"
+  },
+  "GHCLTEXTIL": {
+    "dma40": 123.93,
+    "dma99": 108.35,
+    "dma100": 108.16,
+    "source": "yfinance (GHCLTEXTIL.NS)"
+  },
+  "UNICHEMLAB": {
+    "dma40": 532.74,
+    "dma99": 476.98,
+    "dma100": 476.11,
+    "source": "yfinance (UNICHEMLAB.NS)"
+  },
+  "FINBUD": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "FCL": {
+    "dma40": 47.36,
+    "dma99": 41.32,
+    "dma100": 41.13,
+    "source": "yfinance (FCL.NS)"
+  },
+  "AKUMS": {
+    "dma40": 736.75,
+    "dma99": 652.22,
+    "dma100": 651.29,
+    "source": "yfinance (AKUMS.NS)"
+  },
+  "CONNPLEX": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "ANAWIL": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "AFCOM": {
+    "dma40": 1505.72,
+    "dma99": 1269.39,
+    "dma100": 1264.85,
+    "source": "yfinance (AFCOM.BO)"
+  },
+  "ALLCARGO": {
+    "dma40": 10.8,
+    "dma99": 9.51,
+    "dma100": 9.51,
+    "source": "yfinance (ALLCARGO.NS)"
+  },
+  "WSTCSTPAPR": {
+    "dma40": 631.22,
+    "dma99": 560.26,
+    "dma100": 559.62,
+    "source": "yfinance (WSTCSTPAPR.NS)"
+  },
+  "NAZARA": {
+    "dma40": 352.05,
+    "dma99": 315.19,
+    "dma100": 314.68,
+    "source": "yfinance (NAZARA.NS)"
+  },
+  "BETA": {
+    "dma40": 2289.74,
+    "dma99": 1959.66,
+    "dma100": 1953.09,
+    "source": "yfinance (BETA.NS)"
+  },
+  "FEDFINA": {
+    "dma40": 154.63,
+    "dma99": 154.6,
+    "dma100": 154.51,
+    "source": "yfinance (FEDFINA.NS)"
+  },
+  "ADCOUNTY": {
+    "dma40": 85.85,
+    "dma99": 98.19,
+    "dma100": 98.51,
+    "source": "yfinance (ADCOUNTY.BO)"
+  },
+  "WENDT": {
+    "dma40": 8248.15,
+    "dma99": 7725.11,
+    "dma100": 7717.22,
+    "source": "yfinance (WENDT.NS)"
+  },
+  "SUDARSCHEM": {
+    "dma40": 1164.63,
+    "dma99": 1027.64,
+    "dma100": 1026.8,
+    "source": "yfinance (SUDARSCHEM.NS)"
+  },
+  "ASIANENE": {
+    "dma40": 454.46,
+    "dma99": 389.83,
+    "dma100": 389.11,
+    "source": "yfinance (ASIANENE.NS)"
+  },
+  "PINELABS": {
+    "dma40": 164.75,
+    "dma99": 158.93,
+    "dma100": 159.3,
+    "source": "yfinance (PINELABS.NS)"
+  },
+  "DEEPINDS": {
+    "dma40": 674.16,
+    "dma99": 556.36,
+    "dma100": 555.65,
+    "source": "yfinance (DEEPINDS.NS)"
+  },
+  "RBLBANK": {
+    "dma40": 390.09,
+    "dma99": 369.13,
+    "dma100": 368.8,
+    "source": "yfinance (RBLBANK.NS)"
+  },
+  "STOVEKRAFT": {
+    "dma40": 798.4,
+    "dma99": 717.57,
+    "dma100": 715.83,
+    "source": "yfinance (STOVEKRAFT.NS)"
+  },
+  "PPL": {
+    "dma40": 267.87,
+    "dma99": 249.45,
+    "dma100": 249.11,
+    "source": "yfinance (PPL.NS)"
+  },
+  "CHENNPETRO": {
+    "dma40": 1381.72,
+    "dma99": 1226.3,
+    "dma100": 1225.14,
+    "source": "yfinance (CHENNPETRO.NS)"
+  },
+  "QUADFUTURE": {
+    "dma40": 402.36,
+    "dma99": 381.37,
+    "dma100": 380.67,
+    "source": "yfinance (QUADFUTURE.NS)"
+  },
+  "BALUFORGE": {
+    "dma40": 521.35,
+    "dma99": 490.53,
+    "dma100": 491.24,
+    "source": "yfinance (BALUFORGE.NS)"
+  },
+  "LOKESHMACH": {
+    "dma40": 338.16,
+    "dma99": 301.46,
+    "dma100": 301.1,
+    "source": "yfinance (LOKESHMACH.NS)"
+  },
+  "PARAGMILK": {
+    "dma40": 236.57,
+    "dma99": 230.14,
+    "dma100": 230.07,
+    "source": "yfinance (PARAGMILK.NS)"
+  },
+  "GODREJAGRO": {
+    "dma40": 601.56,
+    "dma99": 583.59,
+    "dma100": 583.72,
+    "source": "yfinance (GODREJAGRO.NS)"
+  },
+  "CUB": {
+    "dma40": 222.09,
+    "dma99": 210.34,
+    "dma100": 210.28,
+    "source": "yfinance (CUB.NS)"
+  },
+  "PARTYCRUS": {
+    "dma40": 85.96,
+    "dma99": 91.18,
+    "dma100": 91.16,
+    "source": "yfinance (PARTYCRUS.NS)"
+  },
+  "SHAILY": {
+    "dma40": 3250.38,
+    "dma99": 2996.55,
+    "dma100": 2991.91,
+    "source": "yfinance (SHAILY.NS)"
+  },
+  "C2C": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "ARDEE": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "HCC": {
+    "dma40": 21.92,
+    "dma99": 22.91,
+    "dma100": 22.91,
+    "source": "yfinance (HCC.NS)"
+  },
+  "BELLACASA": {
+    "dma40": 240.56,
+    "dma99": 244.63,
+    "dma100": 244.78,
+    "source": "yfinance (BELLACASA.NS)"
+  },
+  "ASTEC": {
+    "dma40": 626.09,
+    "dma99": 686.73,
+    "dma100": 686.99,
+    "source": "yfinance (ASTEC.NS)"
+  },
+  "SAGILITY": {
+    "dma40": 44.38,
+    "dma99": 42.42,
+    "dma100": 42.41,
+    "source": "yfinance (SAGILITY.NS)"
+  },
+  "INOXINDIA": {
+    "dma40": 2020.16,
+    "dma99": 1837.3,
+    "dma100": 1833.5,
+    "source": "yfinance (INOXINDIA.NS)"
+  },
+  "NORTHARC": {
+    "dma40": 293.24,
+    "dma99": 293.96,
+    "dma100": 293.64,
+    "source": "yfinance (NORTHARC.NS)"
+  },
+  "KILITCH": {
+    "dma40": 180.65,
+    "dma99": 178.84,
+    "dma100": 178.59,
+    "source": "yfinance (KILITCH.NS)"
+  },
+  "VISHNU": {
+    "dma40": 640.43,
+    "dma99": 617.93,
+    "dma100": 617.55,
+    "source": "yfinance (VISHNU.NS)"
+  },
+  "SYRMA": {
+    "dma40": 1470.35,
+    "dma99": 1332.39,
+    "dma100": 1328.65,
+    "source": "yfinance (SYRMA.NS)"
+  },
+  "PVRINOX": {
+    "dma40": 1198.34,
+    "dma99": 1075.4,
+    "dma100": 1075.23,
+    "source": "yfinance (PVRINOX.NS)"
+  },
+  "YATRA": {
+    "dma40": 111.12,
+    "dma99": 107.39,
+    "dma100": 107.38,
+    "source": "yfinance (YATRA.NS)"
+  },
+  "GANESHCP": {
+    "dma40": 166.93,
+    "dma99": 184.57,
+    "dma100": 184.76,
+    "source": "yfinance (GANESHCP.NS)"
+  },
+  "AYMSYNTEX": {
+    "dma40": 265.2,
+    "dma99": 242.88,
+    "dma100": 242.84,
+    "source": "yfinance (AYMSYNTEX.NS)"
+  },
+  "XPROINDIA": {
+    "dma40": 1224.66,
+    "dma99": 1239.65,
+    "dma100": 1237.44,
+    "source": "yfinance (XPROINDIA.NS)"
+  },
+  "PRATHAM": {
+    "dma40": 119.35,
+    "dma99": 122.81,
+    "dma100": 122.99,
+    "source": "yfinance (PRATHAM.NS)"
+  },
+  "MPSLTD": {
+    "dma40": 2732.33,
+    "dma99": 2205.39,
+    "dma100": 2199.99,
+    "source": "yfinance (MPSLTD.NS)"
+  },
+  "ADOR": {
+    "dma40": 1560.38,
+    "dma99": 1335.31,
+    "dma100": 1333.02,
+    "source": "yfinance (ADOR.NS)"
+  },
+  "BPLPHARMA": {
+    "dma40": 1462.11,
+    "dma99": 1382.23,
+    "dma100": 1380.47,
+    "source": "yfinance (BPLPHARMA.BO)"
+  },
+  "STARHEALTH": {
+    "dma40": 576.5,
+    "dma99": 559.94,
+    "dma100": 559.59,
+    "source": "yfinance (STARHEALTH.NS)"
+  },
+  "NEWJAISA": {
+    "dma40": 16.6,
+    "dma99": 18.52,
+    "dma100": 18.59,
+    "source": "yfinance (NEWJAISA.NS)"
+  },
+  "DHABRIYA": {
+    "dma40": 496.32,
+    "dma99": 425.86,
+    "dma100": 425.44,
+    "source": "yfinance (DHABRIYA.BO)"
+  },
+  "GRAPHITE": {
+    "dma40": 728.14,
+    "dma99": 696.53,
+    "dma100": 696.63,
+    "source": "yfinance (GRAPHITE.NS)"
+  },
+  "TRACXN": {
+    "dma40": 29.89,
+    "dma99": 30.88,
+    "dma100": 30.89,
+    "source": "yfinance (TRACXN.NS)"
+  },
+  "SHEEL": {
+    "symbol": "SHEEL",
+    "exchange": "NSE",
+    "dma40": null,
+    "dma99": null,
+    "source": "none",
+    "closes": 0
+  },
+  "CRYOGENIC": {
+    "dma40": 358.47,
+    "dma99": 293.53,
+    "dma100": 292.91,
+    "source": "yfinance (CRYOGENIC.BO)"
+  },
+  "KAYNES": {
+    "dma40": 3667.67,
+    "dma99": 3487.36,
+    "dma100": 3492.94,
+    "source": "yfinance (KAYNES.NS)"
+  },
+  "TARIL": {
+    "dma40": 295.79,
+    "dma99": 312.03,
+    "dma100": 312.23,
+    "source": "yfinance (TARIL.NS)"
+  },
+  "ROSSTECH": {
+    "dma40": 1106.81,
+    "dma99": 1033.02,
+    "dma100": 1032.59,
+    "source": "yfinance (ROSSTECH.NS)"
+  },
+  "SDBL": {
+    "dma40": 72.3,
+    "dma99": 75.35,
+    "dma100": 75.47,
+    "source": "yfinance (SDBL.NS)"
+  },
+  "544531": {
+    "symbol": "544531",
+    "exchange": "NSE",
+    "dma40": null,
+    "dma99": null,
+    "source": "none",
+    "closes": 0
+  },
+  "GEOJITFSL": {
+    "dma40": 79.35,
+    "dma99": 76.99,
+    "dma100": 76.87,
+    "source": "yfinance (GEOJITFSL.NS)"
+  },
+  "CPCL": {
+    "symbol": "CPCL",
+    "exchange": "NSE",
+    "dma40": null,
+    "dma99": null,
+    "source": "none",
+    "closes": 0
+  },
+  "IBULLSLTD": {
+    "dma40": 27.26,
+    "dma99": 25.69,
+    "dma100": 25.65,
+    "source": "yfinance (IBULLSLTD.NS)"
+  },
+  "VIVIDEL": {
+    "symbol": "VIVIDEL",
+    "exchange": "NSE",
+    "dma40": null,
+    "dma99": null,
+    "source": "none",
+    "closes": 0
+  },
+  "ZELIO": {
+    "dma40": 812.09,
+    "dma99": 660.9,
+    "dma100": 659.13,
+    "source": "yfinance (ZELIO.BO)"
+  },
+  "EXATO": {
+    "dma40": 676.99,
+    "dma99": 517.68,
+    "dma100": 516.45,
+    "source": "yfinance (EXATO.BO)"
+  },
+  "TSFINV": {
+    "dma40": 427.63,
+    "dma99": 423.58,
+    "dma100": 423.38,
+    "source": "yfinance (TSFINV.NS)"
+  },
+  "544611": {
+    "symbol": "544611",
+    "exchange": "NSE",
+    "dma40": null,
+    "dma99": null,
+    "source": "none",
+    "closes": 0
+  },
+  "543619": {
+    "dma40": 2397.15,
+    "dma99": 2595.55,
+    "dma100": 2595.73,
+    "source": "yfinance (543619.BO)"
+  },
+  "PERMAGNET": {
+    "symbol": "PERMAGNET",
+    "exchange": "NSE",
+    "dma40": null,
+    "dma99": null,
+    "source": "none",
+    "closes": 0
+  },
+  "TIPSMUSIC": {
+    "dma40": 661.59,
+    "dma99": 660.47,
+    "dma100": 660.36,
+    "source": "yfinance (TIPSMUSIC.NS)"
+  }
+}

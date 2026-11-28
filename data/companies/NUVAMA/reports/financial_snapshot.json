@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~40% CAGR (FY20–FY25)",
+    "commentary": "Revenue has compounded sharply from ₹780 Cr in FY20 to ₹4,162 Cr in FY25, indicating strong business momentum. Growth appears largely organic, driven by scale-up in wealth and capital market activities. Quarterly revenues show consistency with only mild volatility, suggesting improving earnings visibility."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "expanding",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "53%",
+    "commentary": "Operating margins have expanded materially from low-30% levels in FY21 to >50% in FY24–25, reflecting operating leverage and strong pricing power. PAT margins have also improved despite rising interest costs. Margin trajectory remains favorable, though partly offset by higher finance expenses."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~2.2",
+    "assessment": "manageable",
+    "commentary": "Borrowings have risen sharply to ₹7,839 Cr by FY25, supporting balance sheet-led growth typical for financial services firms. While leverage is elevated, high ROE (30.9%) and ROCE (20.4%) suggest effective capital deployment. Interest costs are rising and need monitoring."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "negative",
+    "fcf_generation": "negative",
+    "commentary": "Operating cash flows have been consistently negative despite strong reported profits, indicating weak cash conversion. CFO/Operating Profit remains deeply negative, pointing to balance-sheet-intensive growth and working capital absorption. Earnings quality is a key concern."
+  },
+  "key_ratios": {
+    "pe_ratio": "24.2",
+    "pb_ratio": "~6.6",
+    "roe": "30.9%",
+    "roce": "20.4%",
+    "debt_to_equity": "~2.2",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Consistently negative operating and free cash flows despite rising profits",
+    "Rapid increase in borrowings over the last 3–4 years",
+    "High dependence on balance sheet growth to sustain earnings",
+    "Rising interest expense which could pressure future profitability"
+  ],
+  "summary": "Nuvama Wealth Management shows strong top-line growth and expanding profitability, with revenue compounding at ~40% CAGR and operating margins above 50%. Returns on equity and capital are robust, supporting the investment case. However, the business exhibits weak cash flow quality, with persistent negative operating and free cash flows. Elevated leverage and rising interest costs mean investors should balance growth and return metrics against balance sheet and cash conversion risks."
+}

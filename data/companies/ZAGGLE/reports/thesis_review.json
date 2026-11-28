@@ -1,0 +1,130 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "Q4 FY26 results delivered ~50% YoY revenue growth and steady ~9–10% operating margins, broadly in line with the high-growth, margin-expansion thesis. However, operating cash flow turned negative again in FY26 (₹-51 Cr vs +₹20 Cr in FY25), reintroducing a key risk that prevents a thesis upgrade. Growth, scale, and management execution remain strong, but cash flow conversion and institutional selling temper conviction.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — revenue ₹618 Cr vs management commentary of ~50% YoY growth; actual YoY growth 49.9% (₹618 Cr vs ₹412 Cr in Mar 2025)",
+    "margin_trend": "stable — OPM 9% in Mar 2026 vs 9% in Mar 2025",
+    "profit_growth_yoy": "PAT up 32% YoY — ₹41 Cr in Mar 2026 vs ₹31 Cr in Mar 2025; EPS ₹3.02 vs ₹2.32",
+    "profit_growth_qoq": "PAT up 11% QoQ — ₹41 Cr in Mar 2026 vs ₹37 Cr in Dec 2025; EPS ₹3.02 vs ₹2.71",
+    "surprise_factor": "Negative surprise on cash flow quality despite strong headline growth; depreciation jumped to ₹13 Cr (from ₹10 Cr QoQ) due to capitalised tech spends",
+    "commentary": "Operationally strong quarter with near-50% YoY revenue growth and consistent margins. Profit growth lagged revenue due to higher depreciation and incentive costs, but remained healthy. Quality of earnings is the key concern rather than growth."
+  },
+  "annual_metrics": {
+    "roce_trend": "14% in FY26 vs 13% in FY25 (annual)",
+    "roe_trend": "10.4% in FY26 vs ~9.5% in FY25",
+    "debt_equity": "0.04x in FY26",
+    "working_capital_days": "100 days in FY26 vs 97 days in FY25",
+    "cash_flow_from_operations": "FY26 CFO ₹-51 Cr vs ₹+20 Cr in FY25 — deterioration",
+    "commentary": "Annual profitability metrics (ROCE/ROE) improved modestly and balance sheet remains low-leverage, but working capital intensity stayed high and cash flow conversion worsened, keeping financial risk elevated."
+  },
+  "management_consistency": {
+    "guidance_delivery": "delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Sustain 40–45% revenue growth",
+        "quarter_promised": "FY26 guidance (Q2/Q3 FY26)",
+        "status": "delivered",
+        "evidence": "FY26 revenue ₹1,908 Cr vs ₹1,304 Cr in FY25 (+46.3% YoY)"
+      },
+      {
+        "promise": "EBITDA margin expansion toward 10–11%",
+        "quarter_promised": "FY26 guidance",
+        "status": "on_track",
+        "evidence": "FY26 OPM ~10% vs 9% in FY25"
+      }
+    ],
+    "new_developments": [
+      "Completion of Greenedge and Rivpe (ZAGG.money) acquisitions",
+      "Entry into consumer retail credit cards and GIFT City IFSC subsidiary",
+      "FY27 guidance: standalone revenue growth 25–30%, consolidated ~40%"
+    ],
+    "red_flags": [
+      "No clear near-term timeline reiterated for sustainable positive operating cash flow"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 44.16% in Mar 2026",
+    "institutional_trend": "bearish signal — FIIs down from 7.61% (Dec 2025) to 4.06% (Mar 2026); DIIs marginally down",
+    "anchor_activity": "No new anchor entries disclosed; gradual institutional trimming continues",
+    "overall_signal": "Smart money appears cautious despite strong operating performance."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Revenue growth sustaining above 40% YoY",
+      "Operating margins holding near 10% despite scale-up",
+      "Active user and customer base continuing to expand"
+    ],
+    "at_risk_assumptions": [
+      "Cash flow normalization by FY26–FY27",
+      "Working capital intensity improving meaningfully"
+    ],
+    "new_positives": [
+      "Clear FY27 growth guidance and expanding product ecosystem via acquisitions",
+      "Consumer credit and IFSC platform add optional long-term upside"
+    ],
+    "new_negatives": [
+      "Return to negative operating cash flow in FY26",
+      "Continued institutional selling pressure"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "decreasing_with_floor",
+    "trend_summary": "Stock corrected sharply from ₹470 highs to ₹211 CMP, but is holding above the ₹186 low, indicating a base despite weak sentiment.",
+    "fundamental_drivers": [
+      {
+        "reason": "Strong revenue growth but slower profit scaling",
+        "evidence": "Q4 FY26 revenue +49.9% YoY vs PAT +32% YoY",
+        "impact": "neutral"
+      },
+      {
+        "reason": "Cash flow deterioration",
+        "evidence": "FY26 CFO ₹-51 Cr vs ₹+20 Cr in FY25",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Valuation compression",
+        "evidence": "P/E down to 20.5 at CMP ₹211 vs ~27x earlier around ₹260+",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Institutional de-risking in midcap fintech",
+        "evidence": "FII holding fell from 15.6% (Sep 2023) to 4.06% (Mar 2026)",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Broader risk-off sentiment in high-growth fintechs",
+        "evidence": "Price down ~55% from 52-week high despite earnings growth",
+        "impact": "bearish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is pricing in concerns around cash flow sustainability and execution risk, even though growth fundamentals remain intact."
+  },
+  "updated_conviction": {
+    "score": 7,
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "Growth and execution remain strong, but negative FY26 operating cash flow and continued FII selling warrant patience rather than aggressive adding despite valuation comfort.",
+    "price_levels": {
+      "add_below": "₹190",
+      "trim_above": "₹360",
+      "stop_loss": "₹170"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue growth to moderate to ~25–30% YoY on standalone basis as per FY27 guidance; margins expected to hold near 10%",
+    "key_monitorables": [
+      "Operating cash flow turning positive in FY27",
+      "Working capital days trending below 90",
+      "Cross-sell and consumer credit revenue contribution"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of positive operating cash flow with EBITDA margin >11%",
+    "thesis_downgrade_trigger": "Revenue growth slipping below 30% YoY or sustained margin erosion below 9%"
+  },
+  "one_line_summary": "Q4 FY26 delivered ~50% YoY growth with steady margins but weak cash flows; thesis intact but not upgraded — hold and add only on deeper dips."
+}

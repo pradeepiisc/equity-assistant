@@ -1,0 +1,140 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "Q3 FY26 results are broadly in line with the calibrated growth and margin stability embedded in the existing thesis. Revenue growth remained positive despite global tariff headwinds, while EBITDA margin held at ~19%, within the guided 18–20% band. Management commentary reinforces export recovery visibility (tariff rollback, EU/US FTAs) and capacity-led growth into FY27, though working capital and cash conversion remain unresolved drags.",
+  "results_assessment": {
+    "quarter": "Dec 2025 (Q3 FY26)",
+    "revenue_vs_expectation": "met — revenue ₹223 Cr vs ₹203 Cr in Dec 2024 (+9.9% YoY), broadly tracking the FY26 run-rate implied by ₹950–1,000 Cr guidance",
+    "margin_trend": "stable — OPM 19% in Dec 2025 vs 14% in Dec 2024 and 19% in Sep 2025",
+    "profit_growth_yoy": "PAT up ~62% YoY — ₹21 Cr in Dec 2025 vs ₹13 Cr in Dec 2024; EPS ₹7.41 vs ₹4.40",
+    "profit_growth_qoq": "PAT down ~22% QoQ — ₹21 Cr vs ₹27 Cr in Sep 2025; EPS ₹7.41 vs ₹9.56",
+    "surprise_factor": "Positive YoY profit growth despite tariff-driven discounts in the US; QoQ softness reflects seasonality and normalization after a strong Q2",
+    "commentary": "The quarter shows resilience rather than acceleration. Margins held firm despite external headwinds, validating execution discipline, though QoQ profit softness and modest revenue growth underline that Carysil is no longer in a hyper-growth phase."
+  },
+  "annual_metrics": {
+    "roce_trend": "ROCE ~15.4% (TTM) vs ~15–16% in FY25 — broadly stable (annual)",
+    "roe_trend": "ROE ~14.5% (TTM) vs ~15%+ in FY25 — slightly lower due to higher capital base (annual)",
+    "debt_equity": "0.42x (annual)",
+    "working_capital_days": "CCC ~251 days (FY25/TTM) — elevated and unchanged vs prior year",
+    "cash_flow_from_operations": "FY25 CFO ₹60 Cr — positive but weak relative to EBITDA; FCF ₹13 Cr",
+    "commentary": "Annual metrics indicate stable but sub-optimal capital efficiency. Leverage is manageable, but high working capital continues to cap ROCE improvement and valuation rerating."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Sustain EBITDA margins at 18–20%",
+        "quarter_promised": "Q2 FY26",
+        "status": "delivered",
+        "evidence": "OPM sustained at ~19% in Q3 FY26 despite tariff discounts"
+      },
+      {
+        "promise": "Quartz capacity utilization to move towards 90%",
+        "quarter_promised": "Q2 FY26",
+        "status": "on_track",
+        "evidence": "Quartz utilization reported at ~88% in Q2 FY26; incremental capacity coming online Q1 FY27"
+      },
+      {
+        "promise": "Stainless steel capacity expansion to 250k units by FY26 end",
+        "quarter_promised": "Q1–Q2 FY26",
+        "status": "on_track",
+        "evidence": "Management reiterated expansion completion by April 2026 (Q1 FY27)"
+      }
+    ],
+    "new_developments": [
+      "US–India tariff reduced to ~18%, with immediate rollback of incremental discounts (Q3 FY26 call)",
+      "EU and UK FTAs cited as medium-term export tailwinds",
+      "Quartz incremental capacity delayed slightly but operational from April 2026",
+      "Export orders starting for faucets; stainless steel and appliances OEM enquiries rising"
+    ],
+    "red_flags": [
+      "Repeated emphasis on vision and long-term targets without quantified near-term cash flow guidance"
+    ],
+    "inconsistencies": [
+      "Working capital normalization discussed in earlier quarters but no concrete improvement visible in financials"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 41.34% (no change since Sep 2024)",
+    "institutional_trend": "bullish — DIIs increased from ~7% in Jun 2024 to 11.74% in Mar 2026; FIIs gradually up to 1.59%",
+    "anchor_activity": "Ashish Kacholia holding stable at ~3.52%; DSP Small Cap Fund marginally increased stake",
+    "overall_signal": "Steady institutional accumulation offsets promoter dilution overhang and supports downside protection."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "EBITDA margins can be sustained in the 18–20% range even during external shocks",
+      "OEM-led export model (IKEA, US retailers) continues to deliver volume visibility",
+      "Capacity-led growth remains the primary driver rather than pricing-led growth"
+    ],
+    "at_risk_assumptions": [
+      "Working capital intensity will normalize meaningfully in the near term",
+      "Domestic growth will be smooth and non-volatile"
+    ],
+    "new_positives": [
+      "Tariff rollback in the US improves margin and volume visibility from FY27",
+      "FTAs with EU/UK/Australia strengthen medium-term export competitiveness",
+      "Faucets and appliances showing early OEM export traction"
+    ],
+    "new_negatives": [
+      "QoQ profit volatility persists, highlighting earnings lumpiness",
+      "Cash conversion remains weak despite EBITDA growth"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock trades above 50 DMA (₹860.9) and 200 DMA (₹882.7) but remains within fair value band; CMP ₹918 is ~4% above investor cost.",
+    "fundamental_drivers": [
+      {
+        "reason": "Margin stability and strong YoY profit growth",
+        "evidence": "Q3 FY26 OPM 19%; PAT +62% YoY vs Dec 2024",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Export recovery visibility post tariff rollback",
+        "evidence": "Management commentary, Feb 2026 call",
+        "impact": "bullish"
+      },
+      {
+        "reason": "High working capital and modest ROCE",
+        "evidence": "CCC ~251 days; ROCE ~15.4%",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Institutional accumulation providing downside support",
+        "evidence": "DII stake up from ~7% to ~11.7% over 6 quarters",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Valuation near mid-cycle fair value",
+        "evidence": "EV/EBITDA ~15.8x; fair value band ₹780–₹1,150",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is broadly aligned with fundamentals, pricing in steady 15–18% growth and margin stability, but not yet rewarding optionality from appliances/faucets or tariff benefits."
+  },
+  "updated_conviction": {
+    "score": 7,
+    "previous_action_recommendation": "Accumulate / Hold",
+    "updated_action": "Hold",
+    "action_rationale": "Results validate margin and export resilience but do not yet address cash flow and ROCE concerns. With the stock near fair value and growth on track rather than accelerating, holding the position and adding only on deeper corrections is prudent.",
+    "price_levels": {
+      "add_below": "₹800",
+      "trim_above": "₹1,150",
+      "stop_loss": "₹700"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Q4 FY26 likely to show sequential improvement driven by tariff rollback benefits and export normalization; margins expected to stay within 18–20%.",
+    "key_monitorables": [
+      "Quartz utilization sustained >90%",
+      "Net debt/EBITDA trend towards <2x",
+      "Working capital days showing first signs of compression"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of >20% EBITDA margin with visible cash flow improvement",
+    "thesis_downgrade_trigger": "EBITDA margin slipping below 17% or renewed export disruption"
+  },
+  "one_line_summary": "Q3 FY26 delivered resilient margins and strong YoY profit growth; thesis intact but valuation caps upside — hold and accumulate only on dips below ₹800."
+}

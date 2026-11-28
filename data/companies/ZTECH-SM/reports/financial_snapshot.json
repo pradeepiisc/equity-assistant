@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~42% 4-year CAGR (FY21–FY25)",
+    "commentary": "Revenue has scaled sharply from ₹23 Cr in FY21 to ₹94 Cr in FY25, with the step-up largely concentrated in FY24–FY25. Growth appears organic but somewhat lumpy, as seen in quarterly volatility. Recent quarters show strong run-rate improvement, suggesting execution momentum."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "expanding",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "30%",
+    "commentary": "Operating margins have expanded materially from low single digits in FY21–FY22 to 30% in FY25, supported by operating leverage and cost control. Quarterly OPM peaked at ~37% in Mar-25, indicating strong profitability but also raising questions on sustainability at scale."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.01x",
+    "assessment": "comfortable",
+    "commentary": "The balance sheet is largely debt-free, with borrowings of just ₹2 Cr against a net worth of ~₹171 Cr in FY25. Interest costs are negligible and do not pose any earnings risk. Financial leverage is not a concern currently."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "negative",
+    "fcf_generation": "negative",
+    "commentary": "Despite strong reported profits, operating cash flow turned sharply negative in FY25 (-₹91 Cr). Working capital days ballooned to 471 days, indicating heavy cash absorption in receivables or project-related assets. Profitability is not yet translating into cash."
+  },
+  "key_ratios": {
+    "pe_ratio": "39.7",
+    "pb_ratio": "~4.6",
+    "roe": "20.9%",
+    "roce": "28.2%",
+    "debt_to_equity": "~0.01",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Severe deterioration in operating cash flow in FY25 despite record profits",
+    "Very high working capital days (471 days) indicating stressed cash conversion",
+    "Sharp jump in balance sheet size driven by other assets and CWIP, reducing transparency",
+    "Valuation elevated (P/E ~40x) relative to short operating history at scale"
+  ],
+  "summary": "Ztech India Ltd shows strong topline growth and sharply improving margins, with FY25 marking a breakout year in profitability. The company operates with minimal debt and delivers healthy ROE/ROCE, pointing to an asset-light and scalable model. However, cash flow quality is a major concern, as profits are not converting into cash due to stretched working capital. Investors should closely track receivables, project execution, and normalization of cash flows before taking comfort in the earnings trajectory. At current valuations, execution risk remains high."
+}

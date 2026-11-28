@@ -1,0 +1,33 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "premium",
+    "pb_vs_peers": "premium",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "expensive vs peers",
+    "commentary": "Quality Power trades at a very high P/E of ~82.5x versus TARIL at ~36x, indicating a sharp valuation premium. P/B is also significantly higher (~18.8x vs ~7.1x for TARIL). The premium reflects strong recent growth and margin expansion, but leaves limited room for execution slippage."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "1st of 2 peers (CGPOWER data not available)",
+    "earnings_growth_rank": "1st of 2 peers (CGPOWER data not available)",
+    "commentary": "Quality Power has delivered exceptional growth, with TTM revenue of ₹775 Cr vs ₹337 Cr in FY25, far outpacing TARIL’s ~19% TTM revenue growth. PAT growth is also materially stronger, supported by operating leverage and higher margins."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "1st of 2 peers",
+    "pat_margin_rank": "1st of 2 peers",
+    "roe_rank": "2nd of 2 peers",
+    "commentary": "Operating margins are superior, with TTM OPM of ~21% versus TARIL’s ~16%, indicating better operating efficiency. PAT margins also benefit from lower interest costs. However, ROE at 22.1% is marginally below TARIL’s 23.4% due to a higher equity base post expansion."
+  },
+  "competitive_position": {
+    "moat_assessment": "moderate moat",
+    "key_differentiators": [
+      "Higher-margin product mix compared to TARIL",
+      "Strong recent execution leading to sharp revenue and profit scale-up",
+      "Lower leverage and interest burden supporting net profitability"
+    ],
+    "threats_from_peers": [
+      "TARIL’s larger scale and longer operating history",
+      "Potential competitive pricing pressure as peers expand capacity"
+    ]
+  },
+  "summary": "Quality Power Electrical Equipments Ltd stands out for its rapid growth and superior margins relative to TARIL, positioning it as a high-growth, high-quality player within the sector. However, this strength is already reflected in a steep valuation premium on both P/E and P/B multiples. While operational performance justifies some premium, the current valuation appears demanding versus peers. Investors with higher risk appetite may prefer Quality Power for growth, while valuation-conscious investors may find TARIL more attractive at present levels."
+}

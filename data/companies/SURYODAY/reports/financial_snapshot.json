@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~18–20% CAGR over FY19–FY25",
+    "commentary": "Revenue has grown consistently from ₹530 Cr in FY19 to ~₹2,029 Cr TTM, driven largely by loan book expansion and higher interest income. Growth appears organic, supported by sharp deposit accretion. However, quarterly revenue growth has moderated recently, indicating some near-term slowdown."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "compressing",
+    "ebitda_margin_direction": "compressing",
+    "pat_margin_direction": "compressing",
+    "latest_ebitda_margin": "not available",
+    "commentary": "Financing margins have been volatile and negative in several recent quarters, reflecting rising cost of funds and credit costs. PAT margins remain thin and unstable, with losses in FY22 and pressure again in FY25 TTM. Elevated NPAs are a key drag on profitability."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~1.4x (FY25)",
+    "assessment": "manageable",
+    "commentary": "Borrowings of ~₹2,710 Cr against net worth of ~₹1,927 Cr imply moderate leverage for a small finance bank. Rapid deposit growth has reduced reliance on borrowings over time. However, asset quality stress could pressure capital adequacy if credit costs remain high."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "moderate",
+    "commentary": "Operating cash flows have been volatile, negative in several years, but turned strongly positive in FY24–FY25. Cash generation has improved recently, broadly backing reported profits. Still, historical inconsistency reflects working capital and loan book expansion risks."
+  },
+  "key_ratios": {
+    "pe_ratio": "22.4",
+    "pb_ratio": "~0.77",
+    "roe": "6.16%",
+    "roce": "7.28%",
+    "debt_to_equity": "~1.4",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Sharp rise in Gross and Net NPAs in FY25 (GNPA up to ~6–8% range)",
+    "Highly volatile financing margins, frequently negative",
+    "Low and inconsistent ROE, well below cost of equity",
+    "Profitability heavily reliant on other income in some periods"
+  ],
+  "summary": "Suryoday Small Finance Bank has delivered strong top-line growth over the long term, supported by rapid balance sheet expansion and deposit mobilization. However, profitability remains weak and volatile, with ROE stuck in mid-single digits and margins under pressure. The key concern is deteriorating asset quality, as reflected in sharply higher NPAs over recent quarters. While leverage is manageable and cash flows have improved lately, sustained improvement in credit costs and margins is critical before the financial profile can be considered meaningfully attractive."
+}

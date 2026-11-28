@@ -1,0 +1,132 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "Q4 FY26 (Mar 2026) results show steady improvement in consolidated operating performance with revenue up 21.6% YoY and OPM improving to ~6.8%, broadly in line with the thesis that core businesses are stabilising while EV remains a drag. Core margin recovery and genset/export traction continue to validate the base thesis, but EV losses, weak PAT quality and continued FII exit prevent a thesis upgrade. Balance sheet leverage has risen and cash flow quality remains weak, keeping upside capped at current valuations.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — Revenue ₹1,000.3 Cr vs ₹822.8 Cr in Mar 2025 (+21.6% YoY), broadly aligned with ~16–20% organic growth commentary",
+    "margin_trend": "expanding — OPM 6.82% vs 5.56% in Mar 2025",
+    "profit_growth_yoy": "PAT down sharply YoY — ₹2.20 Cr vs ₹1.53 Cr in Mar 2025 was marginally higher, but EPS fell to ₹0.97 vs ₹1.03 due to tax volatility",
+    "profit_growth_qoq": "declining QoQ — PAT ₹2.20 Cr vs ₹5.92 Cr in Dec 2025",
+    "surprise_factor": "Positive surprise on revenue scale crossing ₹1,000 Cr in a quarter; negative surprise from high effective tax rate (92%) suppressing PAT",
+    "commentary": "Topline momentum and operating margin recovery are encouraging and consistent with management commentary. However, earnings quality remains weak with volatile other income and tax, limiting confidence in near-term EPS compounding."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 10.1% vs FY25 ~5.1% — annual improvement",
+    "roe_trend": "FY26 ROE 8.1% vs FY25 ~4.1% — improved but still sub-par",
+    "debt_equity": "0.28x (FY26), up from ~0.12x earlier — leverage rising",
+    "working_capital_days": "Not explicitly disclosed; current ratio improved to 1.86",
+    "cash_flow_from_operations": "Negative in recent years (FY25 CFO ₹-23 Cr); no evidence yet of sustained positive OCF",
+    "commentary": "Annual return ratios have improved meaningfully, validating margin recovery in core businesses, but rising debt and weak cash flows remain structural concerns."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Restore and sustain 13–15% EBITDA margins in core businesses",
+        "quarter_promised": "FY24–FY26",
+        "status": "on_track",
+        "evidence": "Standalone/core margins improved; consolidated OPM recovered to ~7% in Mar 2026 with management reiterating margin discipline"
+      },
+      {
+        "promise": "Scale exports and genset market share",
+        "quarter_promised": "FY25–FY26",
+        "status": "delivered",
+        "evidence": "Exports ~14% of 9M FY26 revenue; genset market share ~4% vs ~2.7% earlier"
+      }
+    ],
+    "new_developments": [
+      "Defense engine supply order and FM/UL-certified engine agreement with European customer",
+      "Energy solutions spares & services up 40% YoY in 9M FY26",
+      "EV volumes and market share improved to ~5% in Q3 FY26 (per transcript)"
+    ],
+    "red_flags": [
+      "EV profitability timeline still unclear; no firm breakeven guidance",
+      "High tax volatility continues to distort PAT"
+    ],
+    "inconsistencies": [
+      "Management confidence on profitability contrasts with continued weak consolidated PAT and cash flows"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable to marginally decreasing — 55.78% in Mar 2026",
+    "institutional_trend": "bearish — FII holding declined from ~4.9% (Jun 2023) to 1.85% (Mar 2026)",
+    "anchor_activity": "No new marquee institutional entries; DII holding broadly stable",
+    "overall_signal": "Smart money remains cautious; institutions are not yet buying into the EV turnaround narrative."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Core businesses can deliver double-digit revenue growth with margin recovery",
+      "Genset and export-led growth remains a key driver"
+    ],
+    "at_risk_assumptions": [
+      "EV losses narrowing meaningfully by FY26",
+      "Operating cash flow turning sustainably positive"
+    ],
+    "new_positives": [
+      "Sharp improvement in ROCE/ROE in FY26",
+      "Record quarterly revenue scale achieved"
+    ],
+    "new_negatives": [
+      "Rising debt and interest costs",
+      "Continued FII exit despite operational improvement"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock trades around ₹166, above 50 DMA (+12.5%) but slightly below 200 DMA, and remains well below investor cost and 52-week high, indicating consolidation with a floor near ₹120.",
+    "fundamental_drivers": [
+      {
+        "reason": "Revenue acceleration with improving operating margins",
+        "evidence": "Mar 2026 revenue ₹1,000 Cr (+21.6% YoY) and OPM ~6.8%",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Weak earnings quality and volatile PAT",
+        "evidence": "Mar 2026 PAT only ₹2.2 Cr with 92% tax rate; QoQ PAT decline",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Rising leverage and interest cost",
+        "evidence": "Debt increased to ₹394 Cr in FY26; D/E 0.28x; interest ₹26 Cr FY26",
+        "impact": "neutral"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "EV theme losing near-term favour due to profitability concerns",
+        "evidence": "Sector-wide EV derating and continued losses at GEML",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Lack of institutional accumulation",
+        "evidence": "FII holding down to 1.85% in Mar 2026",
+        "impact": "bearish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market is pricing in core stability but little EV upside; fundamentals are improving gradually, but not yet enough to justify a re-rating."
+  },
+  "updated_conviction": {
+    "score": "6",
+    "previous_action_recommendation": "Hold / selective accumulation",
+    "updated_action": "Hold",
+    "action_rationale": "Core execution and margins are improving as expected, but EV cash burn, weak PAT quality and lack of institutional support cap upside. Maintain position without adding until cash flows or EV profitability show tangible improvement.",
+    "price_levels": {
+      "add_below": "₹120",
+      "trim_above": "₹200",
+      "stop_loss": "₹105"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Moderate YoY revenue growth with stable-to-improving OPM; PAT likely to remain volatile due to tax and EV losses",
+    "key_monitorables": [
+      "Consolidated OPM sustaining >7%",
+      "Operating cash flow turning positive for a quarter",
+      "EV gross margin trend and loss reduction"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of positive operating cash flow or clear EV margin improvement",
+    "thesis_downgrade_trigger": "Blended EBITDA margin falling below 6% or material equity dilution"
+  },
+  "one_line_summary": "Strong revenue growth with improving margins but weak earnings quality; thesis intact — hold and wait for cash-flow or EV inflection."
+}

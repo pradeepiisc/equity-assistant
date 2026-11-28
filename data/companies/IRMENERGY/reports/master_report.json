@@ -1,0 +1,219 @@
+{
+  "investment_thesis": "IRM Energy is a city gas distribution (CGD) player transitioning from hyper-growth to an infrastructure-led steady growth phase, anchored by stable legacy GAs (Banaskantha) and accelerated CNG-led expansion in newer GAs like Namakkal–Trichy. Management has demonstrated improving execution credibility, delivering ~9–11% volume growth in FY26 despite regulatory and sourcing headwinds, while EBITDA per SCM improved to >₹5 driven by CNG mix (Q3FY26, Q4FY26 transcripts). The balance sheet is a key differentiator, with net cash of ~₹170 crore and debt reduction from ₹140 crore to ₹72 crore YoY (Q4FY26), enabling aggressive capex without financial strain. Forward growth is guided by volume crossing 250 MMSCM in FY27 and continued CNG station rollout (150 stations vs 111 YoY), implying ~12% revenue growth to ~₹1,200 crore (valuation_agent, Q4FY26). However, structurally lower margins (EBITDA ~11%) and ROCE (~9%) versus peers cap valuation upside. At ~21x FY27E EPS, the market is broadly pricing the base case, making IRM an ‘accumulate on dips’ rather than a high-conviction compounder. Growth lifecycle: early-to-accelerating in new GAs, mature in legacy areas.",
+  "industry_and_market_position": {
+    "industry_overview": "India’s CGD industry benefits from structural tailwinds including urbanisation, vehicle conversion to CNG, and policy support under PNGRB PNG & CNG Drive 2.0 (Q4FY26). Industry growth is implied to be double-digit over the medium term, though profitability is sensitive to gas sourcing policies and APM allocation cuts (Q3FY26). Regulatory delays and fuel-switching remain key headwinds.",
+    "company_position": "IRM Energy operates with GA-level exclusivity, providing localized entry barriers and high demand visibility. It has built competitive positioning through rapid CNG station rollout and sourcing optimisation, though its margins remain below larger incumbents (financial_snapshot).",
+    "export_and_global": "Primarily domestic; no export or international operations highlighted by management (Q3FY26, Q4FY26).",
+    "competitive_threats": "Aggressive bidding by larger CGD peers for new GAs could limit future expansion (peer_comparison). Dependence on regulatory enforcement (NGT orders) and pipeline connectivity exposes IRM to execution risks not fully in its control (Q3FY26)."
+  },
+  "forward_revenue_path": {
+    "fy_current": {
+      "period": "FY26",
+      "revenue_cr": 1060,
+      "basis": "Derived from FY26 volume of 223.67 MMSCM and reported growth trajectory (financial_snapshot, Q4FY26)."
+    },
+    "fy_next": {
+      "period": "FY27E",
+      "revenue_cr": 1200,
+      "basis": "Valuation agent estimate based on >250 MMSCM volume guidance, CNG ramp-up, and PNG additions (Q4FY26, valuation_agent)."
+    },
+    "fy_next2": null,
+    "earnings_trajectory": "EBITDA margins are expected to stabilise and mildly expand to ~12% as one-off Q4FY26 charges fade and CNG mix improves (Q4FY26). EPS is estimated at ₹12.5–13.0 in FY27E, implying modest operating leverage but still constrained by depreciation and capital intensity.",
+    "key_assumptions": [
+      "Volume growth to >250 MMSCM driven by CNG stations and TNSTC bus conversions (Q4FY26).",
+      "EBITDA per SCM improves by 10–15% in FY27 as guided (Q4FY26).",
+      "No major adverse regulatory shock in core GAs (valuation_agent).",
+      "Industrial PNG remains weak but stable, not worsening (Q3FY26, Q4FY26)."
+    ],
+    "risk_to_estimates": "Delays in pipeline connectivity or further APM allocation cuts could pressure volumes and margins, leading to revenue and EBITDA undershoot (Q3FY26)."
+  },
+  "sector_kpi_dashboard": [
+    {
+      "metric": "CNG Stations",
+      "value": "150",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "A 26% YoY increase underpins volume growth and market penetration (Q4FY26)."
+    },
+    {
+      "metric": "Volume (MMSCM)",
+      "value": "223.67",
+      "assessment": "adequate",
+      "trend": "improving",
+      "comment": "Steady growth despite industrial weakness highlights resilience of CNG/PNG demand (Q4FY26)."
+    },
+    {
+      "metric": "EBITDA Margin",
+      "value": "≈11%",
+      "assessment": "weak",
+      "trend": "stable",
+      "comment": "Margins have structurally compressed versus peak, limiting ROCE (financial_snapshot)."
+    },
+    {
+      "metric": "EBITDA per SCM",
+      "value": ">₹5",
+      "assessment": "adequate",
+      "trend": "improving",
+      "comment": "Management delivered on guided improvement driven by CNG mix (Q3FY26, Q4FY26)."
+    },
+    {
+      "metric": "Net Debt/Equity",
+      "value": "0.07",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Low leverage provides downside protection and capex flexibility (financial_snapshot)."
+    },
+    {
+      "metric": "ROCE",
+      "value": "≈9%",
+      "assessment": "weak",
+      "trend": "stable",
+      "comment": "Sub-10% returns cap valuation re-rating potential (financial_snapshot)."
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Regulatory Dependence",
+      "detail": "Industrial volume recovery in Fatehgarh Sahib hinges on delayed NGT enforcement, repeatedly deferred across quarters.",
+      "severity": "high",
+      "source": "transcript_analysis Q3FY26, Q4FY26",
+      "mitigation": "Management focusing on CNG and domestic PNG to offset industrial volatility."
+    },
+    {
+      "risk": "Margin Compression",
+      "detail": "EBITDA margins have fallen from ~37–39% in FY21–22 to ~11%, structurally below peers.",
+      "severity": "medium",
+      "source": "financial_snapshot",
+      "mitigation": "CNG mix improvement and operating leverage targeted in FY27 guidance."
+    },
+    {
+      "risk": "Pipeline Connectivity Delays",
+      "detail": "Delays in GAIL pipeline tap-offs force reliance on LNG trucking, raising costs in Tamil Nadu GAs.",
+      "severity": "medium",
+      "source": "transcript_analysis Q3FY26",
+      "mitigation": "Interim LNG sourcing arrangements until pipeline completion."
+    },
+    {
+      "risk": "Institutional Selling",
+      "detail": "Sustained DII exit from 12.6% to 3.6% suggests weakening domestic institutional conviction.",
+      "severity": "medium",
+      "source": "shareholding_analysis",
+      "mitigation": "Potential offset from gradual FII accumulation and delivery of margin recovery."
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Namakkal–Trichy Ramp-up",
+      "detail": "Faster CNG adoption and PNG connections could drive upside to FY27 revenue and margins.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "Q4FY26 transcript"
+    },
+    {
+      "catalyst": "EBITDA/SCM Expansion",
+      "detail": "Improvement beyond ₹5.5 could signal operating leverage and trigger re-rating.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "Q3FY26, Q4FY26"
+    },
+    {
+      "catalyst": "Industrial Volume Recovery",
+      "detail": "NGT enforcement leading to fuel switching back to gas in Fatehgarh Sahib.",
+      "timeline": "long-term (12+ months)",
+      "probability": "low",
+      "source": "Q3FY26, Q4FY26"
+    }
+  ],
+  "technical_position": {
+    "price_vs_50dma": "Slightly below short-term DMA — near-term consolidation",
+    "price_vs_200dma": "Above long-term DMA — primary uptrend intact",
+    "dma_crossover": "not available",
+    "momentum_assessment": "Technical setup suggests range-bound movement with limited downside due to strong balance sheet, but lacks momentum for sharp upside.",
+    "price_vs_52w": "Trading near mid-point of 52-week range"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "The stock has oscillated within a broad ₹165–₹395 band, currently near fair value as growth moderates.",
+    "fundamental_drivers": [
+      {
+        "reason": "Stable but low-return growth",
+        "evidence": "ROCE ~9% and EBITDA margin ~11% (financial_snapshot)",
+        "impact": "neutral"
+      },
+      {
+        "reason": "Strong balance sheet",
+        "evidence": "Net debt/equity 0.07; net cash ~₹170 crore (Q4FY26)",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Mixed institutional flows",
+        "evidence": "DII selling offset by gradual FII buying (shareholding_analysis)",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is largely aligned with base-case fundamentals, pricing steady growth without assuming a sharp margin or ROCE turnaround."
+  },
+  "decision_framework": {
+    "invest_more_triggers": [
+      "Price falls below ₹240 (near fair value low) with volumes >250 MMSCM intact",
+      "EBITDA per SCM sustains above ₹5.5 for two consecutive quarters",
+      "Clear evidence of Namakkal–Trichy volume acceleration above plan"
+    ],
+    "stay_invested_reasons": [
+      "Strong net-cash balance sheet supporting capex (Q4FY26)",
+      "Consistent volume growth despite headwinds (Q3FY26, Q4FY26)",
+      "Management credibility improving with delivered guidance"
+    ],
+    "partial_exit_triggers": [
+      "EBITDA margin drops below 10% for two consecutive quarters",
+      "Price exceeds ₹325 without ROCE improvement",
+      "Further sharp DII exit (>2% QoQ)"
+    ],
+    "complete_exit_triggers": [
+      "Management misses FY27 volume guidance by >25%",
+      "Promoter stake reduction or governance red flag",
+      "Major adverse regulatory change impacting CGD economics"
+    ]
+  },
+  "monitoring_triggers": [
+    "Quarterly volume growth vs >250 MMSCM FY27 target",
+    "EBITDA per SCM trajectory vs ₹5.5 threshold",
+    "Capex execution vs ₹150–180 crore FY27 plan",
+    "Net debt/equity remaining below 0.2",
+    "Industrial PNG volumes in Fatehgarh Sahib",
+    "CNG station count additions per quarter",
+    "DII and FII shareholding changes"
+  ],
+  "overall_rating": "Accumulate",
+  "action_recommendation": "Hold existing positions and accumulate on dips below ₹240. Avoid chasing above ₹325 unless there is visible ROCE and margin expansion. Next 1–2 quarters to watch EBITDA/SCM improvement and Namakkal–Trichy ramp-up. Any regulatory setback or margin slippage below 10% would warrant reassessment. Fair value range remains ₹225–₹325.",
+  "fair_value_summary": "Fair value estimated at ₹225–₹325 using forward P/E and EV/EBITDA. Current price implies base-case valuation with ~13% upside.",
+  "transcript_evidence_map": [
+    {
+      "conclusion": "EBITDA per SCM improvement delivered",
+      "supporting_evidence": "Guidance of ₹5.25–5.5 and delivery >₹5",
+      "quarter_source": "Q3FY26, Q4FY26"
+    },
+    {
+      "conclusion": "Balance sheet strength",
+      "supporting_evidence": "Debt reduced to ₹72 crore; net cash ~₹170 crore",
+      "quarter_source": "Q4FY26"
+    },
+    {
+      "conclusion": "CNG-led growth strategy",
+      "supporting_evidence": "CNG stations increased from 111 to 150",
+      "quarter_source": "Q4FY26"
+    },
+    {
+      "conclusion": "Industrial segment risk persists",
+      "supporting_evidence": "Repeated mention of Fatehgarh Sahib coal switching",
+      "quarter_source": "Q3FY26, Q4FY26"
+    },
+    {
+      "conclusion": "FY27 growth visibility",
+      "supporting_evidence": "Management commentary on >250 MMSCM volume target",
+      "quarter_source": "Q4FY26"
+    }
+  ]
+}

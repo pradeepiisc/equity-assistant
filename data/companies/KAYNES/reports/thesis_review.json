@@ -1,0 +1,131 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "While FY26 revenue growth (+33% YoY) and EBITDA margin expansion to 15.8% validate the long-term growth narrative, the latest quarter (Mar 2026) showed a sharp PAT decline (-21.5% YoY) driven by depreciation and finance cost surge. Working capital stress has worsened materially (CFO -₹6,004 mn in FY26; receivable days up to 154), directly contradicting the normalization assumption in the thesis. OSAT execution is progressing, but near-term profitability and cash-flow drag are now more visible than previously priced in.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — Revenue ₹1,243 Cr vs FY26 quarterly run-rate implied by FY26 revenue ₹3,626 Cr",
+    "margin_trend": "stable — OPM 16% in Mar 2026 vs 17% in Mar 2025",
+    "profit_growth_yoy": "PAT down -21.5% YoY: ₹91 Cr (Mar 2026) vs ₹116 Cr (Mar 2025)",
+    "profit_growth_qoq": "PAT up +18% QoQ: ₹91 Cr (Mar 2026) vs ₹77 Cr (Dec 2025)",
+    "surprise_factor": "Negative — sharp YoY PAT decline despite 26% YoY revenue growth due to depreciation jump (₹54 Cr vs ₹17 Cr YoY) and higher finance cost",
+    "commentary": "Top-line delivery remains strong, but earnings quality deteriorated with heavy non-cash charges and rising interest. The quarter highlights the cost of aggressive capex before OSAT/PCB monetization."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 13.2% vs FY25 ~14.3% — declining (annual)",
+    "roe_trend": "FY26 ROE 9.6% vs FY25 ~10.7% — declining",
+    "debt_equity": "0.19x (FY26)",
+    "working_capital_days": "Receivable days worsened to 154 in FY26 vs 77 in FY25; WC stress increased",
+    "cash_flow_from_operations": "FY26 CFO -₹600 Cr vs FY25 -₹82 Cr — sharply negative",
+    "commentary": "Despite balance-sheet capacity, returns ratios and cash conversion weakened meaningfully in FY26 due to capex-led asset build-up and receivable stretch."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "defensive",
+    "key_promise_tracker": [
+      {
+        "promise": "Sustain ~15–16% EBITDA margins during scale-up",
+        "quarter_promised": "FY25",
+        "status": "delivered",
+        "evidence": "FY26 EBITDA margin 15.8% (Investor Presentation May 2026)"
+      },
+      {
+        "promise": "Working capital normalization post ramp-up",
+        "quarter_promised": "FY26",
+        "status": "delayed",
+        "evidence": "FY26 CFO -₹6,004 mn; receivable days 154 (FY26 financials)"
+      }
+    ],
+    "new_developments": [
+      "OSAT Sanand Unit 1 operational; first commercial multi-chip module shipped; mass production targeted by July 2026",
+      "HDI PCB Unit 1 targeted operational by July 2026"
+    ],
+    "red_flags": [
+      "Sharp increase in depreciation (FY26 ₹1,071 mn vs FY25 ₹447 mn) ahead of revenue monetization",
+      "Large receivable build-up without quantified normalization timeline"
+    ],
+    "inconsistencies": [
+      "Management confidence on WC improvement contrasts with FY26 deterioration"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — 53.46% in Mar 2026 vs 57.75% in Mar 2025",
+    "institutional_trend": "bearish — FII stake down from 14.9% (Sep 2024) to 7.28% (Mar 2026); DIIs also trimmed in Mar 2026",
+    "anchor_activity": "No new anchor entries disclosed; existing DIIs selectively adding earlier but net reduction latest quarter",
+    "overall_signal": "Smart money is cautious, with net institutional de-risking alongside promoter dilution."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Revenue growth visibility supported by ₹8,366 Cr order book",
+      "EBITDA margin resilience despite scale-up"
+    ],
+    "at_risk_assumptions": [
+      "Working capital days stabilizing around 100–120",
+      "Near-term PAT growth tracking revenue growth"
+    ],
+    "new_positives": [
+      "OSAT pilot line commercial shipments achieved",
+      "PCB project approvals progressing as planned"
+    ],
+    "new_negatives": [
+      "Cash flow deterioration worse than expected",
+      "Returns ratios declining despite growth"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "decreasing_with_floor",
+    "trend_summary": "Stock corrected sharply from 52-week high ₹7,705 to ₹3,272, forming a floor near ₹3,200 amid weak sentiment despite revenue growth.",
+    "fundamental_drivers": [
+      {
+        "reason": "PAT decline despite revenue growth",
+        "evidence": "Mar 2026 PAT ₹91 Cr vs ₹116 Cr YoY (-21.5%)",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Severe cash-flow stress",
+        "evidence": "FY26 CFO -₹6,004 mn; CFO/OP -80%",
+        "impact": "bearish"
+      },
+      {
+        "reason": "OSAT/PCB capex inflating depreciation ahead of returns",
+        "evidence": "FY26 depreciation ₹1,071 mn vs FY25 ₹447 mn",
+        "impact": "neutral"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Institutional selling pressure",
+        "evidence": "FII stake down to 7.28% in Mar 2026 from 14%+ earlier",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Valuation de-rating from peak multiples",
+        "evidence": "Stock corrected >55% from high as P/E compressed",
+        "impact": "bearish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market is ahead of near-term fundamentals in pricing cash-flow and return risks, even as long-term growth assets remain intact."
+  },
+  "updated_conviction": {
+    "score": "5",
+    "previous_action_recommendation": "Hold",
+    "updated_action": "Hold",
+    "action_rationale": "Long-term integration and order book visibility remain intact, but worsening cash flows and declining returns cap near-term upside. Risk-reward is balanced at current price.",
+    "price_levels": {
+      "add_below": "3000",
+      "trim_above": "4000",
+      "stop_loss": "2800"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Sequential revenue growth with EBITDA margin ~15–16%, but PAT likely muted due to high depreciation and finance costs.",
+    "key_monitorables": [
+      "Quarterly CFO turning positive",
+      "Receivable days falling below 120",
+      "OSAT revenue disclosure with gross margin clarity"
+    ],
+    "thesis_upgrade_trigger": "Sustained positive operating cash flow with OSAT contributing to revenue",
+    "thesis_downgrade_trigger": "Further deterioration in working capital or EBITDA margin <14%"
+  },
+  "one_line_summary": "Strong revenue growth but weak cash flows and PAT decline make the thesis weakening — hold and await cash-flow inflection before adding."
+}

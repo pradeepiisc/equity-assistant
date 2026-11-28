@@ -1,0 +1,51 @@
+{
+  "overall_sentiment": "neutral",
+  "news_breakdown": [
+    {
+      "title": "Battered by 2G, written off by rivals—DB Realty is now shaping Mumbai’s skyline",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A long-form feature describing DB Realty’s historical challenges and its role in Mumbai’s real estate development, without reporting any new corporate action."
+    },
+    {
+      "title": "How DB Realty Bounced Back as Valor Estate",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "An explanatory article recounting the company’s rebranding and recovery narrative, with no fresh announcements or financial disclosures."
+    },
+    {
+      "title": "Valor Estate Completes Restructuring; Advent Demerger Effective",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Valor Estate (formerly DB Realty) has completed its restructuring, with the Advent demerger becoming effective."
+    },
+    {
+      "title": "Valor Estate Promoter Pledges 2,00,00,000 Shares to Secure Subsidiary's Financial Facility",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "The promoter has pledged 20 million shares to secure a financial facility for a subsidiary, increasing promoter share encumbrance."
+    },
+    {
+      "title": "Valor Estate Promoter Pledges 3.69% Stake to Capri Global for Subsidiary Funds",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "The promoter pledged a 3.69% stake to Capri Global to raise funds for a subsidiary, indicating reliance on pledged equity for financing."
+    }
+  ],
+  "key_themes": [
+    "corporate restructuring and demerger",
+    "promoter stake pledging",
+    "subsidiary-level financing"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [],
+  "summary": "Recent news flow for DB Realty (Valor Estate) is driven by confirmed corporate actions rather than analyst commentary. The completion of restructuring and effectiveness of the Advent demerger is a clear positive, improving corporate clarity. However, this is offset by multiple disclosures of promoter stake pledging to secure subsidiary financing, which is a negative signal for balance-sheet comfort. Overall sentiment remains neutral, with one material positive and one material risk-related development."
+}

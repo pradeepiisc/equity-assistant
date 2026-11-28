@@ -1,0 +1,127 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "Q3 FY26 results materially beat YoY expectations with strong revenue (+41% YoY) and PAT growth (+104% YoY), validating the international-led growth leg of the thesis. However, balance sheet stress persists with elevated working capital and negative operating cash flow (TTM CFO -₹150 Cr), keeping the quality-of-growth concern alive. Order book visibility has improved but is still not formally disclosed at the consolidated >3.5–4x revenue threshold needed for a rerating. Overall, fundamentals are improving but not clean enough yet to call a thesis upgrade.",
+  "results_assessment": {
+    "quarter": "Dec 2025 (Q3 FY26)",
+    "revenue_vs_expectation": "beat — ₹539 Cr vs ₹382 Cr in Dec 2024 (+41.2% YoY)",
+    "margin_trend": "expanding — OPM 21% vs 13% in Dec 2024",
+    "profit_growth_yoy": "PAT ₹76 Cr vs ₹37 Cr in Dec 2024 (+104% YoY); EPS ₹5.56 vs ₹3.21",
+    "profit_growth_qoq": "PAT ₹76 Cr vs ₹52 Cr in Sep 2025 (+46% QoQ); EPS ₹5.56 vs ₹4.20",
+    "surprise_factor": "Stronger-than-expected margin expansion driven by international mix and operating leverage",
+    "commentary": "This was a high-quality operating quarter with both revenue and margin expansion. Growth was driven primarily by international subsidiaries, while standalone domestic revenue declined YoY, highlighting the bifurcated nature of the business."
+  },
+  "annual_metrics": {
+    "roce_trend": "15.6% (FY25) vs ~15–16% range in prior year — broadly flat (annual)",
+    "roe_trend": "10.0% (FY25) vs higher 3Y/5Y averages — structurally lower due to capital base expansion",
+    "debt_equity": "0.39x (Sep 2025)",
+    "working_capital_days": "CCC 133 days (elevated, annual metric)",
+    "cash_flow_from_operations": "TTM CFO -₹150 Cr — persistently negative",
+    "commentary": "Annual profitability ratios remain moderate and cash flow conversion is weak, confirming that working-capital intensity remains the key structural risk despite earnings growth."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "International business to drive growth and margin recovery",
+        "quarter_promised": "FY25–FY26",
+        "status": "delivered",
+        "evidence": "Q3 FY26 international revenue formed ~60% of total; EBITDA margin ~21% (Q3 FY26 transcript)"
+      },
+      {
+        "promise": "Domestic project execution to stabilize and move to O&M",
+        "quarter_promised": "FY26",
+        "status": "on_track",
+        "evidence": "Management highlighted commissioning progress and O&M pickup, but domestic standalone revenue still down YoY"
+      }
+    ],
+    "new_developments": [
+      "₹320 Cr Rajasthan Eastern Canal Project large pump order",
+      "International project wins in South Africa (Trans-Caledon Tunnel, Macassar Wastewater)",
+      "International order backlog: Products ₹608 Cr; Projects ₹2,114 Cr"
+    ],
+    "red_flags": [
+      "No clear timeline for working capital normalization",
+      "High non-controlling interest reducing attributable PAT"
+    ],
+    "inconsistencies": [
+      "Strong consolidated growth contrasted with declining standalone domestic revenue"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 70.79%",
+    "institutional_trend": "neutral-to-bullish — FIIs marginally increased to 5.62%",
+    "anchor_activity": "Massachusetts Ins. of Technology increased stake from 4.96% to 5.06%",
+    "overall_signal": "No distribution signals; selective institutional accumulation continues."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "International diversification is now the primary growth engine",
+      "Margin recovery possible with better execution and mix"
+    ],
+    "at_risk_assumptions": [
+      "Working capital normalization and cash flow turnaround",
+      "Domestic project revival dependent on policy execution"
+    ],
+    "new_positives": [
+      "Large ₹320 Cr domestic product order improves medium-term visibility",
+      "International order wins improve revenue visibility beyond FY26"
+    ],
+    "new_negatives": [
+      "Borrowings increased to ₹576 Cr (Sep 2025)",
+      "OCF remains negative despite profit growth"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock trades around ₹425, above 50DMA/200DMA but well below 52-week high of ₹524, indicating consolidation after prior rerating.",
+    "fundamental_drivers": [
+      {
+        "reason": "Strong YoY earnings growth in Q3 FY26",
+        "evidence": "PAT +104% YoY; OPM 21% (Dec 2025)",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Weak cash flow and high working capital",
+        "evidence": "TTM CFO -₹150 Cr; CCC 133 days",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Water infrastructure and international EPC theme",
+        "evidence": "Government Jal Jeevan Mission allocations discussed in Q3 FY26 call",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Valuation comfort zone",
+        "evidence": "P/E ~35x caps near-term upside",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market appears to be pricing in continued international execution and order conversion, but is unwilling to rerate until cash flows visibly turn positive."
+  },
+  "updated_conviction": {
+    "score": 7,
+    "previous_action_recommendation": "Accumulate on dips; Hold otherwise",
+    "updated_action": "Hold",
+    "action_rationale": "Earnings momentum and order wins support the long-term story, but balance sheet quality and cash flow remain unresolved. With valuation near the mid-band of fair value, risk-reward is balanced.",
+    "price_levels": {
+      "add_below": "₹380",
+      "trim_above": "₹480",
+      "stop_loss": "₹300"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Q4 FY26 likely to remain strong on international execution; domestic project contribution remains policy-dependent.",
+    "key_monitorables": [
+      "Operating cash flow turning positive (≥₹0) for consecutive quarters",
+      "Net debt/EBITDA staying below 3x",
+      "Formal consolidated order book disclosure >3.5x revenue"
+    ],
+    "thesis_upgrade_trigger": "2–3 consecutive quarters of positive operating cash flow with sustained margins >18%",
+    "thesis_downgrade_trigger": "Receivables and working capital worsening alongside rising leverage"
+  },
+  "one_line_summary": "Q3 FY26 delivered strong YoY growth and margin expansion; thesis intact but cash flow remains the key swing factor — hold and accumulate only on deeper dips."
+}

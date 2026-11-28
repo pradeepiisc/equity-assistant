@@ -1,0 +1,104 @@
+{
+  "fair_value_low": 360,
+  "fair_value_high": 600,
+  "current_price": 527.95,
+  "current_vs_fair": "Overvalued",
+  "upside_pct": -6,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Trim",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "13–14%",
+    "ebitda_margin_pct": "4–6%",
+    "roce_pct": "8.57%",
+    "roe_pct": "6.70%",
+    "net_de_ratio": "0.05",
+    "ocf_to_pat_ratio": "~1.2x (volatile but >1 in FY23–FY25)",
+    "working_capital_days": "Negative (insurance float driven)",
+    "order_book_or_visibility": "High renewal-based visibility; health insurance portfolio with sticky retail customers",
+    "fy27e_revenue_cr": "20,500",
+    "fy27e_eps": "₹12.5–13.0",
+    "pe_applied": "28x (base), 40x (bull)",
+    "ev_ebitda_applied": "20–25x"
+  },
+  "key_assumptions": [
+    "FY27 premium/revenue growth moderates to ~15% reflecting industry normalization",
+    "Operating margin stabilizes around 5% as claims ratio normalizes but pricing remains competitive",
+    "No material capital raise or dilution; share count broadly stable",
+    "Tax rate sustained near 25–26%"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 600,
+      "probability": "30%",
+      "description": "Revenue CAGR sustains at ~18–20% with margin recovery to ~7%; strong retail health insurance penetration and benign claims environment drive EPS >₹15 and valuation re-rates to ~40x."
+    },
+    {
+      "name": "Base",
+      "fair_value": 420,
+      "probability": "50%",
+      "description": "Growth normalizes to mid-teens, margins remain modest (~5%), ROE stays sub-10%; stock trades at ~28–30x forward earnings."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 360,
+      "probability": "20%",
+      "description": "Claims inflation persists, margin compresses to ~4%, earnings disappoint; valuation derates to ~25x forward EPS."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Sustained claims inflation or adverse loss ratios impacting margins",
+    "Regulatory intervention on pricing or commissions in health insurance",
+    "Prolonged ROE below cost of equity leading to valuation derating",
+    "Continued FII selling pressure despite DII support"
+  ],
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "The stock has oscillated between ₹413–₹587, reflecting strong growth expectations capped by profitability concerns.",
+    "fundamental_drivers": [
+      {
+        "reason": "Moderating profitability despite strong revenue growth",
+        "evidence": "OPM declined from ~8% in FY24 to ~4% in FY26; ROE only 6.7%",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Strong balance sheet and industry tailwinds",
+        "evidence": "Net D/E 0.05; long-term revenue CAGR ~25%",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Shift from FII to DII ownership",
+        "evidence": "FIIs sold ~18% stake while DIIs increased to ~20%",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is pricing slightly ahead of near-term fundamentals, assuming faster margin recovery than currently visible."
+  },
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock corrects below ₹420 with stable quarterly margins",
+      "Evidence of sustained margin improvement above 6%"
+    ],
+    "exit": [
+      "Price exceeds ₹600 without commensurate earnings upgrade",
+      "Sharp deterioration in claims ratio or regulatory setback"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY26 EPS ₹9.47; FY27E EPS estimated at ₹12.5–13 implies ~32–35% growth",
+      "Current P/E ~56x is materially above justified base multiple of ~28–30x given ROE of 6.7%",
+      "EV/EBITDA at ~40x on trailing numbers remains elevated for a sub-10% ROCE business"
+    ],
+    "qualitative": [
+      "Star Health benefits from strong brand, retail focus, and health insurance penetration tailwinds in India",
+      "However, structurally modest margins, volatile profitability, and low return ratios constrain intrinsic value",
+      "DII accumulation provides downside support, but valuation leaves limited margin of safety"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T21:15:40",
+  "sector_prompt_used": "generic"
+}

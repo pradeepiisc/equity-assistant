@@ -1,0 +1,122 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "Q3 FY26 results (Dec 2025 quarter) delivered ~49% YoY revenue growth with OPM at 35%, in line with management’s guided 35–38% band and the thesis assumption of sustained >30% growth. Specialty ingredients and exports (Europe/APAC) continue to scale, validating the core growth engine. However, valuation remains demanding (P/E ~46x) and working capital stress is yet to show visible normalization, preventing a thesis upgrade.",
+  "results_assessment": {
+    "quarter": "Dec 2025 (Q3 FY26)",
+    "revenue_vs_expectation": "met — ₹172 Cr vs ₹116 Cr in Dec 2024 (+49.2% YoY), broadly in line with management’s ~26–30% FY26 growth guidance trajectory",
+    "margin_trend": "stable — OPM 35% in Dec 2025 vs 34% in Sep 2025 and 34% in Dec 2024",
+    "profit_growth_yoy": "PAT up ~65% YoY — ₹48 Cr in Dec 2025 vs ₹29 Cr in Dec 2024; EPS ₹4.20 vs ₹2.95",
+    "profit_growth_qoq": "largely flat QoQ — PAT ₹48 Cr vs ₹47 Cr in Sep 2025; EPS ₹4.20 vs ₹4.71",
+    "surprise_factor": "Positive: strong YoY profit growth and margin resilience despite Europe scale-up; Negative: limited QoQ operating leverage",
+    "commentary": "Overall results quality is strong on a YoY basis with clear execution on growth and margins. QoQ growth was modest, but this does not detract from the medium-term trajectory outlined in the thesis."
+  },
+  "annual_metrics": {
+    "roce_trend": "Stable at ~35.6% (FY25), broadly similar to prior year levels",
+    "roe_trend": "Stable at ~32.8% (FY25)",
+    "debt_equity": "0.20x (latest)",
+    "working_capital_days": "Elevated — CCC ~298 days in FY25 vs ~151 days in FY24, indicating deterioration",
+    "cash_flow_from_operations": "Positive but weakening — ₹49 Cr in FY25 vs ₹66 Cr in FY24",
+    "commentary": "Annual profitability metrics remain strong, but cash conversion and working capital efficiency are clear balance-sheet weak spots."
+  },
+  "management_consistency": {
+    "guidance_delivery": "delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Sustain structurally high EBITDA margins (~35%+)",
+        "quarter_promised": "Q2 FY26",
+        "status": "delivered",
+        "evidence": "OPM at 35% in Q3 FY26, within guided 35–38% band"
+      },
+      {
+        "promise": "Maintain strong export-led growth and Europe scale-up",
+        "quarter_promised": "Q2 FY26",
+        "status": "on_track",
+        "evidence": "Management highlighted strong sequential momentum and multiple approvals in Europe (Q3 FY26 call)"
+      }
+    ],
+    "new_developments": [
+      "Initiation of business with a global tortilla manufacturer",
+      "Expanded sourcing by a global packaged foods major into Brazil and India",
+      "Dahej battery materials facility Phase 1 (25,000 TPA) reiterated on track for early 2027 commissioning"
+    ],
+    "red_flags": [
+      "No concrete timeline provided for working capital normalization"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 76.16%",
+    "institutional_trend": "bullish — DIIs increased from 17.59% (Dec 2025) to 18.11% (Mar 2026) while FIIs marginally trimmed",
+    "anchor_activity": "Mukul Mahavir Agrawal stake stable at 1.33%",
+    "overall_signal": "Domestic institutions are incrementally adding, providing confidence in medium-term fundamentals."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Specialty excipients and nutrition delivering >30% growth",
+      "EBITDA margins sustaining above 35%"
+    ],
+    "at_risk_assumptions": [
+      "Improvement in working capital days over the near term"
+    ],
+    "new_positives": [
+      "Broader customer wins in specialty ingredients",
+      "Clear progress and customer engagement in battery materials with ex-China positioning"
+    ],
+    "new_negatives": [
+      "Valuation multiple remains stretched with limited near-term upside without upgrades"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "The stock is trading near the investor’s average cost and ~4% above 50 DMA, indicating consolidation after prior run-up.",
+    "fundamental_drivers": [
+      {
+        "reason": "Sustained high growth and margin delivery",
+        "evidence": "Q3 FY26 revenue +49% YoY, OPM 35%",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Working capital and FCF concerns",
+        "evidence": "FY25 CCC ~298 days; FCF negative ₹15 Cr",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Premium valuation acting as resistance",
+        "evidence": "Stock P/E ~46.5x despite in-line results",
+        "impact": "neutral"
+      },
+      {
+        "reason": "DII accumulation providing downside support",
+        "evidence": "DII holding increased to 18.11% in Mar 2026",
+        "impact": "bullish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market appears to be fairly aligned with current fundamentals, pricing in strong execution but discounting further upside due to valuation and cash-flow risks."
+  },
+  "updated_conviction": {
+    "score": 7,
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "Execution remains strong and the core thesis is intact, but high valuation and unresolved working capital issues cap near-term upside.",
+    "price_levels": {
+      "add_below": "₹600",
+      "trim_above": "₹1,000",
+      "stop_loss": "₹520"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Expect continued YoY growth >30% with EBITDA margins in the 34–36% range; QoQ growth may remain moderate.",
+    "key_monitorables": [
+      "Revenue growth >30% YoY",
+      "OPM staying above 35%",
+      "Any improvement in inventory and cash conversion metrics"
+    ],
+    "thesis_upgrade_trigger": "Visible reduction in working capital days toward <160 with sustained margins",
+    "thesis_downgrade_trigger": "EBITDA margin falling below 33% or growth slipping below 25% YoY"
+  },
+  "one_line_summary": "Q3 FY26 delivered ~49% YoY growth with stable 35% margins; thesis intact but valuation caps upside — hold and add only on dips below ₹600."
+}

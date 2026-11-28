@@ -1,0 +1,58 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Energy Mission Machineries IPO allotment status likely to be finalised on May 14",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The article reports procedural details on the timeline and steps for finalisation of Energy Mission Machineries’ IPO allotment."
+    },
+    {
+      "title": "Energy Mission Machineries IPO booked over 320x on day 3",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company’s IPO was oversubscribed more than 320 times, driven primarily by strong demand from NIIs and retail investors."
+    },
+    {
+      "title": "Concerning factors in Energy‑Mission Machineries’ earnings",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Simplywall.st highlighted perceived concerns in the company’s earnings profile based on its analytical framework, without reporting any new company event."
+    },
+    {
+      "title": "Metal Forming Expo & India Fastener Show 2026 to bring 650+ exhibitors to Pune",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article announces a large upcoming industrial machinery and metal forming exhibition in Pune in 2026."
+    },
+    {
+      "title": "Metal Forming Expo & India Fastener Show 2026 at PIECC, Pune",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "This article provides event details for the 2026 Metal Forming Expo and India Fastener Show, relevant to the broader machinery sector."
+    }
+  ],
+  "key_themes": [
+    "strong IPO investor demand",
+    "public market listing process"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "High investor interest in industrial machinery IPOs",
+    "Ongoing activity and engagement in the metal forming and fastener manufacturing ecosystem"
+  ],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    {
+      "item": "Simplywall.st article on concerning factors in earnings",
+      "reason": "Analyst-driven assessment without any new confirmed company event or disclosure."
+    }
+  ],
+  "summary": "The recent news flow around Energy-Mission Machineries Ltd is dominated by its IPO process, with the standout development being extremely strong subscription levels of over 320x, indicating robust investor appetite. IPO allotment and listing-related articles are procedural and neutral in impact. Beyond the IPO, there are no confirmed operational, financial, or management events reported. Overall sentiment is positive, driven primarily by confirmed IPO demand rather than post-listing business developments."
+}

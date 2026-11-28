@@ -1,0 +1,38 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~19% 5-year CAGR (FY20–FY25)",
+    "commentary": "Revenue has grown from ₹132 Cr in FY20 to ₹321 Cr in FY25, with recovery after a dip in FY21. Growth appears largely organic, driven by higher order execution rather than acquisitions. Quarterly revenues show some lumpiness, indicating project-based business dynamics."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "stable",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "11%",
+    "commentary": "Operating margins recovered from a trough of 5% in FY22 to ~11–12% in FY24–FY25, indicating better cost control and operating leverage. PAT margins have expanded meaningfully with scale, though margins remain susceptible to execution and raw material volatility."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.23",
+    "assessment": "manageable",
+    "commentary": "Borrowings have declined from ₹43 Cr in FY23 to ₹33 Cr in FY25 despite asset growth, reflecting balance sheet discipline. Interest costs are stable and interest coverage is comfortable given EBITDA of ~₹36 Cr. No signs of near-term balance sheet stress."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "positive and stable",
+    "fcf_generation": "moderate",
+    "commentary": "Operating cash flows have remained positive but moderated to ₹16 Cr in FY25 versus ₹26 Cr in FY23. Free cash flow turned slightly negative in FY25 due to elevated capex. Working capital intensity has increased, with cash conversion cycle stretching to 125 days."
+  },
+  "key_ratios": {
+    "pe_ratio": "19.6",
+    "pb_ratio": "~3.1",
+    "roe": "16.3%",
+    "roce": "21.1%",
+    "debt_to_equity": "~0.23",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Elevated and rising cash conversion cycle indicating higher working capital lock-up",
+    "Volatile operating margins across cycles reflecting project-based execution risk",
+    "Free cash flow turned negative in FY25 due to higher capital expenditure"
+  ],
+  "summary": "Megatherm Induction shows a clear revenue growth trajectory with ~19% CAGR over FY20–FY25 and improving profitability post-FY22. Margins have stabilized at healthy levels, supporting ROCE above 20%. The balance sheet is manageable with declining debt and adequate interest coverage. However, working capital intensity and lumpy cash flows remain key risks. Investors should monitor cash conversion discipline and margin sustainability as growth continues."
+}

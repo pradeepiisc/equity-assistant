@@ -1,0 +1,41 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~17% CAGR (FY21–FY25)",
+    "commentary": "Revenue grew strongly from FY21 to FY23 but dipped in FY24 before recovering in FY25 and TTM. Growth appears largely organic but somewhat lumpy, indicating sensitivity to demand cycles. Recent quarterly momentum is positive, with TTM sales at ₹769 Cr."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "slightly expanding",
+    "pat_margin_direction": "compressing",
+    "latest_ebitda_margin": "18%",
+    "commentary": "Operating margins have improved gradually from ~14% in FY21 to ~18% TTM, indicating better operating leverage. However, sharp increases in interest and depreciation post-capex have severely compressed PAT margins. Net profitability remains volatile and weak."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~1.4",
+    "assessment": "stretched",
+    "commentary": "Borrowings have risen materially from ₹162 Cr in FY21 to ~₹583 Cr in FY25 following heavy capex. Interest costs have spiked, pressuring net profits and coverage. Balance sheet leverage is high relative to current earnings and ROE."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "negative",
+    "commentary": "Operating cash flows have been inconsistent, turning negative in FY25 despite reported profits. Large capex has led to persistently negative free cash flow. Working capital intensity has worsened, with inventory days and cash conversion cycle rising sharply."
+  },
+  "key_ratios": {
+    "pe_ratio": "102",
+    "pb_ratio": "~4.3",
+    "roe": "1.63%",
+    "roce": "7.23%",
+    "debt_to_equity": "~1.4",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Sharp increase in debt and leverage post FY23",
+    "Very low ROE and declining ROCE despite revenue growth",
+    "Negative operating cash flow in FY25",
+    "Persistently negative free cash flow due to heavy capex",
+    "Rising inventory days and deteriorating cash conversion cycle",
+    "Extremely high valuation multiples relative to profitability"
+  ],
+  "summary": "Yasho Industries has delivered solid top-line growth over the last four years, but financial quality has weakened materially. Heavy debt-funded capex has driven up interest and depreciation, eroding net profits and returns. Cash flow generation is poor, with negative FCF and stretched working capital. While operating margins and recent revenues show improvement, the balance sheet leverage and very high valuation make the risk-reward unfavorable until profitability and cash flows normalize."
+}

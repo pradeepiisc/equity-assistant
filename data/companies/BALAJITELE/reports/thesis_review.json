@@ -1,0 +1,129 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The core thesis of a B2B-led digital turnaround remains conceptually intact, but the latest quarter materially weakens confidence in execution. Q3 FY26 (Dec 2025) revenue collapsed to ₹41.6 cr (–55% YoY vs Dec 2024 ₹93 cr) with an operating margin of –76%, far worse than the already-weak TTM profile. Despite repeated assertions of a ₹300+ cr digital B2B order book, there is still no visible conversion in reported revenues, reinforcing historical concerns around execution slippage rather than strengthening the turnaround case.",
+  "results_assessment": {
+    "quarter": "Dec 2025 (Q3 FY26)",
+    "revenue_vs_expectation": "missed — revenue ₹41.6 cr vs implied quarterly run-rate expectation of ~₹70–75 cr based on FY26 ₹300 cr rebuilding-year guidance",
+    "margin_trend": "compressing — OPM deteriorated to –76% in Dec 2025 vs –12% in Dec 2024",
+    "profit_growth_yoy": "Negative — Net loss ₹25 cr in Dec 2025 vs net loss ₹12 cr in Dec 2024 (loss widened by ~₹13 cr YoY)",
+    "profit_growth_qoq": "Negative — Net loss ₹25 cr vs loss of ₹5 cr in Sep 2025 (sequential deterioration)",
+    "surprise_factor": "Severity of margin collapse (–76% OPM) and lack of any visible B2B revenue recognition despite repeated order book commentary",
+    "commentary": "This was a weak-quality quarter marked by sharp revenue contraction, operating deleverage and widening losses. The results contradict expectations of a gradual rebuild year and raise doubts on near-term execution visibility."
+  },
+  "annual_metrics": {
+    "roce_trend": "Latest ROCE –1.35% vs negative ROCE in prior FY — still value destructive at operating level (annual)",
+    "roe_trend": "ROE improved to 15.8% (largely distorted by one-off profits earlier) vs 3Y average ~4.25% (annual)",
+    "debt_equity": "0.04 (annual, balance sheet remains safe)",
+    "working_capital_days": "Not disclosed",
+    "cash_flow_from_operations": "Not available in provided data; liquidity supported by ~₹113–137 cr cash reserves per management",
+    "commentary": "Annual balance sheet strength remains a key support, but operating returns are still sub-par, with ROCE negative and profitability not structurally established."
+  },
+  "management_consistency": {
+    "guidance_delivery": "missed",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Digital B2B order book of ₹300+ cr to improve revenue visibility",
+        "quarter_promised": "Q2 FY26",
+        "status": "delayed",
+        "evidence": "No meaningful B2B-led revenue pickup visible in Q3 FY26; revenue down 55% YoY"
+      },
+      {
+        "promise": "FY26 to be a rebuilding year with gradual improvement post merger",
+        "quarter_promised": "Q2 FY26",
+        "status": "missed",
+        "evidence": "Q3 FY26 margins collapsed to –76% OPM, indicating worsening, not rebuilding"
+      }
+    ],
+    "new_developments": [
+      "Long-term creative collaboration with Netflix reiterated",
+      "Launch of Kutingg OTT app and AstroGuide astrology app",
+      "Reconfirmation of ₹300+ cr digital B2B order book",
+      "Strong cash balance of ~₹113–137 cr"
+    ],
+    "red_flags": [
+      "Repeated strategy expansions (apps, astrology, talent management) despite weak core execution",
+      "No quantified timeline for B2B order book conversion into revenue"
+    ],
+    "inconsistencies": [
+      "Management confidence contrasts sharply with deteriorating quarterly financial performance",
+      "Shift from SVOD to hybrid/AVOD and now to multiple digital products suggests lack of focus"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — promoters down from ~34.3% (Jun 2023) to 31.32% (Mar 2026)",
+    "institutional_trend": "neutral to mildly bearish — FIIs marginally trimmed from 25.1% (Mar 2025) to 24.57% (Mar 2026)",
+    "anchor_activity": "Reliance Industries stake reduced from 21% to ~19%",
+    "overall_signal": "Smart money is not aggressively exiting, but steady promoter dilution and FII trimming weaken conviction."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Balance sheet remains safe with negligible leverage",
+      "Film business continues to follow a largely capital-protected presale model"
+    ],
+    "at_risk_assumptions": [
+      "Timely conversion of ₹300+ cr digital B2B order book",
+      "Path to EBITDA breakeven by FY27"
+    ],
+    "new_positives": [
+      "Netflix long-term collaboration enhances IP optionality",
+      "Cash reserves provide runway to absorb volatility"
+    ],
+    "new_negatives": [
+      "Sharp YoY revenue decline despite claimed order book",
+      "Extreme margin volatility raises execution credibility concerns"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock is range-bound around ₹100, close to the investor’s cost and mid-point of the ₹80–145 fair value band, indicating neither panic selling nor conviction buying.",
+    "fundamental_drivers": [
+      {
+        "reason": "Balance sheet safety limits downside",
+        "evidence": "Debt/equity 0.04; cash ~₹113–137 cr (FY26 commentary)",
+        "impact": "neutral"
+      },
+      {
+        "reason": "Weak earnings delivery",
+        "evidence": "Q3 FY26 revenue –55% YoY; OPM –76%",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "OTT/Netflix partnership optionality",
+        "evidence": "Long-term creative collaboration announced in FY25–FY26",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Execution fatigue from repeated digital resets",
+        "evidence": "History of deferred breakeven and strategy changes since Q2 FY18",
+        "impact": "bearish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market is pricing in optionality from the B2B order book and Netflix tie-up, but fundamentals have yet to validate this optimism; price is ahead of near-term earnings reality."
+  },
+  "updated_conviction": {
+    "score": "5",
+    "previous_action_recommendation": "Hold",
+    "updated_action": "Hold",
+    "action_rationale": "While the downside is cushioned by a strong balance sheet and film presale discipline, the latest quarter materially weakens confidence in digital execution. There is insufficient evidence to add, but also no balance-sheet-driven reason to exit at current prices.",
+    "price_levels": {
+      "add_below": "₹80",
+      "trim_above": "₹145",
+      "stop_loss": "₹65"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Management commentary suggests continued pressure in TV and hopes of gradual digital execution; however, visibility remains low without disclosed B2B revenue recognition.",
+    "key_monitorables": [
+      "Quarterly revenue conversion from digital B2B order book (>₹25–30 cr per quarter)",
+      "EBITDA margin improvement toward >–10%",
+      "Promoter shareholding stabilization"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of visible B2B revenue conversion with EBITDA losses narrowing meaningfully",
+    "thesis_downgrade_trigger": "Continued revenue contraction or EBITDA margin below –10% through FY27 despite order book claims"
+  },
+  "one_line_summary": "Q3 FY26 results were sharply weak with –55% YoY revenue and –76% OPM; turnaround thesis is weakening but balance sheet support warrants a cautious Hold, not an exit."
+}

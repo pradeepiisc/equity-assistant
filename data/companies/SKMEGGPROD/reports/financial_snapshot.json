@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~11–12% CAGR over FY21–FY26",
+    "commentary": "Revenue has structurally stepped up post FY22, driven by capacity expansion and strong export demand. Growth has been uneven year-to-year (notably FY25 dip), but FY26 shows recovery to a new peak. Growth appears largely organic rather than acquisition-led."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "expanding",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "21%",
+    "commentary": "Operating margins have materially improved from low single digits pre-FY22 to >20% in FY24 and FY26, reflecting better product mix and operating leverage. Margins are somewhat volatile quarterly, indicating sensitivity to raw material prices (egg inputs) and export realizations."
+  },
+  "debt_situation": {
+    "net_debt_equity": 0.36,
+    "assessment": "manageable",
+    "commentary": "Debt has increased in absolute terms to support capex, but leverage remains moderate with D/E at 0.36. Interest coverage is strong at 13.2x, suggesting low near-term servicing risk despite higher borrowings."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "positive and stable",
+    "fcf_generation": "moderate",
+    "commentary": "Operating cash flows have been consistently positive since FY21 and broadly track profitability, indicating decent earnings quality. However, free cash flow is moderated by heavy capex and working capital swings, especially inventory-led."
+  },
+  "key_ratios": {
+    "pe_ratio": 10.4,
+    "pb_ratio": 2.7,
+    "roe": "29.7%",
+    "roce": "30.0%",
+    "debt_to_equity": 0.36,
+    "current_ratio": 2.86
+  },
+  "red_flags": [
+    "High volatility in inventory days and cash conversion cycle",
+    "Earnings and margins sensitive to raw material (egg) prices",
+    "Revenue growth uneven with sharp year-to-year fluctuations",
+    "Recent increase in debt to fund expansion"
+  ],
+  "summary": "SKM Egg Products Export shows a significantly improved financial profile post FY22, with strong ROE/ROCE, expanding margins, and reasonable leverage. The business benefits from operating leverage and export-driven scale, but revenue and margins remain cyclical. Cash flows are generally supportive, though working capital intensity is a structural feature. Overall, the company appears financially healthy and improved versus history, with key investor focus on sustainability of margins and execution of growth without overleveraging."
+}

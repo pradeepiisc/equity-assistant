@@ -1,0 +1,78 @@
+{
+  "fair_value_low": 720,
+  "fair_value_high": 1150,
+  "current_price": 796.5,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 23.5,
+  "valuation_method": "Forward EV/EBITDA FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "repeat_client_revenue_pct": "N/A (hospital patient-led model; repeat OPD estimated ~35–40%)",
+    "molecules_in_pipeline": "N/A",
+    "cdo_vs_cro_mix": "N/A",
+    "technology_platforms": "N/A (super-speciality tertiary/quaternary care: oncology, trauma, transplants, robotics)",
+    "capacity_utilisation_pct": "~60–65% consolidated FY26; core hospitals ~75–80%",
+    "revenue_per_scientist_lakh": "N/A",
+    "us_eu_client_pct": "N/A (medical value travel <10% of revenue)",
+    "ebitda_margin_pct": "FY27E normalized 27%",
+    "usfda_ema_status": "N/A",
+    "fy27e_revenue_cr": "1,550",
+    "fy27e_ebitda_cr": "420",
+    "ev_ebitda_multiple_applied": "Base 20x (Bear 17x, Bull 23x)"
+  },
+  "key_assumptions": [
+    "FY27 revenue CAGR ~30% driven by ramp-up of ~700 new beds in Delhi/Faridabad and full-year Agra contribution",
+    "EBITDA margins normalize to ~27% as new hospitals breakeven within 12–15 months",
+    "Net debt remains near zero; no material equity dilution"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 1150,
+      "probability": "30%",
+      "description": "Faster-than-expected occupancy ramp (>75%), ARPOB expansion from super-speciality mix, EBITDA margin ~29%, valuation at 23x EV/EBITDA."
+    },
+    {
+      "name": "Base",
+      "fair_value": 980,
+      "probability": "50%",
+      "description": "Steady execution, utilisation ~70%, margins ~27%, valuation at 20x EV/EBITDA."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 720,
+      "probability": "20%",
+      "description": "Ramp-up delays push margins to ~24–25%, utilisation <65%, derating to 17x EV/EBITDA."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Slower occupancy ramp or ARPOB pressure due to competition from larger NCR chains",
+    "Doctor attrition and rising manpower costs impacting margins",
+    "Regulatory/reimbursement risk in CGHS and government schemes"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Sustained consolidated occupancy >70% with EBITDA margin >26%",
+      "New hospital breakeven achieved within guided timelines"
+    ],
+    "exit": [
+      "Two consecutive quarters of utilisation <55%",
+      "EBITDA margin falling below 22% on a sustained basis"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E revenue ₹1,550 Cr and EBITDA ₹420 Cr imply EV of ~₹8,400 Cr at 20x EV/EBITDA",
+      "With near-zero net debt and ~8.6 Cr shares outstanding, intrinsic value ~₹980/share (base case)",
+      "Current price implies ~17–18x FY27E EV/EBITDA, close to sector median for high-growth hospital chains"
+    ],
+    "qualitative": [
+      "Strong execution track record with new hospitals reaching breakeven ahead of guidance",
+      "Cluster-based NCR expansion provides referral flow, doctor sharing and operating leverage",
+      "Temporary margin dilution is cyclical, not structural, supporting forward-looking normalization"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T21:32:23",
+  "sector_prompt_used": "pharma_services"
+}

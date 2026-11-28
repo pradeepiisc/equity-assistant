@@ -1,0 +1,132 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "FY26 and Q4 results confirm a clear deceleration versus the core thesis of sustained 30%+ growth. Management explicitly acknowledged missing its ~30% revenue plan, delivering only 20.2% growth in FY26 (₹1,411 Cr vs plan), with Q4 FY26 revenue declining YoY. While margins stayed within guided bands and the order book expanded to ₹1,800+ Cr, execution slippage, geopolitical exposure (MEA), and near-term investment drag have weakened near-term earnings visibility, even as long-term strategy remains intact.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "missed — Q4 FY26 revenue ₹346 Cr vs ~₹370–380 Cr implied run-rate and management’s own 30% growth ambition",
+    "margin_trend": "compressing — OPM 19% in Mar 2026 vs 20% in Mar 2025 and 20% in Dec 2025",
+    "profit_growth_yoy": "PAT up 19.6% YoY — ₹61 Cr in Mar 2026 vs ₹51 Cr in Mar 2025",
+    "profit_growth_qoq": "PAT up 38.6% QoQ — ₹61 Cr vs ₹44 Cr in Dec 2025",
+    "surprise_factor": "Negative surprise on revenue with YoY decline (₹346 Cr vs ₹327 Cr in Mar 2025) despite strong order book; positive tax-led PAT boost",
+    "commentary": "Q4 showed revenue softness and margin compression despite strong PAT growth aided by lower tax. The headline miss versus growth expectations outweighs the optical profit beat."
+  },
+  "annual_metrics": {
+    "roce_trend": "ROCE declined to 16.3% in FY26 vs 18.1% in FY25 (annual)",
+    "roe_trend": "ROE declined to 13.4% in FY26 vs 15.3% in FY25",
+    "debt_equity": "0.03 in FY26 (low leverage maintained)",
+    "working_capital_days": "~95 days, broadly stable vs FY25",
+    "cash_flow_from_operations": "CFO positive but volatile; management flagged higher working capital needs into FY27",
+    "commentary": "Annual profitability ratios softened due to heavy upfront investments and slower revenue conversion, though balance sheet strength remains intact."
+  },
+  "management_consistency": {
+    "guidance_delivery": "missed",
+    "tone_shift": "cautious",
+    "key_promise_tracker": [
+      {
+        "promise": "Deliver ~30% revenue growth in FY26",
+        "quarter_promised": "Q4 FY25",
+        "status": "missed",
+        "evidence": "FY26 revenue grew only 20.2% to ₹1,411 Cr (Q4 FY26 call)"
+      },
+      {
+        "promise": "Defend EBITDA margins at 20–21%",
+        "quarter_promised": "Multiple quarters",
+        "status": "delivered",
+        "evidence": "FY26 EBITDA margin 20.02% (annual P&L)"
+      }
+    ],
+    "new_developments": [
+      "Order book expanded to ₹1,800+ Cr entering FY27",
+      "Large AI-focused hyperscaler data center win (revenue pushed to Q1 FY27)",
+      "Heavy stepped-up AI and data center investments flagged for FY27"
+    ],
+    "red_flags": [
+      "Explicit admission of being 'below par' on execution",
+      "Higher upfront investments and working capital pressure expected in FY27"
+    ],
+    "inconsistencies": [
+      "Sharp contrast between confident Q3 FY26 messaging and Q4 FY26 admission of revenue miss"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 26.88%",
+    "institutional_trend": "bullish signal — FIIs increased to 16.29% in Mar 2026 from 12.85% in Jun 2024",
+    "anchor_activity": "Malabar India Fund increased stake from 3.74% to 4.24% in Mar 2026",
+    "overall_signal": "Smart money remains supportive despite near-term earnings disappointment."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "EBITDA margins defended around 20% despite heavy R&D",
+      "Order book continues to expand, now ₹1,800+ Cr"
+    ],
+    "at_risk_assumptions": [
+      "Sustained 30%+ growth guidance credibility",
+      "Smooth conversion of large international and MEA deals"
+    ],
+    "new_positives": [
+      "Strategic hyperscaler data center positioning in AI infrastructure",
+      "Deepening AI-native banking product stack"
+    ],
+    "new_negatives": [
+      "Geopolitical sensitivity in MEA impacting closures",
+      "Revenue growth deceleration and quarterly volatility"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "decreasing_with_floor",
+    "trend_summary": "The stock has corrected sharply from the 52-week high of ₹1,666 to ₹751, trading near the lower end of the range with signs of base formation but weak momentum.",
+    "fundamental_drivers": [
+      {
+        "reason": "Revenue growth deceleration below thesis expectations",
+        "evidence": "FY26 growth 20.2% vs prior guidance of ~30%; Q4 FY26 revenue ₹346 Cr down YoY",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Margin compression at quarterly level",
+        "evidence": "OPM fell to 19% in Mar 2026 from 20%+ run-rate",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Strong balance sheet and expanding order book",
+        "evidence": "Net D/E 0.03; order book ₹1,800+ Cr entering FY27",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Market de-rating of mid-cap IT on growth disappointments",
+        "evidence": "P/E compressed to 19.1x at CMP ₹751",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Institutional accumulation providing downside support",
+        "evidence": "FII holding up from 2.9% (Jun 2023) to 16.29% (Mar 2026)",
+        "impact": "bullish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market is pricing in execution risk and slower growth despite intact long-term opportunities; valuation now discounts optimism but demands visible re-acceleration."
+  },
+  "updated_conviction": {
+    "score": 6,
+    "previous_action_recommendation": "Buy / Accumulate on dips",
+    "updated_action": "Hold",
+    "action_rationale": "While long-term IP-led strategy and order book strength remain intact, the growth miss and execution volatility warrant caution until revenue momentum re-accelerates.",
+    "price_levels": {
+      "add_below": "720",
+      "trim_above": "1,100",
+      "stop_loss": "650"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Q1 FY27 likely to see revenue recovery from deferred Q4 deals but margins may remain under pressure due to continued upfront investments.",
+    "key_monitorables": [
+      "YoY revenue growth returning above 25%",
+      "EBITDA margin staying ≥20%",
+      "Conversion of ₹1,800+ Cr order book into billings"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of >25% YoY revenue growth with stable margins",
+    "thesis_downgrade_trigger": "Revenue growth remaining below 20% or EBITDA margin slipping below 18%"
+  },
+  "one_line_summary": "Q4 and FY26 missed growth expectations with visible execution slippage; long-term story intact but thesis weakened — hold and await revenue re-acceleration."
+}

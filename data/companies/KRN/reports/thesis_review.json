@@ -1,0 +1,130 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The core growth thesis remains intact as KRN delivered strong YoY revenue (+36.5%) and profit growth in Mar 2026 with stable operating margins (~19%), validating the capacity ramp-up and demand tailwinds. Management execution on Neemrana commissioning, customer additions, and export traction is broadly on track. However, valuation risk remains elevated and working capital intensity has worsened, preventing a thesis upgrade despite operational progress.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — revenue ₹179 Cr vs implied run-rate expectation of ~₹170–180 Cr",
+    "margin_trend": "stable — OPM 19% in Mar 2026 vs 20% in Dec 2025 and 14% in Mar 2025",
+    "profit_growth_yoy": "Net profit ₹23 Cr vs ₹15 Cr in Mar 2025 (+53% YoY); EPS ₹3.76 vs ₹2.39",
+    "profit_growth_qoq": "Net profit flat QoQ at ₹23 Cr vs ₹23 Cr in Dec 2025; EPS ₹3.76 vs ₹3.65",
+    "surprise_factor": "Positive: sustained margin despite higher depreciation and interest; Negative: QoQ profit stagnation despite revenue growth",
+    "commentary": "The quarter shows solid YoY momentum with revenue acceleration and margin normalization post ramp-up. However, QoQ earnings plateau and rising depreciation highlight that operating leverage is still partially offset by expansion costs."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 16.1% vs FY25 ~21%",
+    "roe_trend": "FY26 ROE 14.3% vs FY25 ~17%",
+    "debt_equity": "0.33",
+    "working_capital_days": "CCC worsened to ~208 days in FY26 vs ~125 days in FY25",
+    "cash_flow_from_operations": "FY26 CFO positive but modest (₹21 Cr in FY25; FY26 not disclosed fully), FCF remains negative",
+    "commentary": "Annual return ratios have declined due to heavy capital employed and working capital build-up, even as profits grew. Balance sheet leverage has increased materially post expansion."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Neemrana plant commissioning and ramp-up",
+        "quarter_promised": "FY26",
+        "status": "delivered",
+        "evidence": "Plant inaugurated March 2026; ~40+ new customers added from new facility (Q3FY26/Q4FY26 commentary)"
+      },
+      {
+        "promise": "Sustainable EBITDA margins of ~18–20%",
+        "quarter_promised": "FY26",
+        "status": "on_track",
+        "evidence": "OPM at 19% in Mar 2026; FY26 EBITDA margin 18.74%"
+      }
+    ],
+    "new_developments": [
+      "Bus AC business commenced; 10–15 customers added, first OEM supplies started",
+      "Export share improved to ~16.6% in FY26",
+      "Thermotech Research Lab commissioning underway for certifications"
+    ],
+    "red_flags": [
+      "No quantified disclosure on Neemrana utilization beyond ~20–25%",
+      "Limited clarity on working capital normalization timeline"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 70.79%",
+    "institutional_trend": "bullish — FII stake increased from 5.31% to 6.66% QoQ; DII stable",
+    "anchor_activity": "Mukul Mahavir Agrawal holding steady at 1.61%",
+    "overall_signal": "Institutional accumulation, especially FIIs, suggests confidence in medium-term growth despite high valuation."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Revenue growth driven by capacity expansion and exports",
+      "EBITDA margin sustainability near 18–20%"
+    ],
+    "at_risk_assumptions": [
+      "Working capital improvement post scale-up",
+      "ROCE recovery by FY27"
+    ],
+    "new_positives": [
+      "Bus AC vertical showing early traction",
+      "Continued FII accumulation"
+    ],
+    "new_negatives": [
+      "Sharp rise in inventory days (242 days in FY26)",
+      "ROCE and ROE dilution post capex"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "Stock has corrected from ₹1,405 highs to ~₹1,173 but remains well above long-term averages, indicating capped upside amid valuation concerns.",
+    "fundamental_drivers": [
+      {
+        "reason": "Strong YoY earnings growth",
+        "evidence": "Mar 2026 PAT +53% YoY; FY26 revenue ₹600 Cr vs ₹430 Cr in FY25",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Margin stability despite ramp-up",
+        "evidence": "OPM 19% in Mar 2026 vs 14% in Mar 2025",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Return ratios declining",
+        "evidence": "ROCE fell to 16.1% in FY26 from ~21% in FY25",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "High valuation multiple",
+        "evidence": "Stock P/E ~95x; EV/EBITDA ~60x",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Sectoral optimism around data centers and HVAC",
+        "evidence": "Management commentary and continued institutional interest",
+        "impact": "bullish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market is still pricing in a near-flawless multi-year ramp-up to ₹1,000 Cr+ revenue, while fundamentals show progress but also stress in capital efficiency and cash flows."
+  },
+  "updated_conviction": {
+    "score": 7,
+    "previous_action_recommendation": "Reduce / Trim",
+    "updated_action": "Hold",
+    "action_rationale": "Operational execution and growth visibility remain strong, but elevated valuation and deteriorating working capital metrics limit upside. Holding is warranted unless price corrects or utilization ramps materially faster.",
+    "price_levels": {
+      "add_below": "₹700",
+      "trim_above": "₹1,300",
+      "stop_loss": "₹550"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue likely to remain in ₹180–200 Cr range with margins ~18–19% as Neemrana utilization gradually improves.",
+    "key_monitorables": [
+      "Neemrana utilization disclosure >35%",
+      "Working capital days <170",
+      "Quarterly revenue crossing ₹250 Cr"
+    ],
+    "thesis_upgrade_trigger": "Clear evidence of >35–40% utilization at new plant with ROCE stabilization",
+    "thesis_downgrade_trigger": "Sustained margin drop below 17% or further working capital deterioration"
+  },
+  "one_line_summary": "Strong YoY growth and stable margins keep the thesis intact, but high valuation and capital efficiency stress justify a Hold rather than adding at current levels."
+}

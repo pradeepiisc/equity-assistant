@@ -1,0 +1,76 @@
+{
+  "fair_value_low": 550,
+  "fair_value_high": 800,
+  "current_price": 930.65,
+  "current_vs_fair": "Overvalued",
+  "upside_pct": -14,
+  "valuation_method": "Forward P/E FY27E",
+  "entry_signal": "Hold",
+  "sector_kpis": {
+    "revenue_backlog_cr": "₹700+ Cr confirmed POs; ₹2,500 Cr long-term strategic agreements (multi‑year aerospace programs)",
+    "program_mix": "Aerospace precision components (structures & assemblies), defence programs, emerging semiconductor & space components; MRO currently minimal",
+    "oem_qualifications": "Boeing (legacy core), Lockheed Martin (supplier recognition), Indian defence/space ecosystem (HAL/ISRO programs referenced but not quantitatively disclosed)",
+    "mro_revenue_pct": "Low / immaterial at present (no disclosed MRO-led recurring revenue stream)",
+    "ebitda_margin_pct": "FY25–TTM ~14%; FY27E normalized assumption ~17%",
+    "key_certifications": "AS9100D aerospace QMS; export‑oriented unit; long FAI and OEM qualification cycles (NADCAP/DGCA not explicitly disclosed)",
+    "defence_vs_civil_mix": "Predominantly civil aerospace historically (Boeing-led) with rising defence, space and semiconductor contribution post‑FY25",
+    "fy27e_revenue_cr": "₹630–670 Cr (base assumption ~₹650 Cr)",
+    "fy27e_eps": "₹10.5–11.5",
+    "pe_multiple_applied": "Base case 60x; Bull case 70x; Bear case 45–50x"
+  },
+  "key_assumptions": [
+    "FY27E revenue reaches ~₹650 Cr driven by execution of ₹700+ Cr confirmed orders and partial conversion of strategic agreements",
+    "EBITDA margin improves gradually to ~17% post FAI completion and training cost normalization, but remains below best‑in‑class peers",
+    "No major equity dilution before FY27; leverage remains elevated but stable"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 800,
+      "probability": "30%",
+      "description": "Faster-than-expected ramp-up of space/defence programs, EBITDA margins move toward 18–19%, and OEM diversification reduces Boeing concentration risk."
+    },
+    {
+      "name": "Base",
+      "fair_value": 650,
+      "probability": "50%",
+      "description": "Order execution continues as guided, margins normalize to ~17% by FY27, working capital improves modestly but cash flows remain a constraint."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 550,
+      "probability": "20%",
+      "description": "Margin normalization is delayed again, working capital stays stretched, and high leverage caps valuation despite revenue growth."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Persistent negative operating cash flow and extremely high inventory days (>550) undermine earnings quality",
+    "High leverage (net debt/equity ~1.8x) and rising interest costs reduce PAT sensitivity to revenue growth",
+    "Repeated deferral of margin guidance raises execution credibility risk"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Sustained EBITDA margin >17% with positive operating cash flow",
+      "Meaningful disclosure and ramp-up of recurring MRO or defence annuity revenues"
+    ],
+    "exit": [
+      "Failure to improve cash conversion cycle despite scale-up",
+      "Net debt/equity rising beyond ~2x or equity dilution at sub‑intrinsic valuations"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EPS estimated at ~₹11 assuming ₹650 Cr revenue, ~17% EBITDA margin, and stable share count (~4 Cr shares)",
+      "Base valuation of ~60x FY27E EPS implies fair value ~₹650, aligned with quality aerospace suppliers but discounted for weak cash flows and low ROCE (~8%)",
+      "Current price ₹930 implies ~80–85x FY27E EPS, pricing in bull-case execution despite financial stress"
+    ],
+    "qualitative": [
+      "Strong aerospace manufacturing moat from long OEM qualification cycles and multi‑year program visibility",
+      "Strategic tailwinds from India’s aerospace/defence manufacturing push under DPIIT and global supply-chain diversification",
+      "However, absence of meaningful MRO recurrence, high working capital intensity, and leveraged balance sheet limit justified multiples"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-24T00:04:16",
+  "sector_prompt_used": "aerospace"
+}

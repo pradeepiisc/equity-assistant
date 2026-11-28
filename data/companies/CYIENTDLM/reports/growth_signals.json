@@ -1,0 +1,34 @@
+{
+  "growth_bucket": "medium",
+  "growth_score": 7,
+  "trajectory": "turnaround",
+  "bottom_line_outlook": "improving",
+  "revenue_growth_signal": "Reported revenues have been volatile and YoY down in FY26 due to completion of large legacy orders, but order intake has accelerated sharply (H1 FY26 order intake >₹1,000 crore, +130% YoY) indicating revenue recovery ahead.",
+  "margin_signal": "Margins are structurally improving, with EBITDA consistently in double digits (10–13.4%) driven by better mix, higher box-build/B2S share, and operating leverage as volumes scale.",
+  "visibility_signal": "Order book has rebuilt after FY25 weakness, reaching ~₹23,500 crore in Q3 FY26 with book-to-bill >1 for three consecutive quarters, providing strong forward revenue visibility.",
+  "management_confidence": "high",
+  "guidance_track_record": "mostly_delivers",
+  "key_growth_drivers": [
+    "China+1 and U.S. tariff-driven supply chain diversification benefiting India EMS",
+    "Rising share of high-margin Build-to-Spec (B2S) and box-build programs",
+    "Strong order wins in automotive, industrial, medical and aerospace segments"
+  ],
+  "key_risks": [
+    "Revenue lumpiness due to project-based EMS and completion of large orders",
+    "Geopolitical disruptions impacting supply chains and key markets like Israel",
+    "Customer concentration risk in defense/aerospace programs"
+  ],
+  "sector_tailwinds": [
+    "India EMS industry growth supported by PLI schemes and localization push",
+    "Global OEM shift towards regional manufacturing and nearshoring"
+  ],
+  "red_flags": [],
+  "screener_insights_summary": "Screener insights indicate a sizeable and rebuilding order book, improving revenue mix towards box-build and B2S, and stable working-capital metrics, supporting a healthier forward earnings profile despite recent revenue softness.",
+  "overall_summary": "Cyient DLM is transitioning from a revenue digestion phase into a growth recovery, with FY26 revenues temporarily soft due to large order completion but forward indicators strong. Order intake momentum is robust (book-to-bill >1, H1 FY26 order intake +130% YoY), and backlog has expanded to ~₹23,500 crore by Q3 FY26. Margins have structurally improved to double digits, supported by better mix and operating leverage, pointing to improving bottom-line momentum. Key catalysts are execution of the high-margin order book and B2S scale-up, while the main risk remains execution volatility and geopolitical disruptions.",
+  "data_quality": "rich",
+  "data_sources_used": [
+    "transcripts",
+    "ppts",
+    "screener_insights"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "growth_bucket": "medium",
+  "growth_score": 7,
+  "trajectory": "steady",
+  "bottom_line_outlook": "improving",
+  "revenue_growth_signal": "Q3 FY26 revenue of INR 35.28 crore and 9M FY26 revenue of INR 79.07 crore reflect continued growth driven by post-IPO addition of ~528 keys, with over 85% asset-light expansion supporting scalable revenue momentum.",
+  "margin_signal": "While no explicit margin numbers were disclosed, management emphasized asset-light growth (managed, franchise, revenue-share) and selective ownership, which typically supports stable-to-improving EBITDA margins via operating leverage and lower fixed costs.",
+  "visibility_signal": "High visibility is indicated by an active development pipeline, ongoing renovations (Mirzapur completed, Ahmedabad underway), and strong repeat demand in Tier 2/3 cities where Suba has long operating experience.",
+  "management_confidence": "medium",
+  "guidance_track_record": "no_data",
+  "key_growth_drivers": [
+    "Asset-light expansion with managed, franchise, and revenue-share hotel formats",
+    "Strong domestic travel demand in Tier 2 and Tier 3 cities driven by industrial, infrastructure, and pilgrimage activity",
+    "Renovation and upgradation of existing hotels to improve cash flows and guest experience"
+  ],
+  "key_risks": [
+    "Limited disclosure on margin trajectory and return metrics post rapid expansion",
+    "Execution risk in integrating newly added keys across multiple operating models",
+    "Potential slowdown in domestic travel demand impacting occupancy and pricing"
+  ],
+  "sector_tailwinds": [
+    "Sustained strength in domestic hospitality demand with no visible near-term slowdown",
+    "Improving infrastructure and increased travel flows benefiting non-metro markets"
+  ],
+  "red_flags": [],
+  "screener_insights_summary": "Screener insights indicate availability of operational metrics such as ADR, occupancy, operational keys, and pipeline keys, but specific values are not accessible; hence no quantitative trend inference is possible from Screener data.",
+  "overall_summary": "Suba Hotels is on a steady growth trajectory with improving bottom-line prospects, supported by asset-light expansion and resilient demand in Tier 2/3 markets. Revenue growth is being driven by post-IPO key additions and diversified operating models, while renovations are expected to enhance cash flows. Margin direction is implicitly positive due to capital-efficient structures, though lack of disclosed margin data limits precision. Key catalysts include execution of the development pipeline, while the main risk lies in sustaining returns amid rapid scale-up.",
+  "data_quality": "moderate",
+  "data_sources_used": [
+    "transcripts",
+    "screener_insights"
+  ]
+}

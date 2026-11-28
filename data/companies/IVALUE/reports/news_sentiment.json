@@ -1,0 +1,101 @@
+{
+  "overall_sentiment": "negative",
+  "news_breakdown": [
+    {
+      "title": "iValue Infosolutions IPO: Price band set at ₹284-299 per share",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "iValue Infosolutions announced its IPO price band of ₹284–299 per share along with issue timelines and details."
+    },
+    {
+      "title": "Ivalue Infosolutions IPO Opens; ₹168 Cr Raised from Anchors",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "The company’s IPO opened with ₹168 crore raised from anchor investors ahead of the public issue."
+    },
+    {
+      "title": "iValue Infosolutions Limited - A Leading Enterprise Tech Player",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article profiles iValue Infosolutions as an enterprise technology player without reporting any new company developments."
+    },
+    {
+      "title": "iValue Infosolutions IPO Day 2: GMP signals decent listing, should you subscribe?",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The piece discusses grey market premium trends and subscription views, reflecting market sentiment rather than company actions."
+    },
+    {
+      "title": "IVALUE Stock Price and Chart — NSE:IVALUE",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "This is a market data and charting reference with no new fundamental or corporate information."
+    },
+    {
+      "title": "Broker’s call: on iValue Infosolutions (Buy)",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A brokerage issued a buy recommendation without citing any fresh confirmed company event."
+    },
+    {
+      "title": "Ivalue Infosolutions Blocked from SEBI Large Corp Debt With ₹43 Cr Borrowing",
+      "type": "regulatory",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "SEBI classified iValue Infosolutions as non-compliant for large corporate debt framework after ₹43 crore borrowing, restricting its access to this route."
+    },
+    {
+      "title": "IVALUE INFOSOLUTIONS LTD Share Price Today - Live IVALUE Stock Price",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article provides live share price information without reporting any corporate or regulatory development."
+    },
+    {
+      "title": "Ivalue Infosolutions Ltd is Rated Hold by MarketsMOJO",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "MarketsMOJO assigned a hold rating, which reflects analyst assessment rather than a confirmed company event."
+    },
+    {
+      "title": "Ivalue Infosolutions Ltd is Rated Hold by MarketsMOJO",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A repeat MarketsMOJO hold rating with no new factual development about the company."
+    }
+  ],
+  "key_themes": [
+    "IPO launch and capital market debut",
+    "Anchor investor participation",
+    "Regulatory compliance constraints on borrowing"
+  ],
+  "regulatory_mentions": [
+    {
+      "topic": "SEBI Large Corporate debt framework non-compliance",
+      "implication": "Restriction from accessing the large corporate debt route may constrain funding flexibility and increase financing costs.",
+      "source_hint": "Whalesbook, 30 Apr 2026"
+    }
+  ],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Continued enterprise demand for cybersecurity and enterprise technology solutions"
+  ],
+  "sector_headwinds": [
+    "Tighter regulatory scrutiny on corporate borrowing and compliance for newly listed companies"
+  ],
+  "analyst_opinions_ignored": [
+    "India Infoline company profile — descriptive analyst content with no new event",
+    "Moneycontrol IPO Day 2 GMP article — market sentiment and subscription opinion only",
+    "BusinessLine broker’s buy call — analyst recommendation without new company action",
+    "MarketsMOJO hold ratings — repeated analyst opinions with no fresh developments"
+  ],
+  "summary": "The confirmed news flow around iValue Infosolutions is dominated by its IPO process, including price band announcement and anchor investor participation, which are broadly neutral to mildly positive. However, a significant negative has emerged post-listing, with SEBI blocking the company from the large corporate debt framework following ₹43 crore borrowing, potentially limiting financing flexibility. Most other articles are analyst opinions or market data with low evidentiary weight. Overall, the factual news mix tilts negative due to the regulatory constraint despite a completed IPO."
+}

@@ -1,0 +1,210 @@
+{
+  "investment_thesis": "Stove Kraft Ltd is transitioning from a volatile growth-and-margin phase to a more stable, profitability-led compounding phase, driven by structural gross margin expansion (~38.1% in FY25 vs ~33% in FY23; Q4FY25 transcript) and improving operating leverage (EBITDA margin 10.4% in FY25; Q4FY25). Management has consciously deprioritised aggressive top-line growth in favour of ROCE and cash flows, a shift explicitly articulated in Q4FY25, enhancing credibility after earlier guidance misses (FY23–FY24). Forward growth is anchored in three visible levers: (1) continued retail expansion to 500 stores by FY27 (313 stores currently; valuation_agent), (2) export ramp-up with global clients like IKEA and US retailers (management confidence of 50%+ export growth; Q4FY25), and (3) premiumisation via cast iron and small appliances (premium mix ~30% and rising; valuation_agent). Management guides for double-digit revenue growth in FY26 and EBITDA margin expansion to 11–12% (Q4FY25), implying earnings compounding ahead of revenue. At ₹549, the stock trades near the midpoint of the ₹430–₹760 fair value range, with the base case suggesting modest undervaluation (~13% upside; valuation_agent). The company appears to be in an ‘early-to-accelerating profitability’ phase rather than a pure high-growth phase, making valuation sensitive to margin sustainability rather than topline surprises.",
+  "industry_and_market_position": {
+    "industry_overview": "The Indian kitchen appliances and cookware industry is a large, expanding market growing at high single to low double digits, supported by urbanisation, nuclear families, premiumisation, and e-commerce penetration (management commentary, Q4FY25). Structural tailwinds include PLI incentives and the government’s manufacturing push, while headwinds include raw material volatility and intense competition from domestic and Chinese players.",
+    "company_position": "Stove Kraft is a volume leader in pressure cookers under the Pigeon brand, with estimated cookware market share of ~18–20% (valuation_agent). Its value-for-money positioning, backward-integrated manufacturing, and expanding exclusive retail network create moderate entry barriers in the mass and mid-income segments.",
+    "export_and_global": "Exports are an increasingly important growth vector, with management highlighting IKEA and US retailers as key customers and expressing confidence in 50%+ export growth over time (Q4FY25).",
+    "competitive_threats": "Key threats include pricing pressure from established brands like TTK Prestige and Hawkins, competition from Chinese imports in appliances, and the risk that larger, better-capitalised players outspend Stove Kraft in branding and innovation (market landscape, Q4FY25)."
+  },
+  "forward_revenue_path": {
+    "fy_current": {
+      "period": "FY25",
+      "revenue_cr": 1449.8,
+      "basis": "Reported full-year revenue as disclosed by management in Q4FY25 transcript"
+    },
+    "fy_next": {
+      "period": "FY26",
+      "revenue_cr": 1600,
+      "basis": "Management guidance of double-digit growth supported by demand recovery and export ramp-up (Q4FY25)"
+    },
+    "fy_next2": {
+      "period": "FY27",
+      "revenue_cr": 1900,
+      "basis": "Valuation agent FY27E revenue assuming ~10–12% CAGR and steady retail + export growth"
+    },
+    "earnings_trajectory": "EBITDA margins are expected to expand from 10.4% in FY25 to ~11–12% in FY26 (management guidance, Q4FY25) and ~13.5% by FY27E (valuation_agent), driven by operating leverage, premium mix, and backward integration. PAT and EPS growth should outpace revenue as fixed costs normalise and interest burden remains low.",
+    "key_assumptions": [
+      "Domestic demand recovers modestly with no prolonged consumer slowdown",
+      "Exports scale gradually with IKEA without major execution delays",
+      "Raw material prices (aluminium, steel) remain broadly stable",
+      "Retail stores achieve breakeven within ~6 months as targeted (Q4FY25)"
+    ],
+    "risk_to_estimates": "Prolonged weak consumer demand or delays in export scale-up could compress volumes and stall operating leverage, leading to earnings volatility."
+  },
+  "sector_kpi_dashboard": [
+    {
+      "metric": "Gross Margin",
+      "value": "38.1%",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Reflects successful backward integration and cost control, supporting sustainable profitability (Q4FY25)."
+    },
+    {
+      "metric": "EBITDA Margin",
+      "value": "10.4%",
+      "assessment": "adequate",
+      "trend": "improving",
+      "comment": "Crossed double digits after years of pressure, validating management’s margin recovery narrative (Q4FY25)."
+    },
+    {
+      "metric": "Retail Store Count",
+      "value": "313 stores",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Rapid retail rollout enhances brand visibility and distribution control (valuation_agent)."
+    },
+    {
+      "metric": "Export Revenue Share",
+      "value": "~15% FY27E",
+      "assessment": "adequate",
+      "trend": "improving",
+      "comment": "Exports are emerging as a meaningful growth lever but remain execution-sensitive (Q4FY25)."
+    },
+    {
+      "metric": "Net Debt/Equity",
+      "value": "~0.17",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "Comfortable leverage provides balance sheet resilience (financial_snapshot)."
+    },
+    {
+      "metric": "Premium Product Mix",
+      "value": "~30%",
+      "assessment": "adequate",
+      "trend": "improving",
+      "comment": "Rising premium mix supports margin expansion over the medium term (valuation_agent)."
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Demand Weakness",
+      "detail": "Management has repeatedly flagged muted consumer demand impacting volumes, especially in FY23 and FY25.",
+      "severity": "medium",
+      "source": "transcript_analysis Q4FY23, Q4FY25",
+      "mitigation": "Focus on value segments and channel diversification to protect volumes."
+    },
+    {
+      "risk": "Export Execution Risk",
+      "detail": "Ambitious export growth targets hinge on timely scale-up with IKEA and US customers, which has limited historical visibility.",
+      "severity": "medium",
+      "source": "transcript_analysis Q4FY25, valuation_agent",
+      "mitigation": "Gradual ramp-up strategy and diversified export customer base."
+    },
+    {
+      "risk": "Margin Sustainability",
+      "detail": "Past delays in achieving margin guidance raise the risk that recent improvements may plateau or reverse.",
+      "severity": "medium",
+      "source": "guidance_vs_delivery FY23–FY24",
+      "mitigation": "Structural gross margin gains from backward integration."
+    },
+    {
+      "risk": "Working Capital Intensity",
+      "detail": "High inventory and receivables during festive seasons strain cash flows.",
+      "severity": "medium",
+      "source": "transcript_analysis Q4FY23, Q4FY25",
+      "mitigation": "Tighter inventory planning and store-level breakeven discipline."
+    },
+    {
+      "risk": "Low FII Participation",
+      "detail": "Persistent FII exit limits external validation and may cap near-term rerating.",
+      "severity": "low",
+      "source": "shareholding_analysis",
+      "mitigation": "Sustained earnings delivery could attract broader institutional interest."
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Sustained EBITDA Margin >11%",
+      "detail": "Two to three consecutive quarters above 11% would confirm margin normalisation.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "Q4FY25 guidance"
+    },
+    {
+      "catalyst": "Export Revenue Acceleration",
+      "detail": "Visible IKEA-led export scale-up could drive upside to revenue estimates.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "Q4FY25 transcript"
+    },
+    {
+      "catalyst": "Retail Network Expansion",
+      "detail": "Crossing 400 exclusive stores with healthy same-store sales.",
+      "timeline": "long-term (12+ months)",
+      "probability": "high",
+      "source": "valuation_agent"
+    }
+  ],
+  "technical_position": {
+    "price_vs_50dma": "Above short-term DMA (current ₹549 vs DMA40 ₹499) — bullish",
+    "price_vs_200dma": "Marginally above long-term DMA proxy (DMA100 ₹542) — trend intact",
+    "dma_crossover": "not available",
+    "momentum_assessment": "Price trading above key moving averages suggests positive momentum, though proximity to DMA100 indicates limited near-term upside without fresh catalysts.",
+    "price_vs_52w": "Trading closer to mid-range of 52-week band"
+  },
+  "decision_framework": {
+    "invest_more_triggers": [
+      "Price falls below ₹480 with no deterioration in margins",
+      "EBITDA margin sustains above 13% for 2 consecutive quarters",
+      "Export revenue growth exceeds 30% YoY in a reported quarter",
+      "Retail store count crosses 400 with disclosed breakeven metrics"
+    ],
+    "stay_invested_reasons": [
+      "Gross margin structurally improved to ~38% (Q4FY25)",
+      "EBITDA margin crossed 10% and management guides 11–12% (Q4FY25)",
+      "Strong DII accumulation indicating domestic institutional conviction",
+      "Comfortable balance sheet with low leverage (financial_snapshot)"
+    ],
+    "partial_exit_triggers": [
+      "EBITDA margin falls below 10% for two consecutive quarters",
+      "Export growth stalls or turns negative for two quarters",
+      "Price exceeds ₹760 without EPS upgrades",
+      "Sharp increase in inventory days beyond historical range"
+    ],
+    "complete_exit_triggers": [
+      "Revenue miss >25% vs management guidance",
+      "Promoter stake reduces materially (>2%)",
+      "Major governance or auditor-related red flag"
+    ]
+  },
+  "monitoring_triggers": [
+    "Quarterly EBITDA margin vs 11% threshold",
+    "Export revenue YoY growth rate",
+    "Retail store additions and closures",
+    "Inventory days exceeding 110",
+    "DII and promoter shareholding changes",
+    "Gross margin trend vs 38%",
+    "Working capital to sales ratio",
+    "Management commentary on demand outlook"
+  ],
+  "overall_rating": "Accumulate",
+  "action_recommendation": "Hold existing positions and accumulate on dips below ₹500. Add more aggressively near ₹480 if margins remain intact. Begin trimming if price approaches ₹760 without corresponding earnings upgrades. Watch the next 2 quarters closely for export traction and EBITDA margin sustainability above 11%. A clear export acceleration or margin slippage would materially change the view.",
+  "fair_value_summary": "Fair value range of ₹430–₹760 based on forward FY27E P/E valuation. Base case fair value ~₹620 using 25x multiple (valuation_agent).",
+  "transcript_evidence_map": [
+    {
+      "conclusion": "Margin recovery largely delivered",
+      "supporting_evidence": "EBITDA margin reached 10.4% and gross margin ~38.1%",
+      "quarter_source": "Q4FY25"
+    },
+    {
+      "conclusion": "Management guidance credibility improving",
+      "supporting_evidence": "FY25 EBITDA margin guidance delivered after prior misses",
+      "quarter_source": "Q4FY24–Q4FY25"
+    },
+    {
+      "conclusion": "Exports are a key growth lever",
+      "supporting_evidence": "Confidence in 50%+ export growth with IKEA",
+      "quarter_source": "Q4FY25"
+    },
+    {
+      "conclusion": "Retail expansion executing well",
+      "supporting_evidence": "262 stores across 91 cities",
+      "quarter_source": "Q4FY25"
+    },
+    {
+      "conclusion": "Working capital remains a structural challenge",
+      "supporting_evidence": "Elevated inventory and receivables during festive seasons",
+      "quarter_source": "Q4FY23, Q4FY25"
+    }
+  ]
+}

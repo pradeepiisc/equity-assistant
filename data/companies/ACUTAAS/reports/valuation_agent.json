@@ -1,0 +1,80 @@
+{
+  "fair_value_low": 1900,
+  "fair_value_high": 3050,
+  "current_price": 2386.7,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 27.8,
+  "valuation_method": "Forward EV/EBITDA FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "capacity_ktpa": "Not fully disclosed; multi-product pharma & specialty portfolio with incremental brownfield additions",
+    "utilisation_pct": "~75–80% core pharma & specialty; CDMO ramping",
+    "new_capacity_ktpa": "Battery chemicals + semiconductor chemicals (incremental blocks; exact KTPA not disclosed)",
+    "commissioning_date": "Battery chemicals: Q1 FY27; Semiconductor JV (Indichem): H2 FY27",
+    "realisation_per_mt": "₹6–8 lakh/MT (blended, implied by margin profile and specialty mix)",
+    "ebitda_per_mt": "₹2–3 lakh/MT (implied, reflecting ~30%+ EBITDA margin)",
+    "ebitda_margin_pct": "32–34% (FY27E)",
+    "spread_trend": "Expanding",
+    "export_revenue_pct": "~55–60%",
+    "specialty_mix_pct": "~70%+ specialty / CDMO / advanced intermediates by FY27E",
+    "backward_integration_status": "Partial backward integration; cost savings via process optimisation, solar power, and select RM sourcing",
+    "fy27e_revenue_cr": "1,650–1,750",
+    "fy27e_ebitda_cr": "540–580",
+    "ev_ebitda_multiple_applied": "14x (bear) – 20x (bull); Base 17x"
+  },
+  "key_assumptions": [
+    "FY27 revenue CAGR of ~25% driven by CDMO scale-up and partial battery chemicals contribution",
+    "EBITDA margins sustain above 32% due to favorable mix, operating leverage, and cost controls",
+    "No major adverse pricing shock from China; specialty spreads remain stable to mildly expanding"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 3050,
+      "probability": "30%",
+      "description": "CDMO pipeline scales faster than expected, battery chemicals reach >70% utilisation within FY27, and semiconductor JV delivers early revenues; EBITDA margin ~35%, EV/EBITDA rerates to ~20x."
+    },
+    {
+      "name": "Base",
+      "fair_value": 2500,
+      "probability": "50%",
+      "description": "CDMO growth remains strong, battery chemicals ramp to ~50–60% utilisation, semicon contributes modestly from H2 FY27; EBITDA margin ~33%, valued at ~17x EV/EBITDA."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 1900,
+      "probability": "20%",
+      "description": "Delay in battery/semiconductor ramp-up and some CDMO lumpiness; margins normalize to ~28–30%, valuation compresses to ~14x EV/EBITDA."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Delayed or sub-scale utilisation in battery and semiconductor chemicals",
+    "CDMO customer concentration and quarterly revenue lumpiness",
+    "Sustained China-led price competition or adverse regulatory changes"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Battery chemicals commercial production with confirmed customer offtake",
+      "Further CDMO product validations and multi-year contracts"
+    ],
+    "exit": [
+      "EBITDA margin compression below 28% for 3 consecutive quarters",
+      "Meaningful delay (>12 months) in new vertical monetisation"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EBITDA estimated at ₹540–580 Cr on ₹1,650–1,750 Cr revenue implies sustained ~33% margin vs ~31% TTM.",
+      "Applying a base 17x EV/EBITDA (mid-tier to high-quality specialty chemicals range) yields equity value ~₹2,500/share.",
+      "Current price already discounts ~15–16x FY27E EBITDA, limiting near-term upside but not excessive given growth visibility."
+    ],
+    "qualitative": [
+      "Acutaas is transitioning into a diversified specialty platform with CDMO as a high-ROCE, high-visibility growth engine.",
+      "Battery and semiconductor chemicals offer meaningful optionality beyond FY27, justifying a premium multiple.",
+      "Management execution credibility has improved materially post FY24, though promoter dilution caps valuation exuberance."
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-23T19:34:16",
+  "sector_prompt_used": "chemicals"
+}

@@ -1,0 +1,137 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "FY26 results delivered top-line growth in line with management guidance (₹226 Cr vs guided ₹220–230 Cr), but earnings quality weakened with PAT down 4% YoY and ROCE slipping to ~14%. Key diversification pillars have slipped timelines: relay commercialization is now guided to H2FY27 (vs H2FY26 earlier), and Quantum Magnetics Phase 2 is pushed to Q3FY27. With the stock trading at ~49x P/E at ₹902, valuation continues to price in execution that is yet to reflect in sustainable profits, weakening near-term risk–reward.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "beat — Q4FY26 revenue ₹66.54 Cr vs ~₹45.3 Cr in Q4FY25 (+47% YoY), ahead of the H2-weighted recovery expectation",
+    "margin_trend": "stable to slightly compressing — OPM 14.26% in Mar 2026 vs 11.15% in Mar 2025, but down QoQ from 18.43% in Dec 2025",
+    "profit_growth_yoy": "Net profit ₹3.99 Cr in Mar 2026 vs ₹1.58 Cr in Mar 2025 (+153% YoY); EPS ₹4.64 vs ₹1.84",
+    "profit_growth_qoq": "Net profit ₹3.99 Cr in Mar 2026 vs ₹2.25 Cr in Dec 2025 (+77% QoQ)",
+    "surprise_factor": "Positive surprise on revenue scale-up driven by Alloys division and furnace commercialization; negative surprise was higher depreciation (₹5.12 Cr) and interest (₹1.56 Cr), capping PAT",
+    "commentary": "Operationally strong quarter with visible alloy scale-up, but earnings conversion remains weak due to higher fixed costs. One good quarter does not yet establish a sustained earnings upcycle."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE ~14.1% vs ~15.2% in FY25 (declining — annual)",
+    "roe_trend": "FY26 ROE ~10.5% vs ~11.5% in FY25 (declining — annual)",
+    "debt_equity": "Net D/E increased materially with borrowings rising to ₹85 Cr in FY26 from ₹15 Cr in FY25",
+    "working_capital_days": "FY26 ~127 days vs FY25 ~129 days (still elevated, marginal improvement)",
+    "cash_flow_from_operations": "FY26 CFO ₹18 Cr vs ₹38 Cr in FY25 (declining, CFO/OP down to 67%)",
+    "commentary": "Despite revenue growth, return ratios and cash generation deteriorated in FY26 due to capex-led depreciation and higher leverage, weakening balance-sheet efficiency."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "cautious",
+    "key_promise_tracker": [
+      {
+        "promise": "Alloys capacity expansion with new furnace by Dec FY26",
+        "quarter_promised": "Q2FY26",
+        "status": "delivered",
+        "evidence": "Management confirmed new furnace commercialised in Q4FY26 and contributing to revenue"
+      },
+      {
+        "promise": "Relay commercial production from H2FY26",
+        "quarter_promised": "Q4FY25",
+        "status": "delayed",
+        "evidence": "May 2026 presentation states relay commercial ramp-up now expected from H2FY27"
+      },
+      {
+        "promise": "Quantum Magnetics scale-up post approvals",
+        "quarter_promised": "FY26",
+        "status": "delayed",
+        "evidence": "Phase 2 capex shifted to Q3FY27 due to approvals and rare-earth constraints"
+      }
+    ],
+    "new_developments": [
+      "Alloys division achieved AS9100-driven scale-up with strong Q4 contribution",
+      "Relay project timelines pushed out by ~1 year due to prolonged testing and approvals"
+    ],
+    "red_flags": [
+      "Repeated slippage in relay and Quantum Magnetics timelines",
+      "Rising debt and interest costs without commensurate PAT growth"
+    ],
+    "inconsistencies": [
+      "Earlier relay revenue visibility in FY26 has been deferred to FY27, shifting goalposts"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 58.01%",
+    "institutional_trend": "neutral to bearish — FIIs and DIIs near zero with no accumulation",
+    "anchor_activity": "Minor trimming by public investor Ramesh Taparia (2.46% → 2.39%)",
+    "overall_signal": "Lack of institutional participation suggests limited smart-money conviction at current valuations."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Alloys business can scale and drive revenue growth once capacity comes online",
+      "FY26 revenue recovery toward ₹220+ Cr achievable"
+    ],
+    "at_risk_assumptions": [
+      "Relay business contributing meaningfully in FY26",
+      "Medium-term margin expansion to 18% without further delays"
+    ],
+    "new_positives": [
+      "Strong Q4FY26 revenue momentum (+47% YoY)",
+      "Alloys certification and customer traction in aerospace/O&G"
+    ],
+    "new_negatives": [
+      "Higher leverage and interest burden",
+      "Commercialisation delays pushing key optionalities to FY27+"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "Stock trades near the upper half of its 52-week range (CMP ₹902 vs high ₹1,230), reflecting optimism on diversification but capped by earnings delivery.",
+    "fundamental_drivers": [
+      {
+        "reason": "Sharp YoY revenue rebound in Q4FY26",
+        "evidence": "Q4FY26 revenue ₹66.54 Cr vs ₹45.28 Cr in Q4FY25 (+47%)",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Earnings not scaling with revenue",
+        "evidence": "FY26 PAT ₹15.1 Cr vs ₹15.7 Cr in FY25 (-4% YoY) despite 10% revenue growth",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Rising leverage and fixed costs",
+        "evidence": "Borrowings increased to ₹85 Cr in FY26; depreciation up to ₹14.5 Cr",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "China+1 and localisation theme",
+        "evidence": "Management commentary on domestic rare-earth and relay localisation",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Retail-driven optimism without institutional backing",
+        "evidence": "Public shareholding ~42%, FIIs/DIIs ~0%",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is pricing in a clean FY27 execution of relays and Quantum Magnetics, while current fundamentals show only alloys-led growth and weak return ratios."
+  },
+  "updated_conviction": {
+    "score": "4",
+    "previous_action_recommendation": "Reduce",
+    "updated_action": "Trim",
+    "action_rationale": "While revenue momentum has returned, repeated delays in high-margin optionalities and deteriorating return ratios make the current ~49x P/E unsustainable. Risk–reward remains unfavourable above fair value.",
+    "price_levels": {
+      "add_below": "550",
+      "trim_above": "850",
+      "stop_loss": "600"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Q1FY27 likely to see sequential moderation from Q4 peak, with margins in the 14–16% band",
+    "key_monitorables": [
+      "Quarterly revenue sustaining above ₹60 Cr",
+      "EBITDA margin stability above 15%",
+      "Clear customer approval milestones for relays in FY27"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of >₹60 Cr revenue with PAT expansion and firm relay order wins",
+    "thesis_downgrade_trigger": "Any further delay in relay commercialization beyond FY27 or margins slipping below 15%"
+  },
+  "one_line_summary": "Q4 showed strong alloy-led revenue rebound, but earnings and execution delays keep the thesis weakening — trim at current valuations, re-evaluate on deeper correction."
+}

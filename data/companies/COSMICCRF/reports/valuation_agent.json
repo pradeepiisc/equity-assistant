@@ -1,0 +1,80 @@
+{
+  "fair_value_low": 850,
+  "fair_value_high": 1150,
+  "current_price": 1138.6,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 1.0,
+  "valuation_method": "Forward EV/EBITDA FY27E",
+  "entry_signal": "Hold",
+  "sector_kpis": {
+    "capacity_ktpa": "Not disclosed (installed capacity exists but MT/KTPA not available)",
+    "utilisation_pct": "Not disclosed; implied improvement in FY26 based on TTM revenue growth",
+    "new_capacity_ktpa": "Not disclosed",
+    "commissioning_date": "Not disclosed",
+    "realisation_per_mt": "Not available",
+    "ebitda_per_mt": "Not available",
+    "ebitda_margin_pct": "~11% (TTM, stable)",
+    "spread_trend": "Stable (no evidence of expansion)",
+    "export_revenue_pct": "Not disclosed",
+    "specialty_mix_pct": "Not disclosed",
+    "backward_integration_status": "No disclosed backward integration milestones",
+    "fy27e_revenue_cr": "620–650",
+    "fy27e_ebitda_cr": "68–72",
+    "ev_ebitda_multiple_applied": "14–16x"
+  },
+  "key_assumptions": [
+    "Revenue grows at a modest 7–10% CAGR from TTM ₹537 Cr due to steady demand and utilisation gains, without major capacity addition",
+    "EBITDA margin remains stable at ~11–11.5% given lack of evidence on spread expansion or value-added product mix",
+    "Net debt remains elevated due to working-capital intensity, limiting valuation multiple expansion"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 1150,
+      "probability": "30%",
+      "description": "Better capacity utilisation, working capital normalisation, and modest margin expansion to ~12% drive FY27E EBITDA ~₹75 Cr with 16x EV/EBITDA."
+    },
+    {
+      "name": "Base",
+      "fair_value": 1000,
+      "probability": "50%",
+      "description": "Steady volumes, flat margins (~11%), FY27E EBITDA ~₹70 Cr valued at 14–15x EV/EBITDA."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 850,
+      "probability": "20%",
+      "description": "Demand softness or underutilisation keeps EBITDA ~₹60 Cr; valuation derates to ~12x EV/EBITDA amid cash-flow stress."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Very limited disclosure on capacity, product mix, and forward guidance reduces earnings visibility",
+    "Persistently negative operating cash flows and high working capital cycle (112 days)",
+    "Execution risk if demand does not absorb existing capacity"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Clear disclosure or evidence of sustained capacity utilisation >75%",
+      "Consistent positive operating cash flow for 2–3 quarters"
+    ],
+    "exit": [
+      "EBITDA margin falls below 10% for multiple quarters",
+      "Debt-funded growth without corresponding improvement in ROCE"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "TTM revenue ₹537 Cr and EBITDA ₹60 Cr imply ~11% margin with no visible expansion trend",
+      "FY27E EBITDA estimated at ₹68–72 Cr under base assumptions; applying 14–16x EV/EBITDA yields EV of ~₹950–1,150 Cr",
+      "At current price ₹1,138.6, implied EV/EBITDA is near the upper end of the justified base-case band"
+    ],
+    "qualitative": [
+      "Despite sector tailwinds (India manufacturing, China+1), Cosmic CRF lacks disclosed evidence of specialty differentiation, new product launches, or backward integration",
+      "Management confidence and guidance visibility are low, and growth signals score only 4/10, warranting a valuation closer to mid-tier/commodity multiples rather than premium specialty chemicals",
+      "Stock appears to have already priced in steady recovery, leaving limited margin of safety without new growth or margin catalysts"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T21:34:53",
+  "sector_prompt_used": "chemicals"
+}

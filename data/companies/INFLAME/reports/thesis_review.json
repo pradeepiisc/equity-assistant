@@ -1,0 +1,96 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "Operational performance in the latest quarter remains strong with 43.5% YoY revenue growth and sustained ~12% OPM, validating the demand recovery and margin assumptions. However, the sharp exit of FIIs (from ~5.3% to 0.19%) and DIIs, continued negative free cash flow, and elevated working capital cycle (~201 days) weaken conviction despite execution progress. The thesis is not broken, but risk-reward has become less favourable without cash-flow improvement and with institutional distribution.",
+  "results_assessment": {
+    "quarter": "Sep 2025",
+    "revenue_vs_expectation": "met — revenue ₹76 Cr vs ₹53 Cr in Sep 2024 (+43.5% YoY), broadly in line with >40% YoY growth guided by management",
+    "margin_trend": "stable — OPM 12% in Sep 2025 vs 10% in Sep 2024 and 13% in Mar 2025",
+    "profit_growth_yoy": "PAT ₹4 Cr vs ₹1 Cr in Sep 2024 (≈4x YoY); EPS ₹4.70 vs ₹1.10",
+    "profit_growth_qoq": "PAT ₹4 Cr vs ₹2 Cr in Mar 2025 (+100% QoQ); EPS ₹4.70 vs ₹3.08",
+    "surprise_factor": "Positive on profitability scaling faster than revenue; negative on no visible working capital improvement despite scale-up",
+    "commentary": "Quarterly numbers confirm strong volume-led recovery with operating leverage intact. Margins are holding near the guided band, but the quality of earnings remains constrained by weak cash conversion."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE ~9% vs FY24 ~6% (annual improvement, but still sub-scale)",
+    "roe_trend": "FY25 ROE ~6% vs FY24 ~3% (improving off a low base)",
+    "debt_equity": "0.80 (elevated, unchanged YoY)",
+    "working_capital_days": "FY25 ~201 days vs FY24 ~164 days (deteriorated)",
+    "cash_flow_from_operations": "FY25 CFO ₹2 Cr — positive but weak and inconsistent",
+    "commentary": "Annual metrics show a profitability turnaround but balance-sheet efficiency has worsened, with rising inventory days and stretched cash cycle offsetting ROCE/ROE improvement."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Achieve >40% YoY growth and return to PAT profitability",
+        "quarter_promised": "H1 FY26",
+        "status": "delivered",
+        "evidence": "Sep 2025 revenue +43.5% YoY; PAT ₹4 Cr vs ₹1 Cr YoY"
+      },
+      {
+        "promise": "Ramp chimney volumes to ~30k+ units/month and expand Panchkula capacity",
+        "quarter_promised": "FY26",
+        "status": "on_track",
+        "evidence": "Management commentary confirms Panchkula at peak utilisation and expansion to 35–40k units/month by April"
+      }
+    ],
+    "new_developments": [
+      "₹9–10 Cr debt-funded capex at Panchkula underway with April commissioning target",
+      "Expansion of built-in appliances (ovens, wine coolers, refrigerators) from Hyderabad",
+      "BIS implementation for hobs expected to be a new growth driver next year"
+    ],
+    "red_flags": [
+      "No concrete timeline or targets given for working capital normalisation",
+      "Higher debt-funded capex adds leverage before cash flows stabilise"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 44.72%",
+    "institutional_trend": "bearish signal — FIIs down from 5.32% (Sep 2025) to 0.19% (Mar 2026); DIIs also exited",
+    "anchor_activity": "Ashish Kacholia steady at 4.11%; no fresh large anchor additions",
+    "overall_signal": "Smart money institutions have exited despite improving fundamentals, tempering confidence."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Sustained >30k monthly chimney demand with strong OEM traction",
+      "Gross margins holding near 28–30% translating into ~12% OPM"
+    ],
+    "at_risk_assumptions": [
+      "Improvement in working capital cycle with scale",
+      "Comfortable deleveraging post profitability turnaround"
+    ],
+    "new_positives": [
+      "Built-in appliances and BIS-led hobs opportunity add medium-term growth optionality",
+      "Capacity expansion execution progressing without plant shutdown"
+    ],
+    "new_negatives": [
+      "Sharp institutional exit (FII/DII) despite earnings recovery",
+      "Inventory days and CCC continue to worsen"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "updated_conviction": {
+    "score": "6",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "While operating performance and management execution remain on track, institutional distribution and lack of cash-flow improvement materially reduce upside confidence at current valuations. Holding is prudent until balance-sheet metrics catch up with P&L recovery.",
+    "price_levels": {
+      "add_below": "220",
+      "trim_above": "330",
+      "stop_loss": "185"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue growth momentum to continue in low-30%+ YoY range with OPM around 11–12%; no major margin expansion until new capacity comes online",
+    "key_monitorables": [
+      "Operating cash flow turning meaningfully positive (TTM CFO > ₹8–10 Cr)",
+      "Inventory days reduction below 180 days",
+      "Panchkula expansion commissioning by April without cost overruns"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of EBITDA/OPM ≥13% with visible working capital improvement",
+    "thesis_downgrade_trigger": "Margin slippage below 10% or net debt/equity rising above 1.0 without revenue acceleration"
+  },
+  "one_line_summary": "Strong YoY growth and profit recovery continue, but institutional exit and weak cash flows weaken the risk-reward — hold and await balance-sheet improvement."
+}

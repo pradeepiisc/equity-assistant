@@ -1,0 +1,117 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "Q3 FY26 results delivered ~46% YoY revenue growth to ₹66.25 Cr and EBITDA margin of 11.82%, broadly in line with management’s guided 12–15% band, validating the growth-led transition thesis. Own-brand Thomas Scott revenue grew 91% YoY (management commentary), reinforcing the premiumization and margin expansion narrative. However, inventory remains elevated at ~₹77 Cr with no visible improvement in operating cash flows yet, keeping balance-sheet discipline as the key unresolved risk. Net-net, execution is on track but not yet strong enough to declare a thesis upgrade.",
+  "results_assessment": {
+    "quarter": "Dec 2025 (Q3 FY26)",
+    "revenue_vs_expectation": "met — Revenue ₹66.25 Cr vs ~₹65–70 Cr implied run-rate; +45.9% YoY (Dec 2024: ₹45.40 Cr)",
+    "margin_trend": "stable — OPM 11.82% vs 12.20% in Dec 2024 and 14.88% in Sep 2025 (normalization from prior quarter spike)",
+    "profit_growth_yoy": "PAT +65.7% YoY — ₹4.97 Cr vs ₹3.00 Cr in Dec 2024; EPS ₹3.39 vs ₹2.66",
+    "profit_growth_qoq": "PAT +5.3% QoQ — ₹4.97 Cr vs ₹4.72 Cr in Sep 2025; EPS ₹3.39 vs ₹3.22",
+    "surprise_factor": "Neutral — Strong revenue and PAT growth offset by margin cooling and no visible working-capital relief",
+    "commentary": "The quarter delivered the highest-ever sales with strong YoY growth and resilient margins despite normalization from Q2 highs. Profit growth outpaced revenue, indicating operating leverage. However, margin volatility and lack of cash-flow improvement limit upside surprise."
+  },
+  "annual_metrics": {
+    "roce_trend": "ROCE ~20.4% (FY25 TTM) vs ~mid-teens in prior years — improving (annual)",
+    "roe_trend": "ROE ~16.4% (FY25 TTM) vs lower base in FY23–FY24 — improving",
+    "debt_equity": "0.21x (annual, FY25)",
+    "working_capital_days": "CCC ~300+ days in FY25 vs elevated levels in FY24 — still weak, no improvement",
+    "cash_flow_from_operations": "Negative — FY25 CFO approx. ₹-39 Cr, trend remains adverse",
+    "commentary": "Annual return ratios have improved meaningfully, confirming P&L quality improvement. However, persistently high working capital and negative CFO remain the biggest structural drag."
+  },
+  "management_consistency": {
+    "guidance_delivery": "delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Deliver high double-digit revenue growth",
+        "quarter_promised": "Q2 FY26",
+        "status": "delivered",
+        "evidence": "Q3 FY26 revenue +46% YoY to ₹66.25 Cr"
+      },
+      {
+        "promise": "Sustain EBITDA margins in 12–15% band",
+        "quarter_promised": "Q3 FY26",
+        "status": "on_track",
+        "evidence": "Q3 FY26 OPM 11.82%, close to guided band after normalization"
+      }
+    ],
+    "new_developments": [
+      "Own-brand Thomas Scott revenue ₹27 Cr, +91% YoY",
+      "Winterwear category contributed incremental growth",
+      "Warehouse fire incident disclosed; losses insured and operations normalized"
+    ],
+    "red_flags": [
+      "Inventory levels increased to ~₹77 Cr with limited quantitative guidance on reduction timeline"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 52.32% in Mar 2026 vs 52.15% in prior two quarters",
+    "institutional_trend": "neutral — DII holding stable at ~2.45%, FII negligible",
+    "anchor_activity": "Smart investors (Ashish Kacholia, Shankar Sharma) holdings largely stable with marginal trimming by Shankar Sharma",
+    "overall_signal": "No strong accumulation or exit signal; smart money appears patient but cautious."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Sustained high double-digit revenue growth driven by own-brand scaling",
+      "EBITDA margins broadly holding within guided range"
+    ],
+    "at_risk_assumptions": [
+      "Working capital normalization and positive operating cash flows"
+    ],
+    "new_positives": [
+      "Own-brand mix scaling faster than expected (+91% YoY)",
+      "Ability to absorb operational shock (warehouse fire) without growth derailment"
+    ],
+    "new_negatives": [
+      "Inventory continues to build with no visible CCC improvement"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "decreasing_with_floor",
+    "trend_summary": "Stock trades at ₹271, ~15% below 200-DMA and near average cost, indicating weak momentum but support near ₹230–240 zone.",
+    "fundamental_drivers": [
+      {
+        "reason": "Strong revenue and PAT growth but no cash-flow improvement",
+        "evidence": "Q3 FY26 revenue +46% YoY; FY25 CFO ₹-39 Cr",
+        "impact": "neutral"
+      },
+      {
+        "reason": "Margin volatility quarter-to-quarter",
+        "evidence": "OPM fell from 14.88% in Sep 2025 to 11.82% in Dec 2025",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Microcap apparel stocks de-rated amid balance-sheet concerns",
+        "evidence": "Price near 52-week low despite earnings growth",
+        "impact": "bearish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is behind P&L growth but ahead of balance-sheet concerns; price reflects skepticism on cash-flow conversion despite earnings momentum."
+  },
+  "updated_conviction": {
+    "score": 7,
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "Core growth thesis is intact with strong revenue and own-brand traction, but lack of working-capital improvement prevents adding aggressively at current prices.",
+    "price_levels": {
+      "add_below": "₹240",
+      "trim_above": "₹420",
+      "stop_loss": "₹210"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue likely to remain >₹65 Cr with YoY growth >35%, margins expected in 12–14% range barring discounting.",
+    "key_monitorables": [
+      "Quarterly revenue >₹70 Cr",
+      "Inventory reduction or positive CFO in any quarter",
+      "Own-brand revenue mix >40%"
+    ],
+    "thesis_upgrade_trigger": "Sustained positive operating cash flow with stable margins",
+    "thesis_downgrade_trigger": "EBITDA margin <11% for two consecutive quarters or CCC worsening beyond 300 days"
+  },
+  "one_line_summary": "Q3 FY26 delivered 46% YoY revenue growth with stable margins; thesis intact but cash-flow discipline still missing — hold and add only on dips below ₹240."
+}

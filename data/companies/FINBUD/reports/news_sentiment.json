@@ -1,0 +1,101 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Finbud Financial Services NSE SME IPO Approved",
+      "type": "regulatory",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Finbud Financial Services received approval for its IPO on the NSE SME platform."
+    },
+    {
+      "title": "Finbud Financial Services IPO Opens Nov 6 at ₹140–142 Price Band",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company announced that its IPO would open on November 6 with a price band of ₹140–142 per share."
+    },
+    {
+      "title": "Finbud Financial Services IPO – India IPO",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "Overview article detailing Finbud Financial Services’ IPO without new incremental disclosures."
+    },
+    {
+      "title": "Finbud Financial Services IPO opens today. Check GMP, price band, subscription and other details",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article focuses on IPO opening-day details and grey market premium, which are market indicators rather than company actions."
+    },
+    {
+      "title": "Finbud Financial IPO allotment to be finalised today",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The company’s IPO allotment process reached completion as per the announced schedule."
+    },
+    {
+      "title": "Finbud Financial IPO Listing: Shares Jump 10.56% On NSE SME",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Finbud Financial Services shares listed on NSE SME and gained 10.56% on the listing day."
+    },
+    {
+      "title": "Finbud Financial Services Ltd – Equitypandit",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Generic stock information page without any specific news or confirmed company event."
+    },
+    {
+      "title": "Finbud Financial Share Price Today – INDmoney",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Live share price and chart information with no new company-specific developments."
+    },
+    {
+      "title": "M S Dhoni-backed Finbud Fin to raise Rs 71.6 cr via IPO; public issue to open on Nov 6",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Finbud Financial Services announced plans to raise ₹71.6 crore through its IPO opening on November 6, with noted backing from M S Dhoni."
+    },
+    {
+      "title": "NBFC stock in which Ashish Kacholia bought fresh stake in Q4",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "Investor Ashish Kacholia reportedly acquired a fresh stake in Finbud Financial Services during Q4."
+    }
+  ],
+  "key_themes": [
+    "IPO approval and launch",
+    "Successful NSE SME listing",
+    "Equity capital raising",
+    "Notable investor participation"
+  ],
+  "regulatory_mentions": [
+    {
+      "topic": "NSE SME IPO approval",
+      "implication": "Clears the regulatory pathway for Finbud Financial Services to access public equity markets.",
+      "source_hint": "Rediff MoneyWiz, Sep 25 2025"
+    }
+  ],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Continued investor interest in NBFC IPOs",
+    "Improving access to capital markets for SME financial companies"
+  ],
+  "sector_headwinds": [
+    "Heightened scrutiny on NBFC asset quality and governance across the sector"
+  ],
+  "analyst_opinions_ignored": [
+    "IPO GMP and subscription commentary in Economic Times — market indicators, not confirmed company events",
+    "Equitypandit and INDmoney stock pages — informational content without new developments"
+  ],
+  "summary": "The recent news flow for Finbud Financial Services is dominated by confirmed IPO-related milestones, including regulatory approval, IPO launch, and a strong 10.56% listing gain on NSE SME, all of which are positive signals. The company successfully raised capital through the public markets, with added credibility from high-profile backing and investor participation. There are no adverse regulatory or operational events reported. Overall, the news is driven by factual company events rather than analyst opinion, supporting a constructive near-term investment view."
+}

@@ -1,0 +1,126 @@
+{
+  "thesis_status": "strengthened",
+  "thesis_status_rationale": "FY26 and Q4 results validate the core thesis of Aptus delivering ~20%+ growth with best-in-class profitability. Q4 FY26 PAT grew 26% YoY to ₹261 Cr with ROA/ROE at 8.2%/21.2%, while AUM growth held strong at 21% despite deliberate pruning of sub-₹7 lakh loans. Margins improved on the back of lower cost of funds (8.3%), and management has reaffirmed 22–24% AUM growth for FY27, strengthening confidence in sustainable compounding.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — Q4 FY26 revenue ₹574 Cr vs ₹484 Cr in Mar 2025 (+18.6% YoY), broadly in line with guided ~20% growth",
+    "margin_trend": "stable — financing margin at ~54% in Mar 2026 vs ~54% in Mar 2025",
+    "profit_growth_yoy": "PAT +26% YoY — ₹261 Cr in Mar 2026 vs ₹207 Cr in Mar 2025; EPS ₹5.21 vs ₹4.14",
+    "profit_growth_qoq": "PAT +11% QoQ — ₹261 Cr in Mar 2026 vs ₹236 Cr in Dec 2025; EPS ₹5.21 vs ₹4.72",
+    "surprise_factor": "Positive: highest-ever quarterly disbursements at ₹1,242 Cr and improvement in 30+ DPD collections despite higher GNPA YoY",
+    "commentary": "The quarter showed clean execution with strong exit momentum. Profit growth outpaced revenue growth, indicating operating leverage, while asset quality remained within guided bounds despite normalization in NPAs."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 15.4% vs ~14.8% in FY25 (improving)",
+    "roe_trend": "FY26 ROE 20.1% vs 18.8% in FY25",
+    "debt_equity": "1.56x in FY26",
+    "working_capital_days": "Not applicable for HFC lending model",
+    "cash_flow_from_operations": "Negative structurally due to loan book growth; unchanged trend",
+    "commentary": "Annual metrics show improving return ratios with controlled leverage, reinforcing Aptus’ position as a profitability leader among affordable HFCs."
+  },
+  "management_consistency": {
+    "guidance_delivery": "delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Moderate growth to protect asset quality by exiting sub-₹7 lakh loans",
+        "quarter_promised": "Q2–Q3 FY26",
+        "status": "delivered",
+        "evidence": "Sub-₹7 lakh portfolio reduced to ~10–11% of AUM; GNPA contained at 1.52% in FY26"
+      },
+      {
+        "promise": "Maintain ROE ~20% despite growth moderation",
+        "quarter_promised": "Q1 FY26",
+        "status": "delivered",
+        "evidence": "FY26 ROE reported at 20.1%"
+      }
+    ],
+    "new_developments": [
+      "Re-acceleration in disbursements in Q4 FY26 (+21% QoQ)",
+      "Expansion momentum in Maharashtra and Odisha with 339 branches",
+      "Cost of funds reduced to 8.3% aided by AA rating"
+    ],
+    "red_flags": [],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — stable at 23.86% in Mar 2026 after sharp dilution earlier",
+    "institutional_trend": "bullish — FIIs at 30.34% and DIIs at 29.43%, both up materially YoY",
+    "anchor_activity": "Incremental buying by GPFG (2.91%) and Malabar India Fund (4.14%) in Mar 2026",
+    "overall_signal": "Smart money continues to accumulate, offsetting promoter dilution concerns."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "ROE sustained around 20% even with moderated growth",
+      "Credit cost held at ~50 bps despite higher GNPA",
+      "Cost of funds trending down with rating upgrade"
+    ],
+    "at_risk_assumptions": [
+      "GNPA remaining below 1.5% — FY26 closed at 1.52%, slightly above prior steady state"
+    ],
+    "new_positives": [
+      "Strong Q4 rebound in disbursements",
+      "Clear FY27 AUM growth guidance of 22–24%"
+    ],
+    "new_negatives": [
+      "Net NPA increased to 1.15% in FY26 vs 0.89% in FY25"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "The stock trades around ₹264, below the 52-week high of ₹365 but above recent lows, indicating consolidation after de-rating despite stable fundamentals.",
+    "fundamental_drivers": [
+      {
+        "reason": "Consistent 20%+ PAT growth",
+        "evidence": "FY26 PAT ₹943 Cr (+26% YoY); Q4 FY26 PAT +26% YoY",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Asset quality normalization",
+        "evidence": "GNPA rose to 1.52% in FY26 from 1.19% in FY25",
+        "impact": "neutral"
+      },
+      {
+        "reason": "Lower cost of funds supporting spreads",
+        "evidence": "FY26 CoB declined to 8.3%; spreads improved to 8.9%",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Promoter stake overhang",
+        "evidence": "Promoter holding fell from 62% (Jun 2023) to 23.86% (Mar 2026)",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Affordable housing finance sector out of favor vs banks",
+        "evidence": "Relative de-rating; APTUS P/E ~14x despite ROE 20%",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market appears behind fundamentals, pricing in governance and sector concerns despite sustained profitability and growth delivery."
+  },
+  "updated_conviction": {
+    "score": 8,
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Add",
+    "action_rationale": "With FY26 delivery in line or better than guidance and FY27 growth visibility intact, the current valuation (~14x P/E, ~2.6x FY26 BV) does not reflect sustained 20% ROE. Risk-reward favors incremental adds.",
+    "price_levels": {
+      "add_below": "₹260",
+      "trim_above": "₹425",
+      "stop_loss": "₹190"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Q1 FY27 likely to show ~20% YoY AUM growth with stable margins; disbursement momentum to continue from Q4 base.",
+    "key_monitorables": [
+      "GNPA trajectory — must stay ≤2.0%",
+      "AUM growth sustaining ≥22% YoY",
+      "Promoter stake stability (no further dilution)"
+    ],
+    "thesis_upgrade_trigger": "GNPA trends back below 1.4% with AUM growth >24% YoY",
+    "thesis_downgrade_trigger": "AUM growth drops below 18% or GNPA rises above 2.5%"
+  },
+  "one_line_summary": "Q4 and FY26 results reaffirm Aptus’ high-ROE, quality-led growth model; thesis strengthened — add on dips below ₹260."
+}

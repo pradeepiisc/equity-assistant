@@ -1,0 +1,58 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Share Price | Concord Control Systems Ltd Stock Analysis & Recommendation - Markets Mojo",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Markets Mojo published a stock analysis and recommendation on Concord Control Systems without reporting any new company-specific event."
+    },
+    {
+      "title": "Concord Hits ₹2,466 on Launch of Zero-Emission Rail Drive - HDFC Sky",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "Concord Control Systems launched a zero-emission rail drive product, triggering a sharp positive stock price reaction."
+    },
+    {
+      "title": "Concord Control Hits 52‑Week High on ₹19.45 Cr Kavach 4.0 Order - HDFC Sky",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Concord Control Systems secured a confirmed ₹19.45 crore order for the Kavach 4.0 safety system, pushing the stock to a 52-week high."
+    },
+    {
+      "title": "Concord Control Systems Limited Reports ~85% Year-on-Year Growth in H1 FY26 Profit After Tax - Machine Maker",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company reported approximately 85% year-on-year growth in profit after tax for H1 FY26."
+    },
+    {
+      "title": "Concord Control Systems issues ₹25cr guarantee for subsidiary - Whalesbook",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "Concord Control Systems issued a ₹25 crore corporate guarantee in support of one of its subsidiaries."
+    }
+  ],
+  "key_themes": [
+    "Strong earnings growth",
+    "Order wins in rail safety systems",
+    "New product launch in zero-emission rail technology",
+    "Support to subsidiary through corporate guarantee"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Rising government and railways spending on safety and control systems",
+    "Increasing focus on zero-emission and energy-efficient rail technologies",
+    "Strong demand environment for defence and rail electronics in India"
+  ],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Markets Mojo stock analysis and recommendation — analyst opinion with no new confirmed company event."
+  ],
+  "summary": "The recent news flow for Concord Control Systems is dominated by confirmed positive company events, including a ₹19.45 crore Kavach 4.0 order, the launch of a zero-emission rail drive, and robust ~85% YoY PAT growth in H1 FY26. These developments reinforce strong demand momentum and execution capability in rail and safety electronics. The ₹25 crore guarantee to a subsidiary is a neutral balance-sheet event but does not offset the positive operating signals. Overall, the news is driven more by actual company performance and orders than by analyst commentary."
+}

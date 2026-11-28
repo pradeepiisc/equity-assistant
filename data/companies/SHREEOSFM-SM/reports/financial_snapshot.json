@@ -1,0 +1,38 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~48% 4-year CAGR (FY21–FY25)",
+    "commentary": "Revenue has scaled sharply from ₹29 Cr in FY21 to ₹138 Cr in FY25, indicating strong growth momentum. Growth appears largely organic with consistent annual expansion rather than one-off spikes. Recent quarterly sales show steady progression, supporting sustainability."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "13%",
+    "commentary": "Operating margins improved from 8–10% in FY21–22 to ~13% in FY25/TTM, reflecting operating leverage as scale increased. PAT margins have also expanded with controlled interest costs. Margins appear stable-to-improving despite rapid topline growth."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.14",
+    "assessment": "comfortable",
+    "commentary": "Borrowings of ~₹11–13 Cr are modest relative to equity and reserves of ~₹76–81 Cr. Interest costs remain low and stable, indicating no near-term servicing stress. Balance sheet leverage is conservative despite asset expansion."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "moderate",
+    "commentary": "Operating cash flows have been uneven, including negative CFO in FY23, but improved strongly in FY25 (₹16 Cr). Free cash flow turned positive again in FY25 after capex-heavy years. Working capital efficiency has improved, with debtor days declining to 41."
+  },
+  "key_ratios": {
+    "pe_ratio": "11.7",
+    "pb_ratio": "~1.5",
+    "roe": "16.0%",
+    "roce": "19.7%",
+    "debt_to_equity": "~0.14",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Volatile operating cash flows in earlier years despite reported profitability",
+    "Rapid balance sheet expansion with rising other liabilities",
+    "Limited disclosure on inventory and payable days, restricting full working-capital analysis"
+  ],
+  "summary": "Shree OSFM E-Mobility shows strong financial improvement with rapid revenue growth and steadily expanding operating and net margins. Returns metrics (ROE ~16%, ROCE ~20%) are healthy and supported by low leverage. While cash flow generation was volatile during the expansion phase, FY25 shows meaningful improvement and better working-capital discipline. Key investor focus areas are sustainability of growth and consistency of cash conversion as the company scales further."
+}

@@ -1,0 +1,97 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The Mar 2026 quarter materially weakens the thesis as profitability collapsed despite strong revenue growth. While revenue of ₹98 Cr grew ~18% YoY (vs ₹83 Cr in Mar 2025), OPM fell to -2% (vs +12% in Mar 2025), resulting in a net loss of ₹2 Cr compared to ₹6 Cr profit last year. This directly contradicts the core assumption of margin stabilisation post capacity expansion and raises execution risk concerns, even as management reiterates long-term optimism.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — Revenue ₹98 Cr vs management FY26 run-rate guidance of ~₹175 Cr implies full-year delivery but no upside surprise",
+    "margin_trend": "compressing — OPM -2% in Mar 2026 vs 12% in Mar 2025 and 13% in Sep 2025",
+    "profit_growth_yoy": "PAT declined from +₹6 Cr (Mar 2025) to -₹2 Cr (Mar 2026); EPS from ₹4.69 to -₹1.87",
+    "profit_growth_qoq": "PAT declined from +₹6 Cr (Sep 2025) to -₹2 Cr (Mar 2026); EPS from ₹4.77 to -₹1.87",
+    "surprise_factor": "Sharp margin collapse and operating loss despite peak quarterly revenue",
+    "commentary": "Top-line execution remains strong, but the quarter exposed severe margin volatility. Cost overruns and adverse mix overwhelmed operating leverage, undermining confidence in near-term profitability."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 4.43% vs FY25 12.2%",
+    "roe_trend": "FY26 ROE 2.71% vs FY25 ~11.7%",
+    "debt_equity": "0.44x (FY26)",
+    "working_capital_days": "CCC improved to ~292 days in FY26 vs ~504 days in FY25, still elevated",
+    "cash_flow_from_operations": "FY26 CFO +₹28 Cr vs FY25 -₹31 Cr (improvement due to working capital release)",
+    "commentary": "While cash flow improved in FY26, returns collapsed sharply, indicating poor capital efficiency and earnings quality deterioration at higher scale."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "New facility commissioning and margin improvement",
+        "quarter_promised": "H2 FY25 / FY26",
+        "status": "delayed",
+        "evidence": "Facility commissioned, but Mar 2026 OPM at -2% vs expectation of ≥13–15%"
+      },
+      {
+        "promise": "FY26 revenue ~₹175 Cr",
+        "quarter_promised": "H1 FY26",
+        "status": "on_track",
+        "evidence": "FY26 revenue ₹186 Cr achieved"
+      }
+    ],
+    "new_developments": [
+      "Re-entry into reactor manufacturing and continuous dryers",
+      "Management reiterates ₹300 Cr FY27 revenue vision"
+    ],
+    "red_flags": [
+      "Management explicitly guided that near-term margins will not improve despite expansion",
+      "Acceptance of low-margin orders to drive turnover"
+    ],
+    "inconsistencies": [
+      "Earlier claims of operating leverage post expansion contrast with loss-making Mar 2026 quarter"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — latest 46.11%",
+    "institutional_trend": "neutral — no FII/DII presence, selective HNI accumulation",
+    "anchor_activity": "Suryavanshi Commotrade increased stake from 3.42% to 8.26%",
+    "overall_signal": "Smart money interest exists, but promoter dilution continues to cap confidence."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Revenue scale-up to ~₹175 Cr achieved",
+      "New manufacturing facility commissioned"
+    ],
+    "at_risk_assumptions": [
+      "EBITDA margin stabilisation at ≥14%",
+      "Operating leverage from capacity expansion"
+    ],
+    "new_positives": [
+      "Improved operating cash flow in FY26",
+      "Working capital cycle showing early signs of normalization"
+    ],
+    "new_negatives": [
+      "Loss-making quarter at peak revenue",
+      "ROCE and ROE collapse to low single digits"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": "4",
+    "previous_action_recommendation": "Sell",
+    "updated_action": "Trim",
+    "action_rationale": "The Mar 2026 loss fundamentally weakens the margin recovery narrative and highlights execution risk at higher scale. While revenue growth is intact, poor returns and volatile margins do not justify continued full exposure.",
+    "price_levels": {
+      "add_below": "₹60",
+      "trim_above": "₹90",
+      "stop_loss": "₹55"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue likely stable with modest growth, but margins expected to remain under pressure per management commentary",
+    "key_monitorables": [
+      "EBITDA margin recovery to >10%",
+      "Order book expansion beyond ₹100 Cr",
+      "Sustained positive operating cash flow"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters with EBITDA margin ≥15% and positive PAT",
+    "thesis_downgrade_trigger": "Another loss-making quarter or renewed working capital deterioration"
+  },
+  "one_line_summary": "Strong revenue growth but a loss-making Mar 2026 quarter breaks the margin recovery narrative; thesis weakening — reduce exposure and wait for margin proof."
+}

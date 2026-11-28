@@ -1,0 +1,78 @@
+{
+  "fair_value_low": 95,
+  "fair_value_high": 165,
+  "current_price": 127,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 18.9,
+  "valuation_method": "Forward P/E FY27E",
+  "entry_signal": "Hold",
+  "sector_kpis": {
+    "order_book_cr": "Not disclosed; implied presence only",
+    "order_book_to_revenue_x": "Unknown (cannot be reliably estimated due to lack of backlog disclosure)",
+    "quarterly_order_intake_trend": "Unquantified; appears steady but not accelerating based on revenue normalization",
+    "ebitda_margin_pct": "12% (TTM), down from 21% peak",
+    "net_debt_ebitda_x": "~1.8x (based on ₹38 Cr debt and ~₹21 Cr EBITDA TTM)",
+    "working_capital_days": "160 days (FY25)",
+    "receivables_to_revenue_pct": "~45–50% (estimated from debtor days ~94)",
+    "order_mix_segments": "Oil & gas pipelines; water infrastructure EPC (likely state/municipal heavy)",
+    "roce_pct": "25.6%",
+    "fy27e_revenue_cr": "165–175",
+    "fy27e_eps": "₹7.0",
+    "pe_multiple_applied": "14–18x (mid-tier EPC with WC concerns)"
+  },
+  "key_assumptions": [
+    "FY25 revenue base of ₹119 Cr grows at ~18% CAGR over FY25–FY27, reflecting steady but not aggressive order inflow",
+    "EBITDA margin stabilizes at ~12% with no further compression but no expansion",
+    "Working capital intensity remains high; debt grows in line with revenue, limiting multiple re-rating"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 165,
+      "probability": "30%",
+      "description": "Meaningful order wins disclosed; revenue CAGR ~25%; margins recover to 14%; operating cash flow improves, justifying 18x FY27E EPS."
+    },
+    {
+      "name": "Base",
+      "fair_value": 125,
+      "probability": "50%",
+      "description": "Steady execution with moderate order inflow; revenue CAGR ~18%; margins stable at ~12%; valuation anchored at ~16x FY27E EPS."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 95,
+      "probability": "20%",
+      "description": "Order inflow slows; working capital stretches further; margins slip to ~10%; market derates stock to ~13–14x EPS."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Absence of disclosed order book size and execution timeline reduces forward visibility",
+    "Persistently negative operating cash flows and rising receivables could force higher leverage or equity dilution",
+    "Dependence on state/municipal projects may elongate payment cycles and pressure margins"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Formal disclosure of order book exceeding 3.5–4x trailing revenue",
+      "Sustained improvement in operating cash flow and reduction in working capital days"
+    ],
+    "exit": [
+      "Receivables consistently exceeding 50% of revenue",
+      "Debt-funded growth without corresponding revenue or margin improvement"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY25 revenue of ₹119 Cr and TTM PAT of ~₹10 Cr imply EPS ~₹5.8; forward FY27E EPS estimated at ~₹7 assuming ~18% CAGR",
+      "At current price ₹127, stock trades at ~22x TTM EPS, already pricing in optimistic growth despite weak cash flows",
+      "Comparable mid-tier EPC firms with WC stress typically trade at 13–18x forward P/E"
+    ],
+    "qualitative": [
+      "Company has demonstrated execution capability with strong historical revenue growth and ROCE >25%",
+      "However, lack of order book disclosure, margin compression, and three years of negative operating cash flow constrain valuation upside",
+      "Institutional exit (FIIs/DIIs) and promoter dilution signal limited near-term confidence, capping multiple expansion"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-03-16T20:25:59",
+  "sector_prompt_used": "infra"
+}

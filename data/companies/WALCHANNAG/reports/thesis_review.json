@@ -1,0 +1,94 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The latest quarter delivers a sharp operational turnaround with positive EBITDA (OPM 18.9%) and PAT (₹4.66 Cr), directly aligned with the long-standing thesis of mix-led margin recovery in manufacturing-led DNA businesses. However, this is the first cleanly strong quarter after several loss-making ones, while TTM EBITDA remains deeply negative (-16%) and revenues are still well below FY19 levels. The thesis is therefore validated directionally but not yet de-risked; sustainability over the next 2–3 quarters is critical.",
+  "results_assessment": {
+    "quarter": "Dec 2025",
+    "revenue_vs_expectation": "beat — revenue ₹80.95 Cr vs ₹59.07 Cr in Dec 2024 (+37% YoY), materially above recent quarterly run-rate (~₹50–55 Cr)",
+    "margin_trend": "expanding — OPM 18.9% in Dec 2025 vs -9.62% in Dec 2024 and -5.85% in Sep 2025",
+    "profit_growth_yoy": "PAT improved from -₹17.13 Cr (Dec 2024) to +₹4.66 Cr (Dec 2025); EPS from -₹3.09 to +₹0.69",
+    "profit_growth_qoq": "PAT improved from -₹11.90 Cr (Sep 2025) to +₹4.66 Cr (Dec 2025); EPS from -₹1.75 to +₹0.69",
+    "surprise_factor": "Strong positive surprise from margin swing to ~19% OPM despite no visible step-up in other income (₹1.7 Cr vs ₹3.6 Cr in Sep 2025)",
+    "commentary": "This is the cleanest operating quarter in several years, driven by operating leverage rather than other income. However, given prior volatility (Mar 2025 OPM -88.7%), one quarter is insufficient to conclude a sustained turnaround."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE -8.33% vs FY24 ROCE negative (still value-destructive on an annual basis)",
+    "roe_trend": "FY25 ROE -25.3% vs FY24 also deeply negative (no structural improvement yet)",
+    "debt_equity": "0.56x (borrowings ₹194 Cr, materially lower than ₹448 Cr in FY22)",
+    "working_capital_days": "~275 days (no improvement vs prior year, remains a major drag)",
+    "cash_flow_from_operations": "FY25 CFO ₹16 Cr — positive but weak relative to losses and working capital intensity",
+    "commentary": "Despite visible debt reduction, annual return metrics remain negative and working capital stress persists, indicating the turnaround is not yet reflected at the full-year level."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Shift revenue mix toward higher-margin DNA manufacturing",
+        "quarter_promised": "FY19–FY20",
+        "status": "on_track",
+        "evidence": "Dec 2025 OPM of 18.9% indicates manufacturing-led margin profile similar to FY19 peak quarters"
+      },
+      {
+        "promise": "Reduce legacy EPC drag and stabilise profitability",
+        "quarter_promised": "FY21 onwards",
+        "status": "delayed",
+        "evidence": "Multiple loss-making quarters till Sep 2025; only now seeing clean operating profit"
+      }
+    ],
+    "new_developments": [],
+    "red_flags": [
+      "No updated disclosure on order book size or conversion pace in latest quarter",
+      "High promoter pledge at 49.2% remains unresolved"
+    ],
+    "inconsistencies": [
+      "Sharp quarter-to-quarter volatility in margins (from -88.7% in Mar 2025 to +18.9% in Dec 2025) raises sustainability questions"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 31.59% in Mar 2026",
+    "institutional_trend": "neutral — FIIs at 0.47%, DIIs at 0.78% with no strong accumulation",
+    "anchor_activity": "Ashish Kacholia reduced stake from 2.06% (Dec 2025) to 1.54% (Mar 2026)",
+    "overall_signal": "Smart money is not aggressively adding; some early investors are trimming into strength."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Manufacturing-led DNA mix can deliver ~15–20% EBITDA margins in strong execution quarters",
+      "Debt has structurally reduced versus FY22 levels"
+    ],
+    "at_risk_assumptions": [
+      "Steady order book conversion without lumpiness",
+      "Sustained EBITDA margins >10% across multiple quarters"
+    ],
+    "new_positives": [
+      "First profitable quarter with low other income dependence",
+      "Strong YoY revenue growth of 37% after prolonged stagnation"
+    ],
+    "new_negatives": [
+      "Working capital days remain elevated at ~275",
+      "Promoter pledge remains very high at ~49%"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Hold",
+    "updated_action": "Hold",
+    "action_rationale": "The quarter validates the core turnaround logic, but sustainability is unproven and valuation (₹233 vs fair value band ₹140–₹260) leaves limited margin of safety. The correct action is to stay invested but wait for at least one more quarter of >10% EBITDA before adding.",
+    "price_levels": {
+      "add_below": "180",
+      "trim_above": "260",
+      "stop_loss": "150"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue likely to remain volatile due to inspection-led execution; margins need to stay >10% to confirm turnaround credibility",
+    "key_monitorables": [
+      "EBITDA margin >10% for second consecutive quarter",
+      "Quarterly revenue run-rate sustaining above ₹75 Cr",
+      "Any update on order book size and working capital recovery"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of EBITDA margin above 10% with stable revenues",
+    "thesis_downgrade_trigger": "Reversion to operating losses or margin <5% in the next 1–2 quarters"
+  },
+  "one_line_summary": "Dec 2025 delivered a sharp operational turnaround with 37% YoY revenue growth and 18.9% OPM; thesis intact but not yet de-risked — hold and add only on deep dips."
+}

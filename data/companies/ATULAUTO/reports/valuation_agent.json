@@ -1,0 +1,81 @@
+{
+  "fair_value_low": 280,
+  "fair_value_high": 600,
+  "current_price": 473.55,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 26.7,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "~25%",
+    "ebitda_margin_pct": "9% (TTM), 10–11% FY27E",
+    "roce_pct": "6.5%",
+    "roe_pct": "5.0%",
+    "net_de_ratio": "~0.25",
+    "ocf_to_pat_ratio": "~0.3 (volatile)",
+    "working_capital_days": "~42 days",
+    "order_book_or_visibility": "Moderate; improving monthly volumes and export run-rate (>500 units/month target)",
+    "fy27e_revenue_cr": "~1,000",
+    "fy27e_eps": "₹18–24",
+    "pe_applied": "18–25x",
+    "ev_ebitda_applied": "8–10x"
+  },
+  "key_assumptions": [
+    "FY25 revenue base of ~₹795 Cr grows at ~12% CAGR to ~₹1,000 Cr by FY27 driven by domestic recovery and exports",
+    "EBITDA margin normalises to 10–11% on operating leverage, better product mix and cost control",
+    "No major capacity expansion; growth largely within existing ~60,000 units p.a. capacity",
+    "Tax rate normalises to ~25% and finance costs remain stable with gradual debt reduction"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 600,
+      "probability": "30%",
+      "description": "Export scale-up sustains, EBITDA margin expands to ~11–12%, EPS reaches ₹24+, and market assigns 25x forward P/E on visible turnaround."
+    },
+    {
+      "name": "Base",
+      "fair_value": 470,
+      "probability": "50%",
+      "description": "Revenue grows ~10–12% CAGR, margins stabilise near 10%, EPS ~₹19–20 with valuation at ~22x forward P/E."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 280,
+      "probability": "20%",
+      "description": "Demand volatility or export slowdown caps growth, margins slip back to ~8–9%, EPS ~₹14–15 with de-rating to ~15x P/E."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Sustained weak operating cash flows and working-capital stress despite accounting profits",
+    "Margin compression due to raw material inflation or competitive pricing pressure",
+    "Export market volatility (Africa/LatAm forex and geopolitical risks)",
+    "Low ROE/ROCE limiting scope for valuation re-rating"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock corrects below ₹400 with stable or improving quarterly margins",
+      "Clear evidence of sustained export volumes and positive operating cash flow"
+    ],
+    "exit": [
+      "Price exceeds ₹600 without commensurate EPS upgrade",
+      "Two consecutive quarters of EBITDA margin falling below 8%",
+      "Renewed promoter selling or sharp balance-sheet deterioration"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EPS estimated at ₹18–24 based on ~₹1,000 Cr revenue and 10–11% EBITDA margin",
+      "Base-case valuation of ~₹470 derived from 22x forward P/E on ~₹21 EPS",
+      "EV/EBITDA cross-check at 9x FY27E EBITDA supports a similar equity value band"
+    ],
+    "qualitative": [
+      "Company is in a cyclical turnaround with improving volumes and margins after FY21 trough",
+      "Export growth, BS-IV/alternative fuel mix and operating leverage are key earnings drivers",
+      "Debt is manageable, but low return ratios and weak cash-flow quality cap upside and justify only a mid-cycle multiple"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-23T20:04:24",
+  "sector_prompt_used": "generic"
+}

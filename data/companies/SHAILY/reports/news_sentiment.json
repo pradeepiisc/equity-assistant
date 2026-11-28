@@ -1,0 +1,57 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Shaily Engineering Plastics Secures ₹423 Crore Deal for Four Years",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Shaily Engineering Plastics has secured a ₹423 crore contract spanning four years, strengthening its order book."
+    },
+    {
+      "title": "Shaily Engineering Plastics Bags ₹423 Crore Pen Injector Supply Order",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company has won a ₹423 crore supply order for pen injectors, confirming a large multi-year revenue commitment."
+    },
+    {
+      "title": "Shaily Engineering Plastics shares gain 4% after bagging ₹423 crore pen injector contract",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Shaily Engineering Plastics announced a ₹423 crore pen injector contract, following which its shares rose 4%."
+    },
+    {
+      "title": "Shaily Engineering Plastics Ltd Hits Intraday Low Amid Price Pressure",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The stock touched an intraday low due to near-term price pressure, without any new company-specific development."
+    },
+    {
+      "title": "Shaily Engineering Plastics Ltd: Technical Momentum Shifts Amid Mixed Indicator Signals",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Technical indicators for Shaily Engineering Plastics show mixed momentum signals, reflecting market trading patterns rather than fundamentals."
+    }
+  ],
+  "key_themes": [
+    "large multi-year order win",
+    "pen injector supply contract",
+    "order book strengthening",
+    "revenue visibility improvement"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Sustained demand for medical devices such as pen injectors supporting long-term contracts"
+  ],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Markets Mojo intraday low article — market price movement commentary with no new company event",
+    "Markets Mojo technical momentum analysis — purely technical/analyst view without fundamental news"
+  ],
+  "summary": "The news flow is dominated by a confirmed and material company event: Shaily Engineering Plastics securing a ₹423 crore, four-year pen injector supply contract. This high-value order significantly improves revenue visibility and reinforces the company’s position in medical device components. Other recent articles relate only to short-term stock price movements and technical analysis, which do not alter the fundamental investment thesis. Overall sentiment is positive, driven almost entirely by the large confirmed order win."
+}

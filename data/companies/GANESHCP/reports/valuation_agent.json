@@ -1,0 +1,82 @@
+{
+  "fair_value_low": 170,
+  "fair_value_high": 300,
+  "current_price": 190.52,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 41.0,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "≈10–11%",
+    "ebitda_margin_pct": "10.5–11% (FY27E)",
+    "roce_pct": "≈19%",
+    "roe_pct": "≈16%",
+    "net_de_ratio": "≈0.3–0.5x (declining, effective net cash incl. surplus cash)",
+    "ocf_to_pat_ratio": "≈0.8–0.9 (normalized FY25)",
+    "working_capital_days": "≈22–25 days",
+    "order_book_or_visibility": "Moderate; 3.5 lakh+ retail reach, 55–60% capacity utilisation, no formal order book",
+    "fy27e_revenue_cr": "₹950–980 Cr",
+    "fy27e_eps": "₹13.5–14.5",
+    "pe_applied": "Base 20x, Bull 22–23x",
+    "ev_ebitda_applied": "Base 11x, Bull 13x"
+  },
+  "key_assumptions": [
+    "FY27 revenue growth of ~6–7% driven by B2C, spices, and digital offsetting B2B exit",
+    "Sustainable EBITDA margin expansion to ~10.5–11% due to richer product mix and operating leverage",
+    "No material debt-funded capex; surplus cash largely retained on balance sheet",
+    "Tax rate stable at ~25–26%"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 300,
+      "probability": "30%",
+      "description": "Spices and digital channels sustain >20% growth, EBITDA margins hold near 11%, earnings CAGR >18%, and stock re-rates to ~22–23x FY27E EPS."
+    },
+    {
+      "name": "Base",
+      "fair_value": 240,
+      "probability": "50%",
+      "description": "Low-to-mid single-digit revenue growth with steady margin improvement; FY27E EPS ~₹14 valued at ~20x, reflecting quality FMCG but modest growth."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 170,
+      "probability": "20%",
+      "description": "B2C growth fails to offset B2B exit, competitive pressure hits volumes, margins slip below 9.5%, and valuation compresses to ~14–15x EPS."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Prolonged revenue stagnation if B2C and spices growth slow materially",
+    "Intensifying price competition in staples compressing margins",
+    "Working-capital expansion in spices impacting cash flows",
+    "Continued FII selling weighing on near-term valuation multiples"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock corrects below ₹180 with margins holding above 10%",
+      "Consistent quarterly delivery of >10% EBITDA margin and positive operating cash flow"
+    ],
+    "exit": [
+      "Price exceeds ₹300 without corresponding EPS upgrades",
+      "EBITDA margin falls below 9.5% for two consecutive quarters",
+      "Evidence of renewed aggressive low-margin B2B expansion"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY25 EPS ₹9.7 and TTM ₹9.65; FY27E EPS estimated at ₹13.5–14.5 implies ~18–20% earnings CAGR driven by margin expansion",
+      "At current price ₹190.5, stock trades at ~13–14x FY27E EPS (base), below justified 20x for a cash-rich FMCG with improving ROCE",
+      "EV/EBITDA on FY27E ~9–10x vs fair 11–13x for comparable mid-cap FMCG with branded portfolio"
+    ],
+    "qualitative": [
+      "Clear strategic shift toward earnings quality over volume, evidenced by exit from low-margin B2B and 300+ bps EBITDA expansion",
+      "Debt-free / cash-rich balance sheet (~₹1,100 mn cash) provides downside protection and reinvestment optionality",
+      "Spices (+31% YoY) and digital channels (+58% YoY) are structural growth levers improving long-term margin profile",
+      "Management credibility strengthened by realistic guidance reset and consistent margin delivery"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-23T22:34:53",
+  "sector_prompt_used": "generic"
+}

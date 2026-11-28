@@ -1,0 +1,87 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "While revenue growth remains near the lower end of expectations, operating margins have slipped below the critical 12% threshold for a second consecutive quarter (10% in Sep 2025 vs 12% in Sep 2024). Profitability growth is modest and inconsistent, and the lack of management disclosures on operational KPIs continues to limit forward visibility. Combined with steady promoter dilution over the past year, the original thesis is showing strain rather than strengthening.",
+  "results_assessment": {
+    "quarter": "Sep 2025",
+    "revenue_vs_expectation": "met — Sales ₹36 Cr vs ₹32 Cr in Sep 2024 (YoY +12.5%), broadly in line with the ~10% growth floor in the thesis",
+    "margin_trend": "compressing — OPM declined to 10% in Sep 2025 from 12% in Sep 2024 and 11% in Mar 2025",
+    "profit_growth_yoy": "PAT up 50% YoY — ₹3 Cr in Sep 2025 vs ₹2 Cr in Sep 2024; EPS ₹2.28 vs ₹1.96",
+    "profit_growth_qoq": "PAT down 50% QoQ — ₹3 Cr vs ₹6 Cr in Mar 2025; EPS ₹2.28 vs ₹5.18",
+    "surprise_factor": "Negative margin surprise as OPM fell below the 12% stabilization trigger despite revenue growth",
+    "commentary": "Top-line growth remains acceptable, but earnings quality is mixed due to margin compression and sharp QoQ volatility. The quarter does not demonstrate operating leverage, raising concerns about scalability."
+  },
+  "annual_metrics": {
+    "roce_trend": "Stable — FY25 ROCE ~31% vs ~29% in FY24 (annual)",
+    "roe_trend": "Stable — FY25 ROE ~22.3% vs ~22.4% in FY24",
+    "debt_equity": "Low — 0.10 as of latest balance sheet",
+    "working_capital_days": "Improving — 32 days in FY25 vs 38 days in FY24",
+    "cash_flow_from_operations": "Positive but moderating — FY25 CFO ₹5 Cr vs ₹6 Cr in FY24",
+    "commentary": "Annual balance sheet strength and capital efficiency remain intact, but cash conversion has weakened slightly alongside margin pressure."
+  },
+  "management_consistency": {
+    "guidance_delivery": "no_prior_guidance",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Expand franchise network to 50 by FY25",
+        "quarter_promised": "Q4 FY23",
+        "status": "missed",
+        "evidence": "No disclosure of current franchise count in FY25 or Sep 2025 results"
+      }
+    ],
+    "new_developments": [],
+    "red_flags": [
+      "Continued absence of operational KPIs (franchise count, event mix, capacity utilization)"
+    ],
+    "inconsistencies": [
+      "Long-term expansion targets mentioned historically but not tracked or updated in recent disclosures"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — promoters at 67.65% in Mar 2026 vs 72.86% in Sep 2022",
+    "institutional_trend": "neutral — FII holding marginal at 0.33% with no accumulation",
+    "anchor_activity": "No notable anchor or high-conviction investor entries",
+    "overall_signal": "Gradual promoter dilution without offsetting institutional buying weakens conviction."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Company can sustain double-digit revenue growth (~12% YoY in latest quarter)",
+      "Balance sheet remains low leverage with strong ROCE"
+    ],
+    "at_risk_assumptions": [
+      "EBITDA/OPM stabilizing above 12%",
+      "Scalable operating leverage with growth"
+    ],
+    "new_positives": [
+      "Working capital efficiency continues to improve"
+    ],
+    "new_negatives": [
+      "OPM fell to 10%, below thesis trigger",
+      "QoQ earnings volatility remains high",
+      "Ongoing lack of management transparency on growth drivers"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": "5",
+    "previous_action_recommendation": "Hold",
+    "updated_action": "Hold",
+    "action_rationale": "The business still shows acceptable growth and strong capital efficiency, but margin compression and weak disclosure reduce confidence in medium-term compounding. At ₹109, the stock is closer to the upper end of the prior fair value band, limiting upside without margin recovery.",
+    "price_levels": {
+      "add_below": "85",
+      "trim_above": "125",
+      "stop_loss": "70"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Expect mid-single to low-double-digit YoY revenue growth with margins remaining under pressure unless cost controls improve.",
+    "key_monitorables": [
+      "OPM recovery above 12% in the next 1–2 quarters",
+      "Any disclosure on franchise count or expansion progress",
+      "Promoter shareholding stability (no further >2% dilution)"
+    ],
+    "thesis_upgrade_trigger": "Sustained OPM ≥12% with clear disclosure of expansion metrics",
+    "thesis_downgrade_trigger": "Revenue growth slipping below 10% YoY or further margin erosion below 10%"
+  },
+  "one_line_summary": "Sep 2025 results delivered ~12% YoY growth but margins slipped to 10%; thesis weakening — hold and reassess on margin recovery."
+}

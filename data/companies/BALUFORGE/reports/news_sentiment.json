@@ -1,0 +1,55 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Balu Forge Industries Promoter Group Acquires 15 Lakh Shares Through Preferential Allotment",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The promoter group of Balu Forge Industries acquired 15 lakh shares via a preferential allotment, increasing promoter stake in the company."
+    },
+    {
+      "title": "Balu Forge Industries Limited Stock's 29% Dive Might Signal An Opportunity But It Requires Some Scrutiny",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article discusses the recent stock price decline and evaluates valuation metrics without reporting any new company-specific event."
+    },
+    {
+      "title": "Ashish Kacholia portfolio stock Balu Forge skyrockets over 9%. Do you own?",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The report highlights a short-term share price jump and mentions well-known investor Ashish Kacholia, without any fresh company announcement."
+    },
+    {
+      "title": "Balu Forge Industries Ltd is Rated Sell",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Markets Mojo issued a sell rating based on its internal analysis, with no new factual development from the company."
+    },
+    {
+      "title": "Small-Cap Stock in Which Ashish Kacholia Is Continuously Selling Stake",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "The article claims Ashish Kacholia has been reducing his stake in Balu Forge, which is an investor-level action and not a company decision."
+    }
+  ],
+  "key_themes": [
+    "promoter stake increase",
+    "capital infusion via preferential allotment"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Simplywall.st valuation scrutiny article — opinion-based analysis with no confirmed company event",
+    "Markets Mojo sell rating — brokerage view without new factual development",
+    "Mint article on stock price surge — market movement commentary, not a company announcement",
+    "Trade Brains report on Ashish Kacholia selling stake — investor action, not a corporate event"
+  ],
+  "summary": "The key confirmed development for Balu Forge Industries is the promoter group’s acquisition of 15 lakh shares through a preferential allotment, which is a strong positive signal reflecting promoter confidence and capital support. Other recent news flow is largely dominated by analyst opinions, stock price movements, and commentary around a marquee investor trimming stake, none of which constitute direct company events. There are no reported regulatory actions, operational updates, or earnings announcements in this batch. Overall, the factual news flow is limited but tilted positively due to the promoter-led capital infusion."
+}

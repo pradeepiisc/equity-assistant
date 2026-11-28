@@ -1,0 +1,130 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The core thesis around margin stability and cash flow improvement has weakened post Q4 FY26. While EBITDA margins at ~15% are still within the acceptable band, the sharp revenue (-27% YoY) and PAT (-57% YoY) decline in Mar 2026, coupled with a collapse in operating cash flow (CFO ₹0.03 Cr vs ₹12.4 Cr in FY25), indicates execution and working capital stress. The stock price correction aligns with this deterioration, despite long-term growth optionality from new capacities.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "missed — Revenue ₹13.21 Cr vs ₹18.18 Cr in Mar 2025 (-27.3% YoY), sharply below management’s implied steady run-rate expectation",
+    "margin_trend": "compressing — OPM 11.88% vs 14.36% in Mar 2025",
+    "profit_growth_yoy": "PAT down 57% YoY — ₹0.55 Cr (Mar 2026) vs ₹1.26 Cr (Mar 2025); EPS ₹0.45 vs ₹1.08",
+    "profit_growth_qoq": "PAT down 80% QoQ — ₹0.55 Cr vs ₹2.78 Cr in Dec 2025",
+    "surprise_factor": "Negative surprise from sharp QoQ margin collapse and unusually high tax rate (55%) in the quarter",
+    "commentary": "Q4 FY26 was materially weak across revenue, margins and profits. While management attributes weakness to shipment timing and mix, the magnitude of decline raises concerns on earnings stability."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 18.0% vs FY25 ROCE 28.5% (annual)",
+    "roe_trend": "FY26 ROE 15.5% vs FY25 ROE 24.6%",
+    "debt_equity": "0.30",
+    "working_capital_days": "FY26 CCC 143 days vs FY25 CCC 44 days",
+    "cash_flow_from_operations": "FY26 CFO ₹0.03 Cr vs ₹12.4 Cr in FY25 — sharp deterioration",
+    "commentary": "Annual metrics show clear deterioration: ROCE/ROE have fallen sharply due to higher capital employed and weaker profits, while working capital intensity has spiked, stressing cash flows."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "cautious",
+    "key_promise_tracker": [
+      {
+        "promise": "Maintain EBITDA margins ~15%",
+        "quarter_promised": "FY25 calls",
+        "status": "on_track",
+        "evidence": "FY26 OPM at 15.0%, though Q4 dipped to 11.9%"
+      },
+      {
+        "promise": "Improving cash flows post capex",
+        "quarter_promised": "FY25",
+        "status": "missed",
+        "evidence": "FY26 CFO collapsed to ₹0.03 Cr; CFO/OP only 21%"
+      }
+    ],
+    "new_developments": [
+      "IV infusion Pune facility has started contributing at consolidated level, though still in ramp-up phase",
+      "Exports continue to dominate revenue mix (~78.5%)"
+    ],
+    "red_flags": [
+      "High variability in quarterly performance",
+      "No concrete short-term revenue guidance post weak Q4"
+    ],
+    "inconsistencies": [
+      "Earlier confidence on smooth ramp-up contrasts with sharp Q4 revenue fall"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "increasing — 31.26% in Mar 2026 vs 28.87% in Jun 2025",
+    "institutional_trend": "neutral — DII holding stable at ~6.0%",
+    "anchor_activity": "Public investors like Suresh Jain and Sun Capital marginally increased stakes",
+    "overall_signal": "Promoter accumulation is a mild positive, but lack of fresh institutional buying suggests limited near-term confidence."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "EBITDA margins can structurally stay around 15% at full-year level"
+    ],
+    "at_risk_assumptions": [
+      "Sustained operating cash flow generation",
+      "Stable quarterly revenue trajectory"
+    ],
+    "new_positives": [
+      "Completion of CWIP and commissioning of new facilities",
+      "Promoter stake increase"
+    ],
+    "new_negatives": [
+      "Sharp rise in working capital cycle",
+      "ROCE compression due to higher capital employed"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "decreasing_trend",
+    "trend_summary": "The stock is in a clear downtrend, trading ~27% below its 200-DMA and ~10% below the investor’s average cost, reflecting earnings disappointment and balance sheet concerns.",
+    "fundamental_drivers": [
+      {
+        "reason": "Sharp earnings decline in Q4 FY26",
+        "evidence": "PAT ₹0.55 Cr vs ₹1.26 Cr YoY (-57%)",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Deterioration in cash flows and working capital",
+        "evidence": "FY26 CFO ₹0.03 Cr; CCC worsened to 143 days",
+        "impact": "bearish"
+      },
+      {
+        "reason": "ROCE compression post capex",
+        "evidence": "ROCE fell from 28.5% (FY25) to 18.0% (FY26)",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Small-cap pharma risk-off sentiment",
+        "evidence": "Broader de-rating in export-focused pharma names amid regulatory and demand uncertainty",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Absence of near-term visible catalysts",
+        "evidence": "No quantified FY27 quarterly guidance despite weak Q4",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market is ahead of fundamentals on the downside, pricing in prolonged earnings volatility and delayed payoff from capex, while management expects gradual improvement that is yet to reflect in numbers."
+  },
+  "updated_conviction": {
+    "score": "5",
+    "previous_action_recommendation": "Hold / Accumulate on dips",
+    "updated_action": "Watch",
+    "action_rationale": "While long-term optionality from new capacities remains, near-term earnings volatility, weak cash flows and ROCE compression warrant caution. Fresh capital should wait for evidence of revenue recovery and cash flow normalization.",
+    "price_levels": {
+      "add_below": "120",
+      "trim_above": "200",
+      "stop_loss": "110"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Sequential recovery in revenue as deferred shipments execute, but margins likely to remain volatile during ramp-up phase",
+    "key_monitorables": [
+      "Quarterly revenue recovery back above ₹17–18 Cr",
+      "CFO turning meaningfully positive (>₹3–4 Cr per year)",
+      "Debtor days trending back below 70 days"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of revenue growth with EBITDA margin >15% and positive operating cash flow",
+    "thesis_downgrade_trigger": "Margins falling below 13% or continued negative/near-zero operating cash flow"
+  },
+  "one_line_summary": "Q4 FY26 saw a sharp earnings and cash-flow miss; long-term story intact but near-term thesis weakening — move to Watch and wait for recovery signals."
+}

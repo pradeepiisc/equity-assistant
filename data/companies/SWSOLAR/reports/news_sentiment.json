@@ -1,0 +1,47 @@
+{
+  "overall_sentiment": "neutral",
+  "news_breakdown": [
+    {
+      "title": "Broadcast booths around baseball tip their caps to John Sterling",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "An MLB.com article discussing tributes to baseball broadcaster John Sterling, with no connection to Sterling & Wilson Renewable Energy Ltd."
+    },
+    {
+      "title": "'Is God Is' is a ferocious, timely tale of misogyny — and revenge",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "An NPR cultural review unrelated to Sterling & Wilson Renewable Energy Ltd or the renewable energy sector."
+    },
+    {
+      "title": "Raheem Sterling made to feel ‘worthless’, says close source amid player’s arrest",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "News coverage about footballer Raheem Sterling’s legal issues, with no relevance to Sterling & Wilson Renewable Energy Ltd."
+    },
+    {
+      "title": "Raheem Sterling held on drug-driving suspicion after Lamborghini crash on Hampshire motorway",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A Hindustan Times report on footballer Raheem Sterling’s arrest, unrelated to the company under coverage."
+    },
+    {
+      "title": "Sterling V Grand Madurai Frames a Balanced Solo Travel Experience",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A travel article about a hotel property named Sterling, not connected to Sterling & Wilson Renewable Energy Ltd."
+    }
+  ],
+  "key_themes": [],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [],
+  "summary": "The current news batch contains no articles related to Sterling & Wilson Renewable Energy Ltd or its renewable energy EPC operations. All items reference unrelated individuals, cultural content, sports news, or travel properties sharing the name 'Sterling'. As a result, there are no confirmed company events, regulatory developments, or management statements impacting the investment thesis. Overall sentiment remains neutral due to the absence of relevant news flow."
+}

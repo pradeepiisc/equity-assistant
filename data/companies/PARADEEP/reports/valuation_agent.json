@@ -1,0 +1,102 @@
+{
+  "fair_value_low": 135,
+  "fair_value_high": 185,
+  "current_price": 125.96,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 31.0,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "17–18%",
+    "ebitda_margin_pct": "9.5–10%",
+    "roce_pct": "17.1%",
+    "roe_pct": "18.9%",
+    "net_de_ratio": "1.02x",
+    "ocf_to_pat_ratio": "0.3–0.4 (volatile)",
+    "working_capital_days": "115 days (FY26)",
+    "order_book_or_visibility": "Medium-term visibility driven by agri demand, subsidy regime and committed capacity utilization rather than formal order book",
+    "fy27e_revenue_cr": "₹25,000–25,500 Cr",
+    "fy27e_eps": "₹10.5–11.2",
+    "pe_applied": "14x (base), 17x (bull)",
+    "ev_ebitda_applied": "8.5x–9.0x"
+  },
+  "key_assumptions": [
+    "Revenue growth of ~15% YoY in FY27 driven by volume ramp-up, MCFL integration benefits and stable fertilizer demand",
+    "Sustainable EBITDA per ton of ~₹5,000 with EBITDA margin near 10%",
+    "Depreciation and interest rise modestly with capex; tax rate normalized at ~25%",
+    "No major adverse change in subsidy policy or raw material availability"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 185,
+      "probability": "30%",
+      "description": "FY27–28 volume growth >20%, EBITDA/ton sustained above ₹5,300, smoother subsidy flows and renewed institutional buying leading to multiple expansion."
+    },
+    {
+      "name": "Base",
+      "fair_value": 155,
+      "probability": "50%",
+      "description": "Management-delivered guidance with ~15% earnings growth, stable margins and balance sheet leverage remaining manageable."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 135,
+      "probability": "20%",
+      "description": "Raw material volatility, subsidy delays and working-capital stress cap earnings growth to <8% with no rerating."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "High working-capital intensity and subsidy receivable delays impacting cash flows",
+    "Further rise in debt-funded capex weakening balance sheet metrics",
+    "Adverse changes in fertilizer subsidy policy or sharp sulphur/ammonia price spikes"
+  ],
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "The stock has corrected sharply from its ₹230+ peak and is consolidating in the ₹100–140 range despite improving fundamentals.",
+    "fundamental_drivers": [
+      {
+        "reason": "Earnings growth visibility improving",
+        "evidence": "FY26 PAT ₹996 Cr vs ₹552 Cr in FY25; management-guided EBITDA/ton sustained at ~₹5,000",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Balance sheet leverage and weak FCF",
+        "evidence": "Debt ₹6,906 Cr; negative FCF in FY26",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Institutional profit booking",
+        "evidence": "FII and DII holdings down materially from FY25 peaks",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is pricing slightly BEHIND improving forward earnings but remains cautious due to leverage and cash-flow quality."
+  },
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock trades below ₹120 with no deterioration in earnings guidance",
+      "Positive surprise on cash flow or debt reduction"
+    ],
+    "exit": [
+      "Price exceeds ₹185 without corresponding earnings upgrade",
+      "Clear signs of sustained margin compression or promoter selling"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EPS of ~₹11 implies forward P/E of ~11.5x at current price, below historical and sector-adjusted fair multiple of ~14x",
+      "EV/EBITDA at current levels ~7.5–8x on FY27E vs justified 8.5–9x for an integrated fertilizer player with ~17% ROCE"
+    ],
+    "qualitative": [
+      "Consistent management execution, credible EBITDA/ton guidance and visible benefits from backward integration",
+      "Promoter stake increase signals confidence, partially offsetting institutional selling",
+      "Industry tailwinds from balanced fertilization push and NPK mix enrichment support medium-term earnings power"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T18:05:46",
+  "sector_prompt_used": "generic"
+}

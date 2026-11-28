@@ -1,0 +1,34 @@
+{
+  "growth_bucket": "medium",
+  "growth_score": 7,
+  "trajectory": "accelerating",
+  "bottom_line_outlook": "improving",
+  "revenue_growth_signal": "Revenue momentum is accelerating with Q3FY26 revenues up 23% YoY to ₹333 Mn and sequential growth driven by Specialty Cables, while KAVACH revenues await final approvals.",
+  "margin_signal": "Margins are inflecting positively with EBITDA turning positive at ₹27 Mn in Q3FY26 after multiple loss-making quarters, aided by operating leverage in cables and tapering of upfront KAVACH investments.",
+  "visibility_signal": "Strong visibility supported by a sizable order book of ~₹9,190 Mn as of Q3FY26, largely linked to KAVACH deployments and steady Specialty Cables demand.",
+  "management_confidence": "medium",
+  "guidance_track_record": "mostly_delivers",
+  "key_growth_drivers": [
+    "Large KAVACH order wins and impending final RDSO approval",
+    "Sustained growth in Specialty Cables across railways, defence, and private clients",
+    "Expansion into solar and EV cables following BIS approvals"
+  ],
+  "key_risks": [
+    "Delay or slippage in final RDSO approval for KAVACH Version 4.0",
+    "Margin volatility due to execution ramp-up and project-led revenue recognition",
+    "High dependence on Indian Railways-led capex cycle"
+  ],
+  "sector_tailwinds": [
+    "Government focus on railway safety modernization and KAVACH rollout",
+    "Union Budget support for infrastructure, renewable energy, and EV ecosystems"
+  ],
+  "red_flags": [],
+  "screener_insights_summary": "Screener metrics indicate meaningful installed and planned capacities across Specialty Cables and TCAS units with a large aggregated order book, though granular utilization and volume data are not disclosed.",
+  "overall_summary": "Quadrant Future Tek is transitioning from an investment-heavy phase to an execution-led growth cycle, evidenced by accelerating revenues and EBITDA turning positive in Q3FY26. The large KAVACH-linked order book provides multi-year growth visibility, but earnings remain sensitive to timing of final RDSO approvals and execution pace. Specialty Cables offer near-term stability while KAVACH acts as a step-change catalyst. Key risk remains regulatory and execution delays, while the key catalyst is swift monetization of the approved KAVACH backlog.",
+  "data_quality": "moderate",
+  "data_sources_used": [
+    "transcripts",
+    "ppts",
+    "screener_insights"
+  ]
+}

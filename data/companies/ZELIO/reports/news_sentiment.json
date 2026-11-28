@@ -1,0 +1,94 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Zelio E-Mobility Plans Three-Wheeler Expansion Under Tanga Brand",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "Zelio E-Mobility outlined plans to expand into the electric three-wheeler segment under its Tanga brand."
+    },
+    {
+      "title": "Zelio E-Mobility IPO Allotment Status",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The article provides details on IPO subscription levels and how investors can check allotment status."
+    },
+    {
+      "title": "Zelio E-Mobility IPO Jumps 19.5%; Lists at ₹154.90",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "Zelio E-Mobility shares listed at a 19.5% premium to the IPO issue price on debut."
+    },
+    {
+      "title": "Motilal Oswal buys 1.65% stake in Zelio E-Mobility for ₹9.8 crore",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Motilal Oswal acquired a 1.65% equity stake in Zelio E-Mobility for ₹9.8 crore."
+    },
+    {
+      "title": "Motilal Oswal Acquires 1.65% Stake in Zelio E-Mobility for ₹9.8Cr",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "A repeat report confirming Motilal Oswal’s purchase of a 1.65% stake in the company."
+    },
+    {
+      "title": "Zelio E-Mobility Limited Appoints Divyanshu Agarwal as Chief Executive Officer",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "Zelio E-Mobility appointed Divyanshu Agarwal as its new Chief Executive Officer post IPO."
+    },
+    {
+      "title": "Zelio E-Mobility Appoints Divyanshu Agarwal as CEO",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "The company formally announced the appointment of Divyanshu Agarwal as CEO."
+    },
+    {
+      "title": "Zelio E-Mobility appoints 26-year-old CA as CEO after IPO debut",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "BusinessLine reported that a 26-year-old chartered accountant, Divyanshu Agarwal, has taken over as CEO after the IPO."
+    },
+    {
+      "title": "We Focus On Building Long-Term Dealer Partnerships To Support Growing Mobility Needs",
+      "type": "management_statement",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Kunal Arya stated that Zelio is focusing on strengthening long-term dealer partnerships to support mobility demand."
+    },
+    {
+      "title": "Zelio E Mobility Limited Share Price Today",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "This article only tracks live share price movements without reporting any new company event."
+    }
+  ],
+  "key_themes": [
+    "Institutional investor stake acquisition",
+    "Post-IPO management transition",
+    "Electric three-wheeler expansion plans"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [
+    {
+      "person": "Kunal Arya",
+      "statement_summary": "Emphasised a strategy of building long-term dealer partnerships to meet growing mobility needs.",
+      "signal": "neutral"
+    }
+  ],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Upstox live share price article — market data only, no confirmed company development."
+  ],
+  "summary": "The news flow for Zelio E-Mobility is anchored by confirmed company events rather than analyst commentary. The most material positive signal is Motilal Oswal’s acquisition of a 1.65% stake, indicating institutional investor confidence post IPO. Management transition is complete with the appointment of a new CEO, which is neutral but important for execution going forward. Expansion plans into electric three-wheelers provide a medium-term growth narrative, though details on capex or timelines are not yet disclosed."
+}

@@ -1,0 +1,130 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The core annuity-led transformation thesis remains valid, but the near-term earnings and margin trajectory has weakened materially. Q4 FY26 profitability was sharply lower YoY (PAT down ~47% YoY), and OPM fell to 19%, well below the ~30% recovery assumed in the thesis. While management continues to invest aggressively in salesforce and technology (₹29 Cr employee cost, ₹10 Cr IT spend), the payback timeline is stretching, and the stock has already re-rated to ~24x depressed earnings, reducing margin of safety.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — revenue ₹188 Cr vs ₹177 Cr in Mar 2025 (+6.2% YoY), broadly in line with modest growth assumptions",
+    "margin_trend": "compressing — OPM declined to 19% in Mar 2026 vs 29% in Mar 2025 and 23% in Dec 2025",
+    "profit_growth_yoy": "PAT down ~47% YoY — ₹17 Cr in Mar 2026 vs ₹32 Cr in Mar 2025; EPS ₹0.63 vs ₹1.12",
+    "profit_growth_qoq": "PAT up ~21% QoQ — ₹17 Cr in Mar 2026 vs ₹14 Cr in Dec 2025; EPS ₹0.63 vs ₹0.46",
+    "surprise_factor": "Negative — margin erosion sharper than expected despite revenue growth",
+    "commentary": "Top-line growth was steady, but cost intensity overwhelmed operating leverage. The modest QoQ profit recovery does not offset the significant YoY deterioration, keeping earnings well below normalized expectations."
+  },
+  "annual_metrics": {
+    "roce_trend": "ROCE declined — FY26 ROCE ~9.0% vs mid-teens in FY25",
+    "roe_trend": "ROE declined — FY26 ROE ~7.3% vs ~15%+ historical average",
+    "debt_equity": "0.10 (FY26)",
+    "working_capital_days": "Not disclosed explicitly",
+    "cash_flow_from_operations": "Negative/weak trend — CFO has been volatile and weak post FY24 (latest detailed CFO not robust)",
+    "commentary": "Annual return ratios have fallen sharply, reflecting sub-scale returns from heavy investments. Balance sheet leverage remains low, but capital efficiency has deteriorated meaningfully."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "cautious",
+    "key_promise_tracker": [
+      {
+        "promise": "Accelerate annuity/distribution-led revenue growth",
+        "quarter_promised": "Q2 FY23 onwards",
+        "status": "on_track",
+        "evidence": "Distribution income grew ~10% in FY26; MF equity AUM grew to ₹17,092 Cr (Q3 FY26)"
+      },
+      {
+        "promise": "Operating leverage to improve margins post investment phase",
+        "quarter_promised": "Q2 FY24–Q2 FY26",
+        "status": "delayed",
+        "evidence": "OPM fell to 19% in Mar 2026; FY26 OPM ~24% vs ~38% in FY25"
+      }
+    ],
+    "new_developments": [
+      "Addition of ~700 employees (650 sales) in FY26",
+      "₹10 Cr IT transformation spend and ₹15 Cr incremental brand spend",
+      "DIFC private banking entity operational but revenue yet to commence"
+    ],
+    "red_flags": [
+      "Extended gestation for margin recovery despite multi-year investment cycle"
+    ],
+    "inconsistencies": [
+      "Repeated assertion of near-term operating leverage, but margins continue to trend down YoY"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — promoter stake at 38.47% (Mar 2026) vs >54% a year ago",
+    "institutional_trend": "mixed — DIIs sharply increased to ~9.9%, FIIs reduced to 1.87%",
+    "anchor_activity": "Rekha Jhunjhunwala holding stable at 7.2%",
+    "overall_signal": "Domestic institutions show confidence, but sharp promoter dilution remains an overhang."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Annuity/distribution pivot continues with steady MF AUM and SIP book growth"
+    ],
+    "at_risk_assumptions": [
+      "Timely margin recovery to 30%+",
+      "Normalized EPS recovery by FY27 without further dilution or cost overruns"
+    ],
+    "new_positives": [
+      "Improved MF net inflow market share (0.33 to 0.40)",
+      "DIFC platform opens optionality for higher-ticket NRI wealth"
+    ],
+    "new_negatives": [
+      "OPM at 19% is well below thesis expectations",
+      "Stock valuation has expanded despite earnings downgrade"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "Stock has rallied from sub-₹55 lows to ~₹74 but remains capped below the ₹95 high, reflecting optimism on long-term transformation but hesitation due to weak earnings.",
+    "fundamental_drivers": [
+      {
+        "reason": "Earnings compression despite revenue growth",
+        "evidence": "Mar 2026 PAT ₹17 Cr vs ₹32 Cr in Mar 2025; OPM 19%",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Rising cost base from hiring and tech investments",
+        "evidence": "₹29 Cr incremental employee cost and ~20% salesforce expansion in FY26",
+        "impact": "neutral"
+      },
+      {
+        "reason": "Low leverage balance sheet provides downside protection",
+        "evidence": "Debt/Equity ~0.10 in FY26",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Domestic institutional accumulation",
+        "evidence": "DII stake rose from <1% to ~9.9% by Mar 2026",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Promoter stake dilution perception",
+        "evidence": "Promoter holding dropped to 38.47% in Dec 2025 and stayed there",
+        "impact": "bearish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market is pricing in a medium-term recovery and annuity upside that is not yet visible in margins or ROE, leaving limited upside if execution slips further."
+  },
+  "updated_conviction": {
+    "score": "6",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "While the long-term annuity transition remains intact, the sharp margin and ROE erosion combined with a higher valuation warrants patience rather than fresh accumulation.",
+    "price_levels": {
+      "add_below": "60",
+      "trim_above": "90",
+      "stop_loss": "50"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Expect modest revenue growth with continued margin pressure; meaningful margin recovery unlikely before H2 FY27 as new hires mature.",
+    "key_monitorables": [
+      "Quarterly OPM recovery towards >25%",
+      "Financial product income crossing ₹75 Cr per quarter",
+      "Operating cash flow turning sustainably positive"
+    ],
+    "thesis_upgrade_trigger": "Sustained EBITDA margin >30% with visible operating leverage",
+    "thesis_downgrade_trigger": "OPM remains <25% for two more consecutive quarters"
+  },
+  "one_line_summary": "Revenue steady but margins and ROE deteriorated sharply; long-term annuity story intact but near-term execution risk rising — HOLD, add only on deep dips."
+}

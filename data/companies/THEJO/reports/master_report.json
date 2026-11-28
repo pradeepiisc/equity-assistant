@@ -1,0 +1,68 @@
+{
+  "investment_thesis": "Thejo Engineering Ltd offers a steady compounding story anchored in niche bulk material handling and O&M services, delivering ~12–13% revenue CAGR over five years with healthy ROCE of ~22% and low leverage (net debt/equity ~0.10). Margins have remained structurally stable in the 14–16% band, supported by an increasing services mix that cushions raw material volatility. Strong operating cash flow generation and disciplined balance sheet management underpin execution resilience, despite working-capital intensity. Ownership trends are supportive, with meaningful DII accumulation (>3%) and early-stage FII entry offsetting mild, orderly promoter dilution. At ₹1,579, the stock trades near fair value, with a base-case valuation of ~₹1,650 and upside toward ₹2,050 if margins and order inflows improve. The risk-reward favors accumulating on dips for medium-term investors seeking quality industrial compounding rather than deep value.",
+  "key_risks": [
+    {
+      "risk": "Working capital intensity",
+      "detail": "High receivables and cash conversion cycle (~168 days in FY25) can constrain free cash flow and elevate balance sheet risk if collections worsen.",
+      "severity": "high",
+      "source": "financial_snapshot"
+    },
+    {
+      "risk": "Valuation risk",
+      "detail": "At ~34x trailing P/E, the stock leaves limited margin of safety if growth or margins disappoint.",
+      "severity": "medium",
+      "source": "financial_snapshot"
+    },
+    {
+      "risk": "Cyclicality in mining/industrial capex",
+      "detail": "Order inflows are sensitive to mining and core industrial capex cycles, which could impact growth visibility.",
+      "severity": "medium",
+      "source": "valuation_agent"
+    },
+    {
+      "risk": "Overseas execution volatility",
+      "detail": "Overseas subsidiaries and logistics/geopolitical factors can lead to lumpy execution and margin swings.",
+      "severity": "medium",
+      "source": "valuation_agent"
+    },
+    {
+      "risk": "Promoter dilution over time",
+      "detail": "Gradual promoter holding decline (~0.8% over three years) without open-market buying warrants monitoring, though no distress signals are evident.",
+      "severity": "low",
+      "source": "shareholding_analysis"
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Order book acceleration",
+      "detail": "Disclosure or evidence of order book rising beyond ~3x revenue would materially improve growth visibility and valuation support.",
+      "timeline": "medium-term (3–12 months)"
+    },
+    {
+      "catalyst": "Margin expansion via services mix",
+      "detail": "Sustained EBITDA margins above 16% driven by higher O&M and technical services could re-rate earnings multiples.",
+      "timeline": "medium-term (3–12 months)"
+    },
+    {
+      "catalyst": "Improving cash conversion",
+      "detail": "Reduction in receivables and working-capital days would strengthen free cash flow and investor confidence.",
+      "timeline": "near-term (0–3 months)"
+    },
+    {
+      "catalyst": "Further institutional ownership increase",
+      "detail": "Additional DII/FII accumulation would reinforce governance and medium-term confidence.",
+      "timeline": "near-term (0–3 months)"
+    }
+  ],
+  "monitoring_triggers": [
+    "Receivables exceed 50% of revenue or working-capital days rise sharply",
+    "Two to three consecutive quarters of margin or execution miss",
+    "Sustained EBITDA margin above 16% with improving cash conversion",
+    "Disclosure of materially higher order book (>3x revenue)",
+    "Price crosses ₹2,050 fair value ceiling — trim position",
+    "Promoter selling accelerates beyond historical trend"
+  ],
+  "overall_rating": "Accumulate",
+  "action_recommendation": "Accumulate the stock on dips below ₹1,450–1,500, where risk-reward improves versus the ₹1,350–2,050 fair value range. Hold existing positions at current levels, as the stock is fairly valued with ~15% upside in the base-to-bull scenario. Add on evidence of margin expansion or order book scale-up; trim if price moves sustainably above ₹2,050 without commensurate earnings upgrades. Closely track working capital and cash flow trends.",
+  "fair_value_summary": "Fair value range is ₹1,350–2,050, with a base case around ₹1,650. Valuation is derived using a forward FY27E P/E multiple (22x base case) applied to expected EPS of ₹60–65."
+}

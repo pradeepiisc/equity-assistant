@@ -1,0 +1,78 @@
+{
+  "fair_value_low": 140,
+  "fair_value_high": 260,
+  "current_price": 173.0,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 27.2,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "22.6%",
+    "ebitda_margin_pct": "6.0%",
+    "roce_pct": "15.3%",
+    "roe_pct": "13.2%",
+    "net_de_ratio": "0.05",
+    "ocf_to_pat_ratio": "0.9x (5-year avg, volatile)",
+    "working_capital_days": "34 days (FY25)",
+    "order_book_or_visibility": "Medium-term revenue visibility driven by IFM annuity contracts; BSS visibility weakened due to client insourcing and shutdown of Avon",
+    "fy27e_revenue_cr": "₹3,300 Cr",
+    "fy27e_eps": "₹14.3",
+    "pe_applied": "10x (bear) to 18x (bull); 14x base",
+    "ev_ebitda_applied": "6.0x–8.0x"
+  },
+  "key_assumptions": [
+    "FY27E revenue growth of ~10% CAGR from FY25–FY27, driven primarily by IFM (10–14%) and flattish-to-low single digit BSS",
+    "EBITDA margins normalize around 6% with no structural improvement due to competitive intensity and mix",
+    "No major acquisitions or further large governance-related write-offs"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 260,
+      "probability": "30%",
+      "description": "BSS stabilizes by FY27, IFM sustains 14%+ growth, margins recover to ~6.5%, and market rewards earnings visibility with 18x forward P/E."
+    },
+    {
+      "name": "Base",
+      "fair_value": 200,
+      "probability": "50%",
+      "description": "IFM continues steady growth, BSS remains subdued but profitable, consolidated EPS ~₹14–15 with valuation at ~14x forward P/E."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 140,
+      "probability": "20%",
+      "description": "BSS deteriorates further, margins slip to ~5%, earnings miss persists and stock de-rates to ~10x forward P/E."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Further margin erosion in BSS due to AI-led disruption and client insourcing",
+    "Governance or control lapses similar to Avon leading to additional write-offs",
+    "Sustained FII disinterest limiting valuation re-rating despite earnings growth"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock trades below ₹155 without deterioration in IFM growth or balance sheet",
+      "Clear evidence of BSS stabilization over 2–3 consecutive quarters"
+    ],
+    "exit": [
+      "Price exceeds ₹260 without commensurate improvement in margins or growth",
+      "Renewed governance issues or sharp guidance cuts by management"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EPS estimated at ~₹14.3 based on ₹3,300 Cr revenue, 6% EBITDA margin, and low leverage",
+      "At current price ₹173, stock trades at ~12x FY27E EPS, in line with historical P/E and reflecting subdued growth outlook",
+      "EV/EBITDA of ~6.5x is undemanding but justified by structurally low margins and limited operating leverage"
+    ],
+    "qualitative": [
+      "IFM business provides annuity-like revenues with structural tailwinds from outsourcing and formalization, supporting downside protection",
+      "BSS segment has seen repeated guidance cuts, client losses, and governance issues, capping valuation multiples",
+      "Promoter holding increase and strong balance sheet provide confidence, but credibility with investors needs rebuilding before re-rating"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-11T16:30:59",
+  "sector_prompt_used": "generic"
+}

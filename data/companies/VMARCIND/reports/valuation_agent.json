@@ -1,0 +1,78 @@
+{
+  "fair_value_low": 1100,
+  "fair_value_high": 1650,
+  "current_price": 1386.1,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 19,
+  "valuation_method": "Forward P/E FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "order_book_cr": "Not disclosed (wires & cables business – retail/project driven)",
+    "order_book_to_revenue_x": "NA",
+    "order_intake_trend": "Stable",
+    "ebitda_margin_pct": "11%",
+    "capacity_utilisation_pct": "Not disclosed (likely 70–80% given sharp revenue ramp-up)",
+    "backward_integration_status": "Limited (no copper/aluminium backward integration)",
+    "rm_pass_through": "Partial",
+    "export_order_pct": "Low (<5%)",
+    "net_de_ratio": "0.74x",
+    "fy27e_revenue_cr": "₹2,200–2,300 Cr",
+    "fy27e_eps": "₹50–55",
+    "pe_multiple_applied": "22–30x"
+  },
+  "key_assumptions": [
+    "FY27 revenue growth of ~25% driven by housing, infra wiring, and power distribution capex",
+    "Operating margins remain stable at ~11% with partial raw material pass-through",
+    "No major equity dilution; debt increases in line with working capital needs"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 1650,
+      "probability": "30%",
+      "description": "Sustained 30%+ growth, improved brand premium in retail wires, margin expansion to 12–13%"
+    },
+    {
+      "name": "Base",
+      "fair_value": 1400,
+      "probability": "50%",
+      "description": "20–25% growth, stable margins, steady execution aligned with sector growth"
+    },
+    {
+      "name": "Bear",
+      "fair_value": 1100,
+      "probability": "20%",
+      "description": "Copper/PVC inflation without pass-through, slowdown in construction and infra demand"
+    }
+  ],
+  "key_risks_to_valuation": [
+    "High sensitivity to copper and PVC resin price volatility",
+    "Elevated promoter pledge (43%) impacting valuation comfort",
+    "Limited export exposure and lack of high-technology electrical products"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Correction towards ₹1,200–1,250 levels",
+      "Evidence of margin expansion or branded retail market share gains"
+    ],
+    "exit": [
+      "Sustained EBITDA margin below 10%",
+      "Debt-to-equity rising above 1x with weakening cash flows"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY26 revenue ₹1,797 Cr and PAT ₹100 Cr imply strong operating leverage",
+      "FY27E EPS of ₹50–55 supports fair P/E band of 22–30x for commodity wire & cable players",
+      "Current P/E ~34x already discounts near-term growth"
+    ],
+    "qualitative": [
+      "VMARCIND is a beneficiary of India’s power distribution, housing, and infra capex cycle, but lacks exposure to high-technology grid equipment (HVDC, GIS, FACTS)",
+      "Business remains largely commodity-oriented with limited differentiation versus premium cable peers",
+      "Strong ROE/ROCE are partly driven by leverage and working capital intensity, not structural moat"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T21:34:40",
+  "sector_prompt_used": "electrical_equipment"
+}

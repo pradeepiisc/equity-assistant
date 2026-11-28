@@ -1,0 +1,40 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~33% 3-year CAGR (FY22–FY25)",
+    "commentary": "Revenue has more than doubled from ₹50 Cr in FY22 to ₹119 Cr in FY25, indicating strong topline growth. Growth appears largely organic, driven by project execution, but quarterly numbers show lumpiness typical of EPC businesses. Recent TTM growth has moderated, suggesting some normalization."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "compressing",
+    "ebitda_margin_direction": "compressing",
+    "pat_margin_direction": "compressing",
+    "latest_ebitda_margin": "12%",
+    "commentary": "Operating margins peaked at ~21% in FY23–FY24 but declined sharply to 15% in FY25 and ~12% on a TTM basis. Margin pressure likely reflects higher input costs and competitive project pricing. PAT margins have followed a similar downtrend despite revenue growth."
+  },
+  "debt_situation": {
+    "net_debt_equity": 0.42,
+    "assessment": "manageable",
+    "commentary": "Debt-to-equity of 0.42 remains reasonable, with interest coverage comfortable at 7.6x. However, absolute borrowings have risen materially to ₹38 Cr by Sep-25, largely funding working capital. Continued debt-funded growth without cash flow improvement could increase risk."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "negative",
+    "fcf_generation": "weak",
+    "commentary": "Operating cash flows have been negative for three consecutive years despite reported profits. This indicates poor cash conversion driven by rising receivables and inventory. Free cash flow remains weak and growth is being financed through debt and equity."
+  },
+  "key_ratios": {
+    "pe_ratio": 22.3,
+    "pb_ratio": 2.6,
+    "roe": "19.9%",
+    "roce": "25.6%",
+    "debt_to_equity": 0.42,
+    "current_ratio": 2.76
+  },
+  "red_flags": [
+    "Consistently negative operating cash flow despite profit growth",
+    "Sharp increase in working capital cycle to 271 days in FY25",
+    "Declining operating margins over the last 4–5 quarters",
+    "Rising borrowings to support working capital needs",
+    "Highly lumpy revenue and margin profile typical of EPC projects"
+  ],
+  "summary": "Pratham EPC Projects has delivered strong revenue growth and maintains healthy accounting returns (ROE ~20%, ROCE ~26%). However, margin compression and persistently negative operating cash flows raise concerns about earnings quality. The balance sheet leverage is currently manageable, but rising working capital intensity is pushing up debt. Investors should closely monitor cash flow normalization and margin stability before taking a long-term buy view."
+}

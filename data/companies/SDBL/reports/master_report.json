@@ -1,0 +1,209 @@
+{
+  "investment_thesis": "Som Distilleries and Breweries Ltd (SDBL) is a fast-scaling regional alco‑bev player whose earnings compounding story is driven by beer‑led volume growth, steady geographic expansion, and selective IMFL premiumization. Revenue scaled from ₹365 Cr in FY22 to ₹1,443 Cr in FY25 (financial_snapshot), aided by capacity additions and strong market share in MP (~35–40%) and mid‑teens share in Karnataka and Odisha (transcript_analysis Q1FY23, Q2FY24). Management guided to ~₹1,600 Cr revenue in FY26 on H2 recovery and UP ramp (Q2FY26), though near‑term delivery credibility weakened after Karnataka excise shocks caused H1FY26 YoY decline (Q4FY25). EBITDA margins have stabilized at 12–13% versus earlier aspirations of 14–15%, reflecting a mature, realistic margin framework (Q4FY24), with occasional upside to 15% via glass optimization and mix (Q2FY26). The company is in an ‘accelerating but volatile’ growth phase — past hyper‑growth is moderating as regulatory risks rise, but capacity and brand momentum remain intact. Promoter stake has risen ~5 pp to 39.43% by Mar‑26 (shareholding_analysis), reinforcing long‑term confidence. At ~₹94 (19.8x P/E), the stock trades near base fair value (~₹100), implying the market largely prices in normalized growth but not a bull‑case re‑rating unless execution improves post‑FY26 (valuation_agent).",
+  "industry_and_market_position": {
+    "industry_overview": "The Indian beer and IMFL industry is ~350–400 mn cases annually and grows at ~8–9% structurally, driven by demographics, urbanization and gradual premiumization (transcript_analysis market_landscape). However, growth is uneven due to state‑level excise volatility, pricing controls and distribution regulations, making execution critical. Policy tailwinds such as retail expansion in MP coexist with abrupt excise hikes in states like Karnataka.",
+    "company_position": "SDBL is a value‑for‑money brewer with strong regional dominance, particularly in MP and improving positions in Karnataka and Odisha, leveraging distribution execution rather than advertising intensity (Q1FY23, Q2FY24). Barriers to entry stem from state licenses and capex, but brand moat remains weaker than national peers.",
+    "export_and_global": "Primarily domestic; management has repeatedly indicated limited export focus (transcript_analysis market_landscape).",
+    "competitive_threats": "Large peers (United Breweries, AB InBev, Carlsberg) possess superior brand power and regulatory influence (market_landscape). New state entrants and excise changes can quickly erode volumes, as seen in Karnataka FY25–FY26 (Q4FY25)."
+  },
+  "forward_revenue_path": {
+    "fy_current": {
+      "period": "FY26E",
+      "revenue_cr": 1600,
+      "basis": "Management commentary assuming H2 recovery and partial normalization (Q2FY26)."
+    },
+    "fy_next": {
+      "period": "FY27E",
+      "revenue_cr": 1650,
+      "basis": "Valuation agent base case with ~15% CAGR from FY25, factoring UP Phase 1 ramp (valuation_agent)."
+    },
+    "fy_next2": {
+      "period": "FY28E",
+      "revenue_cr": null,
+      "basis": null
+    },
+    "earnings_trajectory": "EBITDA margins are expected to stabilize around 12–13% as operating leverage offsets higher depreciation from capex (Q4FY24, valuation_agent). PAT/EPS growth should track revenue with modest expansion as interest costs ease, though volatility remains tied to beer volumes and regulation.",
+    "key_assumptions": [
+      "No prolonged regulatory shutdowns in core states (Karnataka, MP).",
+      "UP greenfield Phase 1 commissioned by June 2026 as guided (Q2FY26).",
+      "Raw material prices (glass, barley) remain stable enabling margin defense (Q2FY26).",
+      "IMFL contribution (~10–11%) continues gradual premiumization without heavy ad spend."
+    ],
+    "risk_to_estimates": "Further excise hikes or delayed UP commissioning could materially derail FY26–FY27 revenue realization (Q4FY25, valuation_agent)."
+  },
+  "sector_kpi_dashboard": [
+    {
+      "metric": "Revenue CAGR (3yr)",
+      "value": "≈23%",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "Reflects rapid post‑FY22 scaling versus industry growth of ~8–9%."
+    },
+    {
+      "metric": "EBITDA Margin",
+      "value": "12–13%",
+      "assessment": "adequate",
+      "trend": "stable",
+      "comment": "Below large peers but realistic and defendable per management guidance."
+    },
+    {
+      "metric": "ROCE",
+      "value": "18%",
+      "assessment": "adequate",
+      "trend": "improving",
+      "comment": "Indicates normalized returns post turnaround (financial_snapshot)."
+    },
+    {
+      "metric": "Net Debt/Equity",
+      "value": "≈0.23",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Comfortable leverage despite ongoing capex (Q2FY25)."
+    },
+    {
+      "metric": "Capacity Utilization",
+      "value": "70–80%",
+      "assessment": "adequate",
+      "trend": "stable",
+      "comment": "Leaves room for utilization‑led growth without immediate capex."
+    },
+    {
+      "metric": "OCF/PAT",
+      "value": "≈0.4",
+      "assessment": "weak",
+      "trend": "stable",
+      "comment": "Highlights working‑capital intensity and cash flow risk."
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Regulatory volatility",
+      "detail": "State excise hikes in Karnataka caused volume decline and guidance miss in FY26 (Q4FY25, Q2FY26).",
+      "severity": "high",
+      "source": "transcript_analysis Q4FY25, Q2FY26",
+      "mitigation": "Geographic diversification into UP, TN, Rajasthan to reduce single‑state dependence."
+    },
+    {
+      "risk": "Weak cash flow conversion",
+      "detail": "Operating cash flows lag profits due to duty‑paid structures and high working capital (financial_snapshot).",
+      "severity": "medium",
+      "source": "financial_snapshot, transcript_analysis Q4FY24",
+      "mitigation": "Scale benefits and disciplined capex pacing."
+    },
+    {
+      "risk": "Guidance credibility erosion",
+      "detail": "FY26 growth guidance (~18–22%) missed due to regulatory shocks, weakening short‑term confidence.",
+      "severity": "medium",
+      "source": "transcript_analysis Q4FY25",
+      "mitigation": "Shift to conservative, phased guidance."
+    },
+    {
+      "risk": "Competitive pressure",
+      "detail": "Large peers possess stronger brands and pricing power, limiting margin upside.",
+      "severity": "medium",
+      "source": "peer_comparison",
+      "mitigation": "Focus on value segment and regional execution."
+    },
+    {
+      "risk": "UP greenfield execution",
+      "detail": "₹350 Cr Phase 1 capex could strain returns if ramp‑up delays occur.",
+      "severity": "medium",
+      "source": "transcript_analysis Q4FY25, valuation_agent",
+      "mitigation": "Phased commissioning and internal accrual funding."
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "UP Phase 1 commissioning",
+      "detail": "New Farrukhabad brewery to add incremental capacity and de‑risk state concentration.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "Q2FY26"
+    },
+    {
+      "catalyst": "H2FY26 volume recovery",
+      "detail": "Normalization post Karnataka excise shock could restore YoY growth.",
+      "timeline": "near-term (0–3 months)",
+      "probability": "medium",
+      "source": "Q2FY26"
+    },
+    {
+      "catalyst": "IMFL premiumization traction",
+      "detail": "Mahavat and Woodpecker brands improving mix and margins.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "Q2FY25, news_sentiment"
+    }
+  ],
+  "technical_position": {
+    "price_vs_50dma": "Not available (50 DMA not provided)",
+    "price_vs_200dma": "Current price ~₹94 is marginally above DMA100 ₹93.7 — neutral to mildly bullish",
+    "dma_crossover": "not available",
+    "momentum_assessment": "Momentum is neutral; stock is consolidating near long‑term averages, suggesting fundamentals will drive next move rather than technical breakout.",
+    "price_vs_52w": "Mid‑range between 52‑week high and low (exact data not provided)."
+  },
+  "decision_framework": {
+    "invest_more_triggers": [
+      "Price falls below ₹80 (≈20% below base fair value ₹100) without deterioration in revenue or margins.",
+      "Confirmed commissioning of UP Phase 1 by June 2026.",
+      "Two consecutive quarters of YoY revenue growth resumption post FY26 disruption.",
+      "OCF/PAT improves above 0.7 indicating cash flow normalization."
+    ],
+    "stay_invested_reasons": [
+      "Promoter stake increased to 39.43%, signalling confidence (shareholding_analysis).",
+      "Revenue base scaled materially post‑FY22 with sustained regional share gains (Q1FY23, Q2FY24).",
+      "Balance sheet leverage remains comfortable at ~0.23 D/E (financial_snapshot).",
+      "Valuation near fair value limits downside barring shock (valuation_agent)."
+    ],
+    "partial_exit_triggers": [
+      "EBITDA margin drops below 11% for two consecutive quarters.",
+      "FY26 revenue misses ₹1,500 Cr materially (>10%).",
+      "Price trades above ₹130 without earnings upgrade (valuation_agent).",
+      "Promoter stake reduction or pledging."
+    ],
+    "complete_exit_triggers": [
+      "Major regulatory shutdown or excise shock causing >25% revenue miss versus guidance.",
+      "UP greenfield materially delayed beyond FY27 with rising leverage.",
+      "Governance red flag such as auditor qualification or adverse related‑party finding."
+    ]
+  },
+  "monitoring_triggers": [
+    "Quarterly YoY revenue growth >10%.",
+    "EBITDA margin sustained within 12–13%.",
+    "OCF turning positive on trailing 12‑month basis.",
+    "Net debt/equity remaining below 0.4.",
+    "UP project milestone updates each quarter.",
+    "State‑wise volume disclosures, especially Karnataka and MP.",
+    "Promoter shareholding changes each quarter."
+  ],
+  "overall_rating": "Accumulate",
+  "action_recommendation": "Hold current positions and accumulate gradually on dips. Add meaningfully if price corrects to ₹75–80 while fundamentals remain intact. Begin trimming if price exceeds ₹125–130 without corresponding earnings upgrades. The next 1–2 quarters’ volume recovery and UP commissioning clarity are key events that could shift the view more decisively. Fair value range remains ₹60–132 with a base around ₹100 (valuation_agent).",
+  "fair_value_summary": "Fair value range of ₹60–132 derived from forward P/E and EV/EBITDA; base case ~₹100 assuming FY27 EPS ~₹5 and 20x multiple (valuation_agent).",
+  "transcript_evidence_map": [
+    {
+      "conclusion": "Revenue scaled sharply post‑FY22 via capacity and distribution.",
+      "supporting_evidence": "Revenue rose from ₹365 Cr FY22 to ₹1,443 Cr FY25.",
+      "quarter_source": "financial_snapshot"
+    },
+    {
+      "conclusion": "Margin guidance realistically reset to 12–13%.",
+      "supporting_evidence": "Management revised margin expectations downward and maintained 12–13% range.",
+      "quarter_source": "Q4FY24"
+    },
+    {
+      "conclusion": "FY26 growth guidance credibility weakened.",
+      "supporting_evidence": "Guided 18–22% growth but H1FY26 revenue declined YoY due to Karnataka excise.",
+      "quarter_source": "Q4FY25"
+    },
+    {
+      "conclusion": "UP greenfield is key medium‑term catalyst.",
+      "supporting_evidence": "Phase 1 ₹350 Cr, commissioning expected by June 2026.",
+      "quarter_source": "Q2FY26"
+    },
+    {
+      "conclusion": "Promoter confidence is high.",
+      "supporting_evidence": "Promoter stake increased ~5 pp to 39.43%.",
+      "quarter_source": "shareholding_analysis"
+    }
+  ]
+}

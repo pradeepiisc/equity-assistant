@@ -1,0 +1,84 @@
+{
+  "fair_value_low": 32,
+  "fair_value_high": 60,
+  "current_price": 35.0,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 43,
+  "valuation_method": "Forward P/E FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_mix": "Yarn 0% / Fabric 65% / Garment 20% / Branded 15%",
+    "realisation_trend": "Improving",
+    "cotton_cost_trend": "Stable",
+    "ebitda_margin_pct": "5.5–6.0% (FY27E)",
+    "export_revenue_pct": "~20%",
+    "branded_revenue_pct": "~15%",
+    "working_capital_days": "~150–165 days",
+    "capacity_utilisation_pct": "Not disclosed; implied moderate (~65–70%)",
+    "pli_status": "Not a beneficiary / no disclosure",
+    "fy27e_revenue_cr": "₹580–600 Cr",
+    "fy27e_eps": "₹5.8–6.2",
+    "pe_multiple_applied": "10–14x"
+  },
+  "key_assumptions": [
+    "Revenue CAGR of ~6–7% over FY25–FY27, driven by steady domestic fabric demand and gradual scale-up in garments",
+    "EBITDA margin improves modestly to ~6% due to better operating leverage and branded mix, offset by input volatility",
+    "Interest costs remain elevated but stable as working-capital borrowing normalises",
+    "No major dilution or aggressive capex; growth funded largely through internal accruals and working capital lines"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 60,
+      "probability": "30%",
+      "description": "Cotton/polyester prices soften ~10–15%, branded and garment share rises above 20%, export growth accelerates (US/EU sourcing shift), EBITDA margin reaches ~7%. Market re-rates stock to ~14x FY27E EPS."
+    },
+    {
+      "name": "Base",
+      "fair_value": 45,
+      "probability": "50%",
+      "description": "Cotton prices remain range-bound, domestic demand steady, margins hold at ~6%, earnings grow mid-single digit. Valuation sustains at ~11–12x FY27E EPS."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 32,
+      "probability": "20%",
+      "description": "Input cost spike and weak discretionary demand compress margins back to ~4.5–5%, working capital stretches further. Market assigns only ~7–8x P/E."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Persistently weak operating cash flows and rising inventory leading to higher leverage",
+    "Sharp cotton or synthetic yarn price inflation without commensurate price hikes",
+    "Domestic apparel demand slowdown or loss of distributor/retailer traction",
+    "Limited export penetration reduces benefit from global sourcing shifts"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Evidence of working capital discipline and positive operating cash flow",
+      "Increase in branded/garment revenue share beyond 20%",
+      "Softening trend in cotton and polyester prices"
+    ],
+    "exit": [
+      "Working capital days consistently above 170 with higher debt",
+      "EBITDA margin falls below 4.5% for multiple quarters",
+      "Aggressive debt-funded expansion or equity dilution"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY25 EPS ₹6.69; normalised TTM EPS ~₹4.6 reflects margin volatility",
+      "FY27E EPS estimated at ~₹6 driven by ~6% revenue CAGR and modest margin expansion",
+      "Applied 10–14x forward P/E, appropriate for low-growth, fabric-led textile company with limited branding",
+      "Current valuation at ~7.6x P/E and ~0.6x P/B discounts cash-flow and working-capital risks"
+    ],
+    "qualitative": [
+      "Siyaram has a long-standing franchise in blended fabrics and menswear, providing demand stability but limited pricing power",
+      "Gradual shift toward garments and branded textiles is margin-accretive but still sub-scale",
+      "Lack of export and technical textile exposure caps re-rating potential versus higher-quality peers",
+      "Balance sheet is leveraged but not distressed; key swing factor is cash-flow conversion rather than accounting profitability"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-03-16T20:30:09",
+  "sector_prompt_used": "textiles"
+}

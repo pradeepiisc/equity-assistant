@@ -1,0 +1,18 @@
+{
+  "symbol": "IWARE",
+  "name": "Iware Supplychain Services Ltd",
+  "exchange": "NSE",
+  "screener_url": "https://www.screener.in/company/IWARE/",
+  "industry_tag": "",
+  "business_description": "Iware Supplychain Services Ltd provides third-party logistics and supply chain services, helping clients store, handle, and move goods efficiently. It earns revenue by offering contracted services such as warehousing, transportation, and end-to-end logistics management rather than by selling physical products.",
+  "key_products": [
+    "Warehousing & storage services",
+    "Transportation and integrated logistics services"
+  ],
+  "input_sensitivity": "Cost risks include fuel prices for transportation, labour costs for warehouse operations, and interest rates affecting working capital given rising debtor days. Revenue demand is directly driven by overall trade, manufacturing, and consumption volumes, as clients increase or cut logistics outsourcing based on goods movement and inventory throughput.",
+  "output_industries": [
+    "Logistics & Supply Chain (3PL / Warehousing)"
+  ],
+  "output_note": "Manufacturers, traders, and distributors directly pay the company for warehousing, transportation, and integrated supply chain management services.",
+  "fetched_date": "2026-06-26T21:35:04.300423"
+}

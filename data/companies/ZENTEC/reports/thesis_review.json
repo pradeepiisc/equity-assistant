@@ -1,0 +1,131 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The core long-term thesis (IP-led defence simulator and anti-drone moat) remains intact, but near-term execution has weakened further post-results. Q4 FY26 (Mar 2026) revenue fell 45% YoY and margins compressed to 28% OPM, directly contradicting expectations of stabilisation in FY26. While order book recovery and product launches support FY27 optimism, valuation remains stretched (P/E 72.8) without earnings acceleration, weakening the tactical case.",
+  "results_assessment": {
+    "quarter": "Mar 2026 (Q4 FY26)",
+    "revenue_vs_expectation": "missed — ₹178 Cr vs implicit quarterly run-rate of ~₹150–175 Cr needed for FY26E ₹600 Cr; flat QoQ but sharply below prior year",
+    "margin_trend": "compressing — OPM 28% in Mar 2026 vs 42% in Mar 2025 and 37% in Dec 2025",
+    "profit_growth_yoy": "Net profit down 59% YoY — ₹47 Cr in Mar 2026 vs ₹114 Cr in Mar 2025; EPS ₹3.49 vs ₹11.19",
+    "profit_growth_qoq": "Net profit down 16% QoQ — ₹47 Cr in Mar 2026 vs ₹56 Cr in Dec 2025; EPS ₹3.49 vs ₹6.07",
+    "surprise_factor": "Negative — sharper-than-expected margin compression despite stable QoQ revenue",
+    "commentary": "The quarter confirms revenue lumpiness and execution delays highlighted earlier, but margin slippage to sub-30% OPM is a negative deviation from the ~35% structural assumption. Results quality is weaker than expected for a year-end quarter."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 16.2% vs FY25 ~18% (declining, annual)",
+    "roe_trend": "FY26 ROE 10.7% vs FY25 ~16–18% (declining, annual)",
+    "debt_equity": "0.01 (FY26)",
+    "working_capital_days": "Not explicitly disclosed; balance sheet shows elevated other assets ₹1,900 Cr vs ₹1,830 Cr in FY25, indicating WC intensity",
+    "cash_flow_from_operations": "FY26 CFO +₹245 Cr vs FY25 -₹146 Cr (improved but volatile)",
+    "commentary": "Annual profitability ratios declined due to lower revenue base, though net cash and debt-free status remain strong. Cash flow recovery in FY26 is positive but not yet consistent."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Maintain high EBITDA margins despite revenue volatility",
+        "quarter_promised": "Q2 FY26",
+        "status": "delayed",
+        "evidence": "OPM fell to 28% in Mar 2026 vs guided ~35% (quarterly results)"
+      },
+      {
+        "promise": "Order book recovery post procurement delays",
+        "quarter_promised": "Q2–Q3 FY26",
+        "status": "delivered",
+        "evidence": "Order book rose to ₹1,082.76 Cr (Dec 2025) and ₹1,427 Cr (Jan 2026 update)"
+      }
+    ],
+    "new_developments": [
+      "Launch of advanced anti-drone systems with hard-kill options and wider frequency dominance",
+      "Entry into UGV (Vrishabh), anti-drone simulators, cyber security suite, and CIWS systems",
+      "Management commentary indicates anti-drone demand outlook has doubled post recent wars"
+    ],
+    "red_flags": [
+      "No clear near-term revenue or quarterly execution guidance despite strong product narrative"
+    ],
+    "inconsistencies": [
+      "Strong confidence on future demand contrasts with continued weak quarterly execution and margin pressure"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — 48.51% in Mar 2026 vs 55.07% in Mar 2024",
+    "institutional_trend": "bullish — DIIs increased to 10.06% from 7.86% QoQ; FIIs stable ~6%",
+    "anchor_activity": "Motilal Oswal Long Term Equity Fund increased stake from 4.36% to 5.96%",
+    "overall_signal": "Institutions are accumulating selectively, offsetting promoter dilution concerns."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "High-IP products continue to command strong margins structurally (still 28–37% range)",
+      "Balance sheet strength with net cash and negligible debt"
+    ],
+    "at_risk_assumptions": [
+      "EBITDA margin sustainability above 35% every quarter",
+      "FY26 as only a ‘muted’ year rather than a weak one"
+    ],
+    "new_positives": [
+      "Expanded anti-drone portfolio with hard-kill and simulator offerings",
+      "Order book rebound entering FY27"
+    ],
+    "new_negatives": [
+      "Sharp YoY decline in Q4 revenue and profit",
+      "Margin compression at quarter-end"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "decreasing_with_floor",
+    "trend_summary": "The stock has corrected from the ₹2,268 peak to ~₹1,555 and is ~6% below the investor’s cost, suggesting downside pressure but some support above ₹1,200.",
+    "fundamental_drivers": [
+      {
+        "reason": "Sharp earnings decline in latest quarter",
+        "evidence": "Q4 FY26 revenue -45% YoY; PAT -59% YoY",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Margin compression below structural expectations",
+        "evidence": "OPM 28% in Mar 2026 vs 42% in Mar 2025",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Strong order book and cash position provide downside support",
+        "evidence": "Order book ₹1,427 Cr (Jan 2026); net cash >₹1,100 Cr",
+        "impact": "neutral"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Defence sector remains in favour structurally",
+        "evidence": "Management commentary on increased global and domestic defence focus",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Valuation de-rating from peak multiples",
+        "evidence": "Stock P/E still high at 72.8 despite earnings decline",
+        "impact": "bearish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market is still pricing in FY27–FY28 execution and anti-drone upside, but current fundamentals do not yet reflect this optimism, leaving valuation ahead of near-term earnings."
+  },
+  "updated_conviction": {
+    "score": "5",
+    "previous_action_recommendation": "Reduce / Trim",
+    "updated_action": "Hold",
+    "action_rationale": "Despite weak Q4 results, the order book recovery, institutional accumulation, and strategic positioning in anti-drone systems argue against aggressive exit at current corrected prices. However, lack of earnings acceleration limits upside, justifying only a hold.",
+    "price_levels": {
+      "add_below": "₹1,000",
+      "trim_above": "₹1,450",
+      "stop_loss": "₹1,200"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue likely to remain modest in early FY27 with gradual pickup as order execution begins; margins expected to normalise back toward low-30s.",
+    "key_monitorables": [
+      "Quarterly revenue crossing ₹200 Cr",
+      "Sustained OPM recovery above 33%",
+      "Order execution pace from ₹1,400+ Cr order book"
+    ],
+    "thesis_upgrade_trigger": "Clear evidence of execution with two consecutive quarters of >₹200 Cr revenue and stable margins",
+    "thesis_downgrade_trigger": "Further margin compression below 30% or renewed order intake slowdown"
+  },
+  "one_line_summary": "Q4 FY26 saw a sharp YoY earnings decline and margin compression; long-term defence thesis intact but tactically weak — hold and wait for execution-led recovery."
+}

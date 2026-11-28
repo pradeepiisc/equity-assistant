@@ -1,0 +1,78 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The latest reported quarter (Dec 2025) shows a sharp margin compression with OPM falling to 26.76% from 39.25% YoY and 43.40% QoQ, breaching the thesis monitoring trigger of sustained EBITDA margin below 30%. While revenue grew strongly YoY (+70%), profitability did not scale proportionately, with PAT up only ~7% YoY. Cash flow conversion remains structurally weak (FY25 CFO/OP at 46%), and working capital volatility persists, increasing execution risk. Overall, growth visibility remains, but quality of earnings has weakened versus the original thesis expectations.",
+  "results_assessment": {
+    "quarter": "Dec 2025",
+    "revenue_vs_expectation": "met — revenue of ₹24.51 Cr vs ₹14.42 Cr in Dec 2024 (+70% YoY), broadly aligned with high-growth trajectory assumed in thesis",
+    "margin_trend": "compressing — OPM declined to 26.76% in Dec 2025 vs 39.25% in Dec 2024 and 43.40% in Sep 2025",
+    "profit_growth_yoy": "PAT grew marginally — ₹3.63 Cr in Dec 2025 vs ₹3.40 Cr in Dec 2024 (~7% YoY growth); EPS ₹0.59 vs ₹0.55",
+    "profit_growth_qoq": "sharp decline — PAT fell from ₹9.38 Cr in Sep 2025 to ₹3.63 Cr in Dec 2025 (-61% QoQ); EPS ₹1.53 to ₹0.59",
+    "surprise_factor": "Negative — despite strong YoY revenue growth, margins collapsed and profits declined sharply QoQ",
+    "commentary": "Top-line growth remains robust, but the quarter exposes operating leverage risks, with expenses rising faster than revenues. Profit volatility and margin compression raise concerns on sustainability of 40%+ OPM assumed earlier."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE at ~49% vs ~45% in FY24 (annual, improvement)",
+    "roe_trend": "FY25 ROE at ~52% vs ~55% 3-year average (broadly stable at high levels)",
+    "debt_equity": "0.41x (FY25), up from lower levels in earlier years",
+    "working_capital_days": "FY25 at 44 days vs -15 days in FY24 (deterioration)",
+    "cash_flow_from_operations": "FY25 CFO positive at ₹9 Cr but still trailing PAT; CFO/OP at 46%",
+    "commentary": "Annual profitability ratios remain optically strong, but balance sheet leverage and working capital volatility have increased, diluting the quality of returns."
+  },
+  "management_consistency": {
+    "guidance_delivery": "no_prior_guidance",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [],
+    "new_developments": [],
+    "red_flags": [
+      "No management commentary or forward guidance available despite heightened volatility in margins",
+      "Rising interest cost in latest quarter (₹1.20 Cr vs ₹0.51 Cr QoQ)"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — promoters at 71.29%",
+    "institutional_trend": "neutral — FIIs at 6.70% and DIIs at 2.63%, no clear accumulation trend",
+    "anchor_activity": "Presence of known investors like Mukul Mahavir Agrawal (3.43%) and Sanshi Fund-I (2.17%), but no disclosed recent change",
+    "overall_signal": "Smart money remains invested but there is no evidence of incremental institutional buying post results."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Strong demand-led revenue growth in IVF and women's health segment"
+    ],
+    "at_risk_assumptions": [
+      "Sustained 35–40%+ operating margins",
+      "Clean operating cash flow conversion in line with PAT"
+    ],
+    "new_positives": [
+      "Revenue scale-up continues at a rapid pace on a YoY basis"
+    ],
+    "new_negatives": [
+      "Sharp margin compression below 30%",
+      "High QoQ earnings volatility",
+      "Rising debt and interest costs"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": "5",
+    "previous_action_recommendation": "Accumulate on dips within ₹70–₹125 fair value band",
+    "updated_action": "Hold",
+    "action_rationale": "While long-term growth prospects remain intact, the latest quarter materially weakens confidence in margin sustainability and earnings quality. With the stock trading at ~40x P/E, there is limited margin of safety until profitability stabilizes.",
+    "price_levels": {
+      "add_below": "90",
+      "trim_above": "125",
+      "stop_loss": "75"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Expect continued revenue growth but near-term margins likely to remain volatile unless cost controls improve",
+    "key_monitorables": [
+      "OPM recovery above 30% on a sustained basis",
+      "CFO exceeding PAT for at least one full year",
+      "Debt-to-equity remaining below 0.5x"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of >30% OPM with stable QoQ PAT growth and improved cash conversion",
+    "thesis_downgrade_trigger": "Another quarter of sub-30% margins or rising debt beyond 0.5x D/E"
+  },
+  "one_line_summary": "Strong revenue growth but sharp margin compression and profit volatility weaken the thesis — maintain HOLD and await margin stability before adding."
+}

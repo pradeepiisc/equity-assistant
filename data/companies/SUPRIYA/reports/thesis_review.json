@@ -1,0 +1,103 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "Q3 FY26 results were largely in line with management guidance, with revenue growth at 11% YoY and EBITDA margins sustained at ~35%, validating the core margin-led API thesis. While growth remains back-ended (9MFY26 revenue +8% YoY vs ~20% full-year guidance), management has consistently reiterated confidence in a strong Q4 recovery driven by new launches and Ambernath commercialization. Balance sheet strength, backward integration (74% of revenues), and CDMO optionality remain intact, though near-term growth visibility is still execution-dependent.",
+  "results_assessment": {
+    "quarter": "Dec 2025 (Q3 FY26)",
+    "revenue_vs_expectation": "met — revenue ₹206 Cr vs ₹186 Cr in Dec 2024 (+11% YoY), broadly in line with moderated quarterly run-rate implied by FY26E ₹830 Cr",
+    "margin_trend": "stable — OPM 35% in Q3 FY26 vs 36% in Q2 FY26 and ~36% in Dec 2024",
+    "profit_growth_yoy": "Net profit ₹50 Cr vs ₹47 Cr in Dec 2024 (+6% YoY); EPS ₹6.17 vs ₹5.81",
+    "profit_growth_qoq": "Flat — Net profit ₹50 Cr vs ₹50 Cr in Sep 2025; EPS ₹6.17 vs ₹6.27",
+    "surprise_factor": "Negative: revenue growth moderated to low-double digits despite recovery narrative; Positive: margins held firm despite lower operating leverage",
+    "commentary": "Results reflect steady but unspectacular execution. Growth remains back-ended, but margin resilience and export traction support earnings stability. No negative surprises on balance sheet or costs."
+  },
+  "annual_metrics": {
+    "roce_trend": "ROCE 27.5% (TTM) vs ~28% in FY25 — broadly stable (annual)",
+    "roe_trend": "ROE 20.8% (TTM) vs ~22.6% FY25 — marginal moderation (annual)",
+    "debt_equity": "0.00 (debt-free)",
+    "working_capital_days": "FY25 ~158 days vs FY24 ~124 days — elevated (annual)",
+    "cash_flow_from_operations": "FY25 CFO ₹165 Cr — positive and improving vs FY24 ₹113 Cr",
+    "commentary": "Annual financial health remains strong with high returns and zero leverage, though working capital intensity remains a watch point."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Return to growth after Q1 FY26 disruption",
+        "quarter_promised": "Q2 FY26",
+        "status": "delivered",
+        "evidence": "Revenue rebounded to ₹200 Cr in Q2 FY26 (+38% QoQ)"
+      },
+      {
+        "promise": "Maintain EBITDA margins at 33–35%",
+        "quarter_promised": "FY26",
+        "status": "delivered",
+        "evidence": "Q3 FY26 EBITDA margin ~35%"
+      },
+      {
+        "promise": "Ambernath commercial contribution from Q4 FY26",
+        "quarter_promised": "Q4 FY26",
+        "status": "on_track",
+        "evidence": "Facility ready for capitalization in Q4 FY26 (Q3 FY26 call)"
+      }
+    ],
+    "new_developments": [
+      "Launch of cardiovascular and ADHD APIs in Q3 FY26",
+      "Liquid anesthetics commercialized with steady monthly supplies",
+      "Ambernath facility ready for capitalization in Q4 FY26"
+    ],
+    "red_flags": [
+      "9MFY26 revenue growth only 8% YoY, increasing dependence on Q4 execution"
+    ],
+    "inconsistencies": [
+      "Repeated reliance on 'strong Q4' narrative despite two consecutive quarters of sub-15% YoY growth"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 68.30%",
+    "institutional_trend": "neutral — FIIs at 5.16% (down slightly QoQ), DIIs up to 5.70%",
+    "anchor_activity": "Cohesion increased stake to 2.98% in Mar 2026",
+    "overall_signal": "No institutional capitulation; selective long-only funds accumulating, indicating cautious confidence."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "EBITDA margin sustainability at ~35%",
+      "Backward integration supporting cost structure",
+      "Debt-free balance sheet"
+    ],
+    "at_risk_assumptions": [
+      "Ability to consistently deliver ~20% annual revenue growth without lumpiness"
+    ],
+    "new_positives": [
+      "Multiple new product launches (CV, ADHD, anesthetics)",
+      "Ambernath facility ready for commercialization"
+    ],
+    "new_negatives": [
+      "Growth moderation to low-double digits in Q3 FY26",
+      "Working capital remains elevated"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "While the long-term thesis remains intact, near-term growth is still back-ended and execution-heavy. At ~30x trailing earnings, the stock does not yet offer a clear margin of safety to add aggressively until Q4 delivery and Ambernath revenues are visible.",
+    "price_levels": {
+      "add_below": "600",
+      "trim_above": "980",
+      "stop_loss": "520"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Q4 FY26 expected to show stronger YoY growth driven by new API launches and initial Ambernath/CDMO revenues, with margins maintained in the 33–35% band.",
+    "key_monitorables": [
+      "Q4 FY26 revenue ≥₹230 Cr (to validate 20% FY26 growth)",
+      "Commercial revenue disclosure from Ambernath facility",
+      "Working capital days trending below 150"
+    ],
+    "thesis_upgrade_trigger": "Clear evidence of Ambernath revenue ramp-up plus quarterly revenue run-rate >₹230 Cr",
+    "thesis_downgrade_trigger": "Failure to deliver strong Q4 growth or EBITDA margin falling below 32%"
+  },
+  "one_line_summary": "Q3 FY26 results were in-line with stable margins but moderate growth; thesis intact — hold and look to add only on deeper dips below ₹600."
+}

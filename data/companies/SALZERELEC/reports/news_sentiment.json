@@ -1,0 +1,95 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Salzer Electronics jumps 14.76% on high-voltage device patent",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Salzer Electronics received a patent for a high-voltage device, triggering a sharp share price jump of nearly 15%."
+    },
+    {
+      "title": "Here's why Salzer Electronics shares are up 16% on very high volumes",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The stock surged around 16% on heavy volumes following news related to the company’s high-voltage device patent."
+    },
+    {
+      "title": "Earnings working against Salzer Electronics Limited's share price",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "An analyst-style article argues that recent earnings trends are a headwind for the stock, without citing a new company event."
+    },
+    {
+      "title": "Individual investors among largest stockholders hit after 11% price drop",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article discusses shareholding patterns and a recent price decline, with no new operational or corporate development."
+    },
+    {
+      "title": "We think Salzer Electronics is taking some risk with its debt",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "An opinion piece highlights perceived balance-sheet risk, based on analyst interpretation rather than a new disclosure."
+    },
+    {
+      "title": "Salzer Electronics Q3FY26 results and management earnings call insights",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "Salzer Electronics reported its Q3FY26 financial results and held an earnings call with management commentary."
+    },
+    {
+      "title": "Salzer Electronics Ltd shows mixed technical signals amid mild momentum shift",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article focuses on technical indicators and price momentum without any fundamental company update."
+    },
+    {
+      "title": "Salzer Electronics Ltd is rated Sell",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "A Markets Mojo report assigns a Sell rating, reflecting a technical or model-driven view rather than a company event."
+    },
+    {
+      "title": "Salzer Electronics Board Meeting scheduled to approve FY26 audited results and dividend proposal",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The company announced a board meeting on May 23, 2026 to approve FY26 audited results and consider a dividend."
+    },
+    {
+      "title": "Salzer Electronics Ltd is rated Sell",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Another Markets Mojo note reiterates a Sell rating with no new factual development."
+    }
+  ],
+  "key_themes": [
+    "intellectual property development",
+    "new product innovation in high-voltage devices",
+    "quarterly financial results disclosure",
+    "board-level decisions on dividends"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Growing demand for high-voltage and electrical control equipment",
+    "Increased emphasis on indigenous technology and patented products in electrical manufacturing"
+  ],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Simplywall.st earnings headwind article — analyst interpretation, no new company event",
+    "Simplywall.st debt risk commentary — balance-sheet opinion without new disclosure",
+    "Markets Mojo Sell ratings — technical/quant-based recommendations, no confirmed event",
+    "Markets Mojo technical signals article — price-action based analysis only"
+  ],
+  "summary": "The recent news flow for Salzer Electronics is driven primarily by a confirmed high-voltage device patent, which led to a sharp surge in the stock price and represents a meaningful positive company event. The company has also reported Q3FY26 results and scheduled a board meeting to approve audited FY26 numbers and consider a dividend, indicating normal corporate progress. Most negative or cautious commentary in the period comes from analyst and technical opinion pieces rather than confirmed adverse events. Overall, factual news is limited but skewed positively due to the patent-related development."
+}

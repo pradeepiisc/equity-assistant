@@ -1,0 +1,34 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "Peer valuation data has not been provided, limiting a direct relative assessment. Northern Arc trades at ~12.6–13.1x P/E with ~1.1x P/B (price ₹242 vs book ₹227), which appears reasonable for an NBFC with ~11% ROE. In absence of peers, valuation looks broadly fair rather than stretched."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available (peer data missing)",
+    "earnings_growth_rank": "not available (peer data missing)",
+    "commentary": "Standalone growth is strong, with revenue rising from ₹1,306 Cr in FY23 to ₹2,557 Cr TTM (~40%+ CAGR over FY23–TTM). PAT grew from ₹242 Cr (FY23) to ₹309 Cr TTM, though growth moderated in FY25. Relative growth positioning versus peers cannot be assessed without comparative data."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available (peer data missing)",
+    "pat_margin_rank": "not available (peer data missing)",
+    "roe_rank": "not available (peer data missing)",
+    "commentary": "Financing margins have trended down from ~25–28% historically to ~16–17% TTM, indicating some margin pressure. ROE at ~10.8% is modest and below best-in-class NBFC levels, but has been broadly stable. Relative efficiency versus peers cannot be ranked due to missing data."
+  },
+  "competitive_position": {
+    "moat_assessment": "moderate moat",
+    "key_differentiators": [
+      "Focus on diversified, under-penetrated MSME and retail credit segments",
+      "Strong balance sheet expansion with assets growing to ₹14,362 Cr (Sep 2025)",
+      "Consistent profitability across cycles, despite margin compression"
+    ],
+    "threats_from_peers": [
+      "Larger NBFCs and banks with lower cost of funds",
+      "Fintech-led lenders targeting the same MSME segments",
+      "Competitive pressure leading to further margin compression"
+    ]
+  },
+  "summary": "Due to the absence of explicit peer data, a strict peer comparison is not possible. On a standalone basis, Northern Arc Capital shows strong revenue growth, stable profitability, and a moderate ROE profile, trading at reasonable valuation multiples (~13x P/E, ~1.1x P/B). Margins have compressed, which may cap near-term rerating potential. Investors may prefer Northern Arc for steady growth exposure in MSME lending, but valuation comfort versus peers cannot be conclusively established without comparative benchmarks."
+}

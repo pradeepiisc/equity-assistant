@@ -1,0 +1,34 @@
+{
+  "growth_bucket": "high",
+  "growth_score": 8,
+  "trajectory": "accelerating",
+  "bottom_line_outlook": "improving",
+  "revenue_growth_signal": "AUM grew ~24.8% YoY to ₹1,386 crore in H1 FY26 with management explicitly guiding for ~30% AUM growth, supported by branch expansion and MSME-led secured lending.",
+  "margin_signal": "Margins are improving as yield rose ~50 bps YoY and spread expanded ~133 bps to ~10.9% in H1 FY26, driven by lower cost of borrowing (11.1%) and operating leverage despite branch additions.",
+  "visibility_signal": "High visibility with undrawn sanctions of ~₹406 crore, liquidity of ~₹198 crore covering 3–4 months of disbursements, and a granular secured MSME book (~83–84% of AUM).",
+  "management_confidence": "high",
+  "guidance_track_record": "mostly_delivers",
+  "key_growth_drivers": [
+    "Secured MSME mortgage lending with low LTVs (~42–50%)",
+    "Branch-led geographic expansion across five states",
+    "Declining cost of funds via diversified lender base post-IPO"
+  ],
+  "key_risks": [
+    "Asset quality deterioration if MSME cycle weakens",
+    "Execution risk from rapid branch expansion",
+    "Regulatory tightening for NBFCs impacting growth or costs"
+  ],
+  "sector_tailwinds": [
+    "Structural credit demand from under-penetrated MSME segment",
+    "Improving funding access and sentiment for well-capitalised NBFCs post-IPO"
+  ],
+  "red_flags": [],
+  "screener_insights_summary": "Screener insights indicate steady scaling in AUM, branch count, and operating productivity metrics, broadly corroborating management’s narrative of consistent balance-sheet expansion; detailed numeric disclosures are gated.",
+  "overall_summary": "Laxmi India Finance is in an accelerating growth phase with ~25% AUM growth, improving spreads, and strengthened capital adequacy (31.9%) post IPO infusion of ₹151.6 crore. Bottom-line momentum is improving, as operating leverage and falling borrowing costs offset branch expansion expenses, with H1 FY26 PAT at ₹19.1 crore despite IPO costs. Management is targeting ~30% AUM growth and ROA expansion toward 3.5–3.75%, which appears credible given liquidity buffers and lender diversification. The key catalyst is sustained MSME credit demand, while the key risk remains asset quality if the economic cycle turns.",
+  "data_quality": "rich",
+  "data_sources_used": [
+    "transcripts",
+    "ppts",
+    "screener_insights"
+  ]
+}

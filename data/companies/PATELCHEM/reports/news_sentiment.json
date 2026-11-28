@@ -1,0 +1,69 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Patel Chem Specialities IPO Opens On 25 July",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Patel Chem Specialities launched its IPO for subscription starting 25 July 2025."
+    },
+    {
+      "title": "Patel Chem Specialities IPO Day 3: Issue booked 167x",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "positive",
+      "one_line": "Market reports highlighted very strong subscription demand and grey market premium during the IPO."
+    },
+    {
+      "title": "Patel Chem Specialities IPO: GMP Up 47%, 20x Subscription on Day 2",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "positive",
+      "one_line": "Media articles cited grey market premium and subscription data indicating strong investor interest."
+    },
+    {
+      "title": "Strong market debut: Shares list at 31% premium to SME IPO price",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Patel Chem Specialities shares listed on the BSE SME platform at a 31% premium to the IPO price."
+    },
+    {
+      "title": "Patel Chem Specialities Share Price Debuts 31% Higher On BSE SME",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company’s stock made a strong debut, opening 31% above its issue price on listing day."
+    },
+    {
+      "title": "Patel Chem Specialities IPO to list today: GMP hints at solid debut",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Ahead of listing, analysts discussed expected listing gains based on grey market indicators."
+    },
+    {
+      "title": "Hasmukh Patel appointed Addl. Director, JB Chemicals & Pharmaceuticals Ltd",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "An individual named Hasmukh Patel was appointed to the board of JB Chemicals & Pharmaceuticals, unrelated to Patel Chem Specialities."
+    }
+  ],
+  "key_themes": [
+    "IPO launch",
+    "Strong IPO subscription",
+    "Successful SME market listing",
+    "Positive market debut performance"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Mint and NDTV Profit articles citing GMP and expected listing gains — analyst/market indicators with no new company action",
+    "Economic Times pre-listing GMP commentary — opinion-based, not a confirmed event"
+  ],
+  "summary": "The recent news flow for Patel Chem Specialities is dominated by confirmed IPO-related events. The company successfully launched its IPO, saw exceptionally strong subscription, and delivered a robust 31% premium listing on the BSE SME platform, which is a clear positive signal for near-term investor sentiment. Most other coverage is centered on grey market premiums and expectations, which are opinion-based. Overall, factual developments point to a strong and well-received market entry."
+}

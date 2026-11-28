@@ -1,0 +1,18 @@
+{
+  "symbol": "CRYOGENIC",
+  "name": "CRYOGENIC",
+  "exchange": "NSE",
+  "screener_url": "",
+  "industry_tag": "",
+  "business_description": "CRYOGENIC is inferred to manufacture and sell cryogenic equipment used to store, transport, or handle extremely low-temperature gases. It likely earns revenue by supplying specialized cryogenic tanks, vessels, or systems to industrial customers that require controlled low‑temperature gas handling as part of their operations.",
+  "key_products": [
+    "Cryogenic storage tanks",
+    "Cryogenic gas handling systems"
+  ],
+  "input_sensitivity": "Cost risks include stainless steel and alloy metals, energy-intensive fabrication, skilled technical labour, and interest rates affecting project financing. Demand is directly driven by capital spending and capacity expansion in industrial gases, LNG, and other sectors that require large-scale low-temperature gas storage and handling.",
+  "output_industries": [
+    "Cryogenic Equipment Manufacturing"
+  ],
+  "output_note": "Industrial customers pay this company to supply cryogenic tanks and systems used for storing and handling liquefied gases at extremely low temperatures.",
+  "fetched_date": "2026-05-05T22:06:59.238535"
+}

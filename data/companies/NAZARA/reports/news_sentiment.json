@@ -1,0 +1,63 @@
+{
+  "overall_sentiment": "negative",
+  "news_breakdown": [
+    {
+      "title": "Need To Know: Analysts Are Much More Bullish On Nazara Technologies Limited Revenues",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Analysts have raised their revenue expectations for Nazara Technologies without citing any new confirmed company developments."
+    },
+    {
+      "title": "Nazara Technologies Ltd Upgraded to Hold by MarketsMOJO",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "MarketsMOJO changed its rating on Nazara Technologies to Hold based on financial and technical indicators, with no new company event."
+    },
+    {
+      "title": "Nazara Technologies shares: Up to 45% upside seen in gaming stock",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article discusses perceived upside potential in Nazara’s stock price based on analyst views rather than confirmed developments."
+    },
+    {
+      "title": "Delta Corp, Nazara Tech, OnMobile Global shares tank after SC upholds 28% GST on online gaming",
+      "type": "regulatory",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "The Supreme Court upheld a 28% GST on online gaming, negatively impacting listed gaming companies including Nazara Technologies."
+    },
+    {
+      "title": "Nazara Technologies increases stake in Rusk Media to 7.62%",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Nazara Technologies increased its ownership in Rusk Media to 7.62%, indicating continued strategic investment in digital content assets."
+    }
+  ],
+  "key_themes": [
+    "Adverse gaming taxation ruling",
+    "Strategic minority investment",
+    "Regulatory overhang on online gaming"
+  ],
+  "regulatory_mentions": [
+    {
+      "topic": "Supreme Court upholding 28% GST on online gaming",
+      "implication": "Confirms a higher tax burden for gaming companies, pressuring profitability and sector valuations.",
+      "source_hint": "Fortune India, 29 May 2026"
+    }
+  ],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [
+    "Supreme Court confirmation of 28% GST on online gaming revenues in India"
+  ],
+  "analyst_opinions_ignored": [
+    "SimplyWall.st article on bullish revenue outlook — analyst expectations with no new company event",
+    "MarketsMOJO upgrade to Hold — brokerage rating change without confirmed developments",
+    "MSN article citing up to 45% upside — valuation opinion, not a factual company update"
+  ],
+  "summary": "The dominant confirmed development for Nazara Technologies is the Supreme Court’s decision to uphold a 28% GST on online gaming, a clear negative for sector economics and sentiment. This regulatory headwind outweighs the otherwise positive but smaller strategic move of increasing its stake in Rusk Media. Recent news flow is heavily skewed toward analyst opinions, which have been deprioritised. Overall, confirmed events point to near-term regulatory pressure despite ongoing portfolio investments."
+}

@@ -1,0 +1,38 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~35–40% CAGR over ~2 years",
+    "commentary": "Revenue has scaled sharply from ₹104 Cr (FY24) to ₹198 Cr (TTM), supported by consistent quarterly growth through FY25. Growth appears largely organic, driven by higher transaction volumes and client additions rather than one-off items. Quarterly trajectory shows acceleration post Mar-25, indicating improving demand momentum."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "19%",
+    "commentary": "Operating margins expanded from 14% in FY24 to ~19–20% in FY25/TTM, reflecting operating leverage and better cost absorption. PAT margins have also improved despite higher depreciation, indicating core profitability strength. Margins have moderated slightly quarter-to-quarter but remain structurally higher than FY24."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.06",
+    "assessment": "comfortable",
+    "commentary": "Borrowings are minimal at ₹10 Cr against a strong equity base, resulting in very low leverage. Interest costs are negligible with healthy interest coverage. Balance sheet risk from debt is low and does not constrain growth."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "positive and growing",
+    "fcf_generation": "strong",
+    "commentary": "Operating cash flow improved materially from ₹6 Cr in FY24 to ₹28 Cr in FY25, exceeding reported operating profit (CFO/OP >100%). Free cash flow turned strong at ₹21 Cr in FY25. Working capital efficiency has improved, with debtor days declining and negative working capital in FY25."
+  },
+  "key_ratios": {
+    "pe_ratio": "56.0",
+    "pb_ratio": "~6.5",
+    "roe": "24.8%",
+    "roce": "31.4%",
+    "debt_to_equity": "~0.06",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Valuation is rich with P/E above 55x, leaving limited margin for execution errors",
+    "Sharp increase in fixed assets and depreciation in FY25 warrants monitoring for capital efficiency",
+    "Quarterly margins show some volatility despite overall improvement"
+  ],
+  "summary": "Unicommerce E Solutions shows strong financial health with rapid revenue growth, expanding margins, and excellent capital efficiency (ROCE >30%). The balance sheet is clean with negligible debt and improving cash generation, supporting scalability. Key positives are operating leverage and strong cash conversion. The primary investor concern is valuation, which already prices in high growth and execution consistency."
+}

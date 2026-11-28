@@ -1,0 +1,98 @@
+{
+  "fair_value_low": 260,
+  "fair_value_high": 380,
+  "current_price": 200,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 45,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "40.6%",
+    "ebitda_margin_pct": "15–16%",
+    "roce_pct": "30.9%",
+    "roe_pct": "28.2%",
+    "net_de_ratio": "0.29",
+    "ocf_to_pat_ratio": "~0.3 (volatile)",
+    "working_capital_days": "62",
+    "order_book_or_visibility": "No disclosed order book; revenue visibility appears medium-term and project-driven",
+    "fy27e_revenue_cr": "₹230–235 Cr",
+    "fy27e_eps": "₹13–14",
+    "pe_applied": "22–27x forward",
+    "ev_ebitda_applied": "11–14x forward"
+  },
+  "key_assumptions": [
+    "FY27 revenue growth of ~25%, lower than historical CAGR to reflect base effects and lumpiness",
+    "EBITDA margin expansion to ~16% driven by operating leverage and scale",
+    "No major equity dilution; share count assumed ~2.1 Cr shares",
+    "Tax rate normalized at ~25%"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 380,
+      "probability": "30%",
+      "description": "Revenue growth sustains at >30%, margins expand beyond 17%, working capital improves, and digital payments tailwinds accelerate institutional interest."
+    },
+    {
+      "name": "Base",
+      "fair_value": 320,
+      "probability": "50%",
+      "description": "Growth moderates to ~25%, margins stabilize around 15–16%, and profitability continues without major balance sheet stress."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 260,
+      "probability": "20%",
+      "description": "Growth disappoints (<15%), debtor days remain elevated, and valuation multiple contracts due to cash flow concerns."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Weak cash flow conversion and rising debtor days impacting sustainability of earnings",
+    "Project-based or lumpy revenue leading to margin volatility",
+    "Lack of explicit management guidance or order book disclosure"
+  ],
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "The stock has recovered sharply from lows but remains capped near previous highs around ₹210–215.",
+    "fundamental_drivers": [
+      {
+        "reason": "Turnaround in profitability and margin expansion",
+        "evidence": "Net profit rose from ₹3 Cr in FY24 to ₹22 Cr in FY26; OPM expanded to 15%",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Positive sentiment around merger completion and rebranding",
+        "evidence": "News themes highlight return to profitability and board restructuring",
+        "impact": "bullish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market appears to be pricing BEHIND the medium-term earnings potential, likely due to cash flow concerns."
+  },
+  "entry_exit_triggers": {
+    "buy": [
+      "Price below ₹190 with stable quarterly margins",
+      "Improvement in operating cash flows and debtor days"
+    ],
+    "exit": [
+      "Price exceeds ₹380 without corresponding earnings upgrade",
+      "Sustained deterioration in cash flow or sharp rise in leverage"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY21–FY26 revenue CAGR of ~38% with FY26 revenue at ₹185 Cr",
+      "ROE 28.2% and ROCE 30.9% support premium valuation versus small-cap peers",
+      "Forward FY27E EPS of ₹13–14 valued at 22–27x yields ₹260–380 range"
+    ],
+    "qualitative": [
+      "Clear turnaround story with expanding margins and improving scale",
+      "Digital payments and integrated services provide structural industry tailwinds",
+      "However, weak cash conversion and lack of visibility temper aggressive valuation"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T21:18:15",
+  "sector_prompt_used": "generic"
+}

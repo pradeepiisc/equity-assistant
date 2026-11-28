@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~22% CAGR over FY19–FY26",
+    "commentary": "Revenue has scaled strongly from ₹3,991 Cr in FY19 to ₹15,827 Cr in FY26, driven by expansion in distribution scale and product portfolio. Growth appears largely organic but is somewhat lumpy quarter-to-quarter, reflecting the low-margin, volume-driven nature of IT distribution."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "stable",
+    "pat_margin_direction": "stable",
+    "latest_ebitda_margin": "2.9%",
+    "commentary": "Operating margins remain thin (2–4%) with no sustained expansion, typical of distribution businesses. FY26 shows some recovery in operating profit, but margins are constrained by pricing pressure and working-capital-heavy operations."
+  },
+  "debt_situation": {
+    "net_debt_equity": "0.49",
+    "assessment": "manageable",
+    "commentary": "Debt has increased materially versus 5 years ago but remains manageable with D/E at 0.49. Interest coverage of ~4.5x provides comfort, though borrowings are largely working-capital linked and sensitive to growth cycles."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "weak",
+    "commentary": "Despite reported profits, operating cash flows have been negative in most years due to rising receivables and inventory. FY26 shows a positive turnaround, but cash conversion remains inconsistent with CCC stretched to ~60 days."
+  },
+  "key_ratios": {
+    "pe_ratio": "12.9",
+    "pb_ratio": "1.8",
+    "roe": "14.7%",
+    "roce": "16.8%",
+    "debt_to_equity": "0.49",
+    "current_ratio": "1.60"
+  },
+  "red_flags": [
+    "Consistently weak and volatile operating cash flows despite profit growth",
+    "Thin operating margins vulnerable to pricing and volume shocks",
+    "Rising working capital intensity with increasing cash conversion cycle",
+    "Debt levels have trended up alongside scale expansion"
+  ],
+  "summary": "Rashi Peripherals has delivered strong top-line growth with improving scale and steady profitability, supported by acceptable ROE and ROCE. However, the business operates on structurally thin margins and requires significant working capital, leading to poor cash flow conversion. Debt is manageable but closely tied to growth sustainability. Investors should closely monitor cash flow discipline and margin stability, as these are the key determinants of long-term value creation."
+}

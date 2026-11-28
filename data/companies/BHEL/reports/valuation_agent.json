@@ -1,0 +1,108 @@
+{
+  "fair_value_low": 300,
+  "fair_value_high": 520,
+  "current_price": 416.75,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 24.8,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "13%",
+    "ebitda_margin_pct": "7%",
+    "roce_pct": "8.5%",
+    "roe_pct": "6.3%",
+    "net_de_ratio": "0.31",
+    "ocf_to_pat_ratio": "~3.6x (FY26 spike; long-term <1x)",
+    "working_capital_days": "High (EPC-linked; contract assets ~₹27,000 Cr)",
+    "order_book_or_visibility": "Strong; record order inflows FY23–FY24 across thermal, railways, defence, hydro",
+    "fy27e_revenue_cr": "38,500",
+    "fy27e_eps": "₹6.5",
+    "pe_applied": "45–60x",
+    "ev_ebitda_applied": "18–22x"
+  },
+  "key_assumptions": [
+    "FY27E revenue growth ~14% driven by execution of large thermal, railways, defence and hydro orders",
+    "EBITDA margin expands to ~8.5% as legacy contracts wind down and operating leverage improves",
+    "Working capital improves gradually but does not normalize fully by FY27"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 520,
+      "probability": "30%",
+      "description": "Faster execution of new orders, EBITDA margin >9%, sustained positive OCF, strong institutional inflows and sector tailwinds in power capex"
+    },
+    {
+      "name": "Base",
+      "fair_value": 420,
+      "probability": "50%",
+      "description": "Steady revenue growth ~12–14%, margins improve gradually to ~8–8.5%, cash flows uneven but improving"
+    },
+    {
+      "name": "Bear",
+      "fair_value": 300,
+      "probability": "20%",
+      "description": "Execution delays, margin recovery stalls, working capital stress re-emerges and valuation multiples compress"
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Sustained working capital stress and delayed receivable collections",
+    "Margin pressure from fixed-price legacy contracts or commodity volatility",
+    "Order execution delays typical of large EPC projects",
+    "Promoter stake dilution creating sentiment overhang"
+  ],
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "Stock has rerated sharply from FY22 lows on turnaround and order book optimism, but recent price action shows consolidation near highs.",
+    "fundamental_drivers": [
+      {
+        "reason": "Earnings turnaround and revenue growth",
+        "evidence": "Revenue rose from ₹17,309 Cr (FY21) to ₹33,782 Cr (FY26); EPS recovered to ₹4.6",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Weak return ratios and high valuation",
+        "evidence": "ROE 6.3%, ROCE 8.5%, P/E ~90x trailing",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Domestic institutional accumulation",
+        "evidence": "DII stake up ~7.6% over period",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Promoter stake reduction",
+        "evidence": "Promoter holding fell ~5% in Mar 2026",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is pricing slightly ahead of near-term fundamentals but aligned with medium-term earnings recovery expectations."
+  },
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock corrects below ₹360 without deterioration in order book or margins",
+      "Clear evidence of sustained positive operating cash flow for 2–3 quarters"
+    ],
+    "exit": [
+      "Price exceeds ₹520 without commensurate earnings upgrade",
+      "Sharp deterioration in margins or order inflows"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EPS estimated at ~₹6.5 based on ₹38,500 Cr revenue and ~8.5% EBITDA margin",
+      "Base valuation applies ~50x forward P/E, yielding ~₹420 fair value",
+      "EV/EBITDA valuation at ~20x FY27E EBITDA supports similar range"
+    ],
+    "qualitative": [
+      "BHEL is in a cyclical recovery phase with strong sector tailwinds in thermal power revival, railways and defence",
+      "Order book strength provides multi-year revenue visibility, but execution and cash conversion remain key constraints",
+      "Valuation already discounts a large part of the turnaround; upside depends on sustained margin and cash flow improvement"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T17:35:16",
+  "sector_prompt_used": "generic"
+}

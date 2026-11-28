@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "insufficient data",
+    "commentary": "Revenue has accelerated sharply on a quarterly basis, with sales rising from ₹169 Cr (Sep 2024) to ₹304 Cr (Sep 2025). TTM sales of ₹537 Cr vs ₹402 Cr in FY25 indicate strong recent momentum, though the absence of multi-year history limits CAGR assessment. Growth appears organic but somewhat lumpy quarter-to-quarter."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "stable",
+    "pat_margin_direction": "stable",
+    "latest_ebitda_margin": "11%",
+    "commentary": "Operating margins have remained broadly stable at ~11% across FY25 and TTM, despite revenue scaling up. Quarterly OPM fluctuates between 10–13%, suggesting limited operating leverage so far. Net margins are steady but not expanding, constrained by interest and depreciation."
+  },
+  "debt_situation": {
+    "net_debt_equity": "0.27x",
+    "assessment": "manageable",
+    "commentary": "Borrowings increased from ₹78 Cr (Mar 2025) to ₹115 Cr (Sep 2025), indicating reliance on debt-funded growth or working capital. With equity of ~₹421 Cr, D/E remains moderate, but rising interest costs and weak cash flows warrant monitoring. No details available on maturity profile."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "negative",
+    "fcf_generation": "negative",
+    "commentary": "Operating cash flow was negative at ₹-73 Cr in FY25 despite reported net profit, indicating poor cash conversion. Free cash flow is also negative (₹-97 Cr), driven by working capital absorption and capex. High cash conversion cycle of 112 days reinforces cash flow stress."
+  },
+  "key_ratios": {
+    "pe_ratio": "22.9",
+    "pb_ratio": "1.9",
+    "roe": "6.06%",
+    "roce": "N/A",
+    "debt_to_equity": "0.27",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Negative operating and free cash flow despite profitability",
+    "Rising borrowings over the last two balance sheet dates",
+    "Low ROE of ~6% indicating weak capital efficiency",
+    "High working capital intensity with 112-day cash conversion cycle"
+  ],
+  "summary": "Cosmic CRF Ltd is showing strong top-line momentum in recent quarters, with TTM revenues significantly higher than FY25. However, margins remain flat and capital efficiency is weak, as reflected in low ROE and lack of operating leverage. The biggest concern is poor cash flow quality — profits are not translating into cash, and growth is being funded through higher debt. For investors, sustainability of growth, improvement in working capital discipline, and cash flow turnaround are the key factors to watch before taking a constructive view."
+}

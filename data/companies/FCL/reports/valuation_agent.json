@@ -1,0 +1,92 @@
+{
+  "fair_value_low": 30,
+  "fair_value_high": 58,
+  "current_price": 39.99,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 15,
+  "valuation_method": "Forward EV/EBITDA FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "capacity_ktpa": "~200 KTPA including CrudeChem-linked capacities and Ambernath expansion",
+    "utilisation_pct": "~68-72% blended FY26 estimated, improving toward 80% by FY27",
+    "new_capacity_ktpa": "~95 KTPA incremental including Ambernath 15 KTPA and acquired overseas capacities",
+    "commissioning_date": "Ambernath operational FY26; integration ramp through FY27",
+    "realisation_per_mt": "₹55,000-60,000 per MT blended specialty portfolio estimate",
+    "ebitda_per_mt": "₹9,500-11,000 per MT FY27E",
+    "ebitda_margin_pct": "17-19%",
+    "spread_trend": "Stable to Expanding",
+    "export_revenue_pct": "~48%",
+    "specialty_mix_pct": "~75-80%",
+    "backward_integration_status": "Partial integration through scale procurement and product mix optimisation; no major deep chemical backward integration announced",
+    "fy27e_revenue_cr": "₹1,080-1,150 Cr",
+    "fy27e_ebitda_cr": "₹195-215 Cr",
+    "ev_ebitda_multiple_applied": "18x base, 21x bull, 14x bear"
+  },
+  "key_assumptions": [
+    "CrudeChem acquisition contributes full-year FY27 revenue with gradual margin normalisation.",
+    "Export mix sustains near 50%, improving blended realizations and operating leverage.",
+    "Ambernath capacity ramps to 60-70% utilisation by FY27.",
+    "Oil & gas specialty chemical demand remains supportive without a sharp downcycle.",
+    "Working capital intensity moderates from FY26 stress levels by H2 FY27."
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 58,
+      "probability": "30%",
+      "description": "Fast integration of CrudeChem, utilisation crosses 85%, export growth accelerates under India-US/EU trade advantages, EBITDA margin expands above 20% with specialty mix improvement."
+    },
+    {
+      "name": "Base",
+      "fair_value": 46,
+      "probability": "50%",
+      "description": "FY27 revenue crosses ₹1,100 Cr with stable spreads, EBITDA margin near 18%, and moderate working capital normalisation. Growth remains export-led with steady textile and industrial demand."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 30,
+      "probability": "20%",
+      "description": "Oil & gas slowdown, raw material inflation, and delayed acquisition integration compress margins toward 14-15% while working capital remains elevated."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Integration risk and execution slippage in the CrudeChem acquisition.",
+    "Sharp raw material volatility impacting specialty spreads.",
+    "Sustained working capital deterioration reducing cash conversion.",
+    "Oil & gas demand cyclicality affecting acquired business profitability.",
+    "Promoter stake dilution trend may weigh on valuation rerating."
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Ambernath utilisation crossing 75% with stable margins.",
+      "Sustained export revenue above 50% of sales.",
+      "Quarterly EBITDA margin sustaining above 18%.",
+      "Improvement in debtor days and operating cash flow conversion."
+    ],
+    "exit": [
+      "Three consecutive quarters of EBITDA margin below 15%.",
+      "Material deterioration in operating cash flow despite revenue growth.",
+      "Delayed integration or underperformance of CrudeChem assets.",
+      "Sharp promoter stake reduction or leverage-funded expansion."
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY21-FY26 revenue CAGR estimated above 25%, with FY26 growth acceleration supported by acquisitions and exports.",
+      "Forward FY27E EBITDA estimated at ₹195-215 Cr versus historical ₹127-148 Cr operating profit base, implying strong scale benefits.",
+      "Debt-free balance sheet with ~₹340 Cr cash supports higher EV/EBITDA valuation relative to mid-tier chemical peers.",
+      "Base valuation applies 18x FY27E EBITDA, justified by export-led specialty mix and improving earnings visibility.",
+      "At FY27E EPS estimate of ₹1.45-1.60, implied forward P/E at fair value is ~29-31x, within specialty chemical growth range."
+    ],
+    "qualitative": [
+      "Business is transitioning from textile-focused specialty chemicals toward a broader industrial and oilfield specialty platform.",
+      "CrudeChem acquisition materially expands addressable market and geographic diversification into the US.",
+      "Export intensity and Tier-1 customer relationships improve revenue resilience and pricing power.",
+      "Management has historically executed growth initiatives with conservative leverage and high balance-sheet discipline.",
+      "Current concerns around working capital and margin compression appear cyclical/integration-driven rather than structural."
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-07-14T13:46:51",
+  "sector_prompt_used": "chemicals"
+}

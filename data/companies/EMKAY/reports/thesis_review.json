@@ -1,0 +1,79 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "While headline revenue surged sharply in Mar 2026, profitability did not scale proportionately, with PAT declining YoY and PAT margins staying well below the 8% monitoring threshold for the second consecutive quarter. Annual ROE and ROCE have compressed materially (ROE 4.45%, ROCE 7.92%), and leverage has risen to a D/E of 0.29, indicating balance-sheet strain. Absence of management guidance and partial smart-money exits further reduce conviction despite strong top-line momentum.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "beat — revenue of ₹148.39 Cr vs ₹71.04 Cr in Mar 2025 (YoY +109%)",
+    "margin_trend": "compressing — OPM at 8.59% in Mar 2026 vs 12.20% in Dec 2025 and well below the ~14–27% seen in stronger quarters",
+    "profit_growth_yoy": "Net profit declined YoY — ₹5.66 Cr in Mar 2026 vs ₹8.49 Cr in Mar 2025 (‑33% YoY)",
+    "profit_growth_qoq": "Net profit improved QoQ — ₹5.66 Cr in Mar 2026 vs ₹4.30 Cr in Dec 2025 (+32% QoQ)",
+    "surprise_factor": "Sharp revenue spike did not translate into proportional profit growth; expenses rose almost in line with sales (₹135.64 Cr expenses on ₹148.39 Cr sales).",
+    "commentary": "The quarter delivered exceptional top-line growth but weak operating leverage. Profitability remains fragile, with low margins and dependence on other income continuing to cap earnings quality."
+  },
+  "annual_metrics": {
+    "roce_trend": "ROCE declined to 7.92% in FY26 vs ~20% levels referenced in earlier assessments (annual)",
+    "roe_trend": "ROE fell to 4.45% in FY26 vs ~12% 3–5 year average (annual)",
+    "debt_equity": "0.29 (FY26)",
+    "working_capital_days": "Not disclosed for FY26; prior context indicated elevated working capital intensity",
+    "cash_flow_from_operations": "CFO remains weak/negative in recent periods, despite reported profitability",
+    "commentary": "Annual return ratios have compressed sharply and leverage has increased, pointing to deteriorating capital efficiency and balance-sheet quality on a full-year basis."
+  },
+  "management_consistency": {
+    "guidance_delivery": "no_prior_guidance",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [],
+    "new_developments": [],
+    "red_flags": [
+      "No management commentary or forward guidance despite volatile earnings and rising leverage."
+    ],
+    "inconsistencies": [
+      "Lack of clarity on sustainability of the Mar 2026 revenue spike."
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — promoters at 72.20% in Mar 2026 (slight recovery after gradual decline)",
+    "institutional_trend": "neutral — FIIs steady at ~0.8–0.9%, DIIs negligible",
+    "anchor_activity": "Dolly Khanna reduced stake from 2.31% to 1.73%; mixed movements among other individual investors",
+    "overall_signal": "Smart money signals are mixed, with no clear institutional accumulation and partial trimming by a key anchor investor."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Ability to scale revenues sharply in favorable market conditions"
+    ],
+    "at_risk_assumptions": [
+      "Sustainable margin expansion and consistent PAT margins above 8%",
+      "Improving return ratios with scale"
+    ],
+    "new_positives": [
+      "Strong YoY revenue growth of 109% in Mar 2026"
+    ],
+    "new_negatives": [
+      "YoY PAT decline despite revenue surge",
+      "Second consecutive quarter of sub‑8% PAT margins",
+      "Rising borrowings to ₹110 Cr in FY26"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": "5",
+    "previous_action_recommendation": "Hold / Accumulate on Dips",
+    "updated_action": "Watch",
+    "action_rationale": "The stock is delivering growth without commensurate profitability, triggering margin-based risk thresholds in the original framework. Until margins, ROE, and cash flows stabilise and management provides clearer guidance, incremental exposure is not justified.",
+    "price_levels": {
+      "add_below": "₹180",
+      "trim_above": "₹300",
+      "stop_loss": "₹170"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue likely to normalise from the Mar 2026 spike; margins expected to remain in single digits unless cost discipline improves.",
+    "key_monitorables": [
+      "PAT margin — must recover above 8%",
+      "Debt/equity — watch for move above 0.3",
+      "Operating cash flow — turn sustainably positive"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of PAT margin above 10% with stable leverage and positive CFO.",
+    "thesis_downgrade_trigger": "Another quarter of YoY profit decline or debt/equity rising meaningfully above 0.3."
+  },
+  "one_line_summary": "Despite 109% YoY revenue growth in Mar 2026, weak margins and declining profits weaken the thesis — move to Watch and await profitability improvement."
+}

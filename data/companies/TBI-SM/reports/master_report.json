@@ -1,0 +1,68 @@
+{
+  "investment_thesis": "TBI Corn Ltd offers an asymmetric value opportunity driven by strong topline growth (~25% CAGR over ~2 years), stable operating margins (~11%), and healthy ROE/ROCE near 19%, while trading at a depressed valuation of ~6.3x P/E and P/B below 1. The company is scaling processed corn products with an estimated 60–65% value‑added mix and growing export exposure (25–30%), supporting sustainable earnings growth toward FY27E EPS of ₹10–10.5. The valuation_agent pegs fair value at ₹55–95 (base case ~₹80), implying ~40% upside from the current price of ₹56.5. Promoter holding is stable at 56.47%, ensuring control and alignment, and the presence of Ashish Kacholia (4.22%) lends some credibility. While institutional investors have exited and cash flows remain weak, these risks appear priced in, making the stock attractive for patient investors willing to monitor cash conversion improvements.",
+  "key_risks": [
+    {
+      "risk": "Weak cash flow quality",
+      "detail": "Operating and free cash flows have been persistently negative, with working capital days stretching to ~140, raising concerns on earnings quality.",
+      "severity": "high",
+      "source": "financial_snapshot"
+    },
+    {
+      "risk": "Institutional exit risk",
+      "detail": "Sharp and sustained reduction in FII and DII holdings suggests low institutional confidence and could cap near‑term re‑rating.",
+      "severity": "medium",
+      "source": "shareholding_analysis"
+    },
+    {
+      "risk": "Commodity spread volatility",
+      "detail": "As a corn processor with limited storage, margins are sensitive to maize price swings and pass‑through ability.",
+      "severity": "medium",
+      "source": "peer_comparison"
+    },
+    {
+      "risk": "Rising leverage",
+      "detail": "Debt has increased to fund growth and working capital; prolonged cash flow stress could elevate balance‑sheet risk.",
+      "severity": "medium",
+      "source": "financial_snapshot"
+    },
+    {
+      "risk": "Export policy intervention",
+      "detail": "Government restrictions on maize or processed corn exports could disrupt volumes and margins.",
+      "severity": "low",
+      "source": "valuation_agent"
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Operating cash flow turnaround",
+      "detail": "Sustained positive operating cash flow or reduction in working capital days would materially improve earnings quality perception.",
+      "timeline": "medium-term (3–12 months)"
+    },
+    {
+      "catalyst": "Capacity ramp‑up",
+      "detail": "Utilisation increase toward ~80% of ~390 TPD capacity can drive operating leverage and earnings growth.",
+      "timeline": "medium-term (3–12 months)"
+    },
+    {
+      "catalyst": "Export demand improvement",
+      "detail": "Stronger export orders or INR depreciation could lift realisations and margins toward the upper end of 12–13%.",
+      "timeline": "medium-term (3–12 months)"
+    },
+    {
+      "catalyst": "Valuation re‑rating",
+      "detail": "Stabilisation of cash flows and earnings delivery could re‑rate the stock toward 8–9x FY27E EPS.",
+      "timeline": "long-term (12+ months)"
+    }
+  ],
+  "monitoring_triggers": [
+    "Quarterly operating cash flow turning sustainably positive",
+    "Working capital days reducing meaningfully from ~140 levels",
+    "Debt‑to‑equity rising above 1.0 without ROCE improvement",
+    "Any government action restricting maize‑based exports",
+    "Further sharp decline in institutional shareholding",
+    "Price crosses ₹95 fair value ceiling — consider trimming"
+  ],
+  "overall_rating": "Accumulate",
+  "action_recommendation": "Accumulate gradually near current levels around ₹55–60, where the stock trades close to bear‑case fair value. Add on dips below ₹55 if fundamentals remain intact, with a medium‑term target of ₹80–95 based on FY27E earnings. Avoid aggressive sizing until cash flow visibility improves. Closely track quarterly cash conversion, debt levels, and export policy developments.",
+  "fair_value_summary": "Fair value estimated at ₹55–95 using a forward FY27E P/E multiple of 8–9x on expected EPS of ₹10–10.5. Current price of ₹56.5 implies undervaluation with ~40% upside to base‑case fair value."
+}

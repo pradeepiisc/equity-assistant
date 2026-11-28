@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "stable",
+    "cagr_estimate": "~2% over the last 5 years",
+    "commentary": "Revenue growth has been muted over the long term, with sales fluctuating between ₹3,000–4,000 Cr. Growth appears largely cyclical and commodity-driven rather than structural. Recent years show volatility rather than a clear upward trajectory."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "stable",
+    "pat_margin_direction": "stable",
+    "latest_ebitda_margin": "15%",
+    "commentary": "Operating margins have recovered from the lows of FY20–21 and stabilized in the 13–16% range recently. Margin improvement is driven by operating leverage and lower interest costs, but remains sensitive to steel price cycles and input costs."
+  },
+  "debt_situation": {
+    "net_debt_equity": "0.14",
+    "assessment": "comfortable",
+    "commentary": "Leverage is low with D/E at 0.14 and interest coverage at a healthy 8.5x. Absolute debt has declined from historical peaks, though borrowings have inched up in FY26, likely linked to capex."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "moderate",
+    "commentary": "Operating cash flows are generally positive but uneven, with CFO/OP dropping sharply to 24% in FY25 before recovering. Rising inventory days and a stretched cash conversion cycle in FY25–26 have weakened free cash flow recently."
+  },
+  "key_ratios": {
+    "pe_ratio": "7.96",
+    "pb_ratio": "0.74",
+    "roe": "9.65%",
+    "roce": "9.55%",
+    "debt_to_equity": "0.14",
+    "current_ratio": "1.70"
+  },
+  "red_flags": [
+    "Very low long-term sales growth (~1–2% CAGR)",
+    "Recent deterioration in working capital with inventory days rising to 86",
+    "Volatile free cash flow with negative FCF in FY25 and FY26",
+    "Moderate ROE and ROCE despite favorable commodity cycle"
+  ],
+  "summary": "Prakash Industries shows a financially stable balance sheet with low leverage and adequate liquidity. Profitability has improved from pandemic lows, but returns remain modest and closely tied to commodity cycles. Revenue growth is weak over the long term, limiting re-rating potential. Key investor watchpoints are working capital discipline, sustainability of margins, and whether recent capex translates into durable volume or margin expansion."
+}

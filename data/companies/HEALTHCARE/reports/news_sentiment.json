@@ -1,0 +1,59 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Number of shareholders of HealthCare Global Enterprises Ltd. – NSE:HCG",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "TradingView published an update on the number of shareholders of Healthcare Global Enterprises Ltd without reporting any corporate action or event."
+    },
+    {
+      "title": "Healthcare Global Enterprises Ltd is Rated Sell - Markets Mojo",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Markets Mojo issued a Sell rating on Healthcare Global Enterprises Ltd, reflecting an analyst view rather than a confirmed company development."
+    },
+    {
+      "title": "HCG FY26 revenue rises 15% to INR2,545 crore",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Healthcare Global Enterprises Ltd reported FY26 revenue growth of 15% year-on-year to INR 2,545 crore."
+    },
+    {
+      "title": "HCG opens new cancer hospital in north Bengaluru",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Healthcare Global Enterprises Ltd inaugurated a new cancer hospital in north Bengaluru, adding to its treatment capacity."
+    },
+    {
+      "title": "Healthcare Global Enterprises Ltd is Rated Hold - Markets Mojo",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Markets Mojo reiterated a Hold rating on Healthcare Global Enterprises Ltd, which is an analyst assessment with no new company announcement."
+    }
+  ],
+  "key_themes": [
+    "strong revenue growth in FY26",
+    "capacity expansion through new hospital opening"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    {
+      "item": "Markets Mojo Sell rating on Healthcare Global Enterprises Ltd",
+      "note": "Analyst recommendation with no accompanying confirmed company event."
+    },
+    {
+      "item": "Markets Mojo Hold rating on Healthcare Global Enterprises Ltd",
+      "note": "Analyst opinion only, not based on a new factual development."
+    }
+  ],
+  "summary": "The recent news flow for Healthcare Global Enterprises Ltd is driven by confirmed company events rather than analyst commentary. The company reported solid FY26 revenue growth of 15% to INR 2,545 crore and commissioned a new cancer hospital in north Bengaluru, signaling capacity expansion. These high-weight positives outweigh the neutral analyst ratings. Overall, the factual developments point to operational growth and expansion supporting the investment thesis."
+}

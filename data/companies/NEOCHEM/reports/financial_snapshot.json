@@ -1,0 +1,40 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~22% CAGR over FY22–FY26",
+    "commentary": "Revenue has scaled from ₹49 Cr in FY22 to ₹111 Cr in FY26, showing strong organic growth. Growth appears relatively consistent and volume-driven rather than acquisition-led. Recent quarterly growth (37% YoY) suggests momentum, though partly supported by working capital stretch."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "expanding",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "18%",
+    "commentary": "Operating margin has expanded sharply from 7% in FY22 to 18% in FY26, indicating operating leverage and improved cost control. PAT margins have also improved materially, aided by scale benefits. Margins appear near-term stable but could face pressure if working capital inefficiencies persist."
+  },
+  "debt_situation": {
+    "net_debt_equity": "0.23",
+    "assessment": "comfortable",
+    "commentary": "Debt levels have reduced meaningfully from ₹36 Cr in FY25 to ₹18 Cr in FY26, with D/E at a comfortable 0.23. Interest coverage is healthy at 6.07x. Recent equity infusion has further strengthened the balance sheet."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "weak",
+    "commentary": "Despite strong reported profits, operating cash flow turned sharply negative in FY26 (-₹19 Cr). Cash conversion has deteriorated materially, with CFO/OP at -81%. Rising receivables and stretched working capital are key drags on cash quality."
+  },
+  "key_ratios": {
+    "pe_ratio": "14.6",
+    "pb_ratio": "~2.3",
+    "roe": "25.3%",
+    "roce": "28.0%",
+    "debt_to_equity": "0.23",
+    "current_ratio": "2.39"
+  },
+  "red_flags": [
+    "Sharp deterioration in operating cash flow in FY26 despite higher profits",
+    "Cash conversion cycle worsened significantly to 247 days",
+    "Debtor days increased sharply to 161 days",
+    "Large spike in working capital days to 164",
+    "Equity capital dilution in FY26 impacting EPS comparability"
+  ],
+  "summary": "Neogen Chemicals shows strong revenue growth and significant margin expansion, resulting in high ROE and ROCE. The balance sheet is comfortable with low leverage and good liquidity. However, cash flow quality is a key concern, with profits not translating into cash due to stretched receivables and working capital. Investors should closely monitor cash conversion and sustainability of growth before taking aggressive positions."
+}

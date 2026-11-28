@@ -1,0 +1,33 @@
+{
+  "growth_bucket": "medium",
+  "growth_score": 5,
+  "trajectory": "steady",
+  "bottom_line_outlook": "stable",
+  "revenue_growth_signal": "Available disclosures suggest steady demand from underground mining equipment customers, but no quantitative evidence of accelerating revenue growth is provided in the latest presentation.",
+  "margin_signal": "Margin outlook appears stable, supported by in-house manufacturing and R&D capabilities, but there is no explicit evidence of recent margin expansion or operating leverage.",
+  "visibility_signal": "The company indicates an existing order book and leadership in underground mining equipment, providing some revenue visibility, though order book size and execution timelines are not disclosed.",
+  "management_confidence": "medium",
+  "guidance_track_record": "no_data",
+  "key_growth_drivers": [
+    "Leadership position in underground coal mining equipment in India",
+    "Government and PSU-led mining capex and coal production push",
+    "DSIR-approved in-house R&D enabling product relevance and customization"
+  ],
+  "key_risks": [
+    "Lack of disclosed order book and forward revenue guidance",
+    "Dependence on cyclical mining and coal sector capex",
+    "Potential margin pressure from input costs and competitive bidding"
+  ],
+  "sector_tailwinds": [
+    "Indian government focus on increasing domestic coal production",
+    "Continued mechanization of underground mining operations"
+  ],
+  "red_flags": [],
+  "screener_insights_summary": "Screener insights confirm the presence of an order book, R&D spending, and market share in underground coal mining equipment, but specific values are not accessible, limiting assessment of growth acceleration.",
+  "overall_summary": "Eimco Elecon’s growth trajectory appears steady rather than accelerating, anchored by its entrenched position in underground mining equipment and supportive sector tailwinds from Indian mining capex. Bottom-line outlook is stable, aided by integrated manufacturing and R&D, but lacks clear evidence of margin expansion. The key catalyst would be disclosure and execution of a strong order book, while the main risk is limited visibility due to absence of quantified guidance and financial momentum indicators.",
+  "data_quality": "thin",
+  "data_sources_used": [
+    "ppts",
+    "screener_insights"
+  ]
+}

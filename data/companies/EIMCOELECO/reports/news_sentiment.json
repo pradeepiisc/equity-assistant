@@ -1,0 +1,55 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Take Care Before Diving Into The Deep End On Eimco Elecon (India) Limited",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "An opinion piece from Simply Wall St discussing valuation and risks, without reporting any new company event."
+    },
+    {
+      "title": "Eimco Elecon Shares Jump 5.8% as Vijay Kedia’s Firm Buys 1%",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "Shares rose after ace investor Vijay Kedia’s firm disclosed a purchase of around 1% stake in Eimco Elecon."
+    },
+    {
+      "title": "Eimco Elecon Completes Corporate Restructuring with New Business Expansion Plans",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company completed a corporate restructuring aimed at enabling expansion into new business areas."
+    },
+    {
+      "title": "Eimco Elecon climbs after Q3 PAT soars to Rs 12 cr",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Eimco Elecon reported a sharp increase in Q3 profit after tax to Rs 12 crore, driving a positive market reaction."
+    },
+    {
+      "title": "Eimco Elecon (India) Ltd is Rated Sell",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Markets Mojo issued a sell rating based on its analytical framework, without citing a new company development."
+    }
+  ],
+  "key_themes": [
+    "strong quarterly earnings performance",
+    "corporate restructuring",
+    "business expansion initiatives",
+    "promoter / marquee investor stake purchase"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Simply Wall St cautionary valuation article — opinion-based analysis with no new company event",
+    "Markets Mojo sell rating — analyst recommendation without any fresh operational or financial trigger"
+  ],
+  "summary": "Recent news flow for Eimco Elecon is driven mainly by confirmed positive company events. The company reported a strong Q3 with PAT rising to Rs 12 crore and completed a corporate restructuring to support new business expansion, both high‑confidence positives. Sentiment was further supported by a disclosed ~1% stake purchase by noted investor Vijay Kedia’s firm. Negative items in the news set are limited to analyst opinions and do not offset the fundamentally positive confirmed developments."
+}

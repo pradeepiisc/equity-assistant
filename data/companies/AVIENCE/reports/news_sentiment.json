@@ -1,0 +1,103 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Avience Biomedicals IPO Review: Profit Soars 238%, But One Risk You Shouldn’t Overlook!",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "IPO-focused commentary highlighted a reported 238% profit increase while discussing risks associated with the offering."
+    },
+    {
+      "title": "Avience Biomedicals IPO: Check GMP, price band and other details",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The company announced IPO-related details including price band and grey market premium references."
+    },
+    {
+      "title": "Avience Biomedicals IPO subscribed 18.98x on Day 2",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "The IPO received 18.98 times subscription by Day 2, indicating strong investor demand."
+    },
+    {
+      "title": "Avience Biomedicals IPO subscribed 43.16x",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The IPO closed with 43.16 times subscription, reflecting very strong market interest."
+    },
+    {
+      "title": "Avience Biomedicals IPO Allotment Status: Steps to Verify Status",
+      "type": "company_event",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article covered IPO allotment status procedures following the completion of the issue."
+    },
+    {
+      "title": "Avience Biomedicals IPO Date, Review, Price, Allotment Details",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article summarized IPO timelines, pricing and review commentary without new operational developments."
+    },
+    {
+      "title": "Avience Biomedicals Ltd Share Price Today | Avience Biomedicals Live NSE/BSE",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The item provided live share price tracking information for the listed stock."
+    },
+    {
+      "title": "Avience Biomedicals share price lists at 90% premium over the IPO price",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Avience Biomedicals debuted at a 90% premium to its IPO price on listing day."
+    },
+    {
+      "title": "Avience Biomedicals shares hit upper circuit soon after delivering 90% listing gains on NSE Emerge",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The stock hit upper circuit limits shortly after listing with approximately 90% gains on NSE Emerge."
+    },
+    {
+      "title": "AVIENCE BIOMEDICALS LTD Share Price - Live NSE: AVIENCE Stock Price & Chart",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article provided live market price and chart data for Avience Biomedicals shares."
+    }
+  ],
+  "key_themes": [
+    "strong IPO subscription demand",
+    "robust listing performance",
+    "high investor appetite for SME IPOs",
+    "capital markets visibility",
+    "post-listing momentum"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Strong oversubscription trends indicate healthy investor appetite for SME and healthcare-related IPOs.",
+    "Robust listing gains on NSE Emerge suggest favorable market liquidity and sentiment toward newly listed companies."
+  ],
+  "sector_headwinds": [
+    "IPO-related commentary referenced risk factors despite strong financial growth.",
+    "Heavy reliance on market sentiment following listing could increase volatility in newly listed SME stocks."
+  ],
+  "analyst_opinions_ignored": [
+    {
+      "item": "IPO Central IPO review article",
+      "note": "Primarily IPO commentary and risk discussion rather than a confirmed operational company event."
+    },
+    {
+      "item": "IPO Watch review and allotment details",
+      "note": "Descriptive IPO coverage with no new confirmed business development."
+    }
+  ],
+  "summary": "Recent news flow around Avience Biomedicals is dominated by IPO and listing-related developments rather than operating business updates. Confirmed events were broadly positive, with the IPO receiving very strong subscription demand and the stock listing at roughly a 90% premium before hitting upper circuit levels on NSE Emerge. These developments indicate strong investor interest and favorable capital market reception. However, there were no confirmed announcements regarding operations, contracts, regulatory approvals, or management actions in the current batch."
+}

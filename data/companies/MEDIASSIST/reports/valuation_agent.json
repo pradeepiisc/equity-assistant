@@ -1,0 +1,103 @@
+{
+  "fair_value_low": 300,
+  "fair_value_high": 480,
+  "current_price": 368.6,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 14.8,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "21%",
+    "ebitda_margin_pct": "19–21%",
+    "roce_pct": "14%",
+    "roe_pct": "13.9%",
+    "net_de_ratio": "0.06",
+    "ocf_to_pat_ratio": "~0.9",
+    "working_capital_days": "25",
+    "order_book_or_visibility": "High visibility via corporate/group insurance contracts; recurring premium-linked TPA fees; ₹1,000+ Cr new corporate premium additions in Q1FY26",
+    "fy27e_revenue_cr": "1,060–1,080",
+    "fy27e_eps": "₹13.5–14.0",
+    "pe_applied": "22x (bear) – 35x (bull)",
+    "ev_ebitda_applied": "12x (bear) – 18x (bull)"
+  },
+  "key_assumptions": [
+    "FY27 revenue growth of ~17–18%, driven by continued group insurance premium growth and scaling of international + tech-led services",
+    "EBITDA margin recovery to ~21% as Paramount integration stabilizes and upfront SaaS investments taper",
+    "No material balance-sheet leverage; debt remains negligible"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 480,
+      "probability": "30%",
+      "description": "25%+ earnings CAGR driven by strong group insurance wins, faster SaaS monetization, and margin normalization above 22%; valuation rerates to ~35x forward EPS."
+    },
+    {
+      "name": "Base",
+      "fair_value": 415,
+      "probability": "50%",
+      "description": "Earnings CAGR ~18–20%, margins recover gradually to ~21%, tech revenues remain optional but small; valuation sustains at ~30x forward EPS."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 300,
+      "probability": "20%",
+      "description": "Growth slows materially due to retail TPA pressure and slower tech monetization; margins remain sub-20%; valuation derates to ~22x forward EPS."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Sustained weakness in retail TPA segment leading to slower overall growth",
+    "Slower-than-expected monetization of technology/SaaS initiatives",
+    "Governance overhang from near-complete promoter exit",
+    "Integration and execution risks from acquisitions (e.g., Paramount)"
+  ],
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "The stock has corrected sharply from post-IPO highs and is now consolidating between ₹300–400 as earnings catch up with earlier expectations.",
+    "fundamental_drivers": [
+      {
+        "reason": "Margin compression from acquisitions and tech investments",
+        "evidence": "EBITDA margin declined from ~30% (FY19) to ~19% (FY26); management guided 200–250 bps temporary impact",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Strong and visible revenue growth in group insurance",
+        "evidence": "Revenue CAGR ~18% over FY19–26; ₹1,000+ Cr premium additions in Q1FY26",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Heavy DII and FII accumulation post promoter sell-down",
+        "evidence": "DII holding ~49%, FII ~24% by Mar 2026",
+        "impact": "bullish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is broadly pricing base-case fundamentals; limited margin of safety but not excessive optimism."
+  },
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock falls below ₹330 without deterioration in earnings outlook",
+      "Clear evidence of tech/SaaS revenue scaling beyond 5% of total revenue"
+    ],
+    "exit": [
+      "Stock trades above ₹480 without commensurate earnings upgrades",
+      "Material slowdown in group insurance growth or renewed margin compression"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EPS estimated at ₹13.5–14.0 vs FY26 ₹11.8, implying ~18–20% earnings growth",
+      "Base valuation of ~30x forward P/E justified by strong visibility and asset-light model; yields base fair value ~₹415",
+      "EV/EBITDA of ~15x FY27E EBITDA supports similar equity value range"
+    ],
+    "qualitative": [
+      "Medi Assist is transitioning from a pure TPA to a Health Benefits Administrator with SaaS and international optionality",
+      "Management guidance has been conservative and largely met, with improving disclosure quality",
+      "Institutional ownership dominance offsets promoter exit risk, but governance discount still caps valuation"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T17:57:40",
+  "sector_prompt_used": "generic"
+}

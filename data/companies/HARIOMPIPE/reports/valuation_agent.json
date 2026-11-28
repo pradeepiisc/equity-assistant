@@ -1,0 +1,79 @@
+{
+  "fair_value_low": 300,
+  "fair_value_high": 520,
+  "current_price": 394,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 15,
+  "valuation_method": "EV/EBITDA normalised FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "product_category": "Value-added",
+    "capacity_mtpa": "0.35–0.40 (estimated finished steel pipes & tubes)",
+    "utilisation_pct": "80–85%",
+    "ebitda_per_mt": "₹7,500",
+    "steel_spread_per_mt": "₹14,000–16,000",
+    "captive_iron_ore": "No",
+    "ebitda_margin_pct": "12.5–13%",
+    "debt_per_mt_cr": "₹9–10 Cr per MTPA (moderate for downstream steel)",
+    "export_pct": "<5%",
+    "fy27e_revenue_cr": "1,850",
+    "fy27e_ebitda_cr": "235",
+    "ev_ebitda_multiple_applied": "7.0x (base), 8.5x (bull), 5.5x (bear)"
+  },
+  "key_assumptions": [
+    "FY27E volume growth of ~10–12% driven by higher utilisation and OEM/B2B mix rising toward ~22%",
+    "Mid-cycle steel spread maintained; EBITDA per ton normalised at ₹7,000–8,000 despite raw material volatility",
+    "No material contribution from large greenfield capex (Gadchiroli) within FY27; growth remains organic",
+    "Interest cost remains elevated but stable; no balance sheet stress"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 520,
+      "probability": "30%",
+      "description": "Steel spreads improve on China supply discipline and strong Indian infra demand; EBITDA/ton sustains near ₹8,500 and EV/EBITDA re-rates to ~8.5x for consistent cash generation."
+    },
+    {
+      "name": "Base",
+      "fair_value": 430,
+      "probability": "50%",
+      "description": "Mid-cycle spreads, 12% revenue growth, EBITDA margin ~12.5%; valuation at 7.0x FY27E EV/EBITDA reflecting value-added downstream positioning but moderate ROCE."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 300,
+      "probability": "20%",
+      "description": "Steel spread compression due to import pressure and coking coal spike; EBITDA/ton falls to ~₹6,000 and multiple contracts to 5.5x."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Sustained steel price dumping into India compressing spreads for downstream pipe players",
+    "Higher interest burden or working-capital stretch reversing recent cash-flow improvement",
+    "Execution and funding risk around large, long-gestation capex plans (Gadchiroli, solar)"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Evidence of steel spread recovery and EBITDA/ton consistently above ₹8,000",
+      "Further improvement in net debt/EBITDA below 1.5x with ROCE >18%"
+    ],
+    "exit": [
+      "EBITDA/ton below ₹6,000 for 2–3 consecutive quarters",
+      "Debt/EBITDA rising above 3.5x or sharp deterioration in operating cash flow"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY26 EBITDA of ₹209 Cr implies EV/EBITDA ~7.6x at current EV ₹1,595 Cr, already near mid-cycle valuation",
+      "FY27E EBITDA estimated at ~₹235 Cr; base EV at 7.0x = ₹1,645 Cr, translating to equity value ~₹1,300 Cr or ~₹430/share",
+      "ROCE of ~16% and ROE ~12% justify valuation below premium specialty steel peers but above commodity pipe makers"
+    ],
+    "qualitative": [
+      "Business is predominantly value-added pipes/tubes (96–98% of revenue) with better margin stability than commodity HRC players",
+      "Management credibility improved by consistent EBITDA/ton guidance delivery and strong FY26 operating cash flow (₹192 Cr)",
+      "However, lack of captive raw materials, modest export exposure, and long-gestation capex limit near-term re-rating potential"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T17:49:31",
+  "sector_prompt_used": "steel"
+}

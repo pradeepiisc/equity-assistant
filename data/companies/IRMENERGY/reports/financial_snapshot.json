@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~43% CAGR from FY19–FY26",
+    "commentary": "Revenue has grown sharply over the long term, driven by scale-up of CGD operations, though growth has moderated post FY23. Recent years show mid-to-high single digit growth, indicating a transition from hyper-growth to a steadier phase. Revenue trajectory appears largely organic but somewhat lumpy year-to-year."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "compressing",
+    "ebitda_margin_direction": "compressing",
+    "pat_margin_direction": "compressing",
+    "latest_ebitda_margin": "11%",
+    "commentary": "Operating margins peaked in FY21–FY22 and have since structurally declined, with OPM falling from ~37–39% to ~10–11%. Higher gas costs, competitive pricing, and operating leverage normalization have pressured margins. PAT margins remain thin and volatile due to depreciation and tax swings."
+  },
+  "debt_situation": {
+    "net_debt_equity": "0.07",
+    "assessment": "comfortable",
+    "commentary": "Balance sheet deleveraging is evident, with borrowings reduced from ₹341 Cr in FY23 to ₹73 Cr in FY26. Interest coverage is healthy at 6.33x, and most capex appears to have been funded earlier. Current leverage poses low financial risk."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "positive and stable",
+    "fcf_generation": "weak",
+    "commentary": "Operating cash flows are consistently positive and generally track operating profits well (CFO/OP >100% in FY25–FY26). However, heavy and recurring capex has kept free cash flow negative in most years. Cash generation is adequate but not yet surplus."
+  },
+  "key_ratios": {
+    "pe_ratio": "20.4",
+    "pb_ratio": "~1.1",
+    "roe": "5.49%",
+    "roce": "8.63%",
+    "debt_to_equity": "0.07",
+    "current_ratio": "1.83"
+  },
+  "red_flags": [
+    "Sustained margin compression since FY22 despite revenue growth",
+    "ROE and ROCE have declined materially and remain sub-10%",
+    "Free cash flow largely negative due to ongoing capex",
+    "Profit volatility with negative 3-year profit variation"
+  ],
+  "summary": "IRM Energy shows strong long-term revenue growth and a significantly deleveraged balance sheet, indicating financial stability. However, returns have weakened, with ROE/ROCE falling and operating margins structurally lower than peak levels. Cash flows from operations are healthy, but heavy capex continues to suppress free cash flow. Investors should focus on margin stabilization and improvement in capital efficiency to justify current valuation levels."
+}

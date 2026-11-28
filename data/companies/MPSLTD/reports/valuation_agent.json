@@ -1,0 +1,111 @@
+{
+  "fair_value_low": 1800,
+  "fair_value_high": 3000,
+  "current_price": 1838.9,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 29.9,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "15%+",
+    "ebitda_margin_pct": "31%",
+    "roce_pct": "39.3%",
+    "roe_pct": "31.2%",
+    "net_de_ratio": "0.10",
+    "ocf_to_pat_ratio": "≈1.0",
+    "working_capital_days": "8 days",
+    "order_book_or_visibility": "High revenue visibility driven by long-term publishing contracts, recurring education platforms, and Unbound Medicine healthcare subscriptions",
+    "fy27e_revenue_cr": "₹980 Cr",
+    "fy27e_eps": "₹119",
+    "pe_applied": "20x (base)",
+    "ev_ebitda_applied": "14x (base)"
+  },
+  "key_assumptions": [
+    "FY27 revenue grows ~25–27% driven by Education momentum, AJE normalization, and Unbound Medicine ramp-up",
+    "EBITDA margin sustains ~31% supported by AI-led workflow automation and operating leverage",
+    "No major deterioration in pricing or contract renewals across core publishing clients",
+    "Capital allocation remains disciplined with no value-destructive acquisitions"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 3000,
+      "probability": "30%",
+      "description": "FY27 EBITDA meaningfully exceeds ₹320 Cr, Education and healthcare platforms scale faster, and market re-rates MPS to 25x forward EPS on sustained 25%+ earnings CAGR."
+    },
+    {
+      "name": "Base",
+      "fair_value": 2400,
+      "probability": "50%",
+      "description": "Management delivers on guided EBITDA of ~₹300 Cr, margins remain ~31%, and stock trades at 20x FY27E EPS in line with high-quality mid-cap digital services peers."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 1800,
+      "probability": "20%",
+      "description": "Revenue growth underwhelms due to slower AJE recovery or client spending pressure, leading to sub-₹280 Cr EBITDA and de-rating to ~15x forward EPS."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Delay or failure in AJE revenue recovery beyond FY27",
+    "Execution risk in scaling Unbound Medicine and healthcare vertical",
+    "Client concentration and discretionary spend cuts by global publishers",
+    "Sustained FII selling keeping valuation multiples capped despite earnings growth"
+  ],
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock has corrected from prior highs and is consolidating despite earnings upgrades, indicating valuation compression rather than business deterioration.",
+    "fundamental_drivers": [
+      {
+        "reason": "Strong margin-led earnings growth",
+        "evidence": "FY26 EBITDA ₹236 Cr; management-guided FY27 EBITDA >₹300 Cr",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Uneven revenue growth narrative in FY26",
+        "evidence": "Repeated deferral of AJE recovery mentioned across FY26 concalls",
+        "impact": "neutral"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "FII ownership decline",
+        "evidence": "FII holding reduced from 3.85% to 1.47% (Jun23–Mar26)",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Rising domestic institutional participation",
+        "evidence": "DII holding increased from 0.6% to 1.96%",
+        "impact": "bullish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is pricing behind fundamentals, not fully reflecting FY27 earnings visibility and margin durability."
+  },
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock trades below ~₹1,900 with no downgrade to FY27 EBITDA guidance",
+      "Evidence of revenue acceleration in AJE or Education in early FY27 quarters"
+    ],
+    "exit": [
+      "Price exceeds ₹3,000 without commensurate earnings upgrades",
+      "Material margin compression below 28% or adverse management commentary on AI efficiency gains"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EPS estimated at ~₹119 based on ₹300+ Cr EBITDA and stable margins",
+      "Base valuation at 20x forward EPS implies ~₹2,400 fair value",
+      "EV/EBITDA at 14x on FY27E EBITDA supports equity value ~₹2,450 per share",
+      "Strong ROCE (39%) and ROE (31%) justify premium multiples"
+    ],
+    "qualitative": [
+      "Management credibility strengthened by delivering on margin guidance and openly resetting weak segments",
+      "AI-first workflows create a structural margin moat versus traditional publishing peers",
+      "Unbound Medicine adds recurring, regulated healthcare revenues, improving business quality",
+      "Balance sheet strength and high free cash flow provide downside protection and optionality"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T17:59:36",
+  "sector_prompt_used": "generic"
+}

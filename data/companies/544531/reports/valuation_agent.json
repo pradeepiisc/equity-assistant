@@ -1,0 +1,82 @@
+{
+  "fair_value_low": 155,
+  "fair_value_high": 310,
+  "current_price": 179,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 45,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "~65–70%",
+    "ebitda_margin_pct": "~15% (guided consolidated)",
+    "roce_pct": "43.8%",
+    "roe_pct": "70.5%",
+    "net_de_ratio": "~0.37",
+    "ocf_to_pat_ratio": "~0.3 (weak)",
+    "working_capital_days": "~37 days (FY25)",
+    "order_book_or_visibility": "No formal order book disclosed; visibility driven by installed machine base and recurring consumables",
+    "fy27e_revenue_cr": "~460",
+    "fy27e_eps": "₹22–24",
+    "pe_applied": "14× (base), 18× (bull)",
+    "ev_ebitda_applied": "8–10×"
+  },
+  "key_assumptions": [
+    "Revenue CAGR of ~25% over FY25–FY27 driven by higher machine installations and scaling of consumables (paper, ink).",
+    "Consolidated EBITDA margin sustained around 14–15% despite mix volatility.",
+    "Depreciation and interest rise modestly; tax normalized at ~25%.",
+    "No major equity dilution; shares outstanding ~2.47 Cr remain broadly stable."
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 310,
+      "probability": "30%",
+      "description": "Machine installations meet upper guidance, paper capacity runs at high utilization, recurring consumables scale faster, margins hold near 16%, and market assigns premium growth multiple."
+    },
+    {
+      "name": "Base",
+      "fair_value": 235,
+      "probability": "50%",
+      "description": "Growth moderates to ~25% CAGR, EBITDA margin ~15%, execution broadly in line with management commentary; valuation re-rates to modest growth multiple."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 155,
+      "probability": "20%",
+      "description": "Machine-led growth slows, working capital stress persists, margins compress to ~12–13%, and stock trades near current low-growth multiple."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Weak cash flow conversion due to high working capital intensity.",
+    "Execution risk in scaling consumables relative to machine sales.",
+    "Margin volatility from adverse mix or competitive pricing pressure.",
+    "Institutional selling sentiment persists despite operating performance."
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock trades below ₹170 with no deterioration in growth trajectory.",
+      "Evidence of improving operating cash flow and working capital discipline."
+    ],
+    "exit": [
+      "Price exceeds ₹300 without corresponding earnings upgrade.",
+      "Sustained margin compression below guided range or sharp rise in leverage.",
+      "Promoter selling or adverse governance signals."
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY25–TTM revenue of ₹292 Cr growing to an estimated ₹460 Cr by FY27E implies ~25% CAGR, reasonable given H1FY26 growth of ~63% YoY.",
+      "Applying 15% EBITDA margin yields FY27E EBITDA of ~₹69 Cr; PAT estimated at ~₹55–58 Cr, translating to EPS of ~₹22–24.",
+      "Base valuation uses 14× FY27E EPS (below small-cap growth peers), giving fair value ~₹230–240; EV/EBITDA cross-check at ~9× supports similar range."
+    ],
+    "qualitative": [
+      "Clear ecosystem strategy where low-margin machines seed high-margin, sticky consumables creates long-term annuity potential.",
+      "Strong management credibility post-IPO with granular disclosures and conservative guidance tone.",
+      "Industry tailwinds from digital textile printing adoption and government subsidies support medium-term demand.",
+      "High ROE/ROCE signal strong underlying economics, though partly inflated by rapid scale-up and working capital leverage."
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-23T18:55:51",
+  "sector_prompt_used": "generic"
+}

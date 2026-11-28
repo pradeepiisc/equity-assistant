@@ -1,0 +1,54 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Prakash Industries' (NSE:PRAKASH) 22% CAGR outpaced the company's earnings growth over the same five-year period",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article analyzes historical share price CAGR versus earnings growth over five years without reporting any new company event."
+    },
+    {
+      "title": "Prakash Industries FY26 PAT at ₹333 Cr; Dividend ₹1.80",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Prakash Industries reported FY26 profit after tax of ₹333 crore and declared a dividend of ₹1.80 per share."
+    },
+    {
+      "title": "Prakash Industries Ltd Surges 7.47% to Day's High of Rs 150.5 — Outperforms Sector by 5.6 Percentage Points",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The stock rose 7.47% in a single trading session, outperforming the broader sector on that day."
+    },
+    {
+      "title": "Prakash Industries Ltd is Rated Sell",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Markets Mojo issued a sell rating on Prakash Industries without citing any new company-specific development."
+    },
+    {
+      "title": "Prakash Industries Ltd Technical Momentum Shifts Amid Mixed Signals",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article discusses technical indicators and short-term momentum without referencing any fundamental company event."
+    }
+  ],
+  "key_themes": [
+    "FY26 financial performance",
+    "Dividend declaration"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Simplywall.st analysis of 5-year CAGR — historical performance commentary, no new company event",
+    "Markets Mojo sell rating — brokerage opinion without confirmed company development",
+    "Markets Mojo technical momentum article — technical analysis, not a fundamental event"
+  ],
+  "summary": "The key confirmed development for Prakash Industries is the reporting of FY26 PAT of ₹333 crore along with a declared dividend of ₹1.80 per share, which is a clear positive for the investment case. This reflects actual earnings delivery and shareholder return. The remaining news flow is dominated by analyst opinions, technical analysis, and short-term stock price movements, which carry low evidentiary weight. Overall sentiment is driven by the confirmed financial results rather than speculative or opinion-based commentary."
+}

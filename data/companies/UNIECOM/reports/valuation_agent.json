@@ -1,0 +1,78 @@
+{
+  "fair_value_low": 80,
+  "fair_value_high": 155,
+  "current_price": 102.46,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 27,
+  "valuation_method": "Forward EV/EBITDA FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "primary_volume_metric": "Order items processed / shipments managed on platform",
+    "volume_growth_pct": "25–30% YoY (enterprise clients + Shipway shipment growth)",
+    "revenue_per_unit": "₹1.8–2.0 per order item equivalent (blended SaaS + Shipway)",
+    "ebitda_margin_pct": "21–23%",
+    "ebitda_per_unit": "₹0.40–0.45 per order item equivalent",
+    "asset_light_pct": "~95% (pure SaaS + aggregator model)",
+    "warehouse_sq_ft_mn": "Asset-light SaaS; warehouses managed, not owned",
+    "top5_customer_concentration_pct": "<25%, declining",
+    "ecommerce_revenue_pct": "~90%",
+    "fy27e_revenue_cr": "340",
+    "fy27e_ebitda_cr": "75",
+    "ev_ebitda_multiple_applied": "18–25x (scenario-dependent)"
+  },
+  "key_assumptions": [
+    "FY27E revenue CAGR of ~30% from TTM ₹198 Cr, driven by Shipway scaling and gradual Uniware recovery",
+    "EBITDA margin expands to ~22% on SaaS operating leverage and stable cloud costs",
+    "Shares outstanding ~11 Cr; net cash position broadly neutral for EV estimation"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 155,
+      "probability": "30%",
+      "description": "Sustained 35%+ revenue growth, Shipway crosses ₹150 Cr ARR, AI-led modules lift ARPU, EBITDA margin ~24%; valuation at 25x FY27E EBITDA."
+    },
+    {
+      "name": "Base",
+      "fair_value": 115,
+      "probability": "50%",
+      "description": "Revenue growth normalises to ~30%, Uniware returns to low double-digit growth, margins ~22%; valuation at 20x FY27E EBITDA."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 80,
+      "probability": "20%",
+      "description": "E-commerce demand softens, Uniware growth remains muted, pricing pressure persists; margins capped near 20% and valuation compresses to 15x."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Sustained slowdown or structural stagnation in core Uniware growth",
+    "Competitive pressure from in-house platforms of large marketplaces or aggressive pricing by SaaS peers",
+    "Continued institutional selling suppressing valuation multiples despite earnings growth"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Clear return to double-digit Uniware organic growth",
+      "Shipway ARR sustains >₹100 Cr with positive PAT contribution"
+    ],
+    "exit": [
+      "Revenue growth drops below 15% for two consecutive quarters",
+      "EBITDA margin fails to sustain above 20% at scale"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E revenue estimated at ~₹340 Cr (≈30% CAGR from TTM ₹198 Cr)",
+      "FY27E EBITDA ~₹75 Cr at 22% margin, reflecting SaaS operating leverage",
+      "Base-case valuation at 20x FY27E EV/EBITDA implies EV ~₹1,500 Cr; equity value ~₹1,250–1,300 Cr after adjustments, or ~₹115/share"
+    ],
+    "qualitative": [
+      "Unicommerce is a high-ROCE, asset-light e-commerce SaaS platform benefiting from long-term e-commerce and omni-channel tailwinds",
+      "Shipway acquisition has de-risked growth dependence on Uniware and added a faster-scaling volume engine",
+      "Management execution credibility is strong, but Uniware pricing pressure and weak institutional confidence cap near-term rerating"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-24T00:50:17",
+  "sector_prompt_used": "logistics"
+}

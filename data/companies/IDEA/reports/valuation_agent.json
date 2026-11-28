@@ -1,0 +1,109 @@
+{
+  "fair_value_low": 9,
+  "fair_value_high": 18,
+  "current_price": 13.99,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 28.7,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Hold",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "≈2%",
+    "ebitda_margin_pct": "42%",
+    "roce_pct": "-1.6%",
+    "roe_pct": "Negative",
+    "net_de_ratio": "Not meaningful (negative net worth)",
+    "ocf_to_pat_ratio": "Not meaningful (PAT volatile/exceptional)",
+    "working_capital_days": "N/A (telecom service model)",
+    "order_book_or_visibility": "Moderate visibility via subscriber base, ARPU trajectory, and tariff structure; no contractual order book",
+    "fy27e_revenue_cr": "47,100",
+    "fy27e_eps": "₹0.9",
+    "pe_applied": "15x (turnaround discount)",
+    "ev_ebitda_applied": "7.5x"
+  },
+  "key_assumptions": [
+    "FY27 revenue growth of ~5% driven by continued ARPU improvement and stable subscriber base",
+    "EBITDA margin sustained at ~42–43% with limited incremental cost inflation",
+    "Interest costs decline modestly post AGR resolution and refinancing, but remain structurally high",
+    "FY26 PAT includes large exceptional other income and is not fully repeatable; core earnings remain modest"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 18,
+      "probability": "30%",
+      "description": "Successful bank funding and equity infusion, sustained subscriber additions, ARPU convergence with peers, and visible reduction in interest burden leading to FY27 EPS >₹1.2."
+    },
+    {
+      "name": "Base",
+      "fair_value": 14,
+      "probability": "50%",
+      "description": "Gradual operational recovery continues, EBITDA grows but high leverage caps PAT; valuation anchored to EV/EBITDA rather than earnings."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 9,
+      "probability": "20%",
+      "description": "Delay in funding, renewed subscriber losses, or tariff stagnation leads to cash strain and equity dilution risk."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Extremely high leverage and negative net worth increase dilution and solvency risk",
+    "Dependence on future tariff hikes and industry discipline for meaningful earnings recovery",
+    "Execution risk in network expansion and 5G monetisation",
+    "Government ownership and regulatory uncertainty affecting capital allocation"
+  ],
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "The stock has rebounded sharply from sub-₹7 lows but is now consolidating in the ₹12–15 range as optimism meets balance-sheet constraints.",
+    "fundamental_drivers": [
+      {
+        "reason": "Operational turnaround and AGR resolution",
+        "evidence": "Subscriber stabilisation, 19 consecutive quarters of ARPU growth, EBITDA margin ~42%",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Balance sheet stress",
+        "evidence": "Gross borrowings ₹1.93 lakh Cr, interest coverage -0.12, negative net worth",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Turnaround and special-situation interest",
+        "evidence": "Sharp rally post AGR clarity and rating upgrade to BBB (Positive)",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Profit-taking by FIIs",
+        "evidence": "FII holding peaked in mid-2024 and declined thereafter",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is broadly pricing in the base-case turnaround but not a full balance-sheet repair."
+  },
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock corrects below ₹11 without deterioration in operating KPIs",
+      "Clear announcement of long-term bank funding or large equity infusion at reasonable dilution"
+    ],
+    "exit": [
+      "Price exceeds ₹18 without commensurate improvement in core EPS and leverage",
+      "Renewed subscriber losses or inability to fund capex"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EBITDA estimated at ~₹19,800 Cr (42% margin on ₹47,100 Cr revenue)",
+      "Applying 7.5x EV/EBITDA implies equity value broadly in line with current market cap after adjusting for high net debt",
+      "Forward EPS estimated at ~₹0.9; applying 15x P/E yields value near ₹14"
+    ],
+    "qualitative": [
+      "Vodafone Idea has transitioned from survival to early turnaround, with AGR resolution, improving ARPU, and stabilised subscribers",
+      "However, earnings quality remains weak, with FY26 profitability driven by exceptional other income rather than core operations",
+      "The company lacks a durable competitive moat versus Jio and Airtel, and equity upside is capped until leverage is materially reduced"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T17:51:29",
+  "sector_prompt_used": "generic"
+}

@@ -1,0 +1,78 @@
+{
+  "fair_value_low": 180,
+  "fair_value_high": 360,
+  "current_price": 508.85,
+  "current_vs_fair": "Overvalued",
+  "upside_pct": -29.2,
+  "valuation_method": "Forward P/E FY27E",
+  "entry_signal": "Exit",
+  "sector_kpis": {
+    "order_book_cr": "Not applicable (manufacturing-led pipes business; no disclosed EPC-style order book)",
+    "order_book_to_revenue_x": "NA",
+    "quarterly_order_intake_trend": "Weak / visibility-driven; management commentary indicates flat FY26 volumes and dependence on external demand recovery rather than backlog",
+    "ebitda_margin_pct": "FY25: ~8.1%; 9MFY26: ~6.4% (material compression)",
+    "net_debt_ebitda_x": "~1.5–2.0x (net cash turned into net debt by Q3FY26 due to WC stress)",
+    "working_capital_days": "~20 days (FY25), but rising intra-year with inventory build-up",
+    "receivables_to_revenue_pct": "~8–10% (29 debtor days in FY25; not alarming)",
+    "order_mix_segments": "Housing, plumbing, water infrastructure, agriculture; largely municipal & retail-driven, no secured long-cycle contracts",
+    "roce_pct": "~7.3% (well below cost of capital)",
+    "fy27e_revenue_cr": "~1,350",
+    "fy27e_eps": "₹8.0",
+    "pe_multiple_applied": "22–25x (mid-tier building materials player with weak near-term visibility)"
+  },
+  "key_assumptions": [
+    "FY27 revenue growth of ~8% driven by partial utilisation improvement and modest demand recovery",
+    "EBITDA margin normalises only to ~7.5% (below historical peak) due to competitive pricing and excess industry capacity",
+    "No major improvement in ROCE until utilisation meaningfully exceeds 60%"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 360,
+      "probability": "30%",
+      "description": "Sharp post-monsoon demand revival, government water infra acceleration, utilisation >65%, EBITDA margin rebounds to ~9%, EPS ~₹12; valuation at ~30x."
+    },
+    {
+      "name": "Base",
+      "fair_value": 220,
+      "probability": "50%",
+      "description": "Gradual recovery with FY27 EPS ~₹8, margins ~7.5%, ROCE remains sub-10%; valuation at ~27x."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 180,
+      "probability": "20%",
+      "description": "Prolonged slowdown, continued price wars, margins stuck near 6.5%, EPS ~₹6; valuation de-rates to ~30x on depressed earnings."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Longer-than-expected industry oversupply and aggressive price competition",
+    "Further working capital stress leading to higher leverage and interest costs",
+    "Repeated guidance misses eroding market confidence and valuation multiple"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Sustained quarterly volume growth >10% YoY",
+      "EBITDA margin recovery above 8.5% with improving ROCE"
+    ],
+    "exit": [
+      "Two consecutive quarters of volume decline or margin <6.5%",
+      "Net debt/EBITDA rising above 3x"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "TTM EPS ₹3.7 and FY25 EPS ₹7.4 indicate sharp earnings volatility; FY27E EPS of ₹8 assumes only modest recovery",
+      "Current price implies >60x FY27E EPS, far above justified 22–25x for a low-visibility, low-ROCE pipes manufacturer",
+      "ROCE at ~7% and EBITDA margins ~6–7% do not support premium valuation"
+    ],
+    "qualitative": [
+      "No order book or contractual revenue visibility; growth dependent on cyclical construction demand",
+      "Management credibility impacted by repeated FY26 guidance downgrades",
+      "Capacity expansion and product launches offer optionality, but benefits are back-ended and execution-dependent"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T21:37:36",
+  "sector_prompt_used": "infra"
+}

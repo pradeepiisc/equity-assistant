@@ -1,0 +1,54 @@
+{
+  "overall_sentiment": "negative",
+  "news_breakdown": [
+    {
+      "title": "Cipla Erectile Dysfunction Treatments: A Practical Look at Generic Options",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "An informational article discussing generic erectile dysfunction treatment options that mentions Cipla products without announcing any company-specific event."
+    },
+    {
+      "title": "Cipla Q4 FY26 Results: Profit Plunges 55% YoY to ₹554 Crore; Board Announces Dividend of ₹13",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "Cipla reported a 55% year-on-year drop in Q4 FY26 net profit to about ₹554–555 crore due to revenue decline and higher expenses, while declaring a ₹13 dividend."
+    },
+    {
+      "title": "Cipla Q4 Results: Net profit plunges 55% to Rs 555 crore as revenue declines, expenses rise; dividend...",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "Detailed coverage of Cipla’s Q4 FY26 results highlighting a sharp profit decline driven by lower revenue and rising costs, alongside a dividend announcement."
+    },
+    {
+      "title": "Cipla to meet investors at Citi India Conference on June 5",
+      "type": "management_statement",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "Cipla announced it will participate in the Citi India Conference on June 5 to meet investors."
+    },
+    {
+      "title": "Cipla Ltd. is Rated Sell by MarketsMOJO",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "MarketsMOJO issued a ‘Sell’ rating on Cipla based on its analytical framework, without any new company event."
+    }
+  ],
+  "key_themes": [
+    "Sharp Q4 FY26 earnings decline",
+    "Margin pressure from higher expenses",
+    "Dividend declaration despite weaker profits",
+    "Ongoing investor engagement"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "MarketsMOJO ‘Sell’ rating — analyst opinion with no new confirmed company event."
+  ],
+  "summary": "The dominant confirmed news for Cipla is its weak Q4 FY26 performance, with net profit plunging about 55% year-on-year due to declining revenue and rising expenses, which is a clear negative signal despite the board declaring a ₹13 dividend. Other news flow is largely neutral, limited to an upcoming investor conference appearance. There are no new regulatory actions, capacity moves, or strategic announcements. Overall, the recent news is driven by a significant earnings deterioration rather than analyst opinions, resulting in a negative near-term investment signal."
+}

@@ -1,0 +1,216 @@
+{
+  "investment_thesis": "SPM Infrastructure Ltd is in the middle of a multi‑year turnaround from a stressed EPC contractor to a more disciplined, margin‑focused infrastructure player, with improving balance sheet strength and renewed growth visibility. Management has consistently executed on its stated priorities—deleveraging (net debt down to ~₹350 Cr by Sep‑25 from ~₹1,800 Cr in FY21–22), selective bidding, and >10% margin discipline on new orders (Q1FY25–Q3FY26 transcripts). The current ₹4,358 Cr order book (~3.0x FY26E revenue) provides strong medium‑term visibility, supporting management’s guidance of 25–30% revenue growth in FY26 (Q3FY26). A key differentiator is the strategic entry into Battery Energy Storage Systems (BESS), with a 2.5 GWh plant targeted for Q1FY27 and a potential ₹2,500 Cr revenue opportunity (Q1FY26, Q3FY26), adding optionality beyond core water EPC. The company is in an early‑to‑accelerating recovery phase, transitioning away from legacy low‑margin projects toward higher‑quality execution. At ~₹218, the stock trades at ~15–16x FY27E EPS versus a base‑case fair multiple of 20x, suggesting the market is still cautious and not fully pricing in sustained execution and margin normalization (valuation_agent). However, weak historical cash flows and unproven BESS execution mean this remains a risk‑aware accumulation rather than a clean compounder yet.",
+  "industry_and_market_position": {
+    "industry_overview": "India’s water and urban infrastructure sector is supported by a large government pipeline (~₹17 lakh crore) driven by Jal Jeevan Mission and AMRUT 2.0, while grid‑scale energy storage is a fast‑emerging market (~₹5 lakh crore potential by 2030) backed by renewable integration needs (transcript_analysis market_landscape). Growth is policy‑led with moderate cyclicality tied to elections and approvals. Key headwinds include tender delays and aggressive competition from large EPC players.",
+    "company_position": "SPML has strong pre‑qualification credentials in water EPC and a long operating history, allowing it to win large municipal projects such as Indore ₹1,073 Cr (Q1FY26). Its early‑mover BESS tie‑up with Energy Vault provides technological differentiation, though scale is yet to be proven.",
+    "export_and_global": "Primarily domestic; exports are negligible and BESS cells are imported, exposing the company to FX and supply‑chain risks (Q3FY26).",
+    "competitive_threats": "Larger EPC peers like L&T, NCC, and Megha Engineering have stronger balance sheets and execution depth (market_landscape). Chinese dominance in battery cells poses cost and supply risks for BESS. Aggressive bidding by better‑capitalized players could compress margins."
+  },
+  "forward_revenue_path": {
+    "fy_current": {
+      "period": "FY26E",
+      "revenue_cr": 1200,
+      "basis": "Management guidance of 25–30% growth and order book execution (Q3FY26, valuation_agent FY27E back‑calculation)"
+    },
+    "fy_next": {
+      "period": "FY27E",
+      "revenue_cr": 1650,
+      "basis": "35–40% execution of ₹4,358 Cr order book plus modest inflows; valuation_agent base case"
+    },
+    "fy_next2": {
+      "period": "FY28E",
+      "revenue_cr": null,
+      "basis": "Insufficient management guidance beyond initial BESS ramp‑up"
+    },
+    "earnings_trajectory": "EBITDA margins are expected to improve from ~10–11% in FY26E to ~11–12% in FY27E as legacy 4–6% margin projects wind down and interest costs remain low (Q1FY26, valuation_agent). PAT and EPS growth should outpace revenue due to operating leverage and deleveraging.",
+    "key_assumptions": [
+      "Timely execution of water EPC projects without major approval delays",
+      "New orders continue to be booked at >10% EBITDA margins",
+      "Interest costs remain contained with no fresh leverage",
+      "BESS contributes only marginally in FY27, avoiding upfront execution risk"
+    ],
+    "risk_to_estimates": "Delays in execution due to monsoon/elections or working‑capital stress could push revenue and margin realization lower than estimated."
+  },
+  "sector_kpi_dashboard": [
+    {
+      "metric": "Order Book",
+      "value": "₹4,358 Cr",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Provides ~3x FY26E revenue visibility, supporting growth outlook (Q3FY26)."
+    },
+    {
+      "metric": "Order Book / Revenue",
+      "value": "≈3.0x",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "Comfortable coverage for the next 2–3 years of execution (valuation_agent)."
+    },
+    {
+      "metric": "EBITDA Margin",
+      "value": "FY26E 10–11%",
+      "assessment": "adequate",
+      "trend": "improving",
+      "comment": "Margin recovery underway but still below best‑in‑class EPC peers (Q1FY26)."
+    },
+    {
+      "metric": "Net Debt / Equity",
+      "value": "≈0.4x",
+      "assessment": "adequate",
+      "trend": "improving",
+      "comment": "Balance sheet risk materially reduced versus historical levels (financial_snapshot)."
+    },
+    {
+      "metric": "Operating Cash Flow",
+      "value": "Volatile",
+      "assessment": "weak",
+      "trend": "unstable",
+      "comment": "Working‑capital swings remain a concern despite escrow mechanisms (financial_snapshot)."
+    },
+    {
+      "metric": "ROCE",
+      "value": "8.9%",
+      "assessment": "weak",
+      "trend": "improving",
+      "comment": "Returns remain sub‑par, indicating turnaround is still in progress (financial_snapshot)."
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Execution delays",
+      "detail": "Design approvals and monsoon disruptions can delay revenue recognition by 6–12 months, impacting growth visibility.",
+      "severity": "high",
+      "source": "transcript_analysis Q1FY26, Q3FY26",
+      "mitigation": "Selective bidding and phased execution planning."
+    },
+    {
+      "risk": "Working capital stress",
+      "detail": "Cash flows remain volatile with high payable days distorting CFO quality.",
+      "severity": "high",
+      "source": "financial_snapshot",
+      "mitigation": "Escrow‑based project structures and focus on funded projects."
+    },
+    {
+      "risk": "BESS execution risk",
+      "detail": "Profitability assumptions of 10–15% in BESS are untested and dependent on timely commissioning.",
+      "severity": "medium",
+      "source": "transcript_analysis Q1FY26, Q3FY26",
+      "mitigation": "Technology tie‑up with Energy Vault and conservative FY27 contribution assumptions."
+    },
+    {
+      "risk": "Institutional confidence",
+      "detail": "Low FII (0.24%) and declining DII ownership reflect limited institutional conviction.",
+      "severity": "medium",
+      "source": "shareholding_analysis",
+      "mitigation": "Sustained earnings delivery and cash‑flow stability."
+    },
+    {
+      "risk": "Policy and tender delays",
+      "detail": "Election‑related pauses can slow order inflows and execution.",
+      "severity": "medium",
+      "source": "transcript_analysis Q1FY25, Q3FY25",
+      "mitigation": "Diversification across states and staggered project timelines."
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Sustained margin expansion",
+      "detail": "EBITDA margins holding above 11% for consecutive quarters would confirm quality of order mix.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "Q1FY26 guidance, valuation_agent"
+    },
+    {
+      "catalyst": "BESS plant commissioning",
+      "detail": "On‑schedule commissioning of the 2.5 GWh Pune plant would validate the second growth engine.",
+      "timeline": "long-term (12+ months)",
+      "probability": "medium",
+      "source": "Q1FY26, Q3FY26 transcripts"
+    },
+    {
+      "catalyst": "Further debt reduction",
+      "detail": "Receipt of arbitration proceeds or incremental deleveraging could improve ROE and valuation.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "low",
+      "source": "transcript_analysis multiple quarters"
+    },
+    {
+      "catalyst": "Order inflow acceleration",
+      "detail": "Fresh large water EPC wins sustaining order book >₹4,500 Cr would extend visibility.",
+      "timeline": "near-term (0–3 months)",
+      "probability": "medium",
+      "source": "Q3FY26 order inflow commentary"
+    }
+  ],
+  "technical_position": {
+    "price_vs_50dma": "Above short‑term averages — bullish",
+    "price_vs_200dma": "DMA data not available — run daily portfolio report to compute",
+    "dma_crossover": "not available",
+    "momentum_assessment": "Current price ₹218 is well above DMA40 (₹174.6) and DMA100 (₹179.5), indicating strong positive momentum. Short‑term sentiment supports accumulation on dips rather than chasing.",
+    "price_vs_52w": "Closer to upper half of 52‑week range, not at extreme highs"
+  },
+  "decision_framework": {
+    "invest_more_triggers": [
+      "Price falls below ₹180 (near fair value low) with order book intact above ₹4,000 Cr",
+      "EBITDA margin >11% sustained for two consecutive quarters",
+      "Order book increases beyond ₹5,000 Cr with funded projects",
+      "BESS plant commissioning milestones met by Q1FY27"
+    ],
+    "stay_invested_reasons": [
+      "Order book of ₹4,358 Cr provides multi‑year visibility (Q3FY26)",
+      "Balance sheet repair with net debt/equity ~0.4x (financial_snapshot)",
+      "Management has largely delivered on margin and order inflow guidance (guidance_vs_delivery)",
+      "Promoter stake recovery to 39.54% signals renewed confidence (shareholding_analysis)"
+    ],
+    "partial_exit_triggers": [
+      "EBITDA margin drops below 9% for two consecutive quarters",
+      "Order book falls below 2x forward revenue",
+      "Price trades above ₹350 without corresponding earnings upgrade",
+      "DII holding falls below 1% with no offsetting FII entry"
+    ],
+    "complete_exit_triggers": [
+      "Revenue misses management guidance by >25% in a full year",
+      "Major order cancellation >₹500 Cr",
+      "Governance red flag such as adverse auditor qualification"
+    ]
+  },
+  "monitoring_triggers": [
+    "Quarterly order book level (₹ threshold: >₹4,000 Cr)",
+    "EBITDA margin each quarter (>10% expected)",
+    "Net debt and interest cost trends",
+    "Operating cash flow turning positive on a sustained basis",
+    "Progress updates on BESS plant construction and capex",
+    "Promoter shareholding changes (>1% QoQ)",
+    "Large arbitration award receipts, if any"
+  ],
+  "overall_rating": "Accumulate",
+  "action_recommendation": "Hold existing positions and accumulate on dips. Add incrementally near ₹180–190, which offers a margin of safety versus the ₹150–280 base fair value range. Avoid aggressive buying above ₹300 unless margins and cash flows materially improve. Trim exposure if the stock approaches ₹350–400 without earnings upgrades. A sustained EBITDA margin >11% or clear BESS commissioning progress in the next 2–3 quarters would warrant upgrading the view.",
+  "fair_value_summary": "Base fair value range is ₹150–280 with a bull‑case upside to ₹400, derived using a 20x FY27E P/E on ~₹14 EPS (valuation_agent).",
+  "transcript_evidence_map": [
+    {
+      "conclusion": "Order book provides strong revenue visibility",
+      "supporting_evidence": "Order book at ₹4,358 Cr with improving mix",
+      "quarter_source": "Q3FY26"
+    },
+    {
+      "conclusion": "Margin discipline has improved materially",
+      "supporting_evidence": "New orders bid only above 10–15% margins",
+      "quarter_source": "Q3FY25, Q1FY26"
+    },
+    {
+      "conclusion": "BESS is positioned as a second growth engine",
+      "supporting_evidence": "2.5 GWh plant announced with ₹2,500 Cr potential",
+      "quarter_source": "Q1FY26, Q3FY26"
+    },
+    {
+      "conclusion": "Balance sheet stress has reduced significantly",
+      "supporting_evidence": "Debt reduced from ~₹1,800 Cr to ~₹350 Cr",
+      "quarter_source": "financial_snapshot"
+    },
+    {
+      "conclusion": "Promoter confidence has improved",
+      "supporting_evidence": "Promoter holding increased to 39.54%",
+      "quarter_source": "shareholding_analysis Mar 2026"
+    }
+  ]
+}

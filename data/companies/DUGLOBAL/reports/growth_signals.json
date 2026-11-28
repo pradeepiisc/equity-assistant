@@ -1,0 +1,34 @@
+{
+  "growth_bucket": "medium",
+  "growth_score": 7,
+  "trajectory": "decelerating",
+  "bottom_line_outlook": "improving",
+  "revenue_growth_signal": "Revenue growth remains positive but has decelerated from 65% YoY in FY25 to 20% YoY in H1FY26, indicating normalization after a high base while international contracts ramp up.",
+  "margin_signal": "Margins are expanding sharply, with consolidated EBITDA margin improving from ~13% in FY25 to 27% in H1FY26, driven by operating leverage, new higher-margin verticals, and scale benefits from overseas VACs.",
+  "visibility_signal": "High near-term visibility is supported by multiple 3-year MEA outsourcing contracts in South Korea and Thailand and the commissioning of new Visa Application Centres.",
+  "management_confidence": "medium",
+  "guidance_track_record": "no_data",
+  "key_growth_drivers": [
+    "Multi-year MEA consular outsourcing contracts in South Korea and Thailand",
+    "Expansion of Visa Application Centres and international footprint",
+    "Scaling of digital platforms like DuVerify and DuVisas with higher margins"
+  ],
+  "key_risks": [
+    "Revenue concentration in government outsourcing contracts",
+    "Rising employee and setup costs from rapid manpower and geographic expansion",
+    "Potential slowdown in global travel or visa policy changes"
+  ],
+  "sector_tailwinds": [
+    "Government shift toward outsourced and digital-first consular services",
+    "Recovery and normalization of international travel demand"
+  ],
+  "red_flags": [],
+  "screener_insights_summary": "Screener insights are largely unavailable numerically, but qualitative indicators point to expanding geographic presence, growing application volumes, and increasing operational scale.",
+  "overall_summary": "DU Digital Global is showing a clear improvement in bottom-line momentum, with PAT up 324% in FY25 and a further 45% YoY increase in H1FY26, supported by strong margin expansion. While revenue growth has slowed to 20% YoY in H1FY26 after a very strong FY25, multi-year international contracts provide solid earnings visibility. The key catalyst is the scaling of high-margin overseas consular operations and digital platforms, while the main risk lies in execution and cost control as the company continues aggressive expansion.",
+  "data_quality": "moderate",
+  "data_sources_used": [
+    "transcripts",
+    "ppts",
+    "screener_insights"
+  ]
+}

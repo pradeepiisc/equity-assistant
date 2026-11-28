@@ -1,0 +1,34 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "Peer valuation data for MSTCLTD and CDSL has not been provided, so direct comparison is not possible. DU Digital trades at a high absolute P/E of ~53x TTM with modest ROE of ~7.7%. In absence of peer benchmarks, the valuation appears to already price in strong growth expectations."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available due to insufficient peer data",
+    "earnings_growth_rank": "not available due to insufficient peer data",
+    "commentary": "DU Digital has shown a sharp rebound in revenue and profitability post FY22, with TTM sales of ~₹53 Cr versus ₹48 Cr in FY25. However, without comparable growth metrics for MSTCLTD and CDSL, relative growth ranking cannot be established."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available due to insufficient peer data",
+    "pat_margin_rank": "not available due to insufficient peer data",
+    "roe_rank": "not available due to insufficient peer data",
+    "commentary": "DU Digital’s operating margins have improved meaningfully, with TTM OPM of ~18.6%, but ROE remains modest at ~7.7%. Lack of margin and return data for peers prevents a clear assessment of relative operational efficiency."
+  },
+  "competitive_position": {
+    "moat_assessment": "weak moat",
+    "key_differentiators": [
+      "Rapid scale-up in revenues and operating profits since FY23",
+      "Niche digital/documentation-led business model",
+      "Low dividend payout allowing reinvestment for growth"
+    ],
+    "threats_from_peers": [
+      "Larger, more established peers with stronger balance sheets",
+      "Peers with entrenched platforms and network effects",
+      "Potential pricing pressure in commoditised digital services"
+    ]
+  },
+  "summary": "DU Digital Global Ltd has demonstrated strong recent growth in revenues and operating profitability, but this comes with volatile cash flows and relatively low ROE. The stock trades at a high absolute valuation, which appears to factor in optimistic growth assumptions. Due to missing peer data for MSTCLTD and CDSL, a definitive relative comparison is not possible. Investors may prefer DU Digital only if confident in the sustainability of its recent growth and margin expansion, as valuation comfort versus peers cannot be established from the available data."
+}

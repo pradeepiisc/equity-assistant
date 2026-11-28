@@ -1,0 +1,79 @@
+{
+  "fair_value_low": 180,
+  "fair_value_high": 360,
+  "current_price": 1434,
+  "current_vs_fair": "Overvalued",
+  "upside_pct": -75,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Exit",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "≈18–20%",
+    "ebitda_margin_pct": "13–15%",
+    "roce_pct": "12.2%",
+    "roe_pct": "11.7%",
+    "net_de_ratio": "≈0.4x",
+    "ocf_to_pat_ratio": "Negative (FY24–FY25)",
+    "working_capital_days": "≈270 days",
+    "order_book_or_visibility": "₹70–90 Cr executable order book; FY26 visibility improved post new plant",
+    "fy27e_revenue_cr": "₹260–270 Cr",
+    "fy27e_eps": "₹18",
+    "pe_applied": "10x (bear) – 20x (bull)",
+    "ev_ebitda_applied": "6x (bear) – 10x (bull)"
+  },
+  "key_assumptions": [
+    "FY25 TTM revenue base of ~₹170 Cr grows at ~25% CAGR over FY26–FY27 driven by capacity ramp-up and order book execution",
+    "EBITDA margins stabilise at 14% (below earlier aspirational guidance, aligned with recent run-rate)",
+    "No major equity dilution beyond FY25; debt remains broadly stable with Net D/E ≤0.5x"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 360,
+      "probability": "30%",
+      "description": "Order book expands beyond ₹100 Cr, new plant ramps smoothly, EBITDA margins recover to ~16%, and credibility improves leading to valuation at ~20x FY27E EPS."
+    },
+    {
+      "name": "Base",
+      "fair_value": 270,
+      "probability": "50%",
+      "description": "Revenue CAGR ~25% achieved but margins capped at ~14–15%, working capital improves gradually; stock valued at ~15x FY27E EPS."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 180,
+      "probability": "20%",
+      "description": "Growth slips to ~15–18%, margins fall to ~12%, continued cash-flow stress; valuation compresses to ~10x FY27E EPS."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Sustained negative operating cash flows and very high working capital cycle",
+    "Repeated management guidance slippage on margins and capacity utilisation",
+    "Further promoter dilution or equity raising at weak valuations",
+    "Cyclicality in pharma/specialty chemical capex delaying order execution"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock corrects below ₹200 with evidence of positive operating cash flows",
+      "Sustained EBITDA margins ≥15% for 2–3 consecutive quarters"
+    ],
+    "exit": [
+      "Price remains materially above ₹350 without ROCE improvement",
+      "Any fresh promoter dilution or sharp rise in leverage due to working capital stress"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E revenue of ~₹265 Cr with 14% EBITDA implies EBITDA ~₹37 Cr and PAT ~₹23 Cr",
+      "FY27E EPS estimated at ~₹18 based on ~1.3 Cr shares outstanding",
+      "Reasonable forward P/E range for an SME engineering company with volatile margins is 10–20x, yielding ₹180–360 fair value range"
+    ],
+    "qualitative": [
+      "Niche engineering capabilities, repeat customers (~40%), and capacity expansion support medium-term growth",
+      "However, margin compression, weak cash conversion, and declining promoter stake materially cap valuation multiples",
+      "At the stated current market price of ₹1434, expectations imply flawless execution and structurally higher margins, which are not supported by recent evidence"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-23T20:57:55",
+  "sector_prompt_used": "generic"
+}

@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~20–22% CAGR from FY22 to FY25",
+    "commentary": "Revenue collapsed sharply from FY21 to FY22, likely due to a one-off or business restructuring, but has since recovered steadily from ₹103 Cr (FY22) to ₹182 Cr (FY25), with TTM at ₹268 Cr. Recent quarterly data (Sep-25 ₹174 Cr) indicates a strong rebound, though the history suggests revenues can be lumpy rather than consistently organic."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "compressing",
+    "pat_margin_direction": "compressing",
+    "latest_ebitda_margin": "5%",
+    "commentary": "Operating margins have been volatile, ranging from 12% (FY24) to 4% (FY25), with TTM at ~5%. Quarterly results show sharp swings including an operating loss in Mar-25, pointing to cost pressures and weak operating leverage. Net profit margins remain thin and inconsistent."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.1x",
+    "assessment": "comfortable",
+    "commentary": "Borrowings have reduced significantly from ₹41 Cr in FY24 to ₹12 Cr in FY25 and just ₹1 Cr by Sep-25. With equity (including reserves) above ₹100 Cr, leverage is low and balance sheet risk from debt is minimal. Interest costs are modest and manageable."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "weak",
+    "commentary": "Operating cash flows have been inconsistent, alternating between positive and negative over FY21–FY25, reflecting working capital volatility. Free cash flow has been negative in all reported years, driven by capex and working capital build-up, raising concerns on cash conversion despite reported profits."
+  },
+  "key_ratios": {
+    "pe_ratio": "43.5",
+    "pb_ratio": "~2.4",
+    "roe": "3.34%",
+    "roce": "7.56%",
+    "debt_to_equity": "~0.1",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Highly volatile revenues and margins over the last five years",
+    "Weak and inconsistent operating cash flow with persistently negative free cash flow",
+    "Low ROE and ROCE despite high valuation multiples",
+    "Sharp swings in working capital metrics and cash conversion cycle"
+  ],
+  "summary": "ACLD shows a strong recovery in revenues over the last three years, with recent quarters indicating momentum, but the business remains operationally volatile. Margins are thin and inconsistent, and returns on equity and capital are weak. The balance sheet is comfortable with low debt, which limits financial risk. However, poor cash flow quality and a rich valuation (40x+ P/E) mean the stock’s investment case hinges heavily on sustained revenue growth and margin stabilization going forward."
+}

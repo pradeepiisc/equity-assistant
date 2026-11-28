@@ -1,0 +1,54 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Enviro Infra Engineers Jumps 10% on Rs 411 Cr Bihar Project",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Enviro Infra Engineering Ltd has secured a Rs 411 crore sewerage EPC project in Bihar, leading to a sharp rise in its share price."
+    },
+    {
+      "title": "Enviro Infra Engineers shares zoom 11% on bagging ₹411 crore EPC order; check details",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company announced winning a ₹411 crore EPC order, triggering an 11% surge in its stock price."
+    },
+    {
+      "title": "ENVIRO INFRA ENGINEERS LTD. Share Price Today Up 5%",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Enviro Infra Engineering shares traded higher during the session, with no additional company-specific announcement disclosed."
+    },
+    {
+      "title": "Enviro Infra Engineers ₹411.08 Crore Sewerage EPC Contract From BUIDCo; Shares Rise 4.52%",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Enviro Infra Engineering received a ₹411.08 crore sewerage EPC contract from Bihar Urban Infrastructure Development Corporation (BUIDCo)."
+    },
+    {
+      "title": "Enviro Infra Engineers secures 411 INR-Crore infrastructure project",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company has secured a ₹411 crore infrastructure project, adding materially to its order book."
+    }
+  ],
+  "key_themes": [
+    "large EPC order win",
+    "order book expansion",
+    "government sewerage infrastructure projects",
+    "state-level urban infrastructure spending"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Continued government spending on urban sewerage and water infrastructure projects"
+  ],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [],
+  "summary": "The news flow is dominated by a confirmed and material company event: Enviro Infra Engineering Ltd has won a ~₹411 crore sewerage EPC contract from BUIDCo in Bihar. This is a high-impact positive development, directly strengthening the company’s order book and revenue visibility. Multiple reports corroborate the same order win, while other articles mainly reflect share price movement without new information. Overall sentiment is clearly positive and driven by factual company news rather than analyst opinion."
+}

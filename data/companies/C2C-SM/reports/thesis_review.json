@@ -1,0 +1,96 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "Operational performance in the latest reported quarter remains strong with 53% YoY revenue growth and OPM expansion to 45%, validating the core IP-led profitability thesis. However, the thesis is weakening due to material governance and capital-market signals: promoter holding dropped sharply from 41.29% (Sep 2025) to 36.98% (Mar 2026) and DIIs have almost fully exited (1.87% → 0.10%). Critically, none of the key rerating triggers — order book disclosure or receivables/cash-flow normalization — have materialised despite repeated timelines, keeping balance-sheet risk elevated.",
+  "results_assessment": {
+    "quarter": "Sep 2025",
+    "revenue_vs_expectation": "met — revenue of ₹66 Cr vs ₹43 Cr in Sep 2024 (+53% YoY), broadly in line with the implied growth trajectory toward ₹250 Cr FY26",
+    "margin_trend": "expanding — OPM at 45% in Sep 2025 vs 32% in Sep 2024 and 39% in Mar 2025",
+    "profit_growth_yoy": "Net profit ₹24 Cr vs ₹10 Cr in Sep 2024 (+140% YoY); EPS ₹14.22 vs ₹7.94",
+    "profit_growth_qoq": "Net profit ₹24 Cr vs ₹19 Cr in Mar 2025 (+26% QoQ); EPS ₹14.22 vs ₹11.48",
+    "surprise_factor": "Positive surprise on margins (45% OPM), but no positive surprise on order book, exports, or cash-flow commentary",
+    "commentary": "The quarter delivered strong growth and industry-leading margins, reinforcing execution capability. However, results quality remains incomplete due to the absence of cash-flow improvement or disclosure on executable orders, which are critical for sustainability."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE 26% vs FY24 ROCE 39% (decline, annual)",
+    "roe_trend": "FY25 ROE 21% vs FY24 ROE ~25% (moderation, annual)",
+    "debt_equity": "0.22 (FY25)",
+    "working_capital_days": "FY25 ~524 days vs FY24 ~495 days (worsening, annual)",
+    "cash_flow_from_operations": "FY25 CFO ₹-115 Cr vs FY24 ₹-35 Cr (negative and deteriorating)",
+    "commentary": "Despite high accounting profitability, annual return ratios have moderated and cash conversion has worsened, highlighting a growing disconnect between P&L strength and balance-sheet health."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Receivables normalization from export and overseas defence clients",
+        "quarter_promised": "FY25–FY26",
+        "status": "delayed",
+        "evidence": "FY25 CFO worsened to -₹115 Cr and working capital days increased to ~524; no quantitative update in H1 FY26 call"
+      },
+      {
+        "promise": "Scaling revenue toward ₹250 Cr with strong margins",
+        "quarter_promised": "FY26",
+        "status": "on_track",
+        "evidence": "TTM revenue ₹138 Cr and Sep 2025 quarterly revenue ₹66 Cr with 45% OPM"
+      }
+    ],
+    "new_developments": [
+      "Expanded advisory board with senior military and global defence experts",
+      "Reiterated positioning as software-first, IP-led C5ISR integrator"
+    ],
+    "red_flags": [
+      "No disclosure of executable order book or pipeline value",
+      "No quantitative guidance on exports or receivables despite prior emphasis"
+    ],
+    "inconsistencies": [
+      "Repeated emphasis on exports and collections without corresponding balance-sheet improvement"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — 36.98% in Mar 2026 vs 41.29% in Sep 2025",
+    "institutional_trend": "bearish — DIIs exited from 1.87% to 0.10%; FIIs only partially recovered to 3.18%",
+    "anchor_activity": "Ashish Kacholia marginally reduced stake (3.90% → 3.82%); Mukul Aggarwal marginally increased (2.56% → 2.75%)",
+    "overall_signal": "Smart money signal is mixed-to-negative, with institutional exit outweighing small public anchor adds."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Ability to deliver high-margin (>35%) defence electronics and software-led systems",
+      "Sustained revenue growth above 50% YoY at the quarterly level"
+    ],
+    "at_risk_assumptions": [
+      "Near-term receivables normalization and cash-flow turnaround",
+      "Order book visibility supporting valuation rerating"
+    ],
+    "new_positives": [
+      "Consistent margin expansion to 45% OPM in latest quarter"
+    ],
+    "new_negatives": [
+      "Sharp promoter dilution and near-complete DII exit",
+      "Further deterioration in working capital and CFO at FY level"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "updated_conviction": {
+    "score": "6",
+    "previous_action_recommendation": "Accumulate on dips below ₹400",
+    "updated_action": "Hold",
+    "action_rationale": "While operating performance remains strong, the combination of promoter stake reduction, institutional exit, and lack of progress on cash flows/order book materially increases risk. At current ₹443, upside exists but is no longer asymmetric without balance-sheet catalysts.",
+    "price_levels": {
+      "add_below": "380",
+      "trim_above": "650",
+      "stop_loss": "300"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue growth to remain strong with elevated margins, but cash-flow and working-capital stress likely to persist unless collections improve",
+    "key_monitorables": [
+      "Debtor days trending below 250 days",
+      "Disclosure of firm executable order book (>₹500 Cr)",
+      "Sustained quarterly CFO turning positive"
+    ],
+    "thesis_upgrade_trigger": "Clear evidence of receivables collection and formal order book disclosure",
+    "thesis_downgrade_trigger": "Further promoter dilution or continued negative CFO through FY26"
+  },
+  "one_line_summary": "Sep 2025 results show strong growth and 45% margins, but promoter dilution and worsening cash flows weaken the thesis — move to Hold and wait for balance-sheet catalysts."
+}

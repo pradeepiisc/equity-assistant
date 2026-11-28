@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~50% 2-year CAGR (FY23–FY25)",
+    "commentary": "Revenue has grown sharply from ₹35 Cr to ₹79 Cr over two years, indicating strong post-COVID recovery and capacity ramp-up. Growth appears largely organic, supported by improving quarterly run-rates. However, hotel revenues can be cyclical and somewhat lumpy, tied to occupancy and room rates."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "expanding",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "29%",
+    "commentary": "Operating margins have expanded steadily, with OPM improving from 25% in FY23 to 29% in FY25, reflecting operating leverage. PAT margins have also improved despite higher interest costs in FY25. Recent quarterly margins are slightly lower, suggesting some normalization."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~1.1",
+    "assessment": "manageable",
+    "commentary": "Borrowings have increased from ₹46 Cr to ₹57 Cr (Sep-25), alongside ongoing capex (CWIP). With net worth around ₹47 Cr in FY25, leverage is moderately high but supported by strong ROCE. Interest costs have started to rise, warranting monitoring."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "weak",
+    "commentary": "Operating cash flow declined sharply to ₹4 Cr in FY25 despite higher profits, indicating weaker cash conversion. CFO/Operating Profit fell to 34% in FY25, driven by rising receivables and working capital absorption. Free cash flow has been inconsistent and mostly negative."
+  },
+  "key_ratios": {
+    "pe_ratio": "19.1",
+    "pb_ratio": "N/A",
+    "roe": "37.9%",
+    "roce": "24.2%",
+    "debt_to_equity": "~1.1",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Rising leverage alongside ongoing capex commitments",
+    "Sharp deterioration in operating cash flow and CFO/OP ratio in FY25",
+    "Increasing debtor days and cash conversion cycle",
+    "EPS volatility due to equity dilution (increase in equity capital)"
+  ],
+  "summary": "Suba Hotels shows strong topline growth and improving operating profitability, with healthy ROCE and ROE indicating efficient asset use. However, the balance sheet is moderately leveraged, and cash flow quality has weakened meaningfully in FY25. The investment case hinges on sustaining margins while improving cash conversion. Investors should closely track debt levels, receivable trends, and normalization of operating cash flows."
+}

@@ -1,444 +1,202 @@
 {
-  "last_run": "2026-04-15",
+  "last_run": "2026-06-26",
   "companies": {
-    "NAMOEWASTE": {
-      "transcripts": {
-        "count": 5,
-        "latest_mtime": 1772796773.4
-      },
-      "ppt": {
-        "count": 3,
-        "latest_mtime": 1772796778.2
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772356321.6
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188566.8
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772967811.1
-      }
-    },
-    "KINGFA": {
-      "transcripts": {
-        "count": 4,
-        "latest_mtime": 1772356461.0
-      },
-      "ppt": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772356464.7
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775992977.9
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772967836.9
-      }
-    },
-    "EIEL": {
-      "transcripts": {
-        "count": 6,
-        "latest_mtime": 1773339788.0
-      },
-      "ppt": {
-        "count": 6,
-        "latest_mtime": 1776001171.1
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1773369501.3
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188582.0
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1773370336.3
-      }
-    },
     "PERMAGNET": {
       "transcripts": {
-        "count": 7,
-        "latest_mtime": 1772963395.0
+        "count": 4,
+        "latest_mtime": 1782491591.9
       },
       "ppt": {
-        "count": 5,
-        "latest_mtime": 1772963440.3
+        "count": 4,
+        "latest_mtime": 1779014126.4
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772356510.3
+        "count": 4,
+        "latest_mtime": 1780223594.2
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775992981.2
+        "count": 2,
+        "latest_mtime": 1778999835.7
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772967870.2
-      }
-    },
-    "BANDHANBNK": {
-      "transcripts": {
-        "count": 27,
-        "latest_mtime": 1776001222.2
-      },
-      "ppt": {
-        "count": 19,
-        "latest_mtime": 1776001247.4
-      },
-      "financials": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188598.8
-      },
-      "insights": {
-        "count": 0,
-        "latest_mtime": 0
-      }
-    },
-    "SHALPAINTS": {
-      "transcripts": {
-        "count": 8,
-        "latest_mtime": 1772963467.9
-      },
-      "ppt": {
-        "count": 18,
-        "latest_mtime": 1776001257.0
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772356572.2
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188617.4
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772967895.0
-      }
-    },
-    "SHALBY": {
-      "transcripts": {
-        "count": 31,
-        "latest_mtime": 1776001302.6
-      },
-      "ppt": {
-        "count": 35,
-        "latest_mtime": 1776001348.8
-      },
-      "financials": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188631.2
-      },
-      "insights": {
-        "count": 0,
-        "latest_mtime": 0
-      }
-    },
-    "MANAPPURAM": {
-      "transcripts": {
-        "count": 17,
-        "latest_mtime": 1776001358.3
-      },
-      "ppt": {
-        "count": 16,
-        "latest_mtime": 1776001378.9
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772356766.0
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775992987.9
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772967991.4
-      }
-    },
-    "BIOCON": {
-      "transcripts": {
-        "count": 47,
-        "latest_mtime": 1772970673.5
-      },
-      "ppt": {
-        "count": 39,
-        "latest_mtime": 1772971045.5
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772356912.5
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188645.4
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772968081.7
+        "count": 4,
+        "latest_mtime": 1780223598.0
       }
     },
     "SUNLITE": {
       "transcripts": {
-        "count": 3,
-        "latest_mtime": 1772356980.2
+        "count": 4,
+        "latest_mtime": 1779014302.3
       },
       "ppt": {
-        "count": 2,
-        "latest_mtime": 1772797054.1
+        "count": 3,
+        "latest_mtime": 1779014303.7
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772356989.4
+        "count": 4,
+        "latest_mtime": 1780223602.2
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188662.0
+        "count": 2,
+        "latest_mtime": 1779000094.2
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772968114.2
+        "count": 4,
+        "latest_mtime": 1780223605.9
       }
     },
     "GEOJITFSL": {
       "transcripts": {
-        "count": 21,
-        "latest_mtime": 1772971121.0
+        "count": 4,
+        "latest_mtime": 1779007976.4
       },
       "ppt": {
-        "count": 36,
-        "latest_mtime": 1776001418.9
+        "count": 4,
+        "latest_mtime": 1779007977.8
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772357083.5
+        "count": 4,
+        "latest_mtime": 1780223610.2
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188678.9
+        "count": 2,
+        "latest_mtime": 1778999458.6
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772968138.6
-      }
-    },
-    "VISHNU": {
-      "transcripts": {
-        "count": 16,
-        "latest_mtime": 1776001440.9
-      },
-      "ppt": {
-        "count": 15,
-        "latest_mtime": 1776001455.4
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772357164.0
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188696.4
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772968162.6
+        "count": 4,
+        "latest_mtime": 1780223613.9
       }
     },
     "AEQUS": {
       "transcripts": {
-        "count": 3,
-        "latest_mtime": 1772357215.0
+        "count": 4,
+        "latest_mtime": 1782491691.1
       },
       "ppt": {
-        "count": 2,
-        "latest_mtime": 1772797131.6
+        "count": 4,
+        "latest_mtime": 1782491693.7
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772357224.3
+        "count": 5,
+        "latest_mtime": 1780223618.1
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188709.4
+        "count": 2,
+        "latest_mtime": 1778999032.0
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772968178.0
+        "count": 4,
+        "latest_mtime": 1780223621.9
       }
     },
     "SDBL": {
       "transcripts": {
-        "count": 17,
-        "latest_mtime": 1776001483.5
+        "count": 4,
+        "latest_mtime": 1782491699.3
       },
       "ppt": {
-        "count": 26,
-        "latest_mtime": 1776088140.1
+        "count": 4,
+        "latest_mtime": 1782491731.0
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772357289.7
+        "count": 6,
+        "latest_mtime": 1782490403.0
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188724.7
+        "count": 2,
+        "latest_mtime": 1778999966.6
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772968200.8
+        "count": 4,
+        "latest_mtime": 1780223665.6
       }
     },
     "TARIL": {
       "transcripts": {
-        "count": 13,
-        "latest_mtime": 1776001685.9
+        "count": 4,
+        "latest_mtime": 1779014332.6
       },
       "ppt": {
-        "count": 37,
-        "latest_mtime": 1776001732.0
+        "count": 4,
+        "latest_mtime": 1782491788.0
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772357363.2
+        "count": 4,
+        "latest_mtime": 1780223669.8
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775992999.7
+        "count": 3,
+        "latest_mtime": 1779000134.1
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772968227.0
-      }
-    },
-    "CYIENTDLM": {
-      "transcripts": {
-        "count": 13,
-        "latest_mtime": 1776001747.7
-      },
-      "ppt": {
-        "count": 11,
-        "latest_mtime": 1776001760.3
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772357448.7
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188740.3
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772982168.6
+        "count": 4,
+        "latest_mtime": 1780223673.6
       }
     },
     "KAYNES": {
       "transcripts": {
-        "count": 16,
-        "latest_mtime": 1776088177.6
+        "count": 4,
+        "latest_mtime": 1782491840.0
       },
       "ppt": {
-        "count": 16,
-        "latest_mtime": 1776088195.0
+        "count": 4,
+        "latest_mtime": 1779014004.0
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772357526.6
+        "count": 4,
+        "latest_mtime": 1780223677.9
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188755.9
+        "count": 2,
+        "latest_mtime": 1778999659.5
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982196.2
+        "count": 4,
+        "latest_mtime": 1780223681.7
       }
     },
     "543619": {
       "transcripts": {
-        "count": 5,
-        "latest_mtime": 1772797259.2
+        "count": 4,
+        "latest_mtime": 1782491880.6
       },
       "ppt": {
         "count": 4,
-        "latest_mtime": 1772797265.6
+        "latest_mtime": 1779008898.8
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772357629.1
+        "count": 4,
+        "latest_mtime": 1780223686.1
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188772.0
+        "count": 2,
+        "latest_mtime": 1778998927.8
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982219.4
+        "count": 4,
+        "latest_mtime": 1780223689.8
       }
     },
     "ROSSTECH": {
       "transcripts": {
-        "count": 3,
-        "latest_mtime": 1773339827.1
+        "count": 4,
+        "latest_mtime": 1779014179.3
       },
       "ppt": {
         "count": 4,
-        "latest_mtime": 1773339832.8
+        "latest_mtime": 1779014181.9
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1773369433.5
+        "count": 4,
+        "latest_mtime": 1780223694.1
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188785.0
+        "count": 3,
+        "latest_mtime": 1778999915.3
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1773370361.1
-      }
-    },
-    "AKUMS": {
-      "transcripts": {
-        "count": 7,
-        "latest_mtime": 1773387977.3
-      },
-      "ppt": {
-        "count": 7,
-        "latest_mtime": 1773387993.1
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1773388012.7
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775993007.9
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1773388065.2
+        "count": 4,
+        "latest_mtime": 1780223697.8
       }
     },
     "SHEEL": {
@@ -451,412 +209,610 @@
         "latest_mtime": 0
       },
       "financials": {
+        "count": 5,
+        "latest_mtime": 1782490456.9
+      },
+      "shareholding": {
+        "count": 3,
+        "latest_mtime": 1779000014.9
+      },
+      "insights": {
+        "count": 2,
+        "latest_mtime": 1780223757.4
+      }
+    },
+    "544531": {
+      "transcripts": {
+        "count": 2,
+        "latest_mtime": 1782491898.8
+      },
+      "ppt": {
+        "count": 2,
+        "latest_mtime": 1782491900.9
+      },
+      "financials": {
+        "count": 4,
+        "latest_mtime": 1780223813.5
+      },
+      "shareholding": {
+        "count": 2,
+        "latest_mtime": 1778998951.7
+      },
+      "insights": {
+        "count": 4,
+        "latest_mtime": 1780223817.2
+      }
+    },
+    "544611": {
+      "transcripts": {
         "count": 0,
         "latest_mtime": 0
+      },
+      "ppt": {
+        "count": 0,
+        "latest_mtime": 0
+      },
+      "financials": {
+        "count": 4,
+        "latest_mtime": 1780223821.4
+      },
+      "shareholding": {
+        "count": 2,
+        "latest_mtime": 1778998959.6
+      },
+      "insights": {
+        "count": 2,
+        "latest_mtime": 1780223825.1
+      }
+    },
+    "IBULLSLTD": {
+      "transcripts": {
+        "count": 1,
+        "latest_mtime": 1779013951.4
+      },
+      "ppt": {
+        "count": 1,
+        "latest_mtime": 1779013952.7
+      },
+      "financials": {
+        "count": 3,
+        "latest_mtime": 1780223829.3
+      },
+      "shareholding": {
+        "count": 2,
+        "latest_mtime": 1778999538.6
+      },
+      "insights": {
+        "count": 2,
+        "latest_mtime": 1780223833.1
+      }
+    },
+    "CPCL": {
+      "transcripts": {
+        "count": 0,
+        "latest_mtime": 0
+      },
+      "ppt": {
+        "count": 0,
+        "latest_mtime": 0
+      },
+      "financials": {
+        "count": 3,
+        "latest_mtime": 1780223915.1
       },
       "shareholding": {
         "count": 1,
-        "latest_mtime": 1775993031.4
+        "latest_mtime": 1776407062.8
       },
       "insights": {
+        "count": 2,
+        "latest_mtime": 1780223922.6
+      }
+    },
+    "TSFINV": {
+      "transcripts": {
         "count": 0,
         "latest_mtime": 0
+      },
+      "ppt": {
+        "count": 0,
+        "latest_mtime": 0
+      },
+      "financials": {
+        "count": 4,
+        "latest_mtime": 1780223926.8
+      },
+      "shareholding": {
+        "count": 2,
+        "latest_mtime": 1779000199.1
+      },
+      "insights": {
+        "count": 2,
+        "latest_mtime": 1780223930.6
+      }
+    },
+    "TIPSMUSIC": {
+      "transcripts": {
+        "count": 4,
+        "latest_mtime": 1779014375.3
+      },
+      "ppt": {
+        "count": 4,
+        "latest_mtime": 1779014380.2
+      },
+      "financials": {
+        "count": 2,
+        "latest_mtime": 1780223986.8
+      },
+      "shareholding": {
+        "count": 2,
+        "latest_mtime": 1779000190.5
+      },
+      "insights": {
+        "count": 1,
+        "latest_mtime": 1780223990.6
+      }
+    },
+    "E2ERAIL": {
+      "transcripts": {
+        "count": 2,
+        "latest_mtime": 1782492048.9
+      },
+      "ppt": {
+        "count": 2,
+        "latest_mtime": 1782492050.1
+      },
+      "financials": {
+        "count": 4,
+        "latest_mtime": 1780223994.8
+      },
+      "shareholding": {
+        "count": 2,
+        "latest_mtime": 1778999354.6
+      },
+      "insights": {
+        "count": 4,
+        "latest_mtime": 1780223998.6
+      }
+    },
+    "VIVIDEL": {
+      "transcripts": {
+        "count": 0,
+        "latest_mtime": 0
+      },
+      "ppt": {
+        "count": 0,
+        "latest_mtime": 0
+      },
+      "financials": {
+        "count": 3,
+        "latest_mtime": 1780224054.4
+      },
+      "shareholding": {
+        "count": 1,
+        "latest_mtime": 1782490391.3
+      },
+      "insights": {
+        "count": 2,
+        "latest_mtime": 1780224058.3
+      }
+    },
+    "ZELIO": {
+      "transcripts": {
+        "count": 2,
+        "latest_mtime": 1782492060.3
+      },
+      "ppt": {
+        "count": 2,
+        "latest_mtime": 1777998822.8
+      },
+      "financials": {
+        "count": 4,
+        "latest_mtime": 1780224062.5
+      },
+      "shareholding": {
+        "count": 2,
+        "latest_mtime": 1779000367.3
+      },
+      "insights": {
+        "count": 4,
+        "latest_mtime": 1780224066.2
+      }
+    },
+    "CRYOGENIC": {
+      "transcripts": {
+        "count": 1,
+        "latest_mtime": 1777998982.3
+      },
+      "ppt": {
+        "count": 2,
+        "latest_mtime": 1779013767.2
+      },
+      "financials": {
+        "count": 3,
+        "latest_mtime": 1780224122.3
+      },
+      "shareholding": {
+        "count": 2,
+        "latest_mtime": 1778999282.7
+      },
+      "insights": {
+        "count": 4,
+        "latest_mtime": 1780224126.0
+      }
+    },
+    "RECODE": {
+      "transcripts": {
+        "count": 0,
+        "latest_mtime": 0
+      },
+      "ppt": {
+        "count": 0,
+        "latest_mtime": 0
+      },
+      "financials": {
+        "count": 2,
+        "latest_mtime": 1780224259.3
+      },
+      "shareholding": {
+        "count": 0,
+        "latest_mtime": 0
+      },
+      "insights": {
+        "count": 2,
+        "latest_mtime": 1780224266.6
+      }
+    },
+    "IWARE": {
+      "transcripts": {
+        "count": 0,
+        "latest_mtime": 0
+      },
+      "ppt": {
+        "count": 0,
+        "latest_mtime": 0
+      },
+      "financials": {
+        "count": 1,
+        "latest_mtime": 1782489877.3
+      },
+      "shareholding": {
+        "count": 1,
+        "latest_mtime": 1782490393.0
+      },
+      "insights": {
+        "count": 1,
+        "latest_mtime": 1782489881.0
+      }
+    },
+    "MRTX": {
+      "transcripts": {
+        "count": 0,
+        "latest_mtime": 0
+      },
+      "ppt": {
+        "count": 0,
+        "latest_mtime": 0
+      },
+      "financials": {
+        "count": 1,
+        "latest_mtime": 1782490285.3
+      },
+      "shareholding": {
+        "count": 1,
+        "latest_mtime": 1782490394.8
+      },
+      "insights": {
+        "count": 1,
+        "latest_mtime": 1782490289.1
       }
     },
     "J&KBANK": {
       "transcripts": {
-        "count": 16,
-        "latest_mtime": 1776001888.6
+        "count": 4,
+        "latest_mtime": 1772797524.7
       },
       "ppt": {
-        "count": 19,
-        "latest_mtime": 1776001908.5
+        "count": 4,
+        "latest_mtime": 1779013984.5
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772385466.8
+        "count": 4,
+        "latest_mtime": 1780225336.9
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188801.4
+        "count": 2,
+        "latest_mtime": 1778999594.5
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982514.4
+        "count": 4,
+        "latest_mtime": 1780225340.7
       }
     },
     "AEROFLEX": {
       "transcripts": {
-        "count": 10,
-        "latest_mtime": 1776001923.6
+        "count": 4,
+        "latest_mtime": 1779009095.0
       },
       "ppt": {
-        "count": 10,
-        "latest_mtime": 1776001931.3
+        "count": 4,
+        "latest_mtime": 1779009103.4
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772385466.5
+        "count": 4,
+        "latest_mtime": 1780225345.0
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775993034.9
+        "count": 2,
+        "latest_mtime": 1778999040.0
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982535.3
+        "count": 4,
+        "latest_mtime": 1780225348.7
       }
     },
     "YATHARTH": {
       "transcripts": {
-        "count": 11,
-        "latest_mtime": 1776001947.0
+        "count": 4,
+        "latest_mtime": 1782492168.3
       },
       "ppt": {
-        "count": 11,
-        "latest_mtime": 1776001957.3
+        "count": 4,
+        "latest_mtime": 1782492179.9
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772385466.4
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188816.4
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772982559.8
-      }
-    },
-    "QPOWER": {
-      "transcripts": {
-        "count": 8,
-        "latest_mtime": 1772962764.7
-      },
-      "ppt": {
         "count": 5,
-        "latest_mtime": 1772962790.2
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772356243.4
+        "latest_mtime": 1780225353.0
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775993038.4
+        "count": 2,
+        "latest_mtime": 1779000343.4
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772967755.1
+        "count": 4,
+        "latest_mtime": 1780225356.7
       }
     },
     "AVALON": {
       "transcripts": {
-        "count": 12,
-        "latest_mtime": 1776001993.7
+        "count": 4,
+        "latest_mtime": 1772797646.5
       },
       "ppt": {
-        "count": 13,
-        "latest_mtime": 1776002013.6
+        "count": 4,
+        "latest_mtime": 1779013661.7
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772385466.6
+        "count": 4,
+        "latest_mtime": 1780225369.0
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188832.8
+        "count": 2,
+        "latest_mtime": 1778999127.7
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982584.2
-      }
-    },
-    "MAHLOG": {
-      "transcripts": {
-        "count": 34,
-        "latest_mtime": 1776002068.5
-      },
-      "ppt": {
-        "count": 34,
-        "latest_mtime": 1776002108.9
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772385466.7
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188847.0
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772982605.3
+        "count": 4,
+        "latest_mtime": 1780225372.7
       }
     },
     "JAINREC": {
       "transcripts": {
-        "count": 2,
-        "latest_mtime": 1772797723.2
+        "count": 3,
+        "latest_mtime": 1782492261.5
       },
       "ppt": {
-        "count": 2,
-        "latest_mtime": 1772797726.3
+        "count": 3,
+        "latest_mtime": 1782492270.8
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772385466.8
+        "count": 5,
+        "latest_mtime": 1780225385.0
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188860.9
+        "count": 2,
+        "latest_mtime": 1778999602.7
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982622.1
+        "count": 4,
+        "latest_mtime": 1780225388.7
       }
     },
     "TANFACIND": {
       "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
+        "count": 1,
+        "latest_mtime": 1779014325.8
       },
       "ppt": {
-        "count": 1,
-        "latest_mtime": 1772797756.2
+        "count": 2,
+        "latest_mtime": 1779014327.2
       },
       "financials": {
-        "count": 3,
-        "latest_mtime": 1773659884.7
+        "count": 6,
+        "latest_mtime": 1780225444.7
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775999331.9
+        "count": 2,
+        "latest_mtime": 1779000126.1
       },
       "insights": {
-        "count": 4,
-        "latest_mtime": 1773659888.5
+        "count": 5,
+        "latest_mtime": 1780225448.5
       }
     },
     "VAIBHAVGBL": {
       "transcripts": {
-        "count": 34,
-        "latest_mtime": 1776088318.8
+        "count": 4,
+        "latest_mtime": 1782492280.7
       },
       "ppt": {
-        "count": 34,
-        "latest_mtime": 1776002240.6
+        "count": 4,
+        "latest_mtime": 1782492469.7
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772385467.0
+        "count": 5,
+        "latest_mtime": 1780225452.7
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188874.9
+        "count": 2,
+        "latest_mtime": 1779000247.8
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982663.8
+        "count": 4,
+        "latest_mtime": 1780225456.5
       }
     },
     "SYRMA": {
       "transcripts": {
-        "count": 14,
-        "latest_mtime": 1776002259.7
+        "count": 4,
+        "latest_mtime": 1782492520.5
       },
       "ppt": {
-        "count": 13,
-        "latest_mtime": 1776002270.8
+        "count": 4,
+        "latest_mtime": 1782492536.5
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772385467.2
+        "count": 4,
+        "latest_mtime": 1780225460.8
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188891.0
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772982687.0
-      }
-    },
-    "TBI-SM": {
-      "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "ppt": {
-        "count": 1,
-        "latest_mtime": 1772797865.2
-      },
-      "financials": {
-        "count": 3,
-        "latest_mtime": 1773659914.3
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188904.0
-      },
-      "insights": {
-        "count": 4,
-        "latest_mtime": 1773659918.0
-      }
-    },
-    "TECHERA-SM": {
-      "transcripts": {
-        "count": 4,
-        "latest_mtime": 1772797907.0
-      },
-      "ppt": {
-        "count": 1,
-        "latest_mtime": 1772797908.4
-      },
-      "financials": {
         "count": 2,
-        "latest_mtime": 1772797911.7
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775993122.4
+        "latest_mtime": 1779000118.2
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982721.9
+        "count": 4,
+        "latest_mtime": 1780225464.6
       }
     },
     "INFLAME": {
       "transcripts": {
-        "count": 1,
-        "latest_mtime": 1773666752.9
+        "count": 2,
+        "latest_mtime": 1782492556.3
       },
       "ppt": {
-        "count": 6,
-        "latest_mtime": 1773666761.0
+        "count": 4,
+        "latest_mtime": 1782492557.7
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1773666821.1
+        "count": 6,
+        "latest_mtime": 1780225555.6
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188919.5
+        "count": 2,
+        "latest_mtime": 1778999578.4
       },
       "insights": {
-        "count": 2,
-        "latest_mtime": 1773666824.8
+        "count": 3,
+        "latest_mtime": 1780225559.3
       }
     },
     "MBEL": {
       "transcripts": {
-        "count": 3,
-        "latest_mtime": 1772797970.5
+        "count": 4,
+        "latest_mtime": 1782492566.1
       },
       "ppt": {
-        "count": 3,
-        "latest_mtime": 1772797974.5
+        "count": 4,
+        "latest_mtime": 1779014076.3
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772385467.6
+        "count": 4,
+        "latest_mtime": 1780225563.6
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188935.3
+        "count": 2,
+        "latest_mtime": 1778999756.0
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982746.3
+        "count": 4,
+        "latest_mtime": 1780225567.3
       }
     },
     "INDOSMC": {
       "transcripts": {
-        "count": 1,
-        "latest_mtime": 1772981854.9
+        "count": 2,
+        "latest_mtime": 1782492590.4
       },
       "ppt": {
-        "count": 1,
-        "latest_mtime": 1772981868.9
+        "count": 3,
+        "latest_mtime": 1782492593.3
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1773658987.2
+        "count": 6,
+        "latest_mtime": 1780225623.3
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188949.8
+        "count": 2,
+        "latest_mtime": 1778999562.5
       },
       "insights": {
-        "count": 4,
-        "latest_mtime": 1773658990.9
+        "count": 5,
+        "latest_mtime": 1780225627.1
       }
     },
     "ADVAIT": {
       "transcripts": {
-        "count": 3,
-        "latest_mtime": 1772798030.0
+        "count": 4,
+        "latest_mtime": 1782492598.8
       },
       "ppt": {
-        "count": 12,
-        "latest_mtime": 1772982059.4
+        "count": 4,
+        "latest_mtime": 1782492600.4
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772385467.2
+        "count": 5,
+        "latest_mtime": 1780225631.3
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188961.8
+        "count": 2,
+        "latest_mtime": 1778999024.1
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982779.5
+        "count": 4,
+        "latest_mtime": 1780225635.1
       }
     },
     "SHREEREF": {
       "transcripts": {
-        "count": 1,
-        "latest_mtime": 1772982062.5
+        "count": 2,
+        "latest_mtime": 1782492625.6
       },
       "ppt": {
-        "count": 1,
-        "latest_mtime": 1772982076.7
+        "count": 2,
+        "latest_mtime": 1782492627.2
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1773659562.8
+        "count": 6,
+        "latest_mtime": 1780225639.3
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188976.1
+        "count": 2,
+        "latest_mtime": 1779000030.7
       },
       "insights": {
-        "count": 4,
-        "latest_mtime": 1773659566.5
+        "count": 5,
+        "latest_mtime": 1780225643.0
       }
     },
     "NORTHARC": {
       "transcripts": {
-        "count": 6,
-        "latest_mtime": 1772982080.8
+        "count": 4,
+        "latest_mtime": 1779014096.0
       },
       "ppt": {
-        "count": 6,
-        "latest_mtime": 1772982098.1
+        "count": 4,
+        "latest_mtime": 1779014097.2
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772390916.8
+        "count": 4,
+        "latest_mtime": 1780225647.3
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775993132.6
+        "count": 3,
+        "latest_mtime": 1778999787.8
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982822.2
+        "count": 4,
+        "latest_mtime": 1780225651.0
       }
     },
     "QLL": {
@@ -865,152 +821,42 @@
         "latest_mtime": 0
       },
       "ppt": {
-        "count": 1,
-        "latest_mtime": 1772982109.1
+        "count": 2,
+        "latest_mtime": 1782492647.8
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1773659427.6
+        "count": 6,
+        "latest_mtime": 1780225655.3
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776188990.1
-      },
-      "insights": {
-        "count": 4,
-        "latest_mtime": 1773659431.4
-      }
-    },
-    "PARTYCRUS-SM": {
-      "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "ppt": {
         "count": 2,
-        "latest_mtime": 1772798156.4
-      },
-      "financials": {
-        "count": 3,
-        "latest_mtime": 1773659213.5
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189003.4
+        "latest_mtime": 1778999859.5
       },
       "insights": {
-        "count": 4,
-        "latest_mtime": 1773659217.3
-      }
-    },
-    "RADIOWALLA-SM": {
-      "transcripts": {
-        "count": 4,
-        "latest_mtime": 1772798196.1
-      },
-      "ppt": {
-        "count": 3,
-        "latest_mtime": 1772798206.0
-      },
-      "financials": {
-        "count": 2,
-        "latest_mtime": 1772798209.2
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189016.4
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772982871.1
+        "count": 5,
+        "latest_mtime": 1780225659.0
       }
     },
     "KRN": {
       "transcripts": {
-        "count": 6,
-        "latest_mtime": 1772982113.4
+        "count": 4,
+        "latest_mtime": 1782492653.5
       },
       "ppt": {
-        "count": 6,
-        "latest_mtime": 1772982148.9
+        "count": 4,
+        "latest_mtime": 1779014036.8
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772798256.0
+        "count": 4,
+        "latest_mtime": 1780225679.2
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189039.7
+        "count": 2,
+        "latest_mtime": 1778999707.9
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982900.2
-      }
-    },
-    "DENTALKART-SM": {
-      "transcripts": {
-        "count": 5,
-        "latest_mtime": 1772982154.5
-      },
-      "ppt": {
-        "count": 7,
-        "latest_mtime": 1772982341.7
-      },
-      "financials": {
-        "count": 2,
-        "latest_mtime": 1772798310.4
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775993141.1
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772982929.1
-      }
-    },
-    "INFINIUM-SM": {
-      "transcripts": {
-        "count": 2,
-        "latest_mtime": 1772798346.6
-      },
-      "ppt": {
-        "count": 3,
-        "latest_mtime": 1772798350.5
-      },
-      "financials": {
-        "count": 2,
-        "latest_mtime": 1772798353.7
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189052.8
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772982955.6
-      }
-    },
-    "PRATHAM-SM": {
-      "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "ppt": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "financials": {
-        "count": 3,
-        "latest_mtime": 1773659402.0
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775993144.5
-      },
-      "insights": {
-        "count": 2,
-        "latest_mtime": 1773659405.8
+        "count": 4,
+        "latest_mtime": 1780225683.0
       }
     },
     "PATELCHEM": {
@@ -1023,544 +869,368 @@
         "latest_mtime": 0
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1773666921.3
+        "count": 6,
+        "latest_mtime": 1780225798.4
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189065.4
+        "count": 2,
+        "latest_mtime": 1778999827.7
       },
       "insights": {
-        "count": 2,
-        "latest_mtime": 1773666925.0
+        "count": 3,
+        "latest_mtime": 1780225802.1
       }
     },
     "HSCL": {
       "transcripts": {
-        "count": 10,
-        "latest_mtime": 1772982376.7
+        "count": 4,
+        "latest_mtime": 1779013944.8
       },
       "ppt": {
-        "count": 41,
-        "latest_mtime": 1772982715.4
+        "count": 4,
+        "latest_mtime": 1779013946.0
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772430239.4
+        "count": 4,
+        "latest_mtime": 1780225806.3
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775993147.9
+        "count": 3,
+        "latest_mtime": 1778999530.6
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982991.0
-      }
-    },
-    "PVRINOX": {
-      "transcripts": {
-        "count": 32,
-        "latest_mtime": 1772982800.0
-      },
-      "ppt": {
-        "count": 29,
-        "latest_mtime": 1772983046.1
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772430224.0
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189078.4
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772983018.3
+        "count": 4,
+        "latest_mtime": 1780225810.1
       }
     },
     "SGFIN": {
       "transcripts": {
-        "count": 6,
-        "latest_mtime": 1772983051.4
+        "count": 4,
+        "latest_mtime": 1779014226.2
       },
       "ppt": {
-        "count": 11,
-        "latest_mtime": 1772983105.2
+        "count": 4,
+        "latest_mtime": 1779014227.6
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772798589.3
+        "count": 4,
+        "latest_mtime": 1780225874.2
       },
       "shareholding": {
         "count": 1,
-        "latest_mtime": 1775993151.2
+        "latest_mtime": 1782490396.6
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983047.2
+        "count": 4,
+        "latest_mtime": 1780225878.0
       }
     },
     "FCL": {
       "transcripts": {
-        "count": 31,
-        "latest_mtime": 1772983199.8
+        "count": 4,
+        "latest_mtime": 1782492766.4
       },
       "ppt": {
-        "count": 54,
-        "latest_mtime": 1776002434.1
+        "count": 4,
+        "latest_mtime": 1779013874.7
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772798633.5
+        "count": 4,
+        "latest_mtime": 1780225882.2
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775999552.9
+        "count": 2,
+        "latest_mtime": 1778999426.8
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983088.5
+        "count": 4,
+        "latest_mtime": 1780225886.0
       }
     },
     "APEX": {
       "transcripts": {
-        "count": 36,
-        "latest_mtime": 1772985365.8
+        "count": 4,
+        "latest_mtime": 1782492919.7
       },
       "ppt": {
-        "count": 34,
-        "latest_mtime": 1776002444.0
+        "count": 4,
+        "latest_mtime": 1782492969.5
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772798733.9
+        "count": 6,
+        "latest_mtime": 1782490511.1
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189090.4
+        "count": 2,
+        "latest_mtime": 1778999079.8
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983110.9
+        "count": 4,
+        "latest_mtime": 1780225949.6
       }
     },
     "GANESHCP": {
       "transcripts": {
-        "count": 2,
-        "latest_mtime": 1772798793.9
+        "count": 3,
+        "latest_mtime": 1782493017.4
       },
       "ppt": {
-        "count": 3,
-        "latest_mtime": 1772798798.8
+        "count": 4,
+        "latest_mtime": 1782493018.7
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772798853.9
+        "count": 5,
+        "latest_mtime": 1780226005.6
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775999582.9
+        "count": 2,
+        "latest_mtime": 1778999442.7
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1773151301.8
+        "count": 4,
+        "latest_mtime": 1780226009.3
       }
     },
     "DCAL": {
       "transcripts": {
-        "count": 31,
-        "latest_mtime": 1772962869.3
+        "count": 5,
+        "latest_mtime": 1782493024.5
       },
       "ppt": {
-        "count": 35,
-        "latest_mtime": 1772963364.5
+        "count": 4,
+        "latest_mtime": 1782493057.4
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772796507.8
+        "count": 5,
+        "latest_mtime": 1780226013.5
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189103.6
+        "count": 2,
+        "latest_mtime": 1778999306.8
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772967786.7
+        "count": 4,
+        "latest_mtime": 1780226017.3
+      }
+    },
+    "DUGLOBAL": {
+      "transcripts": {
+        "count": 2,
+        "latest_mtime": 1772356396.1
+      },
+      "ppt": {
+        "count": 2,
+        "latest_mtime": 1772796797.8
+      },
+      "financials": {
+        "count": 5,
+        "latest_mtime": 1780226021.5
+      },
+      "shareholding": {
+        "count": 2,
+        "latest_mtime": 1778999346.6
+      },
+      "insights": {
+        "count": 4,
+        "latest_mtime": 1780226025.3
       }
     },
     "GAUDIUMIVF": {
       "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
+        "count": 1,
+        "latest_mtime": 1782493116.7
       },
       "ppt": {
-        "count": 0,
-        "latest_mtime": 0
+        "count": 1,
+        "latest_mtime": 1782493118.2
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1773658877.0
+        "count": 6,
+        "latest_mtime": 1780226029.5
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189115.5
+        "count": 2,
+        "latest_mtime": 1778999450.6
       },
       "insights": {
-        "count": 2,
-        "latest_mtime": 1773658881.0
-      }
-    },
-    "VMARCIND-SM": {
-      "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "ppt": {
-        "count": 4,
-        "latest_mtime": 1772798893.4
-      },
-      "financials": {
-        "count": 2,
-        "latest_mtime": 1773660129.8
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775999639.9
-      },
-      "insights": {
-        "count": 4,
-        "latest_mtime": 1773660133.6
+        "count": 3,
+        "latest_mtime": 1780226033.3
       }
     },
     "XPROINDIA": {
       "transcripts": {
         "count": 4,
-        "latest_mtime": 1772798983.5
+        "latest_mtime": 1782493123.9
       },
       "ppt": {
-        "count": 5,
-        "latest_mtime": 1772985636.8
+        "count": 4,
+        "latest_mtime": 1772798989.3
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772798992.4
+        "count": 5,
+        "latest_mtime": 1780226045.5
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189129.7
+        "count": 2,
+        "latest_mtime": 1779000327.5
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983256.3
+        "count": 4,
+        "latest_mtime": 1780226049.2
       }
     },
-    "ACUTAAS": {
+    "BALAJITELE": {
       "transcripts": {
-        "count": 20,
-        "latest_mtime": 1772964681.6
+        "count": 4,
+        "latest_mtime": 1782493131.0
       },
       "ppt": {
-        "count": 18,
-        "latest_mtime": 1776002504.3
+        "count": 4,
+        "latest_mtime": 1782493146.2
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772356633.5
+        "count": 4,
+        "latest_mtime": 1780226061.5
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189143.6
+        "count": 2,
+        "latest_mtime": 1778999151.7
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772967926.4
+        "count": 4,
+        "latest_mtime": 1780226065.2
       }
     },
     "SHAILY": {
       "transcripts": {
-        "count": 27,
-        "latest_mtime": 1772968255.1
+        "count": 4,
+        "latest_mtime": 1782493160.8
       },
       "ppt": {
-        "count": 23,
-        "latest_mtime": 1776002519.4
+        "count": 4,
+        "latest_mtime": 1782493192.4
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772356842.1
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189157.2
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772968030.2
-      }
-    },
-    "MEGATHERM-SM": {
-      "transcripts": {
-        "count": 3,
-        "latest_mtime": 1772799026.7
-      },
-      "ppt": {
         "count": 5,
-        "latest_mtime": 1772985673.5
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772799087.7
+        "latest_mtime": 1780226069.5
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189171.9
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772983285.7
-      }
-    },
-    "FAZE3Q-BE": {
-      "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "ppt": {
-        "count": 17,
-        "latest_mtime": 1772985781.3
-      },
-      "financials": {
         "count": 2,
-        "latest_mtime": 1773658833.3
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189184.9
+        "latest_mtime": 1778999982.6
       },
       "insights": {
         "count": 4,
-        "latest_mtime": 1773658837.1
-      }
-    },
-    "EFFWA-SM": {
-      "transcripts": {
-        "count": 2,
-        "latest_mtime": 1772799154.4
-      },
-      "ppt": {
-        "count": 3,
-        "latest_mtime": 1772799159.7
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772799214.6
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189200.3
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772983316.8
+        "latest_mtime": 1780226073.2
       }
     },
     "APOLLOPIPE": {
       "transcripts": {
-        "count": 21,
-        "latest_mtime": 1776002561.5
+        "count": 4,
+        "latest_mtime": 1779009431.1
       },
       "ppt": {
-        "count": 26,
-        "latest_mtime": 1776002584.4
+        "count": 4,
+        "latest_mtime": 1779009466.3
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772799258.2
+        "count": 4,
+        "latest_mtime": 1780226213.1
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189213.6
+        "count": 2,
+        "latest_mtime": 1778999087.8
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983339.4
+        "count": 4,
+        "latest_mtime": 1780226216.8
       }
     },
     "WPIL": {
       "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
+        "count": 4,
+        "latest_mtime": 1782493300.5
       },
       "ppt": {
-        "count": 0,
-        "latest_mtime": 0
+        "count": 4,
+        "latest_mtime": 1782493313.4
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1773660233.9
+        "count": 6,
+        "latest_mtime": 1780226221.1
       },
       "shareholding": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "insights": {
         "count": 2,
-        "latest_mtime": 1773660241.5
-      }
-    },
-    "BLS": {
-      "transcripts": {
-        "count": 20,
-        "latest_mtime": 1776002599.7
-      },
-      "ppt": {
-        "count": 25,
-        "latest_mtime": 1776002605.0
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772385467.3
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189237.7
+        "latest_mtime": 1779000311.5
       },
       "insights": {
         "count": 3,
-        "latest_mtime": 1772983369.9
+        "latest_mtime": 1780226224.8
       }
     },
     "LAXMIINDIA": {
       "transcripts": {
-        "count": 3,
-        "latest_mtime": 1772799437.0
+        "count": 4,
+        "latest_mtime": 1782493335.1
       },
       "ppt": {
-        "count": 3,
-        "latest_mtime": 1772799442.8
+        "count": 4,
+        "latest_mtime": 1779014043.5
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772799497.7
+        "count": 4,
+        "latest_mtime": 1780226288.8
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189251.6
+        "count": 2,
+        "latest_mtime": 1778999715.9
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983395.0
-      }
-    },
-    "ZTECH-SM": {
-      "transcripts": {
-        "count": 7,
-        "latest_mtime": 1773009438.9
-      },
-      "ppt": {
-        "count": 8,
-        "latest_mtime": 1776002620.8
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772799543.1
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189266.1
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772983422.9
+        "count": 4,
+        "latest_mtime": 1780226292.6
       }
     },
     "ACLD": {
       "transcripts": {
-        "count": 2,
-        "latest_mtime": 1773010738.9
+        "count": 3,
+        "latest_mtime": 1782493340.6
       },
       "ppt": {
-        "count": 2,
-        "latest_mtime": 1773657379.6
+        "count": 3,
+        "latest_mtime": 1782493342.0
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1773657394.5
+        "count": 6,
+        "latest_mtime": 1780226336.5
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189283.4
-      },
-      "insights": {
         "count": 2,
-        "latest_mtime": 1773657398.3
-      }
-    },
-    "SUBAHOTELS-SM": {
-      "transcripts": {
-        "count": 1,
-        "latest_mtime": 1772799797.8
-      },
-      "ppt": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772799801.0
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775999849.3
+        "latest_mtime": 1778999000.2
       },
       "insights": {
         "count": 3,
-        "latest_mtime": 1772983428.7
-      }
-    },
-    "BEWLTD-SM": {
-      "transcripts": {
-        "count": 4,
-        "latest_mtime": 1772799840.6
-      },
-      "ppt": {
-        "count": 7,
-        "latest_mtime": 1776002650.4
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772799906.4
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189296.5
-      },
-      "insights": {
-        "count": 1,
-        "latest_mtime": 1772810771.5
+        "latest_mtime": 1780226340.2
       }
     },
     "DHABRIYA": {
       "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
+        "count": 4,
+        "latest_mtime": 1782493347.6
       },
       "ppt": {
-        "count": 0,
-        "latest_mtime": 0
+        "count": 4,
+        "latest_mtime": 1782493350.9
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1773658440.0
+        "count": 5,
+        "latest_mtime": 1780226447.5
       },
       "shareholding": {
-        "count": 0,
-        "latest_mtime": 0
+        "count": 2,
+        "latest_mtime": 1778999338.7
       },
       "insights": {
-        "count": 2,
-        "latest_mtime": 1773658447.6
+        "count": 3,
+        "latest_mtime": 1780226451.3
       }
     },
     "GUJAPOLLO": {
@@ -1573,214 +1243,170 @@
         "latest_mtime": 1773658892.4
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1773658907.4
+        "count": 7,
+        "latest_mtime": 1782490513.3
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189322.1
+        "count": 2,
+        "latest_mtime": 1778999490.7
       },
       "insights": {
-        "count": 2,
-        "latest_mtime": 1773658911.2
+        "count": 3,
+        "latest_mtime": 1780226494.7
       }
     },
     "SPMLINFRA": {
       "transcripts": {
-        "count": 8,
-        "latest_mtime": 1776002674.8
+        "count": 4,
+        "latest_mtime": 1782493371.2
       },
       "ppt": {
-        "count": 11,
-        "latest_mtime": 1776002698.8
+        "count": 4,
+        "latest_mtime": 1782493378.3
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772804503.9
+        "count": 5,
+        "latest_mtime": 1780226498.9
       },
       "shareholding": {
         "count": 1,
-        "latest_mtime": 1775999904.9
+        "latest_mtime": 1782490398.4
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983451.7
+        "count": 4,
+        "latest_mtime": 1780226502.7
       }
     },
     "BPLPHARMA": {
       "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
+        "count": 3,
+        "latest_mtime": 1782493396.1
       },
       "ppt": {
-        "count": 0,
-        "latest_mtime": 0
+        "count": 4,
+        "latest_mtime": 1782493397.5
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1773657954.5
+        "count": 6,
+        "latest_mtime": 1780226506.9
       },
       "shareholding": {
-        "count": 0,
-        "latest_mtime": 0
+        "count": 2,
+        "latest_mtime": 1778999215.6
       },
       "insights": {
-        "count": 2,
-        "latest_mtime": 1773657962.3
+        "count": 3,
+        "latest_mtime": 1780226510.6
       }
     },
     "DEEPAKFERT": {
       "transcripts": {
-        "count": 27,
-        "latest_mtime": 1776002740.0
+        "count": 4,
+        "latest_mtime": 1782493404.6
       },
       "ppt": {
-        "count": 35,
-        "latest_mtime": 1776002813.4
+        "count": 4,
+        "latest_mtime": 1782493438.2
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772804654.2
+        "count": 5,
+        "latest_mtime": 1780226514.9
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189347.3
+        "count": 2,
+        "latest_mtime": 1778999314.8
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983488.7
+        "count": 4,
+        "latest_mtime": 1780226518.7
       }
     },
     "UNIECOM": {
       "transcripts": {
-        "count": 7,
-        "latest_mtime": 1776002825.3
+        "count": 4,
+        "latest_mtime": 1779014407.7
       },
       "ppt": {
-        "count": 7,
-        "latest_mtime": 1776002829.6
+        "count": 4,
+        "latest_mtime": 1779014409.1
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772804700.1
+        "count": 4,
+        "latest_mtime": 1780226522.9
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189362.2
+        "count": 2,
+        "latest_mtime": 1779000231.9
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983511.2
+        "count": 4,
+        "latest_mtime": 1780226526.7
       }
     },
     "SANJIVIN": {
       "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "ppt": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "financials": {
-        "count": 2,
-        "latest_mtime": 1773659529.9
-      },
-      "shareholding": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "insights": {
-        "count": 2,
-        "latest_mtime": 1773659537.6
-      }
-    },
-    "EIMCOELECO": {
-      "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "ppt": {
-        "count": 1,
-        "latest_mtime": 1772804841.9
-      },
-      "financials": {
-        "count": 3,
-        "latest_mtime": 1776216872.8
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775999972.0
-      },
-      "insights": {
         "count": 4,
-        "latest_mtime": 1773658481.7
+        "latest_mtime": 1782493508.1
+      },
+      "ppt": {
+        "count": 4,
+        "latest_mtime": 1779014210.2
+      },
+      "financials": {
+        "count": 5,
+        "latest_mtime": 1780226530.9
+      },
+      "shareholding": {
+        "count": 2,
+        "latest_mtime": 1778999947.4
+      },
+      "insights": {
+        "count": 3,
+        "latest_mtime": 1780226534.7
       }
     },
     "HCC": {
       "transcripts": {
-        "count": 14,
-        "latest_mtime": 1773025153.6
+        "count": 4,
+        "latest_mtime": 1782493539.2
       },
       "ppt": {
-        "count": 37,
-        "latest_mtime": 1773025352.6
+        "count": 4,
+        "latest_mtime": 1779013921.0
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772804898.7
+        "count": 4,
+        "latest_mtime": 1780226578.7
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775990891.9
+        "count": 2,
+        "latest_mtime": 1778999498.7
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983537.0
+        "count": 4,
+        "latest_mtime": 1780226582.5
       }
     },
     "HFCL": {
       "transcripts": {
-        "count": 28,
-        "latest_mtime": 1773025429.6
+        "count": 4,
+        "latest_mtime": 1779013926.4
       },
       "ppt": {
-        "count": 34,
-        "latest_mtime": 1776002869.8
+        "count": 4,
+        "latest_mtime": 1779013929.4
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772804943.9
+        "count": 4,
+        "latest_mtime": 1780226586.8
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189385.5
+        "count": 2,
+        "latest_mtime": 1778999506.7
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983570.1
-      }
-    },
-    "SAMHI": {
-      "transcripts": {
-        "count": 12,
-        "latest_mtime": 1773034481.1
-      },
-      "ppt": {
-        "count": 18,
-        "latest_mtime": 1776002891.0
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772804993.0
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189399.8
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772983594.6
+        "count": 4,
+        "latest_mtime": 1780226590.7
       }
     },
     "QUADFUTURE": {
@@ -1789,42 +1415,42 @@
         "latest_mtime": 1772805021.1
       },
       "ppt": {
-        "count": 2,
-        "latest_mtime": 1772805023.7
+        "count": 3,
+        "latest_mtime": 1782493693.9
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772805078.6
+        "count": 5,
+        "latest_mtime": 1780226654.7
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189412.3
+        "count": 2,
+        "latest_mtime": 1778999875.6
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983610.4
+        "count": 4,
+        "latest_mtime": 1780226658.4
       }
     },
     "CARYSIL": {
       "transcripts": {
-        "count": 23,
-        "latest_mtime": 1773037812.9
+        "count": 4,
+        "latest_mtime": 1782493699.6
       },
       "ppt": {
-        "count": 38,
-        "latest_mtime": 1776002917.0
+        "count": 4,
+        "latest_mtime": 1782493728.0
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772805120.7
+        "count": 5,
+        "latest_mtime": 1780226662.7
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776000029.2
+        "count": 2,
+        "latest_mtime": 1778999239.5
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983634.8
+        "count": 4,
+        "latest_mtime": 1780226666.5
       }
     },
     "WALCHANNAG": {
@@ -1837,170 +1463,104 @@
         "latest_mtime": 1772805158.2
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772805213.1
+        "count": 5,
+        "latest_mtime": 1780226722.5
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189426.6
+        "count": 2,
+        "latest_mtime": 1779000295.6
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983654.2
+        "count": 4,
+        "latest_mtime": 1780226726.3
       }
     },
     "HPL": {
       "transcripts": {
-        "count": 39,
-        "latest_mtime": 1776002933.0
+        "count": 4,
+        "latest_mtime": 1782493785.1
       },
       "ppt": {
-        "count": 37,
-        "latest_mtime": 1776002949.5
+        "count": 4,
+        "latest_mtime": 1782493835.4
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772805256.0
+        "count": 5,
+        "latest_mtime": 1780226730.5
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776000054.9
+        "count": 2,
+        "latest_mtime": 1778999522.7
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983687.8
+        "count": 4,
+        "latest_mtime": 1780226734.3
       }
     },
     "UTKARSHBNK": {
       "transcripts": {
-        "count": 11,
-        "latest_mtime": 1773051452.5
+        "count": 4,
+        "latest_mtime": 1779014414.5
       },
       "ppt": {
-        "count": 11,
-        "latest_mtime": 1773052269.4
+        "count": 4,
+        "latest_mtime": 1779014415.9
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772805348.9
+        "count": 4,
+        "latest_mtime": 1780226790.3
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189439.8
+        "count": 2,
+        "latest_mtime": 1779000239.9
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983715.7
+        "count": 4,
+        "latest_mtime": 1780226794.1
       }
     },
     "GREAVESCOT": {
       "transcripts": {
-        "count": 23,
-        "latest_mtime": 1773052746.9
+        "count": 4,
+        "latest_mtime": 1782493923.1
       },
       "ppt": {
-        "count": 37,
-        "latest_mtime": 1776002988.3
+        "count": 4,
+        "latest_mtime": 1779013911.3
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772805407.7
+        "count": 4,
+        "latest_mtime": 1780226798.4
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189453.1
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772983734.9
-      }
-    },
-    "JYOTISTRUC": {
-      "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "ppt": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "financials": {
         "count": 2,
-        "latest_mtime": 1773659184.8
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776000097.2
+        "latest_mtime": 1778999482.8
       },
       "insights": {
-        "count": 2,
-        "latest_mtime": 1773659188.6
-      }
-    },
-    "C2C-SM": {
-      "transcripts": {
-        "count": 1,
-        "latest_mtime": 1772805469.0
-      },
-      "ppt": {
-        "count": 1,
-        "latest_mtime": 1772805470.6
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772805525.4
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189465.2
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772983745.9
-      }
-    },
-    "SAHASRA-SM": {
-      "transcripts": {
-        "count": 3,
-        "latest_mtime": 1772805557.9
-      },
-      "ppt": {
-        "count": 3,
-        "latest_mtime": 1772805561.7
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772805564.9
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189477.5
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772983765.1
+        "count": 4,
+        "latest_mtime": 1780226802.2
       }
     },
     "VIKRAN": {
       "transcripts": {
-        "count": 1,
-        "latest_mtime": 1772805592.3
+        "count": 2,
+        "latest_mtime": 1782494032.3
       },
       "ppt": {
-        "count": 2,
-        "latest_mtime": 1772805594.8
+        "count": 4,
+        "latest_mtime": 1782494035.1
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772805649.7
+        "count": 5,
+        "latest_mtime": 1780226885.8
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189489.5
+        "count": 2,
+        "latest_mtime": 1779000255.8
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983776.6
+        "count": 4,
+        "latest_mtime": 1780226889.7
       }
     },
     "KILITCH": {
@@ -2013,60 +1573,60 @@
         "latest_mtime": 0
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772805686.9
+        "count": 4,
+        "latest_mtime": 1780226893.9
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776000207.3
+        "count": 2,
+        "latest_mtime": 1778999675.8
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983791.6
+        "count": 4,
+        "latest_mtime": 1780226897.7
       }
     },
     "COSMICCRF": {
       "transcripts": {
-        "count": 3,
-        "latest_mtime": 1773666446.0
+        "count": 4,
+        "latest_mtime": 1782494045.3
       },
       "ppt": {
-        "count": 5,
-        "latest_mtime": 1773666459.2
+        "count": 4,
+        "latest_mtime": 1782494046.7
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1773666467.0
+        "count": 6,
+        "latest_mtime": 1780226902.0
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189504.7
+        "count": 2,
+        "latest_mtime": 1778999263.4
       },
       "insights": {
-        "count": 2,
-        "latest_mtime": 1773666470.8
+        "count": 3,
+        "latest_mtime": 1780226905.7
       }
     },
     "DEEPINDS": {
       "transcripts": {
-        "count": 16,
-        "latest_mtime": 1776003049.8
+        "count": 4,
+        "latest_mtime": 1782494053.7
       },
       "ppt": {
-        "count": 19,
-        "latest_mtime": 1776003069.3
+        "count": 4,
+        "latest_mtime": 1779013796.0
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772805838.7
+        "count": 4,
+        "latest_mtime": 1780226909.9
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189518.8
+        "count": 2,
+        "latest_mtime": 1778999322.8
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772983810.0
+        "count": 4,
+        "latest_mtime": 1780226913.7
       }
     },
     "ADCOUNTY": {
@@ -2079,214 +1639,126 @@
         "latest_mtime": 0
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1773657508.3
+        "count": 6,
+        "latest_mtime": 1780226917.9
       },
       "shareholding": {
-        "count": 0,
-        "latest_mtime": 0
+        "count": 2,
+        "latest_mtime": 1778999016.1
       },
       "insights": {
-        "count": 2,
-        "latest_mtime": 1773657515.9
-      }
-    },
-    "YUKEN": {
-      "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "ppt": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "financials": {
-        "count": 2,
-        "latest_mtime": 1773660271.5
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776000403.3
-      },
-      "insights": {
-        "count": 2,
-        "latest_mtime": 1773660275.3
-      }
-    },
-    "THEJO": {
-      "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "ppt": {
-        "count": 4,
-        "latest_mtime": 1772806108.1
-      },
-      "financials": {
-        "count": 2,
-        "latest_mtime": 1773660049.5
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189543.3
-      },
-      "insights": {
-        "count": 4,
-        "latest_mtime": 1773660053.3
+        "count": 3,
+        "latest_mtime": 1780226921.6
       }
     },
     "SUDEEPPHRM": {
       "transcripts": {
-        "count": 2,
-        "latest_mtime": 1772806140.1
+        "count": 3,
+        "latest_mtime": 1782494105.1
       },
       "ppt": {
-        "count": 2,
-        "latest_mtime": 1772806142.9
+        "count": 3,
+        "latest_mtime": 1782494106.6
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772806146.0
+        "count": 5,
+        "latest_mtime": 1780226957.9
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776000557.8
+        "count": 2,
+        "latest_mtime": 1779000086.3
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772984292.0
+        "count": 4,
+        "latest_mtime": 1780226961.6
       }
     },
     "GRAVITA": {
       "transcripts": {
-        "count": 16,
-        "latest_mtime": 1776003287.4
+        "count": 4,
+        "latest_mtime": 1779011516.0
       },
       "ppt": {
-        "count": 30,
-        "latest_mtime": 1776003325.2
+        "count": 4,
+        "latest_mtime": 1779011517.5
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772806191.2
+        "count": 4,
+        "latest_mtime": 1780226965.9
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189558.2
+        "count": 2,
+        "latest_mtime": 1778999474.8
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772985198.1
+        "count": 4,
+        "latest_mtime": 1780226969.7
       }
     },
     "IFBIND": {
       "transcripts": {
-        "count": 15,
-        "latest_mtime": 1776003346.6
+        "count": 4,
+        "latest_mtime": 1782494177.4
       },
       "ppt": {
-        "count": 34,
-        "latest_mtime": 1776003387.7
+        "count": 4,
+        "latest_mtime": 1782494194.0
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772806238.5
+        "count": 5,
+        "latest_mtime": 1780226973.9
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189571.4
+        "count": 2,
+        "latest_mtime": 1778999554.6
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772985218.9
+        "count": 4,
+        "latest_mtime": 1780226977.7
       }
     },
     "ICIL": {
       "transcripts": {
-        "count": 40,
-        "latest_mtime": 1776003484.0
-      },
-      "ppt": {
-        "count": 43,
-        "latest_mtime": 1776003536.6
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772806285.5
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189584.4
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772985240.4
-      }
-    },
-    "VISHNUINFR-SM": {
-      "transcripts": {
-        "count": 1,
-        "latest_mtime": 1772806317.3
+        "count": 4,
+        "latest_mtime": 1782494242.3
       },
       "ppt": {
         "count": 4,
-        "latest_mtime": 1772806323.1
+        "latest_mtime": 1782494340.1
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772806326.2
+        "count": 6,
+        "latest_mtime": 1782490515.5
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189596.1
+        "count": 2,
+        "latest_mtime": 1778999546.6
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772985262.1
-      }
-    },
-    "SHREEOSFM-SM": {
-      "transcripts": {
-        "count": 3,
-        "latest_mtime": 1772806361.7
-      },
-      "ppt": {
-        "count": 3,
-        "latest_mtime": 1772806366.9
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772806421.7
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189608.1
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772985286.7
+        "count": 4,
+        "latest_mtime": 1780227021.3
       }
     },
     "YASHO": {
       "transcripts": {
-        "count": 18,
-        "latest_mtime": 1776003579.0
+        "count": 4,
+        "latest_mtime": 1782494402.2
       },
       "ppt": {
-        "count": 23,
-        "latest_mtime": 1776003603.5
+        "count": 4,
+        "latest_mtime": 1782494425.8
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772371944.9
+        "count": 5,
+        "latest_mtime": 1780227128.8
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189621.7
+        "count": 2,
+        "latest_mtime": 1779000335.5
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982241.5
+        "count": 4,
+        "latest_mtime": 1780227132.6
       }
     },
     "WENDT": {
@@ -2299,60 +1771,60 @@
         "latest_mtime": 1772797318.3
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772616288.2
+        "count": 4,
+        "latest_mtime": 1780227136.8
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189634.5
+        "count": 2,
+        "latest_mtime": 1779000303.6
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982279.2
+        "count": 4,
+        "latest_mtime": 1780227140.6
       }
     },
     "STOVEKRAFT": {
       "transcripts": {
-        "count": 17,
-        "latest_mtime": 1776003637.3
+        "count": 4,
+        "latest_mtime": 1782494462.8
       },
       "ppt": {
-        "count": 20,
-        "latest_mtime": 1776003662.4
+        "count": 4,
+        "latest_mtime": 1779014288.4
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1772545250.5
+        "count": 5,
+        "latest_mtime": 1780227176.5
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776000695.7
+        "count": 3,
+        "latest_mtime": 1779000070.4
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982306.2
+        "count": 4,
+        "latest_mtime": 1780227180.3
       }
     },
     "KMEW": {
       "transcripts": {
-        "count": 9,
-        "latest_mtime": 1776003673.4
+        "count": 4,
+        "latest_mtime": 1782494520.3
       },
       "ppt": {
-        "count": 9,
-        "latest_mtime": 1776003680.6
+        "count": 4,
+        "latest_mtime": 1782494528.4
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772544395.7
+        "count": 5,
+        "latest_mtime": 1780227184.5
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189647.9
+        "count": 2,
+        "latest_mtime": 1778999700.0
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982433.1
+        "count": 4,
+        "latest_mtime": 1780227188.3
       }
     },
     "NRAIL": {
@@ -2365,170 +1837,126 @@
         "latest_mtime": 1772797412.3
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772543600.0
+        "count": 4,
+        "latest_mtime": 1780227244.2
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189662.0
+        "count": 2,
+        "latest_mtime": 1778999795.7
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982441.9
+        "count": 4,
+        "latest_mtime": 1780227248.0
       }
     },
     "CAPACITE": {
       "transcripts": {
-        "count": 30,
-        "latest_mtime": 1775998195.1
+        "count": 4,
+        "latest_mtime": 1782494546.8
       },
       "ppt": {
-        "count": 34,
-        "latest_mtime": 1775998249.9
+        "count": 4,
+        "latest_mtime": 1782494623.7
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1772541654.3
+        "count": 6,
+        "latest_mtime": 1780227252.2
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1775990893.7
+        "count": 2,
+        "latest_mtime": 1778999231.5
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982471.0
+        "count": 4,
+        "latest_mtime": 1780227256.0
       }
     },
     "BETA": {
       "transcripts": {
-        "count": 12,
-        "latest_mtime": 1776003751.3
+        "count": 4,
+        "latest_mtime": 1782494673.4
       },
       "ppt": {
-        "count": 10,
-        "latest_mtime": 1776088989.3
+        "count": 4,
+        "latest_mtime": 1779011525.1
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772540064.0
+        "count": 4,
+        "latest_mtime": 1780227260.2
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776000780.4
+        "count": 2,
+        "latest_mtime": 1778999183.6
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772982494.6
+        "count": 4,
+        "latest_mtime": 1780227264.0
       }
     },
     "AYMSYNTEX": {
       "transcripts": {
-        "count": 22,
-        "latest_mtime": 1776003822.4
+        "count": 4,
+        "latest_mtime": 1772806465.6
       },
       "ppt": {
         "count": 1,
         "latest_mtime": 1772806467.1
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772806470.3
+        "count": 5,
+        "latest_mtime": 1780227268.2
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189674.9
+        "count": 2,
+        "latest_mtime": 1778999135.7
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772985314.6
+        "count": 4,
+        "latest_mtime": 1780227272.0
       }
     },
     "SURYODAY": {
       "transcripts": {
-        "count": 10,
-        "latest_mtime": 1776003837.2
+        "count": 4,
+        "latest_mtime": 1779014313.6
       },
       "ppt": {
-        "count": 18,
-        "latest_mtime": 1776003858.1
+        "count": 4,
+        "latest_mtime": 1779014314.9
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772806565.3
+        "count": 4,
+        "latest_mtime": 1780227328.0
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189689.3
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772985338.9
-      }
-    },
-    "SONAMAC-SM": {
-      "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "ppt": {
-        "count": 1,
-        "latest_mtime": 1772806594.3
-      },
-      "financials": {
         "count": 2,
-        "latest_mtime": 1773659806.4
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189701.9
+        "latest_mtime": 1779000110.2
       },
       "insights": {
         "count": 4,
-        "latest_mtime": 1773659810.2
+        "latest_mtime": 1780227331.7
       }
     },
     "BCONCEPTS": {
       "transcripts": {
-        "count": 15,
-        "latest_mtime": 1776003890.4
+        "count": 4,
+        "latest_mtime": 1772806682.0
       },
       "ppt": {
-        "count": 20,
-        "latest_mtime": 1776003957.4
+        "count": 4,
+        "latest_mtime": 1782494871.8
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772806690.8
+        "count": 5,
+        "latest_mtime": 1780227395.7
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776000834.3
+        "count": 2,
+        "latest_mtime": 1778999175.6
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772985375.9
-      }
-    },
-    "TATVA": {
-      "transcripts": {
-        "count": 19,
-        "latest_mtime": 1776003990.2
-      },
-      "ppt": {
-        "count": 17,
-        "latest_mtime": 1776004006.5
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772806734.3
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189716.0
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772985395.2
+        "count": 4,
+        "latest_mtime": 1780227399.5
       }
     },
     "CHTR": {
@@ -2541,16 +1969,16 @@
         "latest_mtime": 0
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1773666547.3
+        "count": 7,
+        "latest_mtime": 1782490517.8
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189729.8
+        "count": 2,
+        "latest_mtime": 1778999255.6
       },
       "insights": {
-        "count": 2,
-        "latest_mtime": 1773666551.1
+        "count": 3,
+        "latest_mtime": 1780227470.9
       }
     },
     "BALUFORGE": {
@@ -2559,108 +1987,64 @@
         "latest_mtime": 0
       },
       "ppt": {
-        "count": 12,
-        "latest_mtime": 1776004027.4
+        "count": 4,
+        "latest_mtime": 1782494908.6
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1773657847.7
+        "count": 7,
+        "latest_mtime": 1782490520.0
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1773657845.5
-      },
-      "insights": {
-        "count": 4,
-        "latest_mtime": 1773657851.5
-      }
-    },
-    "EMMIL-SM": {
-      "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "ppt": {
-        "count": 1,
-        "latest_mtime": 1772806963.4
-      },
-      "financials": {
         "count": 2,
-        "latest_mtime": 1773658806.8
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189742.7
+        "latest_mtime": 1778999159.6
       },
       "insights": {
-        "count": 4,
-        "latest_mtime": 1773658810.7
-      }
-    },
-    "EMKAY": {
-      "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "ppt": {
-        "count": 22,
-        "latest_mtime": 1776004063.5
-      },
-      "financials": {
-        "count": 2,
-        "latest_mtime": 1773658512.1
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189755.4
-      },
-      "insights": {
-        "count": 4,
-        "latest_mtime": 1773658515.9
+        "count": 5,
+        "latest_mtime": 1780227514.4
       }
     },
     "THOMASCOTT": {
       "transcripts": {
-        "count": 2,
-        "latest_mtime": 1772807039.3
+        "count": 3,
+        "latest_mtime": 1782494926.9
       },
       "ppt": {
         "count": 4,
-        "latest_mtime": 1772807045.1
+        "latest_mtime": 1782494928.4
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772807100.0
+        "count": 6,
+        "latest_mtime": 1782490574.0
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189767.8
+        "count": 2,
+        "latest_mtime": 1779000182.2
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772985461.2
+        "count": 4,
+        "latest_mtime": 1780227594.1
       }
     },
     "ATULAUTO": {
       "transcripts": {
-        "count": 5,
-        "latest_mtime": 1776004080.6
+        "count": 4,
+        "latest_mtime": 1772807137.8
       },
       "ppt": {
-        "count": 5,
-        "latest_mtime": 1776004082.1
+        "count": 4,
+        "latest_mtime": 1772807142.7
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772807145.9
+        "count": 5,
+        "latest_mtime": 1780227598.3
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189781.7
+        "count": 2,
+        "latest_mtime": 1778999111.8
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772985480.5
+        "count": 4,
+        "latest_mtime": 1780227602.1
       }
     },
     "ASMTEC": {
@@ -2669,20 +2053,20 @@
         "latest_mtime": 1773664120.4
       },
       "ppt": {
-        "count": 11,
-        "latest_mtime": 1776004093.6
+        "count": 4,
+        "latest_mtime": 1779013645.3
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1773664139.4
+        "count": 5,
+        "latest_mtime": 1780227606.3
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776000923.1
+        "count": 2,
+        "latest_mtime": 1778999103.8
       },
       "insights": {
-        "count": 2,
-        "latest_mtime": 1773664143.2
+        "count": 3,
+        "latest_mtime": 1780227610.1
       }
     },
     "SIYARAM": {
@@ -2695,82 +2079,60 @@
         "latest_mtime": 0
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1773659722.1
+        "count": 6,
+        "latest_mtime": 1780227666.1
       },
       "shareholding": {
-        "count": 0,
-        "latest_mtime": 0
+        "count": 2,
+        "latest_mtime": 1779000038.6
       },
       "insights": {
-        "count": 2,
-        "latest_mtime": 1773659729.8
+        "count": 3,
+        "latest_mtime": 1780227669.8
       }
     },
     "LOTUSDEV": {
       "transcripts": {
-        "count": 3,
-        "latest_mtime": 1772808006.9
+        "count": 4,
+        "latest_mtime": 1782494961.6
       },
       "ppt": {
-        "count": 3,
-        "latest_mtime": 1772808010.8
+        "count": 4,
+        "latest_mtime": 1779014049.9
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772808013.9
+        "count": 4,
+        "latest_mtime": 1780227674.1
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189806.9
+        "count": 2,
+        "latest_mtime": 1778999723.8
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772985496.7
+        "count": 4,
+        "latest_mtime": 1780227677.8
       }
     },
     "NUVAMA": {
       "transcripts": {
-        "count": 10,
-        "latest_mtime": 1776004121.3
+        "count": 4,
+        "latest_mtime": 1782494967.2
       },
       "ppt": {
-        "count": 17,
-        "latest_mtime": 1776004137.8
+        "count": 4,
+        "latest_mtime": 1779014106.9
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772808056.0
+        "count": 4,
+        "latest_mtime": 1780227682.0
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189821.1
+        "count": 2,
+        "latest_mtime": 1778999803.7
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772985517.1
-      }
-    },
-    "ABB": {
-      "transcripts": {
-        "count": 32,
-        "latest_mtime": 1776089107.7
-      },
-      "ppt": {
-        "count": 19,
-        "latest_mtime": 1776004199.6
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772808120.2
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189834.3
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772985537.2
+        "count": 4,
+        "latest_mtime": 1780227685.8
       }
     },
     "DBREALTY": {
@@ -2783,258 +2145,170 @@
         "latest_mtime": 1772808177.5
       },
       "financials": {
-        "count": 2,
-        "latest_mtime": 1773658062.7
+        "count": 6,
+        "latest_mtime": 1780227698.1
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189847.7
+        "count": 2,
+        "latest_mtime": 1778999298.8
       },
       "insights": {
-        "count": 4,
-        "latest_mtime": 1773658066.4
+        "count": 5,
+        "latest_mtime": 1780227701.9
       }
     },
     "KIRLFER": {
       "transcripts": {
-        "count": 6,
-        "latest_mtime": 1776004220.5
+        "count": 4,
+        "latest_mtime": 1779014022.2
       },
       "ppt": {
-        "count": 6,
-        "latest_mtime": 1776004223.1
+        "count": 4,
+        "latest_mtime": 1779014023.4
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772808225.6
+        "count": 4,
+        "latest_mtime": 1780227706.1
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189859.8
+        "count": 2,
+        "latest_mtime": 1778999692.0
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772985588.2
+        "count": 4,
+        "latest_mtime": 1780227709.9
       }
     },
     "ZAGGLE": {
       "transcripts": {
-        "count": 12,
-        "latest_mtime": 1776004240.9
+        "count": 4,
+        "latest_mtime": 1782495019.4
       },
       "ppt": {
-        "count": 11,
-        "latest_mtime": 1776004251.2
+        "count": 4,
+        "latest_mtime": 1779014497.8
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772808269.4
+        "count": 4,
+        "latest_mtime": 1780227714.2
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189874.5
+        "count": 2,
+        "latest_mtime": 1779000359.4
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772985613.4
+        "count": 4,
+        "latest_mtime": 1780227718.0
       }
     },
     "AFFORDABLE": {
       "transcripts": {
-        "count": 2,
-        "latest_mtime": 1772808302.4
+        "count": 3,
+        "latest_mtime": 1782495049.3
       },
       "ppt": {
-        "count": 8,
-        "latest_mtime": 1776004265.6
+        "count": 4,
+        "latest_mtime": 1782495051.8
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772808310.8
+        "count": 6,
+        "latest_mtime": 1782490576.2
       },
       "shareholding": {
         "count": 1,
-        "latest_mtime": 1776001024.5
+        "latest_mtime": 1782490400.2
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772985632.3
+        "count": 4,
+        "latest_mtime": 1780227761.4
       }
     },
     "SIYSIL": {
       "transcripts": {
-        "count": 13,
-        "latest_mtime": 1776004283.8
+        "count": 4,
+        "latest_mtime": 1782495063.3
       },
       "ppt": {
-        "count": 18,
-        "latest_mtime": 1776004307.7
+        "count": 4,
+        "latest_mtime": 1782495077.0
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772808352.3
+        "count": 5,
+        "latest_mtime": 1780227765.7
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189887.0
+        "count": 2,
+        "latest_mtime": 1779000046.6
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772985655.5
+        "count": 4,
+        "latest_mtime": 1780227769.5
       }
     },
     "OMINFRAL": {
       "transcripts": {
-        "count": 11,
-        "latest_mtime": 1776004324.8
+        "count": 4,
+        "latest_mtime": 1772808429.4
       },
       "ppt": {
-        "count": 35,
-        "latest_mtime": 1776089155.1
+        "count": 4,
+        "latest_mtime": 1782495112.8
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772808438.0
+        "count": 4,
+        "latest_mtime": 1780227773.7
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776001051.1
+        "count": 2,
+        "latest_mtime": 1778999811.9
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772985674.3
+        "count": 4,
+        "latest_mtime": 1780227777.5
       }
     },
     "AURIONPRO": {
       "transcripts": {
-        "count": 15,
-        "latest_mtime": 1776004394.6
+        "count": 4,
+        "latest_mtime": 1782495176.8
       },
       "ppt": {
-        "count": 39,
-        "latest_mtime": 1776089167.3
+        "count": 4,
+        "latest_mtime": 1782495197.3
       },
       "financials": {
-        "count": 1,
-        "latest_mtime": 1772808478.3
+        "count": 4,
+        "latest_mtime": 1780227781.7
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189902.1
+        "count": 2,
+        "latest_mtime": 1778999119.7
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772985696.8
-      }
-    },
-    "FABTECH": {
-      "transcripts": {
-        "count": 2,
-        "latest_mtime": 1772808508.8
-      },
-      "ppt": {
-        "count": 2,
-        "latest_mtime": 1772808511.3
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772808514.4
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189914.6
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772985716.7
-      }
-    },
-    "RAYMONDLSL": {
-      "transcripts": {
-        "count": 6,
-        "latest_mtime": 1776004470.8
-      },
-      "ppt": {
-        "count": 9,
-        "latest_mtime": 1776004481.0
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772808556.9
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189929.7
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772985741.5
-      }
-    },
-    "TEXELIN": {
-      "transcripts": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "ppt": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "financials": {
-        "count": 2,
-        "latest_mtime": 1773660017.1
-      },
-      "shareholding": {
-        "count": 0,
-        "latest_mtime": 0
-      },
-      "insights": {
-        "count": 2,
-        "latest_mtime": 1773660024.8
+        "count": 4,
+        "latest_mtime": 1780227785.5
       }
     },
     "HIRECT": {
       "transcripts": {
         "count": 4,
-        "latest_mtime": 1772808701.7
+        "latest_mtime": 1782495256.0
       },
       "ppt": {
+        "count": 4,
+        "latest_mtime": 1779013935.0
+      },
+      "financials": {
         "count": 5,
-        "latest_mtime": 1776004495.5
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772808709.9
+        "latest_mtime": 1780227813.8
       },
       "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776001113.6
+        "count": 2,
+        "latest_mtime": 1778999514.7
       },
       "insights": {
-        "count": 3,
-        "latest_mtime": 1772985772.2
-      }
-    },
-    "NEWJAISA-SM": {
-      "transcripts": {
-        "count": 6,
-        "latest_mtime": 1776004508.8
-      },
-      "ppt": {
-        "count": 7,
-        "latest_mtime": 1776004515.4
-      },
-      "financials": {
-        "count": 1,
-        "latest_mtime": 1772808809.8
-      },
-      "shareholding": {
-        "count": 1,
-        "latest_mtime": 1776189954.5
-      },
-      "insights": {
-        "count": 3,
-        "latest_mtime": 1772985792.3
+        "count": 4,
+        "latest_mtime": 1780227817.5
       }
     }
   }

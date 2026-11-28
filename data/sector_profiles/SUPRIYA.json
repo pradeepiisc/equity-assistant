@@ -1,0 +1,18 @@
+{
+  "symbol": "SUPRIYA",
+  "name": "Supriya Lifescience Ltd",
+  "exchange": "NSE",
+  "screener_url": "https://www.screener.in/company/SUPRIYA/",
+  "industry_tag": "",
+  "business_description": "Supriya Lifescience manufactures and sells active pharmaceutical ingredients (APIs) used by drug companies to formulate finished medicines. It earns revenue by producing off‑patent, complex generic APIs at scale and supplying them to domestic and global pharmaceutical formulators under long‑term supply relationships.",
+  "key_products": [
+    "Loratadine API",
+    "Cetirizine API"
+  ],
+  "input_sensitivity": "Margins are sensitive to prices of chemical raw materials, solvents, energy, and compliance costs tied to regulatory audits, along with forex movements due to export-heavy sales. Demand is driven by global generic drug consumption and production volumes of pharmaceutical formulators, particularly in anti‑allergy and chronic therapy segments.",
+  "output_industries": [
+    "Pharma APIs / CRDMO"
+  ],
+  "output_note": "Pharmaceutical formulation companies pay Supriya Lifescience for bulk active pharmaceutical ingredients used to manufacture finished generic medicines.",
+  "fetched_date": "2026-05-11T10:39:49.034586"
+}

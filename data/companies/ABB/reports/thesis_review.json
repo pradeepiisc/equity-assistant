@@ -1,0 +1,93 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The core thesis of ABB India as a steady industrial compounder with strong backlog visibility, high ROCE and net-cash balance sheet remains intact. Q4 (Mar 2026) revenues grew 5.8% YoY in line with the ~8–10% steady growth thesis, and the order backlog remains strong at ~₹10,000+ Cr, supporting forward visibility. However, operating margins have compressed to ~13% versus FY24 peaks, validating the thesis assumption of margin normalization rather than expansion, and valuation comfort has improved only partially after the price correction.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — Sales ₹3,184 Cr vs ₹3,010 Cr in Mar 2025 (+5.8% YoY), broadly in line with management’s steady execution commentary",
+    "margin_trend": "compressing — OPM 13% in Mar 2026 vs 19% in Mar 2025 and 15% in Dec 2025",
+    "profit_growth_yoy": "Net profit ₹1,784 Cr vs ₹475 Cr in Mar 2025 (+276% YoY); EPS ₹84.17 vs ₹22.40, largely driven by one‑off other income and lower tax rate (6%)",
+    "profit_growth_qoq": "Net profit ₹1,784 Cr vs ₹433 Cr in Dec 2025 (+312% QoQ); EPS ₹84.17 vs ₹20.43, again driven by non‑operating items",
+    "surprise_factor": "Large spike in other income (₹1,541 Cr) and unusually low tax rate inflated PAT; operating performance was weaker than headline profit growth suggests",
+    "commentary": "Topline growth was steady but unexciting, consistent with longer execution cycles. Headline PAT strength is optical; core operating margins continued to normalize toward the guided band, reinforcing the ‘steady, not accelerating’ earnings profile."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE ~29.9% vs ~30% in FY24 — stable (annual)",
+    "roe_trend": "FY25 ROE 22.4% vs prior year broadly similar — stable (annual)",
+    "debt_equity": "0.01 (near debt‑free)",
+    "working_capital_days": "FY25 CCC 21 days vs 13 days in FY24 — slightly weaker but still healthy",
+    "cash_flow_from_operations": "FY25 CFO ₹1,220 Cr, positive and slightly lower than FY24 ₹1,332 Cr",
+    "commentary": "Annual financial health remains strong with high capital efficiency, net cash balance sheet and healthy cash conversion, supporting downside protection despite margin normalization."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Maintain strong order backlog around ₹10,000 Cr",
+        "quarter_promised": "Q3 CY2024–Q3 CY2025",
+        "status": "delivered",
+        "evidence": "Order backlog reported at ~₹9,900–10,471 Cr across CY2025 and sustained into latest quarters"
+      },
+      {
+        "promise": "Margins to normalize due to mix and QCO/BIS impact, not collapse",
+        "quarter_promised": "Q3 CY2024",
+        "status": "on_track",
+        "evidence": "OPM normalized to ~13–15% in recent quarters, consistent with commentary"
+      }
+    ],
+    "new_developments": [
+      "Continued traction in data centers, renewables and electrification segments",
+      "No indication of large capex or aggressive inorganic expansion"
+    ],
+    "red_flags": [
+      "Heavy reliance on other income for PAT growth in Mar 2026"
+    ],
+    "inconsistencies": [
+      "Headline profit growth contrasts sharply with underlying operating margin compression"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 75.00%",
+    "institutional_trend": "neutral — FIIs reduced from ~12% in mid‑2024 to ~8.2%, while DIIs increased to ~9.3%",
+    "anchor_activity": "No major new anchor entries or exits disclosed",
+    "overall_signal": "Smart money appears neutral to mildly cautious, with domestic institutions offsetting gradual FII trimming."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Order backlog provides 12–18 months of revenue visibility",
+      "ROCE remains structurally high with a net‑cash balance sheet"
+    ],
+    "at_risk_assumptions": [
+      "EBITDA margins sustaining at the upper end (15.5%+) look unlikely in the near term"
+    ],
+    "new_positives": [
+      "Balance sheet strength and cash flows remain robust despite margin pressure"
+    ],
+    "new_negatives": [
+      "Quality of earnings in the latest quarter weakened due to non‑operating income dependence"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "updated_conviction": {
+    "score": "6",
+    "previous_action_recommendation": "Reduce / Trim at elevated valuations",
+    "updated_action": "Hold",
+    "action_rationale": "Fundamentals remain solid and management has delivered on backlog visibility, but growth remains steady rather than accelerating and margins are normalizing. After the price correction to ~₹6,381, valuation risk has moderated but is not compelling enough to add aggressively.",
+    "price_levels": {
+      "add_below": "₹5,300",
+      "trim_above": "₹7,000",
+      "stop_loss": "₹4,800"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Mid‑single to high‑single digit YoY revenue growth with OPM in the 13–15% range as backlog execution continues",
+    "key_monitorables": [
+      "EBITDA/OPM stabilisation above 15% for two consecutive quarters",
+      "Order backlog sustaining above ₹9,500 Cr",
+      "Core PAT growth excluding other income"
+    ],
+    "thesis_upgrade_trigger": "Sustained >12% YoY revenue growth with margins stabilising above 15%",
+    "thesis_downgrade_trigger": "Backlog falling below ₹9,000 Cr or OPM slipping below 14% for two consecutive quarters"
+  },
+  "one_line_summary": "Steady topline with normalized margins and optical profit spike; thesis intact but conviction moderate — hold and add only on deeper corrections below ₹5,300."
+}

@@ -1,0 +1,18 @@
+{
+  "symbol": "UJJIVANSFB",
+  "name": "Ujjivan Small Finance Bank Ltd",
+  "exchange": "NSE",
+  "screener_url": "https://www.screener.in/company/UJJIVANSFB/",
+  "industry_tag": "",
+  "business_description": "Ujjivan Small Finance Bank is an Indian small finance bank focused on providing basic banking and credit services to underserved and unserved populations. It earns money primarily through interest income on loans (microfinance, retail and MSME) and fees from deposit accounts and payment services.",
+  "key_products": [
+    "Microfinance and retail loans",
+    "Savings and term deposit accounts"
+  ],
+  "input_sensitivity": "Cost risks are driven mainly by interest rates (cost of deposits and borrowings), credit losses from borrower defaults, and operating costs tied to branch and staff intensity. Revenue demand is closely linked to economic conditions affecting low-income households and small businesses, such as rural income growth, employment levels, and access to formal credit.",
+  "output_industries": [
+    "Small Finance Banking & Microfinance Services"
+  ],
+  "output_note": "Retail individuals and small businesses directly pay the bank interest and fees for loans, deposit accounts, and related banking services.",
+  "fetched_date": "2026-05-05T22:09:26.853610"
+}

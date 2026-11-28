@@ -1,0 +1,100 @@
+{
+  "overall_sentiment": "negative",
+  "news_breakdown": [
+    {
+      "title": "Ujjivan SFB shares in focus as RBI returns universal banking application",
+      "type": "regulatory",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "The RBI returned Ujjivan Small Finance Bank’s application for a universal banking licence, putting the proposed transition on hold."
+    },
+    {
+      "title": "Ujjivan Small Finance Bank says RBI returned universal bank bid",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "Ujjivan Small Finance Bank confirmed that the RBI has returned its application to convert into a universal bank."
+    },
+    {
+      "title": "Ujjivan Small Finance Bank shares drop 6% as RBI rejects universal bank bid",
+      "type": "regulatory",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "Ujjivan SFB’s stock fell sharply after reports that the RBI rejected its universal banking licence application."
+    },
+    {
+      "title": "Ujjivan Small Finance Bank shares fall 4% after RBI rejects Universal Bank application",
+      "type": "regulatory",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "Markets reacted negatively as the RBI rejected Ujjivan SFB’s application to become a universal bank."
+    },
+    {
+      "title": "Universal Banking License Return A Near-Term Blip, Fundamentals Intact, Says Axis Securities",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Axis Securities characterised the returned licence application as a short-term issue and reiterated its view on fundamentals."
+    },
+    {
+      "title": "Ujjivan SFB shares to fall today? RBI returns bid for universal bank licence; target price",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Brokerage commentary discussed possible stock movement and target prices after the RBI returned the licence bid."
+    },
+    {
+      "title": "Top Small Finance Bank Stocks in India 2026",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article lists leading small finance bank stocks in India, including Ujjivan SFB, without new company-specific events."
+    },
+    {
+      "title": "Ujjivan Small Finance Bank Reschedules Q4FY26 Earnings Call to May 8",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "Ujjivan Small Finance Bank rescheduled its Q4 FY26 earnings call to 4:00 PM IST on May 8."
+    },
+    {
+      "title": "Ujjivan Small Finance Bank Ltd is Rated Hold",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Markets Mojo assigned a Hold rating to Ujjivan Small Finance Bank without citing new developments."
+    },
+    {
+      "title": "5 smallcap stocks that have upside potential of up to 48%",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The Economic Times included Ujjivan SFB in a list of small-cap stocks with perceived upside based on analyst views."
+    }
+  ],
+  "key_themes": [
+    "RBI rejection of universal banking licence",
+    "Regulatory constraints on bank transition",
+    "Market reaction to regulatory setback",
+    "Routine corporate communication (earnings call scheduling)"
+  ],
+  "regulatory_mentions": [
+    {
+      "topic": "RBI returning/rejecting universal banking licence application",
+      "implication": "Ujjivan SFB cannot proceed with conversion to a universal bank in the current cycle, delaying strategic expansion plans.",
+      "source_hint": "Upstox, Moneycontrol, Fortune India, CNBC TV18 (Apr 13–15, 2026)"
+    }
+  ],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [
+    "Tighter RBI scrutiny and approval risk for small finance banks seeking universal bank licences"
+  ],
+  "analyst_opinions_ignored": [
+    "Axis Securities commentary on licence rejection — analyst opinion, no new company event",
+    "Business Today article citing target price and expected stock movement — analyst speculation",
+    "Markets Mojo Hold rating — brokerage view without new factual development",
+    "Economic Times smallcap upside list — valuation-based opinion piece"
+  ],
+  "summary": "The dominant confirmed development for Ujjivan Small Finance Bank is the RBI’s return/rejection of its universal banking licence application, a clear regulatory setback that triggered a sharp negative stock market reaction. This delays the bank’s strategic ambition to transition into a universal bank and is a material negative in the near term. Other news flow is largely composed of analyst opinions and stock commentary, which do not change the underlying fundamentals. Apart from a routine rescheduling of the Q4 FY26 earnings call, there are no offsetting positive company-specific events in the current news batch."
+}

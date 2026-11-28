@@ -1,0 +1,97 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The latest quarter shows clear deceleration versus the monetisation-led growth assumed in the thesis. Revenue growth has slowed to low single digits YoY (~4%), operating margins remain sub-8% with no recovery, and QoQ revenues declined despite management’s expectation of a stronger H2 skew. While advertising growth remains positive qualitatively, it is no longer translating into visible acceleration at the aggregate P&L level, weakening near-term conviction.",
+  "results_assessment": {
+    "quarter": "Sep 2025",
+    "revenue_vs_expectation": "missed — ₹10.07 Cr vs implied ~₹10.5–11 Cr run-rate needed to meet FY26E trajectory",
+    "margin_trend": "compressing — OPM 7.35% vs 7.64% in Sep 2024 and 8.50% in Mar 2025",
+    "profit_growth_yoy": "Net profit up ~14% YoY — ₹0.40 Cr (Sep 2025) vs ₹0.35 Cr (Sep 2024)",
+    "profit_growth_qoq": "Net profit up ~18% QoQ — ₹0.40 Cr vs ₹0.34 Cr (Mar 2025)",
+    "surprise_factor": "Negative — revenue declined QoQ despite management commentary that H2 should be seasonally stronger",
+    "commentary": "Results are optically stable on profits but quality is weak, driven more by other income and cost control than core operating leverage. Revenue growth has slowed materially, and margin recovery remains elusive, which was a central pillar of the original thesis."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE 13.65% vs FY24 28.82% — sharp deterioration (annual)",
+    "roe_trend": "FY25 ROE 5.93% vs FY24 ~17%+ — materially weaker (annual)",
+    "debt_equity": "0.07",
+    "working_capital_days": "52.9 days in FY25 vs 69.9 days in FY24 — improvement",
+    "cash_flow_from_operations": "FY25 CFO ₹1.38 Cr — positive and improving vs FY24 ₹0.76 Cr",
+    "commentary": "Balance sheet and liquidity remain comfortable, but capital efficiency has structurally weakened versus pre-FY25 levels, limiting valuation headroom unless margins recover meaningfully."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Advertising-led growth to drive faster revenue and margin expansion",
+        "quarter_promised": "FY25–FY26",
+        "status": "partially_delivered",
+        "evidence": "Ad revenue still growing (~20% YoY in H1 FY26 commentary), but consolidated revenue growth slowed to ~4% YoY in Sep 2025 and margins remain ~7–8%"
+      },
+      {
+        "promise": "H2 to be seasonally stronger than H1",
+        "quarter_promised": "FY26",
+        "status": "delayed",
+        "evidence": "Sep 2025 revenue ₹10.07 Cr declined QoQ from ₹10.82 Cr in Mar 2025"
+      }
+    ],
+    "new_developments": [
+      "Addition of ~2,000 stores in H1 FY26",
+      "800+ digital screens and 15 digital hoardings operational",
+      "Continued international expansion into Africa; Dubai subsidiary planned"
+    ],
+    "red_flags": [
+      "Repeated explanation of macro/GST disruption with no clear timeline for margin normalisation"
+    ],
+    "inconsistencies": [
+      "Expectation of strong H2 ad-led growth not yet visible in quarterly revenue trajectory"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "increasing — 41.43% in Mar 2026 vs 41.02% in Sep 2024",
+    "institutional_trend": "bearish — DIIs fully exited by Mar 2026; FIIs flat at 0.57%",
+    "anchor_activity": "Ashish Kacholia reduced stake sharply from ~7.8% to ~3.2%",
+    "overall_signal": "Smart money trend is negative, with institutional exit outweighing gradual promoter buying."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Store base continues to expand (~30,000+ stores)",
+      "Advertising revenue is still growing year-on-year"
+    ],
+    "at_risk_assumptions": [
+      "Advertising growth translating into >10% EBITDA margins",
+      "Sustained 25–30% revenue CAGR in FY26–27"
+    ],
+    "new_positives": [
+      "Working capital efficiency improving",
+      "Balance sheet remains low leverage"
+    ],
+    "new_negatives": [
+      "Clear revenue growth deceleration",
+      "No evidence yet of margin rebound despite scale"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": 4,
+    "previous_action_recommendation": "Reduce / Trim on valuation and margin risk",
+    "updated_action": "Trim",
+    "action_rationale": "With revenue growth slowing to low single digits and margins stuck below 8%, the monetisation-led inflection expected in the thesis is not materialising on schedule. Combined with institutional exit and still-low ROE, risk-reward remains unfavourable despite a lower absolute price.",
+    "price_levels": {
+      "add_below": "₹25",
+      "trim_above": "₹40",
+      "stop_loss": "₹22"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Management expects stronger advertising traction in H2, but near-term numbers need to show >10% YoY revenue growth to restore confidence.",
+    "key_monitorables": [
+      "Quarterly revenue growth re-accelerating to >15% YoY",
+      "EBITDA margin moving sustainably above 9%",
+      "Advertising revenue share increasing without QoQ revenue volatility"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters with EBITDA margin >10% and revenue growth >15% YoY",
+    "thesis_downgrade_trigger": "Revenue growth falling below 10% YoY for another quarter or further smart-money exits"
+  },
+  "one_line_summary": "Sep 2025 results show revenue deceleration and no margin recovery; thesis weakening — trim and wait for clearer monetisation evidence."
+}

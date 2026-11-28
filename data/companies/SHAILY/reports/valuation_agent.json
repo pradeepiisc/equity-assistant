@@ -1,0 +1,97 @@
+{
+  "fair_value_low": 1500,
+  "fair_value_high": 2800,
+  "current_price": 2991.05,
+  "current_vs_fair": "Overvalued",
+  "upside_pct": -6.4,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "≈19%",
+    "ebitda_margin_pct": "28–30%",
+    "roce_pct": "≈20%",
+    "roe_pct": "≈18.5%",
+    "net_de_ratio": "≈0.3x",
+    "ocf_to_pat_ratio": "≈0.9x",
+    "working_capital_days": "≈21 days",
+    "order_book_or_visibility": "High visibility from multi-year GLP-1 pen contracts and capacity ramp to ~150m pens",
+    "fy27e_revenue_cr": "≈1425",
+    "fy27e_eps": "₹50",
+    "pe_applied": "30–55x",
+    "ev_ebitda_applied": "20–28x"
+  },
+  "key_assumptions": [
+    "FY27 revenue grows ~30% YoY driven by healthcare/GLP-1 ramp-up",
+    "EBITDA margins sustain ~28% with operating leverage and healthcare mix",
+    "No major execution or regulatory delays in India/Abu Dhabi facilities"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 2800,
+      "probability": "30%",
+      "description": "Faster utilisation ramp, margins sustain >30%, GLP-1 volumes scale ahead of plan with valuation re-rating to ~55x FY27E EPS."
+    },
+    {
+      "name": "Base",
+      "fair_value": 2250,
+      "probability": "50%",
+      "description": "Management delivers guided growth and margins; valuation normalises to ~45x FY27E EPS."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 1500,
+      "probability": "20%",
+      "description": "Growth slows materially due to customer concentration or execution delays; margins compress and multiple falls to ~30x."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "High dependence on a few GLP-1 customers leading to revenue volatility",
+    "Execution and gestation risk in large capex projects (India + Abu Dhabi)",
+    "Potential pricing pressure from global incumbents or low-cost Asian peers"
+  ],
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "The stock has rallied sharply over the past year and is now consolidating near highs, suggesting fundamentals are largely priced in.",
+    "fundamental_drivers": [
+      {
+        "reason": "Strong healthcare revenue growth and margin expansion",
+        "evidence": "Healthcare segment growing 160%+ YoY; EBITDA margins ~30% in FY26 quarters",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "GLP-1 thematic and FII interest in healthcare manufacturing",
+        "evidence": "Rising export share and strong rerating across GLP-1 supply chain stocks",
+        "impact": "bullish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is pricing slightly ahead of near-term FY27 fundamentals, discounting FY28–29 potential."
+  },
+  "entry_exit_triggers": {
+    "buy": [
+      "Meaningful correction toward or below ₹2300 without thesis deterioration",
+      "Positive surprise in utilisation or margin sustainability above guidance"
+    ],
+    "exit": [
+      "Price sustains above ₹2800–3000 without earnings upgrades",
+      "Evidence of contract loss or prolonged execution delays"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EPS estimated at ~₹50 based on ₹1425 Cr revenue and ~28% EBITDA margin",
+      "Base valuation assumes ~45x forward P/E, appropriate for high-growth healthcare manufacturing but below peak optimism",
+      "Current price implies >55–60x FY27E EPS, embedding aggressive growth assumptions"
+    ],
+    "qualitative": [
+      "Shaily is in a clear earnings upcycle driven by GLP-1 pen injectors with strong order visibility and IP-led platforms",
+      "Management execution track record has improved, but concentration and capex risks warrant valuation discipline",
+      "Long-term story remains attractive, but near-term risk-reward is better on corrections"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T21:35:23",
+  "sector_prompt_used": "generic"
+}

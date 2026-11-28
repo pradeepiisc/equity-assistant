@@ -1,0 +1,136 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "Q4 FY26 results show gradual earnings recovery and stabilization but not a decisive profitability inflection. Asset quality remains elevated at GNPA 6.55%, but is broadly stable QoQ and largely CGFMU-covered, validating the capital-protection leg of the thesis. Growth in secured retail (CV + mortgage up ~36–38% YoY) and improving CASA (22.6%) support the transition narrative, but ROA at ~0.86% still trails the ~1.2% FY26 thesis target, preventing a clear upgrade.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — Revenue ₹602 Cr vs ₹471 Cr in Mar 2025 (+27.8% YoY), broadly in line with 30–35% guided loan growth translating into high-20s revenue growth",
+    "margin_trend": "stable_to_slightly_compressing — Financing margin -4% in Mar 2026 vs -6% in Dec 2025, but still negative due to elevated credit costs",
+    "profit_growth_yoy": "PAT ₹50 Cr vs ₹-34 Cr in Mar 2025 (YoY swing improvement of ₹84 Cr); EPS ₹4.68 vs -₹3.18",
+    "profit_growth_qoq": "PAT ₹50 Cr vs ₹37 Cr in Dec 2025 (+35% QoQ); EPS ₹4.68 vs ₹3.44",
+    "surprise_factor": "Positive surprise on QoQ PAT recovery and stabilization in GNPA (6.55% vs 6.69% QoQ); negative surprise is ROA still sub-1%",
+    "commentary": "The quarter reflects normalization rather than full recovery. Earnings are improving sequentially, but profitability remains dependent on CGFMU cushioning and other income."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 7.33% vs FY25 ~7% (flat to marginal improvement)",
+    "roe_trend": "FY26 ROE 7.59% vs FY25 6.16% (improving but still below cost of equity)",
+    "debt_equity": "8.24x (high, inherent to SFB model)",
+    "working_capital_days": "not meaningful for banking",
+    "cash_flow_from_operations": "FY26 CFO ₹1,320 Cr, positive and strong vs PAT, aided by deposit growth",
+    "commentary": "Annual metrics show incremental improvement but profitability remains structurally weak; recovery is underway but incomplete."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Shift portfolio away from JLG toward individual/Vikas loans",
+        "quarter_promised": "FY25",
+        "status": "delivered",
+        "evidence": "Management stated ~75% of inclusive finance book is now individual loans (May 2026 call)"
+      },
+      {
+        "promise": "Stabilize asset quality via CGFMU and guardrails",
+        "quarter_promised": "FY24–FY25",
+        "status": "delivered",
+        "evidence": "₹508 Cr of NNPA receivable from CGFMU vs NNPA ₹542 Cr as of Mar 2026"
+      },
+      {
+        "promise": "ROA recovery toward ~1.2% in FY26",
+        "quarter_promised": "Q3 FY26",
+        "status": "delayed",
+        "evidence": "Reported ROA ~0.86% for FY26"
+      }
+    ],
+    "new_developments": [
+      "Credit on UPI scaling with >90% customers having CIBIL >725",
+      "CV portfolio grew 36% YoY to ₹1,819 Cr; mortgage book grew 38% YoY to ₹3,013 Cr"
+    ],
+    "red_flags": [
+      "Repeated downward revisions to profitability trajectory; ROA still below guided level"
+    ],
+    "inconsistencies": [
+      "Deposit growth below earlier guidance despite strong retail focus"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 22.48%",
+    "institutional_trend": "bullish — FII increased from 4.97% to 5.23% QoQ; DII broadly stable at ~5.7%",
+    "anchor_activity": "1729 Capital increased stake from 3.90% to 4.27% in Mar 2026",
+    "overall_signal": "Smart money selectively accumulating, indicating medium-term confidence despite weak near-term ROE."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Capital protection via CGFMU materially limits net NPAs",
+      "Secured retail segments are now the primary growth engine"
+    ],
+    "at_risk_assumptions": [
+      "ROA reaching ~1.2% by FY26",
+      "Cost-to-income improving meaningfully below 70%"
+    ],
+    "new_positives": [
+      "Sequential GNPA stabilization (6.69% → 6.55%)",
+      "Strong YoY growth in CV and mortgage portfolios"
+    ],
+    "new_negatives": [
+      "ROA still sub-1% despite recovery year",
+      "Profitability remains reliant on other income and CGFMU"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "Stock has risen from ~₹145 to ₹167 post-results but remains well below book value (₹196), indicating cautious re-rating.",
+    "fundamental_drivers": [
+      {
+        "reason": "Sequential earnings recovery",
+        "evidence": "PAT ₹50 Cr in Mar 2026 vs ₹37 Cr in Dec 2025 (+35% QoQ)",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Stabilizing asset quality",
+        "evidence": "GNPA 6.55% in Mar 2026 vs 6.69% in Dec 2025",
+        "impact": "neutral"
+      },
+      {
+        "reason": "Valuation discount to book",
+        "evidence": "CMP ₹167 vs Book Value ₹196 (~0.85x P/B)",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Improving FII interest in SFB recovery plays",
+        "evidence": "FII stake up from 1.7% (Jun 2023) to 5.23% (Mar 2026)",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Lingering skepticism on MFI stress",
+        "evidence": "GNPA still >6%, sector sentiment cautious",
+        "impact": "bearish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is slightly ahead of fundamentals on recovery optimism, but still discounts delayed ROA normalization."
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "Recovery is progressing but slower than originally envisaged, particularly on ROA. With price now closer to fair value and ROA still sub-scale, risk-reward favors holding rather than adding aggressively.",
+    "price_levels": {
+      "add_below": "₹140",
+      "trim_above": "₹230",
+      "stop_loss": "₹115"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Expect continued QoQ PAT improvement with stable GNPA and steady loan growth led by CV, mortgage and Vikas loans.",
+    "key_monitorables": [
+      "GNPA trending below 6%",
+      "ROA crossing 1%",
+      "CASA moving toward 25%+"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of GNPA <5% with ROA >1.1%",
+    "thesis_downgrade_trigger": "GNPA re-accelerating above 7% or ROA stuck below 1% through FY27"
+  },
+  "one_line_summary": "Q4 FY26 confirms stabilization and earnings recovery but ROA remains sub-scale; thesis intact — hold and add only on meaningful dips."
+}

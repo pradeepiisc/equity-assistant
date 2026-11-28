@@ -1,0 +1,54 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Patel Engineering bags ₹230 crore hydroelectric power project in Bhutan",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Patel Engineering has secured a ₹230 crore EPC contract for a hydroelectric power project in Bhutan."
+    },
+    {
+      "title": "Patel Engineering Q4 profit doubles despite revenue slip",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Patel Engineering reported a doubling of Q4 net profit even as quarterly revenue declined year-on-year."
+    },
+    {
+      "title": "Why Patel Engineering's Earnings Are Better Than They Seem",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article provides an analytical interpretation of Patel Engineering’s earnings quality without reporting any new company event."
+    },
+    {
+      "title": "Patel Engineering Ltd Technical Momentum Shifts Amid Mixed Market Signals",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article discusses technical indicators and market momentum for the stock with no new fundamental developments."
+    },
+    {
+      "title": "Patel Engineering shares transmitted to Ryan Patel",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "Certain shares of Patel Engineering were transmitted to Ryan Patel, indicating a change in shareholding through transmission."
+    }
+  ],
+  "key_themes": [
+    "New EPC order wins",
+    "Improvement in profitability",
+    "Shareholding transmission within promoter group"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Simplywall.st earnings analysis — analyst interpretation with no new confirmed company event",
+    "Markets Mojo technical momentum article — technical analysis without fundamental or company-specific news"
+  ],
+  "summary": "The news flow for Patel Engineering is driven primarily by confirmed company events rather than analyst commentary. The ₹230 crore hydroelectric project win in Bhutan strengthens the order book and supports revenue visibility. Q4 results showed a sharp improvement in profitability despite lower revenue, indicating margin resilience. Other recent coverage is largely analytical or technical in nature and does not materially alter the investment thesis."
+}

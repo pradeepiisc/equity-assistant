@@ -1,0 +1,66 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Cosmic CRF Limited Reports H2 & FY25 Performance Highlights",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "The company announced its H2 and full-year FY25 performance highlights, confirming release of audited/official financial results without specific metrics disclosed here."
+    },
+    {
+      "title": "Ashish Kacholia hikes stake in Cosmic CRF to 18.4% via pref issue",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Investor Ashish Kacholia increased his stake in Cosmic CRF to 18.4% from 11.66% through a preferential issue."
+    },
+    {
+      "title": "This third-generation entrepreneur is reimagining a 50-year legacy through people and purpose",
+      "type": "management_statement",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A profile piece discusses the promoter’s long-term vision and leadership philosophy without announcing any new operational or financial developments."
+    },
+    {
+      "title": "Cosmic CRF Secures Multiple Railway Orders Worth ₹150.6 Crore",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Cosmic CRF secured multiple confirmed railway orders aggregating ₹150.6 crore."
+    },
+    {
+      "title": "Cosmic CRF Limited Files Disclosure Under SEBI Takeover Regulations for Promoter Share Acquisition",
+      "type": "regulatory",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company filed a SEBI-mandated disclosure following additional promoter share acquisition."
+    }
+  ],
+  "key_themes": [
+    "order wins from Indian Railways",
+    "promoter and investor stake increase",
+    "FY25 financial performance disclosure",
+    "regulatory compliance under SEBI takeover norms"
+  ],
+  "regulatory_mentions": [
+    {
+      "topic": "SEBI Takeover Regulations disclosure for promoter acquisition",
+      "implication": "Indicates increased promoter ownership and regulatory compliance, often viewed as a confidence signal.",
+      "source_hint": "scanx.trade, Jan 16 2026"
+    }
+  ],
+  "management_mentions": [
+    {
+      "person": "Promoter / third-generation entrepreneur (name not specified)",
+      "statement_summary": "Spoke about long-term legacy, people-centric culture, and purpose-driven leadership without outlining new financial or strategic actions.",
+      "signal": "neutral"
+    }
+  ],
+  "sector_tailwinds": [
+    "Continued procurement and capex activity by Indian Railways benefiting specialty chemical suppliers"
+  ],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [],
+  "summary": "Recent news flow for Cosmic CRF Ltd is driven primarily by confirmed company events rather than analyst commentary. The key positives are ₹150.6 crore in secured railway orders and meaningful stake increases by both a marquee investor and the promoter group, supported by regulatory disclosures. FY25 results were formally announced, though without details in the cited article. Overall, the developments strengthen order visibility and confidence in management alignment, resulting in a positive factual news backdrop."
+}

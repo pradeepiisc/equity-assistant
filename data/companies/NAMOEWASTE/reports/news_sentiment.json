@@ -1,0 +1,77 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Recycling stock jumps 5% after its PAT increases by 133% HoH in Q2 FY26",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Namo e-Waste Management reported a 133% half-on-half increase in profit after tax for Q2 FY26, leading to a sharp positive market reaction."
+    },
+    {
+      "title": "Namo eWaste Management Ltd - Equitypandit",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article appears to be an investor or analyst-oriented overview without reporting any new confirmed company event."
+    },
+    {
+      "title": "NAMO eWaste Poised to Lead India’s E-Waste Revolution with Strong H1 FY26 Performance",
+      "type": "management_statement",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "The company highlighted strong H1 FY26 performance, indicating continued operational and financial momentum."
+    },
+    {
+      "title": "Namo eWaste Management's Shareholders May Want To Dig Deeper Than Statutory Profit",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article raises analytical questions around profit quality but does not disclose any new factual development."
+    },
+    {
+      "title": "Namo Ewaste Management Receives Approval for 33,500 MT E-Waste Recycling Capacity at Palwal Plant",
+      "type": "regulatory",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company received regulatory approval to add 33,500 MT of e-waste recycling capacity at its Palwal plant."
+    }
+  ],
+  "key_themes": [
+    "strong quarterly and half-year financial performance",
+    "capacity expansion through regulatory approval",
+    "scaling of e-waste recycling operations"
+  ],
+  "regulatory_mentions": [
+    {
+      "topic": "Approval for additional e-waste recycling capacity",
+      "implication": "Enables Namo e-Waste Management to significantly increase processing volumes and revenue potential.",
+      "source_hint": "scanx.trade, Dec 23, 2025"
+    }
+  ],
+  "management_mentions": [
+    {
+      "person": "Company management (unspecified)",
+      "statement_summary": "Management communicated strong H1 FY26 performance and positioned the company as a key player in India’s e-waste management space.",
+      "signal": "bullish"
+    }
+  ],
+  "sector_tailwinds": [
+    "Rising generation of electronic waste in India",
+    "Regulatory push toward formalized and compliant e-waste recycling"
+  ],
+  "sector_headwinds": [
+    "High compliance and capital requirements for licensed recycling operations"
+  ],
+  "analyst_opinions_ignored": [
+    {
+      "item": "Equitypandit overview on Namo eWaste Management",
+      "reason": "Analyst/investor-focused content with no new confirmed company event."
+    },
+    {
+      "item": "simplywall.st analysis on statutory profit quality",
+      "reason": "Analytical commentary questioning earnings quality, not a factual company development."
+    }
+  ],
+  "summary": "The recent news flow for Namo e-Waste Management is driven by confirmed positive company events, notably a sharp jump in Q2 FY26 profitability and regulatory approval for a sizeable capacity expansion at its Palwal plant. These developments strengthen the company’s growth and scalability outlook. Additional coverage around strong H1 FY26 performance reinforces operational momentum. Overall, the news is skewed toward factual, high-impact positives rather than analyst opinion."
+}

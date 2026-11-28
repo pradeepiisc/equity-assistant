@@ -1,0 +1,81 @@
+{
+  "fair_value_low": 110,
+  "fair_value_high": 205,
+  "current_price": 160,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 12,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "~20–25%",
+    "ebitda_margin_pct": "~14%",
+    "roce_pct": "~20%",
+    "roe_pct": "~16%",
+    "net_de_ratio": "~0.14",
+    "ocf_to_pat_ratio": "~1.1 (FY25)",
+    "working_capital_days": "~55",
+    "order_book_or_visibility": "High visibility from long-tenure B2B clients; new vertical pilots (Uber, FlixBus, govt tenders)",
+    "fy27e_revenue_cr": "~200–205",
+    "fy27e_eps": "₹9.2–9.5",
+    "pe_applied": "12x (bear) – 22x (bull), 18x base",
+    "ev_ebitda_applied": "7x (bear) – 11x (bull)"
+  },
+  "key_assumptions": [
+    "FY26 revenue of ~₹175 Cr is achieved as guided, followed by ~15% growth in FY27 driven by Uber, intercity buses, and government contracts",
+    "Blended EBITDA margin sustains at ~13.5–14% despite lower-margin B2C verticals, supported by operating leverage in core B2B",
+    "No major equity dilution; balance sheet leverage remains conservative"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 205,
+      "probability": "30%",
+      "description": "Uber fleet and FlixBus scale faster than expected, FY27 revenue exceeds ₹215 Cr, margins hold ~15%, and the stock re-rates to ~22x forward EPS on improved institutional interest."
+    },
+    {
+      "name": "Base",
+      "fair_value": 165,
+      "probability": "50%",
+      "description": "Company delivers guided growth with FY27 EPS ~₹9.3, stable margins, and trades at a reasonable ~18x forward P/E reflecting steady but not exceptional growth."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 110,
+      "probability": "20%",
+      "description": "Execution delays in new verticals and slower B2B growth pull FY27 EPS toward ₹7.5–8, with valuation compressing to ~12x due to confidence erosion."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Execution risk and slower-than-expected scale-up in Uber and intercity bus businesses",
+    "Margin dilution from lower-margin B2C and asset-heavy initiatives",
+    "Client concentration and potential slowdown in corporate mobility demand",
+    "Renewed promoter selling or equity dilution"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock corrects below ₹130 without deterioration in fundamentals",
+      "Quarterly evidence of Uber/FlixBus revenue scale-up with margins holding above 13.5%",
+      "Clear visibility on government/PSU contract wins"
+    ],
+    "exit": [
+      "Price sustains above ₹200 without commensurate earnings upgrades",
+      "EBITDA margin drops below 12% structurally",
+      "Renewed promoter stake reduction or aggressive debt-funded capex"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "Revenue scaled from ₹29 Cr (FY21) to ₹138 Cr (FY25), with FY26 guidance of ₹175 Cr implying continued double-digit growth",
+      "EBITDA margins expanded to ~13% in FY25 with ROCE ~20% and low net D/E ~0.14",
+      "FY27E EPS estimated at ~₹9.3; applying a base 18x forward P/E yields fair value ~₹165"
+    ],
+    "qualitative": [
+      "Sticky, long-tenure B2B employee transportation business provides downside protection",
+      "Optionality from Uber, intercity buses (FlixBus), and government contracts offers upside not fully priced in",
+      "Management has a mostly reliable guidance track record but rising business complexity tempers aggressive valuation"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-24T00:21:29",
+  "sector_prompt_used": "generic"
+}

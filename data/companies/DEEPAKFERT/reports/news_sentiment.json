@@ -1,0 +1,68 @@
+{
+  "overall_sentiment": "neutral",
+  "news_breakdown": [
+    {
+      "title": "Deepak Fertilisers And Petrochemicals Corporation Limited Earnings Missed Analyst Estimates: Here's What Analysts Are Forecasting Now",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "The article discusses earnings missing analyst estimates and revised analyst forecasts, without announcing any new confirmed company event."
+    },
+    {
+      "title": "Deepak Fertilisers and Petrochemicals Corporation Limited Announces Management Changes, Effective July 2, 2026",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "Deepak Fertilisers announced confirmed management changes effective July 2, 2026."
+    },
+    {
+      "title": "Robust Marketing releases pledge on 9.31 lakh shares",
+      "type": "sector_news",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "A shareholder-related pledge release involving 9.31 lakh shares was disclosed by Robust Marketing."
+    },
+    {
+      "title": "Deepak Fertilizers & Petr Share Price - Live NSE: DEEPAKFERT Stock Price & Chart",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article is a live stock price and chart page with no new company-specific development."
+    },
+    {
+      "title": "Twin tower reversal for NSE:DEEPAKFERT by AccuTrends",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article presents a technical trading view on DEEPAKFERT shares without any confirmed operational or financial event."
+    }
+  ],
+  "key_themes": [
+    "management changes",
+    "share pledge release activity",
+    "earnings miss versus analyst expectations"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Release of pledged shares may indicate improved financial flexibility or reduced encumbrance at shareholder level"
+  ],
+  "sector_headwinds": [
+    "Earnings miss relative to analyst expectations may weigh on near-term market sentiment"
+  ],
+  "analyst_opinions_ignored": [
+    {
+      "item": "Simply Wall St earnings forecast revision article",
+      "note": "Primarily analyst expectation revisions and commentary with no new confirmed company event."
+    },
+    {
+      "item": "Upstox live share price page",
+      "note": "Contains market data only and no actionable company development."
+    },
+    {
+      "item": "TradingView technical analysis article",
+      "note": "Technical trading opinion without confirmed operational or financial news."
+    }
+  ],
+  "summary": "The news flow for Deepak Fertilisers is dominated by low-value analyst and market commentary rather than substantive operational developments. The only confirmed high-weight corporate event is the announcement of management changes effective July 2026, which appears neutral pending further details on strategic implications. A separate disclosure on release of pledged shares is mildly supportive from a balance-sheet or promoter-encumbrance perspective, though details are limited. Overall, confirmed news flow remains limited and does not materially alter the investment thesis at this stage."
+}

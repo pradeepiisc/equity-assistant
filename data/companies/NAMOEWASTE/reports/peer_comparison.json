@@ -1,0 +1,34 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "No sector peer valuation data has been provided, so relative valuation cannot be quantitatively assessed. On a standalone basis, Namo trades at a high P/E of ~41x with mid-teens ROE, suggesting expectations of sustained growth. In absence of peer benchmarks, the valuation can only be viewed as broadly fair to slightly demanding for its current profitability profile."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available (no peer data provided)",
+    "earnings_growth_rank": "not available (no peer data provided)",
+    "commentary": "Namo e-Waste has delivered strong topline growth, with sales rising from ₹101 Cr in FY24 to ₹170 Cr on a TTM basis (~68% growth). Earnings growth has been more moderate due to margin compression and working-capital pressures. Without peer data, relative growth leadership cannot be established."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available (no peer data provided)",
+    "pat_margin_rank": "not available (no peer data provided)",
+    "roe_rank": "not available (no peer data provided)",
+    "commentary": "Standalone EBITDA margins are modest at ~10% TTM, with ROE of 13.8% and ROCE of 19.1%. Margins have been volatile across quarters, reflecting scale-up costs. Relative operational efficiency versus peers cannot be judged due to lack of comparative data."
+  },
+  "competitive_position": {
+    "moat_assessment": "moderate moat",
+    "key_differentiators": [
+      "Exposure to structurally growing e-waste management and recycling segment in India",
+      "Rapid revenue scale-up over the last two years",
+      "Low net debt with improving balance sheet leverage"
+    ],
+    "threats_from_peers": [
+      "Larger, better-capitalized waste management players entering the e-waste segment",
+      "Margin pressure from price competition and compliance costs",
+      "Execution risk as operations scale up faster than cash flows"
+    ]
+  },
+  "summary": "In the absence of peer data, Namo e-Waste Management’s relative positioning can only be assessed on a standalone basis. The company shows strong revenue momentum and operates in a favorable, regulation-driven industry, but profitability and cash flows remain inconsistent. Valuation at over 40x earnings appears to price in optimistic growth assumptions. Investors may prefer Namo for growth exposure, but without peer comparisons, it is difficult to conclude that the current valuation is clearly superior or justified versus alternatives in the sector."
+}

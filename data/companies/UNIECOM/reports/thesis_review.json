@@ -1,0 +1,133 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "While the long-term platform story (Shipway + Uniware + AI modules) remains intact, the latest quarter shows a clear near-term slowdown. Q4 FY26 revenue growth decelerated to 14% YoY (₹51.6 Cr vs ₹45.3 Cr), well below the >25–30% trajectory embedded in the thesis, and OPM compressed sharply to 13.4%. Management has explicitly guided for lower EBITDA/PAT over the next 2 quarters due to stepped-up investments, weakening near-term earnings visibility and pushing key assumptions (20%+ margins, >25% growth) further out.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "missed — revenue ₹51.6 Cr vs implied run-rate expectation of ~₹56–57 Cr (based on Q3 FY26 ARR >₹225 Cr and Dec 2025 sales ₹56.4 Cr)",
+    "margin_trend": "compressing — OPM fell to 13.44% in Mar 2026 vs 19.42% in Dec 2025 and 18.22% in Mar 2025",
+    "profit_growth_yoy": "Net profit flat to marginal — ₹3.40 Cr in Mar 2026 vs ₹3.35 Cr in Mar 2025 (~+1.5% YoY)",
+    "profit_growth_qoq": "sharp decline — ₹3.40 Cr in Mar 2026 vs ₹7.39 Cr in Dec 2025 (‑54% QoQ)",
+    "surprise_factor": "Negative surprise from sharp QoQ margin and profit compression, compounded by high effective tax rate (42.5%)",
+    "commentary": "Top-line growth slowed materially and operating leverage reversed this quarter. While management attributes this to planned investments, the magnitude of QoQ profit decline raises near-term execution risk."
+  },
+  "annual_metrics": {
+    "roce_trend": "declined — FY26 ROCE 21.1% vs FY25 ~31%",
+    "roe_trend": "declined — FY26 ROE 15.6% vs FY25 ~18.8%",
+    "debt_equity": "0.05 (low and stable)",
+    "working_capital_days": "improved — ~20 days in FY26 vs ~37 days in FY25",
+    "cash_flow_from_operations": "₹47 Cr in FY26, strong and improving vs ₹28 Cr in FY25",
+    "commentary": "FY26 shows strong cash generation and balance sheet strength, but returns ratios diluted as capital base expanded and margins softened."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "cautious",
+    "key_promise_tracker": [
+      {
+        "promise": "Shipway to scale rapidly and reach profitability",
+        "quarter_promised": "FY25",
+        "status": "delivered",
+        "evidence": "Shipway ARR ~₹100 Cr by Q3 FY26 and PAT positive earlier; management reiterated double-digit growth (Q4 FY26 call)"
+      },
+      {
+        "promise": "Uniware to return to double-digit growth",
+        "quarter_promised": "Q4 FY26",
+        "status": "on_track",
+        "evidence": "Uniware grew 11.7% YoY in Q4 FY26 as per management commentary"
+      }
+    ],
+    "new_developments": [
+      "Management guided for lower adjusted EBITDA and PAT for next 2 quarters due to stepped-up AI, sales and leadership investments",
+      "Uniware standalone adjusted EBITDA margin expanded to 37.5% in FY26 (management disclosure)",
+      "AI adoption metrics disclosed (UniReco 5–6%, UniCapture 1–2%)"
+    ],
+    "red_flags": [
+      "Explicit near-term margin and profit compression guidance",
+      "Continued de-emphasis of transaction metrics reduces transparency"
+    ],
+    "inconsistencies": [
+      "Earlier emphasis on sustaining >20% margins contrasts with near-term guidance of lower EBITDA/PAT"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — promoters down to 36.01% from 39.42% in Sep 2024",
+    "institutional_trend": "bearish — FIIs at 0.15% and DIIs down to 3.83% in Mar 2026",
+    "anchor_activity": "Madhuri Kela marginally reduced stake (1.63% to 1.48%); no new large institutional entries",
+    "overall_signal": "Smart money participation continues to thin, indicating limited conviction despite operating progress."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Shipway successfully scaled post-acquisition and remains a key growth driver",
+      "Business continues to generate strong operating cash flows"
+    ],
+    "at_risk_assumptions": [
+      "Sustained >25–30% revenue growth",
+      "EBITDA margins expanding to >22% in the near term"
+    ],
+    "new_positives": [
+      "Clear disclosure of AI adoption and monetisation levers",
+      "Strong FY26 cash balance rebuilt to pre-acquisition levels"
+    ],
+    "new_negatives": [
+      "Growth deceleration to mid-teens YoY in Q4",
+      "Management-guided margin pressure for next 2 quarters",
+      "Continued institutional exit"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "decreasing_with_floor",
+    "trend_summary": "The stock has corrected sharply from the ₹150+ peak to ~₹86, trading near the lower end of its 52-week range (₹78.5–₹156), suggesting selling pressure has eased but upside catalysts are capped.",
+    "fundamental_drivers": [
+      {
+        "reason": "Revenue growth decelerated sharply in Q4 FY26",
+        "evidence": "Q4 FY26 revenue grew only 14% YoY (₹51.6 Cr vs ₹45.3 Cr)",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Margin and profit compression",
+        "evidence": "OPM fell to 13.44% in Mar 2026 vs 19.42% in Dec 2025; PAT down 54% QoQ",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Lower near-term earnings visibility due to investment phase",
+        "evidence": "Management guided for lower EBITDA and PAT over next 2 quarters (Q4 FY26 call)",
+        "impact": "neutral"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Sustained institutional selling",
+        "evidence": "DIIs reduced from 10.28% (Sep 2024) to 3.83% (Mar 2026)",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Valuation de-rating from growth stock to wait-and-watch",
+        "evidence": "P/E compressed to ~47x from ~56x as growth slowed",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market is pricing in near-term earnings pressure and delayed margin expansion, even as long-term platform fundamentals remain sound. Price is slightly ahead of near-term fundamentals but behind long-term optionality."
+  },
+  "updated_conviction": {
+    "score": "5",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Watch",
+    "action_rationale": "With growth slowing to mid-teens and management guiding for further margin pressure, the risk-reward has turned balanced. Strong cash flows and platform strength argue against exit, but lack of near-term catalysts limits aggressive accumulation.",
+    "price_levels": {
+      "add_below": "₹80",
+      "trim_above": "₹120",
+      "stop_loss": "₹70"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Muted revenue growth with EBITDA and PAT remaining under pressure as AI and GTM investments ramp up, in line with management guidance.",
+    "key_monitorables": [
+      "Revenue growth re-acceleration above 20% YoY",
+      "EBITDA margin floor at ~18–20% despite investments",
+      "Shipway ARR progression beyond ₹110–120 Cr"
+    ],
+    "thesis_upgrade_trigger": "Clear evidence of >20% YoY growth with margins stabilising above 20% post-investment phase",
+    "thesis_downgrade_trigger": "Revenue growth falling below 15% for two consecutive quarters or EBITDA margin slipping below 18%"
+  },
+  "one_line_summary": "Q4 FY26 showed sharp growth and margin slowdown; long-term platform story intact but near-term execution risk rising — shift from accumulate to watch."
+}

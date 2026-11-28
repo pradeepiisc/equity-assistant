@@ -1,0 +1,132 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The core gold loan-led recovery thesis remains intact as Q4 FY26 delivered strong AUM growth and a sharp QoQ earnings rebound, validating management’s pivot back to secured lending. However, profitability is still materially lower YoY, margins remain structurally compressed versus historical peaks, and institutional ownership continues to decline. Net-net, the thesis has neither strengthened nor broken: execution in gold loans is strong, but balance sheet stress, ROE dilution, and governance/shareholding concerns cap conviction.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — Revenue ₹2,614 Cr vs ₹2,361 Cr in Mar 2025 (+10.7% YoY); broadly in line with management commentary of steady gold-led growth",
+    "margin_trend": "expanding QoQ — Financing margin improved to 24% in Mar 2026 vs 17% in Dec 2025, but still far below Mar 2025 levels",
+    "profit_growth_yoy": "PAT down YoY — ₹405 Cr vs ₹564 Cr in Mar 2025 (-28.2% YoY); EPS ₹4.77 vs ₹6.63",
+    "profit_growth_qoq": "PAT up sharply QoQ — ₹405 Cr vs ₹239 Cr in Dec 2025 (+69% QoQ); EPS ₹4.77 vs ₹2.85",
+    "surprise_factor": "Positive surprise on QoQ recovery in financing margin and PAT; negative surprise remains weak YoY profitability despite strong AUM growth",
+    "commentary": "Quarterly performance shows a clear inflection from the stressed Dec 2025 quarter, driven by gold loan AUM surge and normalization of costs. However, YoY profit decline highlights that the earnings base is still healing and not yet structurally strong."
+  },
+  "annual_metrics": {
+    "roce_trend": "ROCE declined — FY26 ROCE 8.26% vs ~11% in prior assessment (FY25)",
+    "roe_trend": "ROE declined — FY26 ROE 7.04% vs double-digit ROE in FY25",
+    "debt_equity": "3.60 (annual)",
+    "working_capital_days": "Not disclosed",
+    "cash_flow_from_operations": "Negative — FY26 CFO remains negative, consistent with long-term trend",
+    "commentary": "On an annual basis, capital efficiency deteriorated sharply in FY26 with ROE/ROCE falling into single digits and leverage rising. This keeps valuation re-rating constrained despite gold loan growth."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "cautious",
+    "key_promise_tracker": [
+      {
+        "promise": "Accelerate gold loan growth and re-establish gold as core driver",
+        "quarter_promised": "Q3 FY26",
+        "status": "delivered",
+        "evidence": "Gold loan AUM ₹50,953 Cr, up 99.1% YoY and 31.5% QoQ in Q4 FY26; gold now ~80% of consolidated AUM"
+      },
+      {
+        "promise": "Stabilize non-gold segments with tighter underwriting",
+        "quarter_promised": "Q3 FY26",
+        "status": "on_track",
+        "evidence": "Non-gold portfolios deliberately moderated; management reiterated cautious stance and focus on asset quality"
+      }
+    ],
+    "new_developments": [
+      "Introduction of new gold loan products under revised regulatory guidelines",
+      "Co-lending partnerships to expand origination reach",
+      "Gold loan AUM mix increased to ~80% of consolidated AUM"
+    ],
+    "red_flags": [
+      "FY26 consolidated PAT down 17.5% YoY despite strong AUM growth",
+      "Provision coverage at 27.34% remains modest given stress in certain portfolios"
+    ],
+    "inconsistencies": [
+      "Earlier optimism on non-gold recovery contrasts with continued muted growth and write-offs (₹84 Cr vehicle loan write-off in Q4 FY26 standalone)"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — Promoter holding fell sharply to 31.77% in Mar 2026 from 35.25% in Dec 2025",
+    "institutional_trend": "bearish — FII holding declined to 23.23% from 28.78% QoQ; DII marginally increased",
+    "anchor_activity": "No new marquee anchor entry; notable trimming by existing FIIs like Smallcap World Fund",
+    "overall_signal": "Smart money remains cautious, with FIIs reducing exposure despite operational recovery."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Gold loan segment can deliver rapid AUM growth when management prioritizes it",
+      "Secured lending remains resilient amid macro uncertainty"
+    ],
+    "at_risk_assumptions": [
+      "Margin recovery will be swift",
+      "Non-gold asset quality issues will resolve without further earnings drag"
+    ],
+    "new_positives": [
+      "Gold loan AUM nearly doubled YoY",
+      "QoQ profitability rebound after Dec 2025 trough"
+    ],
+    "new_negatives": [
+      "Sharp promoter stake reduction",
+      "Sustained decline in ROE/ROCE and negative operating cash flows"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "The stock is trading above both 50-DMA (+11.7%) and 200-DMA (+7.5%), indicating recovery momentum, but remains capped near recent highs with only ~2% gain over investor cost.",
+    "fundamental_drivers": [
+      {
+        "reason": "Sharp QoQ earnings rebound",
+        "evidence": "PAT ₹405 Cr in Mar 2026 vs ₹239 Cr in Dec 2025 (+69% QoQ)",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Gold loan AUM surge driving balance sheet growth",
+        "evidence": "Gold loan AUM ₹50,953 Cr, +99.1% YoY in Q4 FY26",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Weak YoY profitability and low returns",
+        "evidence": "PAT down 28% YoY; ROE 7.04% in FY26",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Institutional selling pressure",
+        "evidence": "FII holding dropped from 28.78% to 23.23% in one quarter",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Gold finance sector remains selectively favored",
+        "evidence": "Regulatory clarity on gold loans and high gold prices discussed in transcript",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market is pricing in a gold-led recovery but is not yet willing to re-rate the stock given weak ROE, negative cash flows, and institutional exits."
+  },
+  "updated_conviction": {
+    "score": "6",
+    "previous_action_recommendation": "Hold",
+    "updated_action": "Hold",
+    "action_rationale": "Q4 FY26 confirms operational recovery in gold loans, but weak YoY profitability, declining promoter/FII confidence, and low returns on capital argue against adding at current levels.",
+    "price_levels": {
+      "add_below": "270",
+      "trim_above": "330",
+      "stop_loss": "245"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Continued gold loan-led AUM growth with stable margins; incremental improvement in PAT but YoY comparisons likely to remain weak",
+    "key_monitorables": [
+      "Gold loan margin sustainability above 20%",
+      "GNPA trajectory in non-gold segments",
+      "FII holding stabilization above ~23%"
+    ],
+    "thesis_upgrade_trigger": "Sustained ROE recovery toward >12% with improving operating cash flows",
+    "thesis_downgrade_trigger": "Further promoter dilution or renewed margin compression below 15%"
+  },
+  "one_line_summary": "Q4 FY26 delivered a strong QoQ recovery driven by gold loans, but weak YoY profitability and institutional exits keep the thesis intact but capped — hold, add only on deep dips."
+}

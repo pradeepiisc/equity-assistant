@@ -1,0 +1,60 @@
+{
+  "overall_sentiment": "neutral",
+  "news_breakdown": [
+    {
+      "title": "SHALPAINTS Stock Price and Chart — NSE:SHALPAINTS",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Provides a stock price chart and technical view of Shalimar Paints with no new company-specific developments."
+    },
+    {
+      "title": "Does Shalimar Paints Limited’s (NSE:SHALPAINTS) CEO Salary Compare Well With Others?",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Discusses CEO remuneration in comparison to peers without reporting any management change or governance action."
+    },
+    {
+      "title": "Would Shalimar Paints (NSE:SHALPAINTS) Be Better Off With Less Debt?",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Analyses the company’s balance sheet and leverage position without any announcement of actual debt reduction or refinancing."
+    },
+    {
+      "title": "Shalimar Paints Ltd - Equitypandit",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A general stock profile and market commentary piece with no confirmed company events."
+    },
+    {
+      "title": "Investors in Shalimar Paints from three years ago are still down 54%, even after 10% gain this past week",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Highlights long-term stock underperformance based on historical share price movements rather than new operational developments."
+    }
+  ],
+  "key_themes": [],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    {
+      "title": "Would Shalimar Paints (NSE:SHALPAINTS) Be Better Off With Less Debt?",
+      "note": "Balance-sheet analysis and opinion piece with no announced capital structure action."
+    },
+    {
+      "title": "Investors in Shalimar Paints from three years ago are still down 54%",
+      "note": "Historical share price performance commentary, not a new company event."
+    },
+    {
+      "title": "Does Shalimar Paints Limited’s CEO Salary Compare Well With Others?",
+      "note": "Compensation comparison article without any confirmed management or governance change."
+    }
+  ],
+  "summary": "The recent news flow for Shalimar Paints Ltd is dominated by analyst commentary and stock performance analysis rather than confirmed company events. There are no reported order wins, financial results, management changes, regulatory actions, or strategic decisions in the articles reviewed. As a result, the factual news signal remains neutral, with sentiment largely driven by historical share price underperformance and balance-sheet opinions rather than actionable developments."
+}

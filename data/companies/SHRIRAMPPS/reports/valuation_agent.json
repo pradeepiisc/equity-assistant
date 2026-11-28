@@ -1,0 +1,109 @@
+{
+  "fair_value_low": 45,
+  "fair_value_high": 110,
+  "current_price": 89.16,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 23.4,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "23–24%",
+    "ebitda_margin_pct": "7–8%",
+    "roce_pct": "8.0%",
+    "roe_pct": "7.2%",
+    "net_de_ratio": "0.42",
+    "ocf_to_pat_ratio": "-0.16 (FY26)",
+    "working_capital_days": "334",
+    "order_book_or_visibility": "Moderate; cyclical OEM demand, no long-term order book disclosed",
+    "fy27e_revenue_cr": "1,450–1,475",
+    "fy27e_eps": "₹4.2–4.5",
+    "pe_applied": "14–18×",
+    "ev_ebitda_applied": "10–12×"
+  },
+  "key_assumptions": [
+    "FY27 revenue growth of ~15% driven by cyclical recovery and EV component diversification",
+    "EBITDA margin normalises to ~8% with limited operating leverage",
+    "Other income remains structurally high but slightly lower than FY26",
+    "Interest cost gradually declines with mild deleveraging"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 110,
+      "probability": "30%",
+      "description": "Earnings CAGR >20%, EV-related components scale faster, margins expand to 9%, and market re-rates to upper-band multiples."
+    },
+    {
+      "name": "Base",
+      "fair_value": 85,
+      "probability": "50%",
+      "description": "15% revenue growth, stable margins, high other income continues but cash flow remains uneven."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 45,
+      "probability": "20%",
+      "description": "Auto cycle weakens, margins slip to 6%, other income moderates, and valuation de-rates."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "High dependence on other income inflating reported profits",
+    "Weak and volatile operating cash flows",
+    "Interest coverage remains thin at ~2×",
+    "Cyclicality of ICE engine components amid EV transition"
+  ],
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock has oscillated between ₹60–105 over the past year, reflecting earnings volatility and mixed investor conviction.",
+    "fundamental_drivers": [
+      {
+        "reason": "Strong FY26 PAT recovery",
+        "evidence": "PAT ₹101 Cr vs ₹77 Cr in FY25",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Low core operating margins",
+        "evidence": "FY26 OPM ~7%, ROCE ~8%",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "FII accumulation",
+        "evidence": "FII holding up ~150 bps over 12 quarters",
+        "impact": "bullish"
+      },
+      {
+        "reason": "DII exit",
+        "evidence": "DII holding down ~400 bps",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is broadly in line with fundamentals; limited margin of safety at current price."
+  },
+  "entry_exit_triggers": {
+    "buy": [
+      "Price falls below ₹70 without deterioration in earnings outlook",
+      "Sustained improvement in operating cash flow"
+    ],
+    "exit": [
+      "Price exceeds ₹110 without commensurate earnings upgrade",
+      "Sharp rise in debt or drop in interest coverage below 1.5×"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EPS estimated at ₹4.2–4.5, implying forward P/E of ~20× at current price",
+      "ROE and ROCE remain sub-10%, limiting justified valuation multiple",
+      "EV/EBITDA-based equity value skews lower due to modest operating profitability"
+    ],
+    "qualitative": [
+      "Company has delivered strong revenue rebound but earnings quality is mixed due to high other income",
+      "Balance sheet is manageable but not conservative; cash conversion remains a concern",
+      "EV diversification is a medium-term positive but not yet large enough to transform margins"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T18:16:13",
+  "sector_prompt_used": "generic"
+}

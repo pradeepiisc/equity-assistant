@@ -1,0 +1,40 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~20% 5-year CAGR (FY20–FY25)",
+    "commentary": "Revenue has grown from ₹133 Cr in FY20 to ₹327 Cr in FY25, but growth has been uneven with sharp swings (FY22 surge, FY23 dip). Quarterly data shows significant lumpiness, indicating project-based execution rather than steady annuity income. Growth appears largely organic, driven by cleanroom project wins, but timing variability is high."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "compressing",
+    "pat_margin_direction": "volatile",
+    "latest_ebitda_margin": "12% (FY25 OPM)",
+    "commentary": "Operating margins improved to 15% in FY24 but fell back to 12% in FY25, suggesting cost pressures or lower project profitability. Quarterly margins are extremely volatile, including negative EBITDA quarters, highlighting execution risk. PAT margins are also distorted by fluctuating other income."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.5x (FY25)",
+    "assessment": "manageable",
+    "commentary": "Borrowings increased sharply to ₹84 Cr in FY25 from ₹13 Cr in FY24, coinciding with asset expansion. While leverage remains moderate relative to net worth, the rapid increase warrants monitoring. Interest costs are currently low, suggesting no immediate stress, but cash flow support is weak."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "weak",
+    "commentary": "Operating cash flows are inconsistent, with negative CFO in 4 of the last 6 years including FY25 (-₹36 Cr). Free cash flow turned sharply negative in FY25 (-₹61 Cr), despite reported profits. Rising working capital intensity (CCC up to 89 days) is a key drag on cash conversion."
+  },
+  "key_ratios": {
+    "pe_ratio": 125,
+    "pb_ratio": "~3.6x",
+    "roe": "20.8%",
+    "roce": "22.0%",
+    "debt_to_equity": "~0.5",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Highly volatile quarterly profitability including EBITDA losses",
+    "Poor and inconsistent operating cash flow despite rising profits",
+    "Sharp increase in working capital days and cash conversion cycle",
+    "Very high valuation multiple (P/E >120x) relative to earnings stability",
+    "Earnings partly supported by volatile other income"
+  ],
+  "summary": "Fabtech Technologies shows strong headline revenue growth and healthy accounting returns (ROE/ROCE ~21–22%), but underlying financial quality is uneven. Earnings are volatile, cash flows are weak, and working capital intensity has increased materially. Debt is currently manageable but has risen sharply in FY25 alongside capex. At an elevated valuation, the stock leaves little margin for execution or cash flow disappointments—investors should closely track cash conversion and margin stability."
+}

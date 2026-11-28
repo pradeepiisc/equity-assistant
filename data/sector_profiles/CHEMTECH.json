@@ -1,0 +1,18 @@
+{
+  "symbol": "CHEMTECH",
+  "name": "CHEMTECH",
+  "exchange": "NSE",
+  "screener_url": "",
+  "industry_tag": "",
+  "business_description": "CHEMTECH appears to manufacture and sell chemical products or formulations to industrial customers, generating revenue from the sale of these chemicals. Its business model is based on producing chemical solutions and supplying them to other companies for use in their manufacturing or processing needs.",
+  "key_products": [
+    "Industrial chemical formulations",
+    "Specialty chemical products"
+  ],
+  "input_sensitivity": "Margins are sensitive to prices of chemical feedstocks, energy, and utilities used in manufacturing, as well as labour and compliance costs. Demand is directly linked to overall industrial and manufacturing activity, as customers purchase chemicals based on their production volumes.",
+  "output_industries": [
+    "Specialty Chemicals"
+  ],
+  "output_note": "Industrial customers pay CHEMTECH for the supply of chemical products and formulations used in their manufacturing or processing operations.",
+  "fetched_date": "2026-05-05T22:03:26.196899"
+}

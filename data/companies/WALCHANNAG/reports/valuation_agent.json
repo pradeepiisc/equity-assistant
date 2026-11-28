@@ -1,0 +1,78 @@
+{
+  "fair_value_low": 140,
+  "fair_value_high": 260,
+  "current_price": 212.36,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 22,
+  "valuation_method": "Forward P/E FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_mix": "Heavy Engineering / Defence–Nuclear–Aerospace (DNA) ~70% / Legacy EPC & others ~30%",
+    "realisation_trend": "Improving",
+    "cotton_cost_trend": "Not Applicable",
+    "ebitda_margin_pct": "FY27E: 10–12% (normalised from negative TTM)",
+    "export_revenue_pct": "Low (<10%, primarily domestic government/PSU orders)",
+    "branded_revenue_pct": "0%",
+    "working_capital_days": "FY25: ~275 days (elevated)",
+    "capacity_utilisation_pct": "Sub-optimal; headroom available without major capex",
+    "pli_status": "Not Applicable",
+    "fy27e_revenue_cr": "₹340–360 Cr",
+    "fy27e_eps": "₹10–12",
+    "pe_multiple_applied": "16–22x (mid-cycle precision engineering / defence manufacturing)"
+  },
+  "key_assumptions": [
+    "Revenue CAGR of ~12–14% over FY25–FY27 driven by order book execution in defence, nuclear and aerospace segments",
+    "Sustainable EBITDA margin recovery to 10–12% as legacy EPC drag fades and DNA mix stays >70%",
+    "No major equity dilution; net debt broadly stable around FY25 levels"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 260,
+      "probability": "30%",
+      "description": "Faster execution of defence and nuclear orders, EBITDA margin scales to ~13–14%, working-capital days improve below 220; market assigns upper-band 22x FY27E EPS."
+    },
+    {
+      "name": "Base",
+      "fair_value": 200,
+      "probability": "50%",
+      "description": "Steady conversion of order book with lumpy quarters; margins normalise to ~11%; valuation anchored at ~18x FY27E EPS."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 140,
+      "probability": "20%",
+      "description": "Execution delays persist, EBITDA remains sub-10%, working-capital stress continues; market derates to ~14x FY27E EPS."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Sustained operating losses or inability to achieve EBITDA breakeven despite favourable revenue mix",
+    "Working-capital strain from delayed government payments and retention money",
+    "Order execution slippages inherent in defence and nuclear programs"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Two to three consecutive quarters of positive EBITDA with margin >10%",
+      "Visible reduction in working-capital days below ~220"
+    ],
+    "exit": [
+      "Renewed dependence on other income to report profits",
+      "Net debt rising materially above ₹250 Cr due to execution delays"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY25–TTM revenues ~₹235 Cr with losses; valuation therefore anchored on FY27E normalised earnings rather than trailing metrics",
+      "Assumed FY27E EPS of ₹10–12 implies forward P/E of ~18x at fair value ₹200, in line with mid-cycle defence manufacturing peers",
+      "Book value ~₹51 implies current P/B >4x, justified only if ROCE turns positive by FY27"
+    ],
+    "qualitative": [
+      "Structural pivot away from loss-making EPC to higher-entry-barrier Defence, Nuclear and Aerospace manufacturing (~70% of revenue)",
+      "Strong order book visibility with repeat orders from ISRO, DRDO and NPCIL provides medium-term growth support",
+      "Turnaround credibility improving on margins, but cash-flow execution remains the key gating factor for re-rating"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-24T01:00:51",
+  "sector_prompt_used": "textiles"
+}

@@ -1,0 +1,35 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "No sector peer valuation data has been provided, so a quantitative premium/discount assessment is not possible. ABB India trades at a high absolute P/E (87x), which would normally imply a premium, but without peer benchmarks this cannot be conclusively judged."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available (no peers specified)",
+    "earnings_growth_rank": "not available (no peers specified)",
+    "commentary": "Peer growth data is unavailable, preventing relative ranking. On a standalone basis, ABB India has delivered strong growth, with revenues rising from ₹12,188 Cr in Dec-2024 to ₹13,203 Cr in Dec-2025 and sustained profitability."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available (no peers specified)",
+    "pat_margin_rank": "not available (no peers specified)",
+    "roe_rank": "not available (no peers specified)",
+    "commentary": "Relative margin comparison is not possible without peer data. ABB India shows strong standalone efficiency, with operating margins peaking at ~19–20% in recent quarters and ROE of 22.4%, indicating healthy profitability for an industrial company."
+  },
+  "competitive_position": {
+    "moat_assessment": "strong moat",
+    "key_differentiators": [
+      "Strong parentage and technology access from the global ABB Group",
+      "Broad portfolio across electrification, automation, and motion businesses",
+      "High ROCE (29.9%) reflecting efficient capital deployment",
+      "Low leverage balance sheet with minimal borrowings"
+    ],
+    "threats_from_peers": [
+      "Competition from other multinational industrial players with local manufacturing",
+      "Pricing pressure from domestic engineering and automation companies",
+      "Cyclicality in capex-driven end markets"
+    ]
+  },
+  "summary": "A direct peer comparison is constrained by the absence of peer financial and valuation data. On a standalone basis, ABB India exhibits strong growth, high margins, robust ROCE, and a clean balance sheet, supporting its strategic attractiveness. The stock trades at a high absolute valuation, which likely embeds expectations of sustained growth and superior execution. Investors may prefer ABB India for quality and moat, but the justification of its valuation premium versus peers cannot be conclusively assessed without comparative data."
+}

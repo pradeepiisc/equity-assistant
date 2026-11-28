@@ -1,0 +1,98 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "Q3 FY26 results were operationally in-line with management’s own articulation of deal-timing volatility after an exceptionally strong Q2. While quarterly revenues declined QoQ, YoY growth in gross sales (+22.4% YoY per management) and annuity scaling remained intact, and EBITDA margins stayed within the guided 12–13% band. Importantly, FY26 guidance of ~18% gross sales growth and 20–22% PAT growth was reiterated again, reinforcing management credibility despite near-term lumpiness.",
+  "results_assessment": {
+    "quarter": "Dec 2025 (Q3 FY26)",
+    "revenue_vs_expectation": "met — Sales ₹226 cr vs ₹250 cr in Dec 2024 (‑9.6% YoY); decline attributed to deal timing after very high Q2 base, consistent with management commentary",
+    "margin_trend": "stable — OPM 13% in Dec 2025 vs 11% in Dec 2024",
+    "profit_growth_yoy": "decline — Net Profit ₹16 cr in Dec 2025 vs ₹19 cr in Dec 2024 (‑15.8% YoY); EPS ₹2.87 vs ₹4.50",
+    "profit_growth_qoq": "decline — Net Profit ₹16 cr vs ₹30 cr in Sep 2025 (‑46.7% QoQ); EPS ₹2.87 vs ₹5.53",
+    "surprise_factor": "Negative near-term earnings volatility, but no guidance cut or margin shock",
+    "commentary": "Quarterly numbers were weak on headline YoY due to deal deferrals, but margins held up and management had pre-flagged volatility post Q2. Results quality is acceptable given the distribution-led model’s inherent lumpiness."
+  },
+  "annual_metrics": {
+    "roce_trend": "stable — FY25 ROCE 26% vs FY24 26%",
+    "roe_trend": "stable — FY25 ROE 20.6% vs FY24 ~21%",
+    "debt_equity": "0.20 (FY25)",
+    "working_capital_days": "deteriorated — FY25 ~89 days vs FY24 ~61 days",
+    "cash_flow_from_operations": "positive but volatile — FY25 CFO ₹46 cr vs ₹66 cr in FY24",
+    "commentary": "Annual return ratios remain strong and support the valuation, but working capital discipline remains a structural weak spot that continues to cap conviction."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Sustain EBITDA margins around 12–13%",
+        "quarter_promised": "Q2 FY26",
+        "status": "delivered",
+        "evidence": "Q3 FY26 OPM at 13%, TTM OPM ~12%"
+      },
+      {
+        "promise": "FY26 gross sales growth ~18% and PAT growth 20–22%",
+        "quarter_promised": "Q2 FY26",
+        "status": "on_track",
+        "evidence": "Guidance reiterated in Q3 FY26 call despite QoQ volatility"
+      }
+    ],
+    "new_developments": [
+      "Pipeline reiterated at ~₹4,500 cr with healthy funnel entering Q4",
+      "Increased emphasis on AI + OT convergence as next multi-year opportunity",
+      "500+ active SI partners engaged in Q3 FY26"
+    ],
+    "red_flags": [
+      "No quantitative update on pipeline conversion or working capital improvement"
+    ],
+    "inconsistencies": [
+      "Strong long-term AI narrative not yet translating into smoother quarterly revenue delivery"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 32.08%",
+    "institutional_trend": "mixed — FII selling (4.35% → 2.22%) offset by strong DII accumulation (11.22% → 15.25%)",
+    "anchor_activity": "Large public/anchor holders largely stable; no major exits",
+    "overall_signal": "Smart money signal is neutral-positive, with domestic institutions steadily increasing exposure despite FII exits."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "EBITDA margin sustainability around 12–13%",
+      "Annuity-led model providing margin stability despite revenue volatility",
+      "Management consistency in reiterating FY26 guidance"
+    ],
+    "at_risk_assumptions": [
+      "Smooth quarterly growth trajectory",
+      "Sustained improvement in working capital days"
+    ],
+    "new_positives": [
+      "Clear articulation of AI + OT as a large, adjacent opportunity aligned with existing portfolio",
+      "Continued DII accumulation lends medium-term confidence"
+    ],
+    "new_negatives": [
+      "YoY decline in Q3 profits highlights earnings volatility risk",
+      "Working capital stress remains unresolved at FY25 level"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate on dips",
+    "updated_action": "Hold",
+    "action_rationale": "Despite weak Q3 headline numbers, margins, guidance, and strategic positioning remain intact. However, given earnings volatility and unresolved working capital issues, fresh aggression is unwarranted until either price corrects meaningfully or growth visibility improves.",
+    "price_levels": {
+      "add_below": "₹235",
+      "trim_above": "₹360",
+      "stop_loss": "₹189"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Q4 FY26 expected to be seasonally strong with deal closures; management confidence remains high on meeting FY26 guidance.",
+    "key_monitorables": [
+      "FY26 gross sales growth delivery ≥18%",
+      "EBITDA margin ≥12% in Q4",
+      "Working capital days improvement below 70 days"
+    ],
+    "thesis_upgrade_trigger": "Annuity mix crossing 45% with visible working capital improvement",
+    "thesis_downgrade_trigger": "Miss of FY26 guidance or EBITDA margin falling below 11% for two quarters"
+  },
+  "one_line_summary": "Q3 was weak on YoY profits but margins and guidance held; thesis intact — hold and accumulate only on meaningful dips below ₹235."
+}

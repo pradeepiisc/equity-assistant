@@ -1,0 +1,898 @@
+{
+  "AEROFLEX": {
+    "dma40": 506.3,
+    "dma99": 461.54,
+    "dma100": 460.57,
+    "source": "yfinance (AEROFLEX.NS)"
+  },
+  "YATHARTH": {
+    "dma40": 968.8,
+    "dma99": 888.51,
+    "dma100": 887.99,
+    "source": "yfinance (YATHARTH.NS)"
+  },
+  "YASHO": {
+    "dma40": 4181.78,
+    "dma99": 3319.62,
+    "dma100": 3302.53,
+    "source": "yfinance (YASHO.NS)"
+  },
+  "AVALON": {
+    "dma40": 2198.94,
+    "dma99": 1871.75,
+    "dma100": 1865.96,
+    "source": "yfinance (AVALON.NS)"
+  },
+  "BETA": {
+    "dma40": 2255.09,
+    "dma99": 2029.11,
+    "dma100": 2022.44,
+    "source": "yfinance (BETA.NS)"
+  },
+  "FCL": {
+    "dma40": 50.53,
+    "dma99": 43.49,
+    "dma100": 43.32,
+    "source": "yfinance (FCL.NS)"
+  },
+  "ASMTEC": {
+    "dma40": 5581.2,
+    "dma99": 4508.16,
+    "dma100": 4494.99,
+    "source": "yfinance (ASMTEC.BO)"
+  },
+  "SHREEREF": {
+    "dma40": 378.78,
+    "dma99": 342.98,
+    "dma100": 341.78,
+    "source": "yfinance (SHREEREF.BO)"
+  },
+  "BALUFORGE": {
+    "dma40": 532.52,
+    "dma99": 488.28,
+    "dma100": 488.44,
+    "source": "yfinance (BALUFORGE.NS)"
+  },
+  "SYRMA": {
+    "dma40": 1542.82,
+    "dma99": 1384.17,
+    "dma100": 1380.68,
+    "source": "yfinance (SYRMA.NS)"
+  },
+  "SHAILY": {
+    "dma40": 3268.96,
+    "dma99": 3034.7,
+    "dma100": 3031.8,
+    "source": "yfinance (SHAILY.NS)"
+  },
+  "QUADFUTURE": {
+    "dma40": 433.42,
+    "dma99": 396.71,
+    "dma100": 395.73,
+    "source": "yfinance (QUADFUTURE.NS)"
+  },
+  "TANFACIND": {
+    "dma40": 3300.45,
+    "dma99": 2720.59,
+    "dma100": 2715.21,
+    "source": "yfinance (TANFACIND.BO)"
+  },
+  "HFCL": {
+    "dma40": 225.53,
+    "dma99": 205.65,
+    "dma100": 205.12,
+    "source": "yfinance (HFCL.NS)"
+  },
+  "XPROINDIA": {
+    "dma40": 1189.82,
+    "dma99": 1249.77,
+    "dma100": 1248.17,
+    "source": "yfinance (XPROINDIA.NS)"
+  },
+  "VMARCIND": {
+    "dma40": 344.31,
+    "dma99": 676.62,
+    "dma100": 681.19,
+    "source": "yfinance (VMARCIND.NS)"
+  },
+  "MRTX": {
+    "dma40": 352.36,
+    "dma99": null,
+    "dma100": null,
+    "source": "yfinance (MRTX.BO)"
+  },
+  "KRN": {
+    "dma40": 1464.37,
+    "dma99": 1303.55,
+    "dma100": 1301.92,
+    "source": "yfinance (KRN.NS)"
+  },
+  "STOVEKRAFT": {
+    "dma40": 809.34,
+    "dma99": 744.84,
+    "dma100": 742.8,
+    "source": "yfinance (STOVEKRAFT.NS)"
+  },
+  "INFINIUM": {
+    "dma40": 248.6,
+    "dma99": 224.89,
+    "dma100": 224.78,
+    "source": "yfinance (INFINIUM.NS)"
+  },
+  "ARDEE": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "ASIANENE": {
+    "dma40": 473.36,
+    "dma99": 404.78,
+    "dma100": 403.62,
+    "source": "yfinance (ASIANENE.NS)"
+  },
+  "DEEPINDS": {
+    "dma40": 715.37,
+    "dma99": 580.77,
+    "dma100": 579.67,
+    "source": "yfinance (DEEPINDS.NS)"
+  },
+  "SUDEEPPHRM": {
+    "dma40": 1154.29,
+    "dma99": 939.57,
+    "dma100": 936.51,
+    "source": "yfinance (SUDEEPPHRM.NS)"
+  },
+  "GREAVESCOT": {
+    "dma40": 198.5,
+    "dma99": 204.95,
+    "dma100": 204.56,
+    "source": "yfinance (GREAVESCOT.NS)"
+  },
+  "SAHASRA": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "PATELCHEM": {
+    "dma40": 101.47,
+    "dma99": 94.79,
+    "dma100": 94.65,
+    "source": "yfinance (PATELCHEM.BO)"
+  },
+  "APEX": {
+    "dma40": 374.42,
+    "dma99": 396.73,
+    "dma100": 397.38,
+    "source": "yfinance (APEX.NS)"
+  },
+  "RECODE": {
+    "dma40": 324.99,
+    "dma99": 251.45,
+    "dma100": 251.18,
+    "source": "yfinance (RECODE.BO)"
+  },
+  "FINBUD": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "WENDT": {
+    "dma40": 8317.81,
+    "dma99": 7843.31,
+    "dma100": 7833.99,
+    "source": "yfinance (WENDT.NS)"
+  },
+  "NRAIL": {
+    "dma40": 564.38,
+    "dma99": 497.33,
+    "dma100": 497.08,
+    "source": "yfinance (NRAIL.NS)"
+  },
+  "DENTALKART": {
+    "dma40": 403.59,
+    "dma99": 401.4,
+    "dma100": 401.47,
+    "source": "yfinance (DENTALKART.NS)"
+  },
+  "PPEL": {
+    "dma40": 641.93,
+    "dma99": null,
+    "dma100": null,
+    "source": "yfinance (PPEL.BO)"
+  },
+  "APOLLOPIPE": {
+    "dma40": 561.19,
+    "dma99": 522.78,
+    "dma100": 522.29,
+    "source": "yfinance (APOLLOPIPE.NS)"
+  },
+  "KMEW": {
+    "dma40": 2823.42,
+    "dma99": 2445.84,
+    "dma100": 2441.23,
+    "source": "yfinance (KMEW.NS)"
+  },
+  "MPSLTD": {
+    "dma40": 2718.16,
+    "dma99": 2294.8,
+    "dma100": 2288.13,
+    "source": "yfinance (MPSLTD.NS)"
+  },
+  "EFFWA": {
+    "dma40": 355.64,
+    "dma99": 341.4,
+    "dma100": 340.7,
+    "source": "yfinance (EFFWA.NS)"
+  },
+  "YUKEN": {
+    "dma40": 978.69,
+    "dma99": 820.14,
+    "dma100": 818.93,
+    "source": "yfinance (YUKEN.NS)"
+  },
+  "LOTUSDEV": {
+    "dma40": 192.39,
+    "dma99": 166.72,
+    "dma100": 166.48,
+    "source": "yfinance (LOTUSDEV.NS)"
+  },
+  "TBI": {
+    "dma40": 69.15,
+    "dma99": 66.93,
+    "dma100": 66.94,
+    "source": "yfinance (TBI.NS)"
+  },
+  "TECHERA": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "THEJO": {
+    "dma40": 2129.85,
+    "dma99": 1917.56,
+    "dma100": 1915.96,
+    "source": "yfinance (THEJO.NS)"
+  },
+  "E2ERAIL": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "ADVAIT": {
+    "dma40": 2086.47,
+    "dma99": 2151.44,
+    "dma100": 2150.01,
+    "source": "yfinance (ADVAIT.NS)"
+  },
+  "COSMICCRF": {
+    "dma40": 1306.63,
+    "dma99": 1208.11,
+    "dma100": 1203.86,
+    "source": "yfinance (COSMICCRF.BO)"
+  },
+  "TATVA": {
+    "dma40": 1682.02,
+    "dma99": 1470.62,
+    "dma100": 1468.51,
+    "source": "yfinance (TATVA.NS)"
+  },
+  "QLL": {
+    "dma40": 495.92,
+    "dma99": 453.39,
+    "dma100": 452.23,
+    "source": "yfinance (QLL.BO)"
+  },
+  "EIMCOELECO": {
+    "dma40": 2152.9,
+    "dma99": 1880.89,
+    "dma100": 1877.7,
+    "source": "yfinance (EIMCOELECO.NS)"
+  },
+  "MPIMANIPAL": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "HCC": {
+    "dma40": 21.91,
+    "dma99": 22.8,
+    "dma100": 22.79,
+    "source": "yfinance (HCC.NS)"
+  },
+  "KINGFA": {
+    "dma40": 5956.19,
+    "dma99": 5482.71,
+    "dma100": 5479.87,
+    "source": "yfinance (KINGFA.NS)"
+  },
+  "SAAKSHI": {
+    "dma40": 317.86,
+    "dma99": 290.54,
+    "dma100": 290.18,
+    "source": "yfinance (SAAKSHI.NS)"
+  },
+  "MAHALIFE": {
+    "dma40": 183.24,
+    "dma99": 175.27,
+    "dma100": 175.29,
+    "source": "yfinance (MAHALIFE.BO)"
+  },
+  "AVIENCE": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "NOVUS": {
+    "dma40": 182.15,
+    "dma99": 156.72,
+    "dma100": 156.63,
+    "source": "yfinance (NOVUS.BO)"
+  },
+  "PVRINOX": {
+    "dma40": 1222.22,
+    "dma99": 1091.48,
+    "dma100": 1090.8,
+    "source": "yfinance (PVRINOX.NS)"
+  },
+  "SANJIVIN": {
+    "dma40": 185.13,
+    "dma99": 163.02,
+    "dma100": 162.89,
+    "source": "yfinance (SANJIVIN.BO)"
+  },
+  "BPLPHARMA": {
+    "dma40": 1508.44,
+    "dma99": 1423.96,
+    "dma100": 1422.12,
+    "source": "yfinance (BPLPHARMA.BO)"
+  },
+  "CYIENTDLM": {
+    "dma40": 823.22,
+    "dma99": 635.16,
+    "dma100": 633.01,
+    "source": "yfinance (CYIENTDLM.NS)"
+  },
+  "AYMSYNTEX": {
+    "dma40": 276.63,
+    "dma99": 248.2,
+    "dma100": 248.05,
+    "source": "yfinance (AYMSYNTEX.NS)"
+  },
+  "MEGATHERM": {
+    "dma40": 223.82,
+    "dma99": 222.3,
+    "dma100": 222.88,
+    "source": "yfinance (MEGATHERM.NS)"
+  },
+  "DEVYANI": {
+    "dma40": 139.27,
+    "dma99": 124.13,
+    "dma100": 124.08,
+    "source": "yfinance (DEVYANI.NS)"
+  },
+  "IIFL": {
+    "dma40": 626.33,
+    "dma99": 564.68,
+    "dma100": 563.67,
+    "source": "yfinance (IIFL.NS)"
+  },
+  "SAGILITY": {
+    "dma40": 44.49,
+    "dma99": 42.54,
+    "dma100": 42.54,
+    "source": "yfinance (SAGILITY.NS)"
+  },
+  "SUNLITE": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "HIRECT": {
+    "dma40": 1244.58,
+    "dma99": 1176.63,
+    "dma100": 1173.7,
+    "source": "yfinance (HIRECT.NS)"
+  },
+  "ACLD": {
+    "dma40": 147.77,
+    "dma99": 150.7,
+    "dma100": 150.64,
+    "source": "yfinance (ACLD.BO)"
+  },
+  "AFCOM": {
+    "dma40": 1516.44,
+    "dma99": 1303.15,
+    "dma100": 1299.46,
+    "source": "yfinance (AFCOM.BO)"
+  },
+  "GAUDIUMIVF": {
+    "dma40": 119.03,
+    "dma99": 119.83,
+    "dma100": 119.77,
+    "source": "yfinance (GAUDIUMIVF.NS)"
+  },
+  "ARIS": {
+    "dma40": 134.68,
+    "dma99": 124.97,
+    "dma100": 125.19,
+    "source": "yfinance (ARIS.NS)"
+  },
+  "VIDHIING": {
+    "dma40": 337.73,
+    "dma99": 312.62,
+    "dma100": 312.36,
+    "source": "yfinance (VIDHIING.NS)"
+  },
+  "ICELCO": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "GANESHCP": {
+    "dma40": 165.22,
+    "dma99": 181.39,
+    "dma100": 181.59,
+    "source": "yfinance (GANESHCP.NS)"
+  },
+  "BANDHANBNK": {
+    "dma40": 173.77,
+    "dma99": 188.77,
+    "dma100": 188.83,
+    "source": "yfinance (BANDHANBNK.NS)"
+  },
+  "ICIL": {
+    "dma40": 434.12,
+    "dma99": 397.77,
+    "dma100": 396.62,
+    "source": "yfinance (ICIL.NS)"
+  },
+  "BRANDMAN": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "ZTECH": {
+    "dma40": 476.5,
+    "dma99": 542.51,
+    "dma100": 543.2,
+    "source": "yfinance (ZTECH.NS)"
+  },
+  "ADCOUNTY": {
+    "dma40": 85.13,
+    "dma99": 95.01,
+    "dma100": 95.23,
+    "source": "yfinance (ADCOUNTY.BO)"
+  },
+  "NEOCHEM": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "LAXMIINDIA": {
+    "dma40": 128.17,
+    "dma99": 119.3,
+    "dma100": 119.43,
+    "source": "yfinance (LAXMIINDIA.NS)"
+  },
+  "KIRLFER": {
+    "dma40": 456.08,
+    "dma99": 455.26,
+    "dma100": 455.08,
+    "source": "yfinance (KIRLFER.BO)"
+  },
+  "GUJAPOLLO": {
+    "dma40": 346.35,
+    "dma99": 359.12,
+    "dma100": 359.6,
+    "source": "yfinance (GUJAPOLLO.NS)"
+  },
+  "ZAGGLE": {
+    "dma40": 186.81,
+    "dma99": 199.59,
+    "dma100": 200.43,
+    "source": "yfinance (ZAGGLE.NS)"
+  },
+  "STEAMHOUSE": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "CNCRD": {
+    "dma40": 2333.24,
+    "dma99": 2554.07,
+    "dma100": 2554.57,
+    "source": "yfinance (CNCRD.BO)"
+  },
+  "SCDL": {
+    "dma40": 66.42,
+    "dma99": 74.9,
+    "dma100": 75.03,
+    "source": "yfinance (SCDL.BO)"
+  },
+  "LUXIND": {
+    "dma40": 1176.05,
+    "dma99": 1245.49,
+    "dma100": 1247.1,
+    "source": "yfinance (LUXIND.NS)"
+  },
+  "SUBAHOTELS": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "PRIORITY": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "SHALPAINTS": {
+    "dma40": 82.47,
+    "dma99": 65.72,
+    "dma100": 65.59,
+    "source": "yfinance (SHALPAINTS.NS)"
+  },
+  "AFFORDABLE": {
+    "dma40": 170.95,
+    "dma99": 174.26,
+    "dma100": 174.23,
+    "source": "yfinance (AFFORDABLE.NS)"
+  },
+  "MATRIMONY": {
+    "dma40": 519.63,
+    "dma99": 459.02,
+    "dma100": 458.73,
+    "source": "yfinance (MATRIMONY.NS)"
+  },
+  "SUPRIYA": {
+    "dma40": 871.23,
+    "dma99": 875.26,
+    "dma100": 873.34,
+    "source": "yfinance (SUPRIYA.NS)"
+  },
+  "PARAGMILK": {
+    "dma40": 245.34,
+    "dma99": 233.61,
+    "dma100": 233.49,
+    "source": "yfinance (PARAGMILK.NS)"
+  },
+  "C2C": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "WPIL": {
+    "dma40": 437.58,
+    "dma99": 447.99,
+    "dma100": 447.81,
+    "source": "yfinance (WPIL.BO)"
+  },
+  "NUVAMA": {
+    "dma40": 1728.91,
+    "dma99": 1718.34,
+    "dma100": 1716.35,
+    "source": "yfinance (NUVAMA.NS)"
+  },
+  "BLACKBUCK": {
+    "dma40": 596.07,
+    "dma99": 565.03,
+    "dma100": 564.73,
+    "source": "yfinance (BLACKBUCK.NS)"
+  },
+  "IIFLCAPS": {
+    "dma40": 338.29,
+    "dma99": 339.59,
+    "dma100": 339.67,
+    "source": "yfinance (IIFLCAPS.NS)"
+  },
+  "KILITCH": {
+    "dma40": 186.51,
+    "dma99": 183.82,
+    "dma100": 183.46,
+    "source": "yfinance (KILITCH.NS)"
+  },
+  "INOXINDIA": {
+    "dma40": 2059.89,
+    "dma99": 1894.67,
+    "dma100": 1889.98,
+    "source": "yfinance (INOXINDIA.NS)"
+  },
+  "SMCGLOBAL": {
+    "dma40": 82.14,
+    "dma99": 75.41,
+    "dma100": 75.27,
+    "source": "yfinance (SMCGLOBAL.NS)"
+  },
+  "JAINREC": {
+    "dma40": 290.45,
+    "dma99": 334.11,
+    "dma100": 336.45,
+    "source": "yfinance (JAINREC.NS)"
+  },
+  "KMCSHIL": {
+    "dma40": 139.58,
+    "dma99": 127.52,
+    "dma100": 127.17,
+    "source": "yfinance (KMCSHIL.BO)"
+  },
+  "BCONCEPTS": {
+    "dma40": 161.22,
+    "dma99": 180.65,
+    "dma100": 181.16,
+    "source": "yfinance (BCONCEPTS.NS)"
+  },
+  "SIYARAM": {
+    "dma40": 36.14,
+    "dma99": 37.15,
+    "dma100": 37.16,
+    "source": "yfinance (SIYARAM.BO)"
+  },
+  "STAR": {
+    "dma40": 1081.52,
+    "dma99": 1084.09,
+    "dma100": 1084.71,
+    "source": "yfinance (STAR.NS)"
+  },
+  "SHREEOSFM": {
+    "dma40": 56.52,
+    "dma99": 57.95,
+    "dma100": 58.07,
+    "source": "yfinance (SHREEOSFM.NS)"
+  },
+  "DUGLOBAL": {
+    "dma40": 24.14,
+    "dma99": 29.69,
+    "dma100": 29.84,
+    "source": "yfinance (DUGLOBAL.NS)"
+  },
+  "UTKARSHBNK": {
+    "dma40": 14.39,
+    "dma99": 14.17,
+    "dma100": 14.16,
+    "source": "yfinance (UTKARSHBNK.NS)"
+  },
+  "PRATHAM": {
+    "dma40": 120.65,
+    "dma99": 121.29,
+    "dma100": 121.52,
+    "source": "yfinance (PRATHAM.NS)"
+  },
+  "SHAREINDIA": {
+    "dma40": 185.54,
+    "dma99": 165.94,
+    "dma100": 165.67,
+    "source": "yfinance (SHAREINDIA.NS)"
+  },
+  "ASTEC": {
+    "dma40": 642.53,
+    "dma99": 689.77,
+    "dma100": 689.56,
+    "source": "yfinance (ASTEC.NS)"
+  },
+  "WELSPUNLIV": {
+    "dma40": 195.22,
+    "dma99": 170.98,
+    "dma100": 170.61,
+    "source": "yfinance (WELSPUNLIV.NS)"
+  },
+  "PAYTM": {
+    "dma40": 1666.3,
+    "dma99": 1381.47,
+    "dma100": 1378.88,
+    "source": "yfinance (PAYTM.NS)"
+  },
+  "RADIOWALLA": {
+    "dma40": 26.77,
+    "dma99": 27.52,
+    "dma100": 27.6,
+    "source": "yfinance (RADIOWALLA.NS)"
+  },
+  "RELIGARE": {
+    "dma40": 242.67,
+    "dma99": 247.03,
+    "dma100": 246.83,
+    "source": "yfinance (RELIGARE.NS)"
+  },
+  "TRACXN": {
+    "dma40": 30.33,
+    "dma99": 30.67,
+    "dma100": 30.69,
+    "source": "yfinance (TRACXN.NS)"
+  },
+  "TEXELIN": {
+    "dma40": 65.54,
+    "dma99": 67.84,
+    "dma100": 67.85,
+    "source": "yfinance (TEXELIN.BO)"
+  },
+  "MVELECTRO": {
+    "dma40": null,
+    "dma99": null,
+    "dma100": null,
+    "source": "none"
+  },
+  "OLAELEC": {
+    "dma40": 38.67,
+    "dma99": 39.84,
+    "dma100": 39.8,
+    "source": "yfinance (OLAELEC.NS)"
+  },
+  "OMINFRAL": {
+    "dma40": 82.8,
+    "dma99": 85.66,
+    "dma100": 85.7,
+    "source": "yfinance (OMINFRAL.NS)"
+  },
+  "NAMAN": {
+    "dma40": 41.44,
+    "dma99": 45.06,
+    "dma100": 45.12,
+    "source": "yfinance (NAMAN.NS)"
+  },
+  "IVALUE": {
+    "dma40": 251.31,
+    "dma99": 260.14,
+    "dma100": 259.9,
+    "source": "yfinance (IVALUE.NS)"
+  },
+  "THOMASCOTT": {
+    "dma40": 272.88,
+    "dma99": 286.02,
+    "dma100": 285.93,
+    "source": "yfinance (THOMASCOTT.NS)"
+  },
+  "EMMIL": {
+    "dma40": 122.26,
+    "dma99": 127.63,
+    "dma100": 127.85,
+    "source": "yfinance (EMMIL.NS)"
+  },
+  "PROTEAN": {
+    "dma40": 550.48,
+    "dma99": 580.82,
+    "dma100": 580.38,
+    "source": "yfinance (PROTEAN.NS)"
+  },
+  "NEWJAISA": {
+    "dma40": 17.23,
+    "dma99": 17.85,
+    "dma100": 17.92,
+    "source": "yfinance (NEWJAISA.NS)"
+  },
+  "543619": {
+    "symbol": "543619",
+    "exchange": "BSE",
+    "dma40": null,
+    "dma99": null,
+    "source": "none",
+    "closes": 0
+  },
+  "TARIL": {
+    "dma40": 292.62,
+    "dma99": 309.38,
+    "dma100": 309.4,
+    "source": "yfinance (TARIL.NS)"
+  },
+  "TIPSMUSIC": {
+    "dma40": 655.88,
+    "dma99": 661.57,
+    "dma100": 661.32,
+    "source": "yfinance (TIPSMUSIC.NS)"
+  },
+  "GEOJITFSL": {
+    "dma40": 80.21,
+    "dma99": 78.18,
+    "dma100": 78.1,
+    "source": "yfinance (GEOJITFSL.NS)"
+  },
+  "VIVIDEL": {
+    "symbol": "VIVIDEL",
+    "exchange": "NSE",
+    "dma40": null,
+    "dma99": null,
+    "source": "none",
+    "closes": 0
+  },
+  "PERMAGNET": {
+    "symbol": "PERMAGNET",
+    "exchange": "NSE",
+    "dma40": null,
+    "dma99": null,
+    "source": "none",
+    "closes": 0
+  },
+  "544611": {
+    "symbol": "544611",
+    "exchange": "NSE",
+    "dma40": null,
+    "dma99": null,
+    "source": "none",
+    "closes": 0
+  },
+  "ROSSTECH": {
+    "dma40": 1191.95,
+    "dma99": 1071.18,
+    "dma100": 1069.23,
+    "source": "yfinance (ROSSTECH.NS)"
+  },
+  "IBULLSLTD": {
+    "dma40": 27.44,
+    "dma99": 26.31,
+    "dma100": 26.24,
+    "source": "yfinance (IBULLSLTD.NS)"
+  },
+  "CRYOGENIC": {
+    "dma40": 377.11,
+    "dma99": 308.71,
+    "dma100": 307.64,
+    "source": "yfinance (CRYOGENIC.BO)"
+  },
+  "TSFINV": {
+    "dma40": 427.66,
+    "dma99": 426.71,
+    "dma100": 426.42,
+    "source": "yfinance (TSFINV.NS)"
+  },
+  "ZELIO": {
+    "dma40": 853.25,
+    "dma99": 697.85,
+    "dma100": 695.37,
+    "source": "yfinance (ZELIO.BO)"
+  },
+  "SHEEL": {
+    "symbol": "SHEEL",
+    "exchange": "NSE",
+    "dma40": null,
+    "dma99": null,
+    "source": "none",
+    "closes": 0
+  },
+  "SDBL": {
+    "dma40": 72.25,
+    "dma99": 73.72,
+    "dma100": 73.87,
+    "source": "yfinance (SDBL.NS)"
+  },
+  "CPCL": {
+    "symbol": "CPCL",
+    "exchange": "NSE",
+    "dma40": null,
+    "dma99": null,
+    "source": "none",
+    "closes": 0
+  },
+  "KAYNES": {
+    "dma40": 3671.82,
+    "dma99": 3431.22,
+    "dma100": 3438.69,
+    "source": "yfinance (KAYNES.NS)"
+  },
+  "EXATO": {
+    "dma40": 695.15,
+    "dma99": 537.87,
+    "dma100": 536.49,
+    "source": "yfinance (EXATO.BO)"
+  },
+  "544531": {
+    "symbol": "544531",
+    "exchange": "NSE",
+    "dma40": null,
+    "dma99": null,
+    "source": "none",
+    "closes": 0
+  }
+}

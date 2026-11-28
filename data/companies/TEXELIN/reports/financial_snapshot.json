@@ -1,0 +1,40 @@
+{
+  "revenue_trend": {
+    "direction": "stable",
+    "cagr_estimate": "~3% CAGR over FY18–FY25",
+    "commentary": "Revenue has been largely range-bound between ₹90–115 Cr over the last 7–8 years, with no sustained growth cycle. The FY25 uptick to ₹116 Cr appears recovery-driven rather than structural. Quarterly sales show volatility, indicating demand is lumpy and not yet consistently scalable."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "13%",
+    "commentary": "After losses and margin compression in FY23–FY24, operating margins have improved sharply in FY25 and TTM (OPM 13%). This reflects operating leverage and cost control rather than pricing power. Sustainability remains uncertain given historically thin margins and volatile quarterly performance."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.5x",
+    "assessment": "manageable",
+    "commentary": "Borrowings have declined from a peak of ₹40 Cr in FY22 to ~₹18–19 Cr by FY25/Sep-25, indicating gradual deleveraging. Interest costs are still meaningful relative to operating profit, but improving profitability has eased pressure. No evidence of acute refinancing stress."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "weak",
+    "commentary": "Operating cash flows have been inconsistent, turning negative in FY25 despite reported profits, indicating weak cash conversion. High inventory days and working-capital swings continue to absorb cash. Profitability improvement is not yet fully backed by sustainable free cash flow."
+  },
+  "key_ratios": {
+    "pe_ratio": "10.1",
+    "pb_ratio": "2.4",
+    "roe": "-0.69%",
+    "roce": "8.91%",
+    "debt_to_equity": "0.5",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Long-term revenue stagnation with no clear growth trajectory",
+    "Historically weak and volatile margins, including losses in FY23–FY24",
+    "Negative operating cash flow in FY25 despite reported profits",
+    "Low ROE and sub-10% ROCE indicate weak capital efficiency",
+    "High inventory days and working-capital volatility"
+  ],
+  "summary": "Texel Industries shows signs of an earnings recovery in FY25, with improved EBITDA margins and a return to profitability after two loss-making years. However, revenue growth remains structurally weak and largely flat over the long term. Cash flow quality is a concern, as profits are not yet consistently translating into operating cash. While debt has reduced and is manageable, returns on capital remain modest, making this more of a turnaround watch-list candidate than a clear buy based purely on financials."
+}

@@ -1,0 +1,82 @@
+{
+  "fair_value_low": 140,
+  "fair_value_high": 260,
+  "current_price": 183.04,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 28,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "≈18%",
+    "ebitda_margin_pct": "10–11% (FY26 YTD)",
+    "roce_pct": "-2.6% (turning positive expected FY27)",
+    "roe_pct": "-10.9% (expected positive FY27)",
+    "net_de_ratio": "~0.6x",
+    "ocf_to_pat_ratio": "<0 (weak cash conversion)",
+    "working_capital_days": "~190 days",
+    "order_book_or_visibility": "₹189 Cr confirmed order book (~1.1–1.2x FY26E revenue)",
+    "fy27e_revenue_cr": "220–235",
+    "fy27e_eps": "₹8.5–9.5",
+    "pe_applied": "18–22x FY27E EPS",
+    "ev_ebitda_applied": "10–12x FY27E EBITDA"
+  },
+  "key_assumptions": [
+    "Order book of ₹189 Cr converts largely over FY26–FY27 with no major cancellations",
+    "EBITDA margin sustains around 9–10% despite partial normalization of employee and growth costs",
+    "HUMRO contributes modest but positive revenue in FY27, without requiring large equity dilution",
+    "Working capital intensity remains high but does not materially worsen"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 260,
+      "probability": "30%",
+      "description": "Successful HUMRO scale-up with repeat US lease orders, EBITDA margins sustain >11%, FY27 EPS >₹10, rerating to ~24–25x forward P/E driven by robotics optionality."
+    },
+    {
+      "name": "Base",
+      "fair_value": 210,
+      "probability": "50%",
+      "description": "Core Indian automation executes order book well, HUMRO grows slowly, FY27 EPS ₹8.5–9.5, valued at ~20x forward P/E reflecting turnaround but cash-flow risk."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 140,
+      "probability": "20%",
+      "description": "Revenue conversion delays, margin slips to <8%, funding constraints persist, EPS <₹6, valuation compresses to ~14–15x due to weak cash flows."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Persistent negative operating cash flows and very high debtor days undermine earnings quality",
+    "Margin sustainability risk as cost cuts normalize and growth investments rise",
+    "Execution and funding risk in scaling HUMRO; potential equity dilution",
+    "Cyclicality of industrial capex impacting project inflows"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock trades below ₹160 with margins holding near 10%",
+      "Disclosure of repeat HUMRO lease orders or improved operating cash flow"
+    ],
+    "exit": [
+      "Price exceeds ₹260 without commensurate earnings or cash-flow improvement",
+      "EBITDA margin falls below 8% for two consecutive quarters",
+      "Accelerated promoter dilution or adverse governance signals"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E revenue estimated at ₹220–235 Cr implies ~15–20% growth from FY26 run-rate, supported by ₹189 Cr order book",
+      "At 9–10% EBITDA margin, FY27E EBITDA ~₹20–23 Cr; applying 10–12x EV/EBITDA supports equity value near ₹190–230 Cr",
+      "FY27E EPS ₹8.5–9.5 valued at 18–22x forward P/E yields fair value range ₹155–210 (base), extending to ₹260 in bull case"
+    ],
+    "qualitative": [
+      "Company is in a genuine earnings turnaround after deep cost restructuring, with sustained EBITDA profitability in FY26",
+      "High order-book visibility and repeat customers provide near-term revenue support",
+      "HUMRO offers asymmetric upside as a product-led, export-oriented robotics platform, though execution risk remains high",
+      "Management credibility is strong on costs but weaker on growth guidance, warranting a valuation discount versus high-quality automation peers"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-23T19:44:01",
+  "sector_prompt_used": "generic"
+}

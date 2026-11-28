@@ -1,0 +1,36 @@
+{
+  "growth_bucket": "high",
+  "growth_score": 8,
+  "trajectory": "accelerating",
+  "bottom_line_outlook": "improving",
+  "revenue_growth_signal": "Revenue momentum is strong with FY25 revenue up ~28% YoY and management guiding 30–40% growth in FY26, supported by new defence, aerospace, and automation contracts.",
+  "margin_signal": "Margins are improving as FY25–FY26 sees operating leverage from heavy capex already incurred, higher execution efficiency, and a shift toward higher-value defence and aerospace contracts.",
+  "visibility_signal": "Growth visibility is high with multi-year defence and aerospace programs, increasing PSU and Indian Air Force engagement, entry into flying parts and space tooling, and management citing a healthy proportion of work-in-hand.",
+  "management_confidence": "high",
+  "guidance_track_record": "mostly_delivers",
+  "key_growth_drivers": [
+    "Capacity expansion and commissioning of large 5-axis machines enabling larger, higher-value contracts",
+    "Rising defence and aerospace indigenisation spend with PSU and direct IAF sourcing",
+    "Expansion into flying parts, space/satellite tooling, and design-led integrated solutions"
+  ],
+  "key_risks": [
+    "Execution risk as company scales rapidly across multiple new segments",
+    "Dependence on defence and PSU order cycles which can be slow and lumpy",
+    "Short-term financial cost pressure from recent capital investments"
+  ],
+  "sector_tailwinds": [
+    "Strong Indian defence and aerospace capex under Atmanirbhar Bharat",
+    "Increasing outsourcing by PSUs and OEMs to capable domestic MSMEs"
+  ],
+  "red_flags": [
+    "Promoter share dilution for personal debt repayment, though management asserts no impact on operational focus"
+  ],
+  "screener_insights_summary": "Screener indicates a defence- and aerospace-heavy revenue mix with disclosed order book, capacity, and export metrics (exact figures not visible), supporting a growth-oriented manufacturing profile.",
+  "overall_summary": "Techera Engineering is on an accelerating growth trajectory with ~28% FY25 revenue growth and a confident 30–40% FY26 guidance backed by expanded capacity, deeper PSU/IAF engagement, and entry into flying parts and space tooling. Bottom-line momentum is improving as operating leverage kicks in after heavy FY25 capex, with management explicitly citing better margins in H1 FY26. The key catalyst is conversion of multi-year defence and aerospace programs into steady execution, while the main risk lies in execution complexity and defence order cyclicality. Overall, evidence points to a strong forward earnings outlook with manageable risks.",
+  "data_quality": "rich",
+  "data_sources_used": [
+    "transcripts",
+    "ppts",
+    "screener_insights"
+  ]
+}

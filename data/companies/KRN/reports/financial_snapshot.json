@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~30–35% CAGR over last ~2 years",
+    "commentary": "Revenue has scaled sharply from ₹307 Cr (FY24) to ₹552 Cr TTM, driven by strong quarterly momentum rather than one-off spikes. Growth appears largely organic, supported by capacity expansion and rising order execution, though quarterly volatility indicates some lumpiness."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "stable",
+    "pat_margin_direction": "stable",
+    "latest_ebitda_margin": "18%",
+    "commentary": "Operating margins have broadly remained in the mid-to-high teens, with temporary compression in FY25 followed by recovery in recent quarters. Higher depreciation from new capacity and operating leverage fluctuations are the key margin swing factors."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.06",
+    "assessment": "comfortable",
+    "commentary": "Borrowings have reduced materially from ₹87 Cr (FY24) to ~₹30 Cr (Sep-25), while equity base has expanded sharply. Interest costs are low and well covered by operating profits, indicating minimal balance sheet stress."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "positive and stable",
+    "fcf_generation": "negative",
+    "commentary": "Operating cash flows are positive but trail reported profits (CFO/OP ~60%), reflecting working capital intensity. Heavy capex has led to negative free cash flow, funded largely through financing inflows."
+  },
+  "key_ratios": {
+    "pe_ratio": "110",
+    "pb_ratio": "~14.2",
+    "roe": "16.8%",
+    "roce": "20.8%",
+    "debt_to_equity": "~0.06",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Very high valuation multiples (P/E >100x) leave little margin for execution slippage",
+    "Negative free cash flow due to aggressive capex",
+    "Rising working capital days, particularly receivables",
+    "Quarterly margin volatility"
+  ],
+  "summary": "KRN Heat Exchanger shows strong revenue growth, healthy ROCE, and a very comfortable debt position. The business is scaling rapidly, supported by capacity expansion, but this has resulted in negative free cash flow and higher working capital intensity. Margins remain broadly stable despite near-term fluctuations. While operationally sound and improving in scale, the stock’s extremely rich valuation is the key risk investors must weigh against its growth trajectory."
+}

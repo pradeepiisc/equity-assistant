@@ -1,0 +1,54 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "SKM Egg Products Executes 1:1 Stock Split Today",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "SKM Egg Products Export (India) Ltd executed a 1:1 stock split as scheduled."
+    },
+    {
+      "title": "SKM Egg Products Export (India) jumps as Q4 profit rises sharply",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company reported a sharp rise in Q4 profit, leading to a positive stock price reaction."
+    },
+    {
+      "title": "SKM Egg Products outlines ₹400 crore expansion to boost capacity",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "SKM Egg Products announced plans for a ₹400 crore capacity expansion to increase production."
+    },
+    {
+      "title": "SKM Egg Products Export (India) Ltd Valuation Turns Attractive Amid Strong Financial Metrics",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Markets Mojo highlighted valuation attractiveness based on financial metrics without new company announcements."
+    },
+    {
+      "title": "Impressive Earnings May Not Tell The Whole Story For SKM Egg Products Export (India)",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Simply Wall St provided an analytical view cautioning that recent earnings strength may not capture all risks."
+    }
+  ],
+  "key_themes": [
+    "strong quarterly earnings",
+    "capacity expansion capex",
+    "capital structure change via stock split"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Markets Mojo valuation attractiveness article — analyst opinion with no confirmed company event.",
+    "Simply Wall St earnings analysis — interpretative commentary without new factual disclosures."
+  ],
+  "summary": "Recent news flow for SKM Egg Products Export (India) Ltd is driven by confirmed company events rather than analyst commentary. The company delivered a sharp improvement in Q4 profitability and announced a sizable ₹400 crore capacity expansion, both positive for the medium-term growth thesis. The 1:1 stock split is a neutral corporate action with no impact on fundamentals. Overall, the news flow is fundamentally positive and event-driven, with analyst opinions playing a secondary role."
+}

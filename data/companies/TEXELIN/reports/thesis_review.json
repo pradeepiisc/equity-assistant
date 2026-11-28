@@ -1,0 +1,79 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The turnaround thesis is under pressure as the latest quarter (Dec 2025) shows a sharp revenue decline and volatile margins despite reported profitability. Sales fell 36.7% YoY (₹16.48 Cr vs ₹26.04 Cr in Dec 2024), while OPM spiked to 38.8% due to cost compression and low base effects, raising sustainability concerns. Cash flow remains weak (FY25 CFO at -₹2 Cr), and consistent selling by smart public investors further weakens conviction.",
+  "results_assessment": {
+    "quarter": "Dec 2025",
+    "revenue_vs_expectation": "missed — revenue at ₹16.48 Cr vs ₹26.04 Cr in Dec 2024 (-36.7% YoY), significantly below the prior quarterly run-rate",
+    "margin_trend": "expanding but volatile — OPM jumped to 38.83% vs 16.86% in Dec 2024, driven by sharp expense reduction rather than operating leverage",
+    "profit_growth_yoy": "Net profit rose to ₹3.95 Cr vs ₹1.78 Cr in Dec 2024; EPS ₹2.97 vs ₹1.34, but growth is margin-led amid revenue contraction",
+    "profit_growth_qoq": "Net profit increased vs Sep 2025 (₹3.95 Cr vs ₹1.42 Cr); EPS ₹2.97 vs ₹1.07",
+    "surprise_factor": "Unexpectedly high OPM despite revenue collapse — positive for near-term profits but raises questions on repeatability",
+    "commentary": "While profitability surprised on the upside, the quality of results is weak due to steep revenue decline and margin volatility. This does not yet validate a sustainable operating turnaround."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE 8.9% vs FY24 not explicitly provided — remains sub-10% and below cost of capital",
+    "roe_trend": "FY25 ROE -0.7% vs FY24 negative — still value-destructive on equity",
+    "debt_equity": "0.43 (annual)",
+    "working_capital_days": "CCC ~40 days (stable vs prior assessment)",
+    "cash_flow_from_operations": "FY25 CFO -₹2 Cr, deteriorated from +₹15 Cr in FY24",
+    "commentary": "Annual metrics show balance sheet stabilisation via debt reduction, but profitability has not yet translated into sustainable cash flows or acceptable returns."
+  },
+  "management_consistency": {
+    "guidance_delivery": "no_prior_guidance",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [],
+    "new_developments": [],
+    "red_flags": [
+      "No management commentary or forward guidance available to explain revenue volatility"
+    ],
+    "inconsistencies": [
+      "Sharp quarterly margin swings without disclosure on mix, pricing, or one-offs"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing then partial recovery — promoters at 29.65% in Apr 2026 vs 41.81% in Sep 2023",
+    "institutional_trend": "bearish — no DII/FII presence",
+    "anchor_activity": "Consistent trimming by key public investors including Ashish Kacholia (7.86% → 7.42%)",
+    "overall_signal": "Smart money is gradually reducing exposure, indicating declining conviction."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Ability to report accounting profits after FY23 losses"
+    ],
+    "at_risk_assumptions": [
+      "Sustainable revenue growth",
+      "Stable mid-cycle EBITDA margins above 7%"
+    ],
+    "new_positives": [
+      "Debt reduced materially from ₹39.5 Cr (3 years back) to ₹18 Cr"
+    ],
+    "new_negatives": [
+      "Severe YoY revenue contraction in latest quarter",
+      "Negative operating cash flow despite profits",
+      "Ongoing investor selling pressure"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": "4",
+    "previous_action_recommendation": "Accumulate on Dips",
+    "updated_action": "Watch",
+    "action_rationale": "Despite headline profit growth, the core issue is collapsing revenue and unreliable margins, with no management guidance to anchor expectations. Until sales stabilise and cash flows turn positive, adding capital is unjustified.",
+    "price_levels": {
+      "add_below": "₹55",
+      "trim_above": "₹90",
+      "stop_loss": "₹55"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Expect continued volatility in revenue with margins normalising from the unusually high Dec 2025 level",
+    "key_monitorables": [
+      "Quarterly revenue recovery to >₹25 Cr",
+      "EBITDA margin sustaining above 7% for two consecutive quarters",
+      "Positive operating cash flow in FY26"
+    ],
+    "thesis_upgrade_trigger": "Clear disclosure on order book/export growth with stable margins and positive CFO",
+    "thesis_downgrade_trigger": "Another quarter of sub-₹20 Cr revenue or return to EBITDA margins below 5%"
+  },
+  "one_line_summary": "Profits surprised but revenue collapsed 37% YoY; margin spike looks unsustainable — turnaround thesis weakening, stay on watch below ₹55."
+}

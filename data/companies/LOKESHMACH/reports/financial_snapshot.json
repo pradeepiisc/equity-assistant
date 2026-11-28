@@ -1,0 +1,41 @@
+{
+  "revenue_trend": {
+    "direction": "declining",
+    "cagr_estimate": "~1–2% CAGR over 10+ years; negative over last 3 years",
+    "commentary": "Long-term revenue growth has been modest and inconsistent, with sharp cyclicality. Sales peaked at ₹293 Cr in FY24 but declined to ₹209 Cr in FY26. Quarterly data shows high volatility, indicating lumpy order inflows rather than steady organic growth."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "stable",
+    "pat_margin_direction": "compressing",
+    "latest_ebitda_margin": "18%",
+    "commentary": "Operating margins have broadly ranged between 12–18% over the years, with FY26 showing improvement at the EBITDA level. However, high interest and depreciation costs continue to suppress PAT margins, leading to weak net profitability."
+  },
+  "debt_situation": {
+    "net_debt_equity": "0.74",
+    "assessment": "stretched",
+    "commentary": "Debt has risen materially from ~₹88 Cr three years ago to ₹169 Cr in FY26, funding capex and working capital. Interest coverage is low at 1.29x, leaving limited cushion if earnings weaken further."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "weak",
+    "commentary": "Operating cash flows have been uneven and turned negative in FY26 despite reported profits. Free cash flow has been consistently negative in recent years due to heavy capex and worsening working capital, raising concerns on earnings quality."
+  },
+  "key_ratios": {
+    "pe_ratio": "138",
+    "pb_ratio": "~2.2",
+    "roe": "1.75%",
+    "roce": "6.37%",
+    "debt_to_equity": "0.74",
+    "current_ratio": "1.47"
+  },
+  "red_flags": [
+    "Very high valuation (P/E 138) despite weak profitability",
+    "Low ROE and ROCE indicating poor capital efficiency",
+    "Rising debt and low interest coverage",
+    "Negative free cash flow in recent years",
+    "Sharp deterioration in working capital cycle (CCC 584 days in FY26)",
+    "15.3% promoter share pledge"
+  ],
+  "summary": "Lokesh Machines Ltd shows weak financial health with inconsistent revenues, low returns on capital, and stressed cash flows. While EBITDA margins have recently improved, high leverage and interest burden erode net profitability. Valuation appears disconnected from fundamentals given the high P/E despite low ROE and volatile earnings. Investors should closely monitor debt reduction, working capital discipline, and sustainability of recent margin recovery before considering exposure."
+}

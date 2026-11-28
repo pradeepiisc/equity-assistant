@@ -1,0 +1,34 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "No peer valuation data has been provided, so a direct relative valuation comparison is not possible. On a standalone basis, OM Infra trades at ~32x P/E with low ROE (~3–4%), which limits valuation comfort. In absence of peers, the stock appears fairly valued to slightly stretched given weak profitability."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available (no peers specified)",
+    "earnings_growth_rank": "not available (no peers specified)",
+    "commentary": "Peer growth data is unavailable, preventing ranking. Standalone, OM Infra has shown highly volatile revenues, with a sharp spike in FY23–FY24 followed by moderation in FY25 and TTM. Earnings growth has been inconsistent, reflecting execution and margin volatility rather than a steady growth trajectory."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available (no peers specified)",
+    "pat_margin_rank": "not available (no peers specified)",
+    "roe_rank": "not available (no peers specified)",
+    "commentary": "No peer margin data is available for comparison. On an absolute basis, OM Infra’s EBITDA margins have compressed to low single digits in recent years, with TTM operating losses. ROE and ROCE remain weak at ~3–4%, indicating subpar capital efficiency."
+  },
+  "competitive_position": {
+    "moat_assessment": "weak moat",
+    "key_differentiators": [
+      "Niche presence in infrastructure fabrication and engineering solutions",
+      "Long operating history with experience across water and irrigation projects",
+      "Asset-heavy balance sheet supporting large project execution"
+    ],
+    "threats_from_peers": [
+      "Larger EPC players with stronger balance sheets and execution track records",
+      "Peers with superior margins and return ratios",
+      "Aggressive bidding by competitors compressing industry margins"
+    ]
+  },
+  "summary": "A formal peer comparison is constrained by the absence of peer data. Based on standalone fundamentals, OM Infra exhibits volatile growth, weak margins, and low returns on equity and capital, which dilute its investment appeal. The current valuation does not appear compelling given these fundamentals. Unless peers are demonstrably weaker on growth or returns, investors may not prefer OM Infra purely on relative grounds. Any valuation premium would require sustained margin improvement and better capital efficiency, which is not yet evident."
+}

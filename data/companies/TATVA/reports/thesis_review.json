@@ -1,0 +1,131 @@
+{
+  "thesis_status": "strengthened",
+  "thesis_status_rationale": "FY26 results and Q4FY26 execution materially validate the recovery thesis. Revenue grew 32% YoY in FY26 to ₹506 Cr and Q4FY26 revenue rose 24% YoY, while EBITDA margin recovered to ~21% in Q4FY26 versus 8% a year ago. SDA contribution increased to ~41% of FY26 revenue, confirming utilization-led recovery rather than pricing-led. However, ROCE remains modest at ~7%, implying the turnaround is still in progress rather than complete.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — ₹134 Cr vs ₹108 Cr in Mar 2025 (+24% YoY), broadly in line with management’s >25% FY26 growth guidance trajectory",
+    "margin_trend": "expanding — OPM 21% in Mar 2026 vs 8% in Mar 2025 and 19% in Dec 2025",
+    "profit_growth_yoy": "Net profit ₹10 Cr vs ₹1 Cr in Mar 2025 (+~900% YoY); EPS ₹4.41 vs ₹0.44",
+    "profit_growth_qoq": "Net profit declined from ₹15 Cr in Dec 2025 to ₹10 Cr in Mar 2026 (-33% QoQ), mainly due to higher tax rate",
+    "surprise_factor": "Positive margin surprise with OPM crossing 20% despite only 2% QoQ revenue growth",
+    "commentary": "Results confirm operating leverage-led recovery. Revenue growth was steady rather than explosive, but margin expansion and SDA mix improvement materially exceeded FY25 levels."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE ~7.1% vs ~1.2% in FY25 (annual improvement, but still below cost of capital)",
+    "roe_trend": "FY26 ROE ~5.5% vs ~0.8% in FY25",
+    "debt_equity": "0.15 in FY26 (still conservative)",
+    "working_capital_days": "CCC remains elevated (~260+ days), broadly stable YoY",
+    "cash_flow_from_operations": "FY26 CFO ₹31 Cr vs ₹25 Cr in FY25 — positive but weak relative to EBITDA",
+    "commentary": "Annual metrics show clear recovery from trough FY25, but capital efficiency and cash conversion remain key gaps."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "EBITDA margin recovery toward ~18–20%",
+        "quarter_promised": "Q2 FY26",
+        "status": "delivered",
+        "evidence": "Q4FY26 EBITDA margin ~21%; FY26 margin ~18%"
+      },
+      {
+        "promise": "SDA volume-led recovery ex-China",
+        "quarter_promised": "Q4 FY25",
+        "status": "on_track",
+        "evidence": "SDA share increased to ~41% of FY26 revenue; Q4FY26 SDA demand linked to Euro 7"
+      }
+    ],
+    "new_developments": [
+      "Agro intermediates gaining traction with repeat execution and no customer complaints",
+      "Dahej (Jolva) greenfield plant preparatory work progressing; ground-breaking expected",
+      "Semiconductor chemicals reached first plant-trial order stage"
+    ],
+    "red_flags": [
+      "QoQ PAT volatility due to tax and operating leverage sensitivity"
+    ],
+    "inconsistencies": [
+      "ROCE recovery lags management’s long-term return aspirations"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 72.02%",
+    "institutional_trend": "bearish to neutral — DIIs reduced from ~5.5% (Mar 2025) to ~3.0% (Mar 2026); FIIs broadly stable ~3.8%",
+    "anchor_activity": "Mukul Mahavir Agrawal holding steady at ~2.14%",
+    "overall_signal": "Smart money is not aggressively adding yet, reflecting a ‘wait-for-sustained-ROCE’ stance."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "SDA utilization and demand recovery is real and volume-driven",
+      "EBITDA margin recovery is achievable without pricing tailwinds"
+    ],
+    "at_risk_assumptions": [
+      "Rapid ROCE normalization remains uncertain",
+      "Working capital intensity may cap free cash flow in near term"
+    ],
+    "new_positives": [
+      "Agro intermediates showing execution stability",
+      "Semiconductor chemicals moving beyond R&D into trials"
+    ],
+    "new_negatives": [
+      "Institutional ownership continues to taper",
+      "QoQ earnings volatility persists"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock trades around ₹1,300–1,350, below 52-week high of ₹1,610, reflecting consolidation after recovery rally.",
+    "fundamental_drivers": [
+      {
+        "reason": "Earnings inflection from trough",
+        "evidence": "FY26 PAT ₹42 Cr vs ₹6 Cr in FY25; Q4FY26 OPM 21%",
+        "impact": "bullish"
+      },
+      {
+        "reason": "ROCE still sub-optimal",
+        "evidence": "FY26 ROCE ~7.1% vs pre-cycle >20%",
+        "impact": "neutral"
+      },
+      {
+        "reason": "Valuation pricing recovery",
+        "evidence": "P/E ~73x FY26 EPS despite incomplete ROCE recovery",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Specialty chemicals sector cautiously reviving",
+        "evidence": "Management commentary on end of destocking and Euro 7 demand",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Institutional risk-off",
+        "evidence": "DII holding down ~250 bps over last year",
+        "impact": "bearish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is slightly ahead of fundamentals, pricing in sustained margin recovery and FY27 ROCE improvement that is not yet visible."
+  },
+  "updated_conviction": {
+    "score": "8",
+    "previous_action_recommendation": "Accumulate on dips",
+    "updated_action": "Hold",
+    "action_rationale": "The recovery thesis is playing out operationally, but valuation already discounts a clean turnaround. Incremental upside now hinges on ROCE and cash flow improvement rather than just margins.",
+    "price_levels": {
+      "add_below": "₹1,100",
+      "trim_above": "₹1,550",
+      "stop_loss": "₹900"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Moderate QoQ revenue growth with EBITDA margin sustaining ~18–20% range",
+    "key_monitorables": [
+      "SDA utilization sustaining above ~50%",
+      "Agro intermediates repeat orders converting to steady quarterly revenue",
+      "ROCE trajectory toward double digits"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters with >20% YoY growth and ROCE >10%",
+    "thesis_downgrade_trigger": "EBITDA margin falling below 15% or SDA utilization slipping below 40%"
+  },
+  "one_line_summary": "Q4FY26 confirmed margin-led turnaround with 24% YoY revenue growth; thesis strengthened but valuation caps upside — hold and add only on deep dips."
+}

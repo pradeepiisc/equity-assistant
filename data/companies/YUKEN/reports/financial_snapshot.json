@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~8–9% CAGR over FY14–FY25",
+    "commentary": "Revenue has grown from ₹166 Cr in FY14 to ₹457 Cr in FY25, with a clear recovery post-COVID. Growth appears largely organic, linked to industrial capex and hydraulics demand, but remains somewhat cyclical. Quarterly revenues show moderate lumpiness rather than smooth compounding."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "stable",
+    "latest_ebitda_margin": "11%",
+    "commentary": "Operating margins have improved structurally from ~3–5% in FY14–17 to ~11–12% in FY24–25. Margin gains likely driven by operating leverage and better product mix. However, PAT margins remain volatile due to depreciation, interest costs, and tax variability."
+  },
+  "debt_situation": {
+    "net_debt_equity": "0.33x",
+    "assessment": "manageable",
+    "commentary": "Borrowings of ~₹99 Cr against equity + reserves of ~₹301 Cr imply a moderate leverage profile. Interest costs are well covered at the EBITDA level, though coverage tightens during downcycles. Debt has risen again post FY24 after a temporary reduction."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "positive and growing",
+    "fcf_generation": "moderate",
+    "commentary": "Operating cash flows have improved meaningfully, reaching ₹49 Cr in FY25, broadly supporting reported profits. However, heavy and rising capex has kept free cash flow volatile. Working capital intensity remains high, especially inventory-led."
+  },
+  "key_ratios": {
+    "pe_ratio": "58.4",
+    "pb_ratio": "2.6",
+    "roe": "8.49%",
+    "roce": "11.1%",
+    "debt_to_equity": "0.33",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Very high valuation (P/E ~58x) despite mid-teen ROCE",
+    "Working capital remains stretched with cash conversion cycle ~150+ days",
+    "Quarterly profitability volatility, including loss in Dec 2025 quarter",
+    "ROE remains sub-10%, indicating limited capital efficiency"
+  ],
+  "summary": "Yuken India shows steady long-term revenue growth with a clear improvement in operating margins over the last few years. Balance sheet leverage is manageable, and operating cash flows have strengthened, though free cash flow is constrained by capex and working capital needs. Returns on equity and capital remain modest, not fully justifying the current premium valuation. Investors should closely monitor margin sustainability, working capital discipline, and whether ROCE meaningfully improves to support the high P/E."
+}

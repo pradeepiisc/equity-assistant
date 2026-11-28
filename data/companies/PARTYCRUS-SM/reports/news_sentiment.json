@@ -1,0 +1,72 @@
+{
+  "overall_sentiment": "neutral",
+  "news_breakdown": [
+    {
+      "title": "Merger & Acquisitions and Partnership Model to pave way for Party Cruisers India Limited in next two years",
+      "type": "management_statement",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The article discusses Party Cruisers’ intention to pursue M&A and partnerships over the next two years, without announcing any confirmed transaction."
+    },
+    {
+      "title": "Party Cruisers Ltd: 30 Years of Managing Unforgettable Events",
+      "type": "company_event",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A brand-focused feature highlighting Party Cruisers’ 30-year operating history in the events management business."
+    },
+    {
+      "title": "Party Cruisers founder eyes pan-India and global presence by March 2026",
+      "type": "management_statement",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The founder stated ambitions to expand Party Cruisers’ footprint across India and internationally by March 2026."
+    },
+    {
+      "title": "Live Concerts are Booming in India. Here are 8 Event Management Stocks to Track",
+      "type": "sector_news",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "The article highlights strong growth in India’s live events and concerts market, benefiting listed event management companies."
+    },
+    {
+      "title": "MCEL Share Price Today - Mach Conferences & Events on NSE/BSE",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A market data page focused on another events company, with no direct information on Party Cruisers."
+    },
+    {
+      "title": "Best Cruises | #1 Cruise Line for Large Cruise Ships | Virgin Voyages",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A promotional article unrelated to Party Cruisers’ business or operations."
+    }
+  ],
+  "key_themes": [
+    "Management-led expansion ambitions",
+    "Potential use of M&A and partnerships",
+    "Strong growth in live events and concerts sector"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [
+    {
+      "person": "Founder, Party Cruisers Ltd",
+      "statement_summary": "Outlined plans to build a pan-India and global presence by March 2026.",
+      "signal": "bullish"
+    }
+  ],
+  "sector_tailwinds": [
+    "Booming demand for live concerts and large-scale events in India",
+    "Rising corporate and experiential marketing spend in the events industry"
+  ],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    {
+      "item": "Equitymaster list of event management stocks to track",
+      "note": "Sector-level commentary and stock mentions without any confirmed Party Cruisers-specific event."
+    }
+  ],
+  "summary": "The recent news flow around Party Cruisers Ltd is largely qualitative and forward-looking, with no confirmed corporate actions or financial disclosures. Management has articulated ambitions around M&A, partnerships, and geographic expansion, but these remain intent statements rather than executed events. Sector-level coverage points to strong growth in India’s live events market, which is supportive but indirect. Overall, the news is neutral, driven more by aspirations and sector optimism than by concrete company developments."
+}

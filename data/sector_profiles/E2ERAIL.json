@@ -1,0 +1,18 @@
+{
+  "symbol": "E2ERAIL",
+  "name": "E to E Transportation Infrastructure Ltd",
+  "exchange": "NSE",
+  "screener_url": "https://www.screener.in/company/E2ERAIL/",
+  "industry_tag": "",
+  "business_description": "E To E Transportation Infrastructure Ltd provides system integration and engineering services for railway infrastructure projects. It earns revenue primarily through project-based contracts where it designs, supplies, integrates, and commissions railway systems for clients.",
+  "key_products": [
+    "Railway system integration projects",
+    "Railway engineering and implementation services"
+  ],
+  "input_sensitivity": "Cost risks include skilled engineering labour costs, prices of electrical/electronic components and steel used in projects, and interest rates affecting working capital for long-duration contracts. Revenue demand is directly driven by railway infrastructure capex cycles, especially government and public-sector spending on new rail projects, upgrades, and modernization.",
+  "output_industries": [
+    "Railway Systems Integration & Engineering Services"
+  ],
+  "output_note": "Railway authorities and infrastructure owners pay the company for designing, supplying, integrating, and executing railway system and engineering projects.",
+  "fetched_date": "2026-05-05T22:01:42.991750"
+}

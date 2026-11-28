@@ -1,0 +1,38 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~11% 2-year CAGR (FY24–FY26)",
+    "commentary": "Revenue grew from ₹1,360 Cr in FY24 to ₹1,667 Cr in FY26, indicating steady organic growth rather than any sharp step-up. Quarterly sales show some lumpiness, but FY26 saw a strong exit quarter (₹507 Cr). Growth appears driven by volume expansion and capacity utilization rather than acquisitions."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "expanding",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "13%",
+    "commentary": "Operating margin improved from 10% in FY24 to 13% in FY26, reflecting better cost control and operating leverage. PAT margins also expanded despite rising depreciation and interest costs. Margins remain sensitive to steel input prices but the trend over the last 2 years is clearly positive."
+  },
+  "debt_situation": {
+    "net_debt_equity": "0.58",
+    "assessment": "manageable",
+    "commentary": "Debt remains moderate with D/E at 0.58 and interest coverage at 2.94x, suggesting no immediate stress. Borrowings have been largely stable over FY24–FY26 despite capex. Rising interest costs warrant monitoring but repayment capacity has improved with higher operating profits."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "positive and growing",
+    "fcf_generation": "moderate",
+    "commentary": "Operating cash flow improved sharply from ₹5 Cr in FY24 to ₹192 Cr in FY26, with CFO/OP reaching 103%, indicating strong cash backing of profits. Free cash flow turned positive in FY26 after two years of capex-led outflows. Working capital cycle has improved but remains relatively long."
+  },
+  "key_ratios": {
+    "pe_ratio": "16.1",
+    "pb_ratio": "1.9",
+    "roe": "12.4%",
+    "roce": "15.7%",
+    "debt_to_equity": "0.58",
+    "current_ratio": "1.68"
+  },
+  "red_flags": [
+    "Interest coverage is modest at under 3x, limiting headroom if rates rise",
+    "Working capital cycle remains elevated at 123 days",
+    "Free cash flow was negative until FY26, indicating prior capex intensity"
+  ],
+  "summary": "Hariom Pipe Industries shows improving financial health with steady revenue growth and a clear expansion in operating and net margins. Debt levels are manageable and profitability is now translating into strong operating cash flows. The key positives are margin expansion and sharp improvement in cash conversion in FY26. Investors should monitor interest coverage and working capital discipline, but overall the financial trajectory is improving and supportive of a hold-to-positive bias."
+}

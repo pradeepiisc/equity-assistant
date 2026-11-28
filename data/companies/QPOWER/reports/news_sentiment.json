@@ -1,0 +1,60 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Quality Power Electrical Equipments gets orders worth about 1.46 billion rupees",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Quality Power Electrical Equipments Ltd announced receipt of confirmed orders aggregating roughly ₹1.46 billion, strengthening its order book."
+    },
+    {
+      "title": "Quality Power Electrical Equipments Receives Multiple Orders Worth 340 Million Rupees",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company disclosed additional confirmed orders totaling about ₹340 million across multiple projects."
+    },
+    {
+      "title": "Quality Power Shares Fall 1.3% on ₹5.22 Cr Sukrut Electric Buyout",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "Quality Power completed a ₹5.22 crore acquisition of Sukrut Electric, following which the stock fell 1.3% in the market."
+    },
+    {
+      "title": "Is Quality Power Electrical Equipments (NSE:QPOWER) A Risky Investment?",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "An opinion piece from Simply Wall St discusses perceived investment risks without reporting any new company developments."
+    },
+    {
+      "title": "Quality Power Electrical Equipments Ltd - Equitypandit",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Equitypandit carried a generic mention of the company with no specific confirmed news or events disclosed."
+    }
+  ],
+  "key_themes": [
+    "order inflows and backlog expansion",
+    "small-scale acquisition",
+    "inorganic growth activity"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    {
+      "item": "Simply Wall St: 'Is Quality Power Electrical Equipments A Risky Investment?'",
+      "reason": "Pure analyst opinion with no confirmed company event or new factual disclosure."
+    },
+    {
+      "item": "Equitypandit generic company mention",
+      "reason": "No substantive news, data, or confirmed event reported."
+    }
+  ],
+  "summary": "Recent news flow for Quality Power Electrical Equipments Ltd is driven primarily by confirmed order wins, including ₹1.46 billion and an additional ₹340 million, which is clearly positive for revenue visibility and order book strength. The company also completed a small ₹5.22 crore acquisition of Sukrut Electric, a neutral-to-strategic development despite a short-term stock price reaction. There are no regulatory actions or management guidance updates reported. Overall, the news is dominated by tangible company events rather than analyst commentary, supporting a positive near-term fundamental outlook."
+}

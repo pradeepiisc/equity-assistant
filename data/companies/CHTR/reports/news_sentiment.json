@@ -1,0 +1,67 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Chatterbox Technologies IPO: Price Band, Financials, Key Dates, GMP And More",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The article outlines the price band, financial highlights, key dates and grey market premium for Chatterbox Technologies’ IPO."
+    },
+    {
+      "title": "Chatterbox Technologies Limited IPO Opens on September 25, 2025",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "Chatterbox Technologies’ initial public offering formally opened for subscription on September 25, 2025."
+    },
+    {
+      "title": "Chatterbox Technologies set to go public",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The article reports that Chatterbox Technologies is proceeding with plans to list its shares via an IPO."
+    },
+    {
+      "title": "Chatterbox Technologies set to go public",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "This is a duplicate report noting Chatterbox Technologies’ plan to go public."
+    },
+    {
+      "title": "Chatterbox IPO: Check GMP, subscription status, other details of BSE SME IPO in 10 points",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article tracks grey market premium and subscription data for Chatterbox Technologies’ BSE SME IPO."
+    },
+    {
+      "title": "Chatterbox Technologies IPO Allotment Status Finalised Sept 30",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "Chatterbox Technologies’ IPO allotment process was completed and finalised on September 30, 2025."
+    },
+    {
+      "title": "QYOU Media Subsidiary Chatterbox Technologies Reports Record Results",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Chatterbox Technologies reported record financial results, as announced by parent QYOU Media."
+    }
+  ],
+  "key_themes": [
+    "IPO and public market listing",
+    "Completion of IPO allotment",
+    "Record financial performance"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Mint IPO GMP and subscription status article — focuses on grey market premium and demand indicators, which are market opinions rather than confirmed company fundamentals."
+  ],
+  "summary": "The news flow is dominated by confirmed IPO-related milestones, including the opening of the issue and completion of allotment, which are neutral structural events for the investment thesis. The most material development is the announcement of record results by Chatterbox Technologies, a high‑weight positive signal indicating strong operating performance. There are no reported regulatory actions, management changes, or contract wins. Overall sentiment is positive, driven primarily by confirmed financial performance rather than market speculation."
+}

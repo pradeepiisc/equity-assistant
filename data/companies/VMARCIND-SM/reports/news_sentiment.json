@@ -1,0 +1,70 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Sebi lifts trading curbs on an individual in V Marc India IPO case",
+      "type": "regulatory",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "SEBI removed trading restrictions imposed earlier on an individual involved in the V Marc India IPO case, with no direct operational impact on the company."
+    },
+    {
+      "title": "After Leaping 25% V-MARC India Limited Shares Are Not Flying Under The Radar",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article discusses recent share price appreciation and valuation observations without reporting any new company-specific events."
+    },
+    {
+      "title": "Tracking Ashish Kacholia? Latest updates show 2 fresh buys, 1 renewed bet and 2 partial exits",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The piece tracks portfolio moves of investor Ashish Kacholia, mentioning V Marc India as part of market activity, not a company action."
+    },
+    {
+      "title": "V Marc India Share Price Hits 52-Week High on 221% Profit Surge in H1FY26",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "V Marc India reported a 221% year-on-year profit increase in H1FY26, driving the stock to a 52-week high."
+    },
+    {
+      "title": "V-Marc India Plans ₹100-125 Crore Investment for Manufacturing Capacity Expansion in Haridwar",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company announced plans to invest ₹100–125 crore to expand manufacturing capacity at its Haridwar facility."
+    }
+  ],
+  "key_themes": [
+    "strong profit growth",
+    "manufacturing capacity expansion",
+    "capital expenditure commitment",
+    "regulatory overhang easing"
+  ],
+  "regulatory_mentions": [
+    {
+      "topic": "SEBI action related to V Marc India IPO case",
+      "implication": "Removal of trading curbs on an individual reduces residual regulatory overhang but does not alter company operations.",
+      "source_hint": "Business Standard, Oct 7 2025"
+    }
+  ],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Rising demand for consumer electrical products in India",
+    "Capacity expansion supporting growth in domestic manufacturing"
+  ],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    {
+      "item": "Simplywall.st article on share price surge",
+      "reason": "Market commentary and valuation discussion with no confirmed company event."
+    },
+    {
+      "item": "Economic Times article tracking Ashish Kacholia’s portfolio",
+      "reason": "Investor activity coverage, not a company-driven development."
+    }
+  ],
+  "summary": "Recent news flow for V Marc India Ltd is driven by confirmed positive company events. The company delivered a sharp 221% profit surge in H1FY26 and announced a sizeable ₹100–125 crore capex plan to expand manufacturing capacity in Haridwar, both of which strengthen the growth thesis. Regulatory news relates only to an individual from the IPO case and does not affect operations. Overall, the news is skewed toward tangible business progress rather than analyst opinion."
+}

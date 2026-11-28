@@ -1,0 +1,33 @@
+{
+  "growth_bucket": "medium",
+  "growth_score": 6,
+  "trajectory": "steady",
+  "bottom_line_outlook": "improving",
+  "revenue_growth_signal": "Revenue growth appears steady-to-moderate, driven by scale-up in dry milling capacity and gradual expansion in exports, with no evidence yet of sharp acceleration.",
+  "margin_signal": "Margins are likely stable to slightly improving due to operating leverage from higher capacity utilization and automation, though exposed to raw maize price volatility.",
+  "visibility_signal": "Growth visibility is moderate, anchored in installed capacity of ~350 TPD with an additional ~40 TPD under addition, but without disclosed order book or long-term contracts.",
+  "management_confidence": "medium",
+  "guidance_track_record": "no_data",
+  "key_growth_drivers": [
+    "Incremental capacity addition in dry corn milling",
+    "Export market penetration for broken maize and corn grits",
+    "Automation and quality certifications enabling higher throughput and consistency"
+  ],
+  "key_risks": [
+    "Volatility in corn procurement prices impacting gross margins",
+    "Limited public disclosure on demand visibility and customer concentration",
+    "Execution risk in scaling new capacity without margin dilution"
+  ],
+  "sector_tailwinds": [
+    "Rising demand for corn-based ingredients in food processing and snacks",
+    "Export opportunities for non-GMO Indian maize products"
+  ],
+  "red_flags": [],
+  "screener_insights_summary": "Screener insights confirm meaningful installed capacity and track operational metrics like utilization and export mix, but underlying numeric values are not publicly visible, limiting trend assessment.",
+  "overall_summary": "TBI Corn’s growth trajectory appears steady rather than accelerating, supported by incremental capacity expansion and gradual export penetration. Bottom-line outlook is modestly improving on expected operating leverage from automation and higher throughput, but remains sensitive to raw material costs. Absence of quantified guidance, order book data, or historical margin trends constrains conviction on earnings acceleration. The key catalyst is successful ramp-up of added capacity, while the key risk is margin pressure from commodity price swings.",
+  "data_quality": "thin",
+  "data_sources_used": [
+    "ppts",
+    "screener_insights"
+  ]
+}

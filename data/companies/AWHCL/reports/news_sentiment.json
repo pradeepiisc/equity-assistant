@@ -1,0 +1,55 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Antony Waste Handling Cell shares surge after ₹1,330 crore orders from BMC",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Antony Waste Handling Cell secured confirmed municipal solid waste management orders worth ₹1,330 crore from Brihanmumbai Municipal Corporation (BMC)."
+    },
+    {
+      "title": "Antony Waste Handling Cell Limited shares fly 27% but investors aren't buying for growth",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article discusses valuation and growth perceptions following a sharp share price move without reporting any new company event."
+    },
+    {
+      "title": "Antony Waste Handling Cell Q4 Results: Revenue rises but profit slips YoY",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "In Q4 results, the company reported year-on-year revenue growth but a decline in profits compared to the same period last year."
+    },
+    {
+      "title": "Antony Waste Handling Cell Ltd shows mixed technical signals amid mild momentum shift",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article focuses on technical indicators and short-term price momentum without citing any fundamental company developments."
+    },
+    {
+      "title": "Antony Waste Handling Cell Ltd is rated Sell",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Markets Mojo issued a sell rating based on its analytical model, with no new factual developments about the company."
+    }
+  ],
+  "key_themes": [
+    "large municipal order wins",
+    "revenue growth with margin pressure",
+    "execution of long-term waste management contracts"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "SimplyWall.st growth and valuation commentary — analyst opinion with no confirmed company event",
+    "Markets Mojo mixed technical signals article — technical analysis only, no fundamental news",
+    "Markets Mojo sell rating — brokerage-style opinion without new company developments"
+  ],
+  "summary": "The dominant confirmed news for Antony Waste Handling Cell is the ₹1,330 crore order win from BMC, a materially positive development that strengthens revenue visibility and underpins the long-term business model. Q4 results showed revenue growth but weaker profitability year-on-year, indicating some margin pressure but not operational stress. The remaining news flow is largely composed of analyst opinions and technical commentary, which have been deprioritised. Overall, the news flow is anchored by a significant order win that outweighs the mixed earnings outcome."
+}

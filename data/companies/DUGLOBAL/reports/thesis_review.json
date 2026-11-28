@@ -1,0 +1,93 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The latest quarter (Sep 2025) delivered strong revenue growth (+20% YoY) and a sharp OPM expansion to 26.7%, validating the operating leverage thesis from new MEA-linked contracts. Profitability rebounded materially with PAT of ₹5.98 Cr vs ₹4.11 Cr YoY, despite persistently weak cash conversion. However, high receivables and negative operating cash flow remain unresolved, preventing a thesis upgrade.",
+  "results_assessment": {
+    "quarter": "Sep 2025",
+    "revenue_vs_expectation": "met — revenue ₹30.77 Cr vs ₹25.65 Cr in Sep 2024 (+20% YoY), broadly in line with the FY26E run-rate implied in the thesis",
+    "margin_trend": "expanding — OPM improved to 26.68% vs 18.36% in Sep 2024",
+    "profit_growth_yoy": "PAT up 45% YoY — ₹5.98 Cr in Sep 2025 vs ₹4.11 Cr in Sep 2024; EPS ₹0.84 vs ₹0.58",
+    "profit_growth_qoq": "PAT turned positive QoQ — ₹5.98 Cr vs -₹0.72 Cr in Mar 2025",
+    "surprise_factor": "Positive surprise on margins (OPM at 26.7%) and PAT rebound, offset by no visible improvement in cash flow quality",
+    "commentary": "Operational performance was strong with clear margin expansion driven by scaled ICAC operations. Earnings quality remains mixed due to working-capital drag, but headline numbers support management’s execution narrative."
+  },
+  "annual_metrics": {
+    "roce_trend": "ROCE at 15.2% (FY25) vs ~11.6% in FY24 — improving",
+    "roe_trend": "ROE at 7.66% (FY25) vs ~5.8% in FY24 — modest improvement",
+    "debt_equity": "0.11x (FY25)",
+    "working_capital_days": "Debtor days remain elevated at >200 days; no material YoY improvement",
+    "cash_flow_from_operations": "FY25 CFO -₹18.15 Cr (negative, worsening vs FY24)",
+    "commentary": "Annual profitability ratios improved on higher margins, but balance-sheet efficiency and cash generation remain weak, keeping return metrics suboptimal."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Operationalisation of South Korea and Thailand ICAC contracts",
+        "quarter_promised": "FY25",
+        "status": "delivered",
+        "evidence": "ICACs in Seoul and Thailand operational; reflected in Sep 2025 revenue and margin expansion"
+      },
+      {
+        "promise": "EBITDA margin recovery post-investment phase",
+        "quarter_promised": "H1FY26",
+        "status": "delivered",
+        "evidence": "Consolidated EBITDA margin at 26.7% in H1FY26"
+      }
+    ],
+    "new_developments": [
+      "Pilot deployment of DuVerify platform in Seoul",
+      "Migration to Microsoft Dynamics 365 for operations"
+    ],
+    "red_flags": [
+      "No concrete guidance or timeline on receivable cycle improvement"
+    ],
+    "inconsistencies": [
+      "Strong profitability narrative not matched by operating cash flow improvement"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 54.03% in Mar 2026 vs 53.87% in Sep 2025",
+    "institutional_trend": "neutral to mildly bullish — FII holding increased to 11.77% from 10.17%",
+    "anchor_activity": "Partial trimming by Legends Global Opportunities; new entry by Radiant Global Fund",
+    "overall_signal": "Smart money positioning is mixed but no broad-based institutional exit is visible."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "EBITDA margin sustains above 25% with scaled international operations",
+      "Revenue growth supported by multi-year MEA contracts"
+    ],
+    "at_risk_assumptions": [
+      "Gradual improvement in debtor days and cash conversion"
+    ],
+    "new_positives": [
+      "Faster-than-expected margin expansion in Sep 2025 quarter"
+    ],
+    "new_negatives": [
+      "Operating cash flow remains deeply negative despite profit growth"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "updated_conviction": {
+    "score": "6",
+    "previous_action_recommendation": "Reduce",
+    "updated_action": "Hold",
+    "action_rationale": "Results confirm strong execution and margin recovery, but the core valuation and cash-flow concerns remain unresolved. At ₹41.3, the stock trades within the lower band of assessed fair value, justifying holding rather than trimming or adding.",
+    "price_levels": {
+      "add_below": "₹32",
+      "trim_above": "₹58",
+      "stop_loss": "₹26"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue growth to remain in the high-teens to 20% YoY range with EBITDA margins sustained near 25–27%",
+    "key_monitorables": [
+      "Debtor days trending below 180",
+      "Operating cash flow turning positive in a quarter",
+      "Any disclosure on renewal/pricing of MEA contracts"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of positive operating cash flow with margins >25%",
+    "thesis_downgrade_trigger": "Margin compression below 20% or continued receivables stretch beyond FY27"
+  },
+  "one_line_summary": "Sep 2025 results delivered strong margins and profit growth; thesis intact but capped by weak cash flows — hold and add only on deep dips."
+}

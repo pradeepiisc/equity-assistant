@@ -1,0 +1,34 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "No explicit peer valuation data has been provided, limiting direct comparison. On a standalone basis, Suryoday trades at ~22x P/E with sub-7% ROE, which does not suggest clear undervaluation. Valuation appears to factor in recovery but not strong profitability yet."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available (no peers specified)",
+    "earnings_growth_rank": "not available (no peers specified)",
+    "commentary": "Suryoday has delivered strong top-line expansion over the long term, with revenue growing from ₹1,184 Cr in FY23 to ₹2,029 Cr TTM. However, earnings growth has been volatile, including losses in FY22 and pressure again in recent quarters, tempering the quality of growth."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available (no peers specified)",
+    "pat_margin_rank": "not available (no peers specified)",
+    "roe_rank": "not available (no peers specified)",
+    "commentary": "Profitability remains weak, with ROE at ~6% and inconsistent financing margins, including negative margins in recent quarters. Rising NPAs (GNPA 6.7%, NNPA 4.35% as of Dec-25) point to stressed operating efficiency versus what would typically be expected from stronger peers."
+  },
+  "competitive_position": {
+    "moat_assessment": "weak moat",
+    "key_differentiators": [
+      "Focused presence in microfinance and underserved retail segments",
+      "Rapid deposit growth since SFB transition",
+      "High operating leverage potential if asset quality stabilizes"
+    ],
+    "threats_from_peers": [
+      "Better-capitalized SFBs and private banks with stronger ROE",
+      "Peers with lower NPAs and more stable margins",
+      "Intensifying competition in microfinance and small-ticket lending"
+    ]
+  },
+  "summary": "In the absence of peer data, Suryoday’s positioning must be judged on absolute metrics. While revenue growth and balance sheet expansion are positives, weak and volatile profitability, low ROE, and elevated NPAs remain key concerns. The current valuation does not appear cheap enough to fully offset these risks. Investors may prefer peers with stronger asset quality and consistent returns unless Suryoday demonstrates sustained improvement in margins and credit costs."
+}

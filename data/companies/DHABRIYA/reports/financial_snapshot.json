@@ -1,0 +1,38 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~22% CAGR over FY21–FY25",
+    "commentary": "Revenue has accelerated meaningfully post-FY21, rising from ₹106 Cr to ₹235 Cr in FY25 with continued growth in TTM. Growth appears largely organic, supported by improving quarterly run-rates rather than one-off spikes. Sales momentum has been consistent over the last 8–10 quarters."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "expanding",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "19%",
+    "commentary": "Operating margins have structurally improved from ~10–13% during FY19–FY22 to ~16% in FY25 and ~19–21% in recent quarters. Margin expansion is visible across EBITDA and PAT, indicating operating leverage and better cost control rather than reliance on other income."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.48",
+    "assessment": "manageable",
+    "commentary": "Borrowings of ~₹55 Cr are moderate relative to net worth of ~₹114 Cr, keeping leverage under control. Interest costs are stable and well covered by operating profits, with improving EBITDA providing further cushion."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "positive and stable",
+    "fcf_generation": "moderate",
+    "commentary": "Operating cash flows are consistently positive but uneven, reflecting working capital intensity. Cash conversion cycle remains long (~180 days in FY25), which limits free cash flow despite higher reported profits."
+  },
+  "key_ratios": {
+    "pe_ratio": "13.0",
+    "pb_ratio": "~3.1",
+    "roe": "19.8%",
+    "roce": "20.4%",
+    "debt_to_equity": "~0.48",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "High and persistent working capital cycle (cash conversion cycle ~180 days)",
+    "Inventory days remain elevated despite revenue growth",
+    "Operating cash flow volatility relative to profit growth"
+  ],
+  "summary": "Dhabriya Polywood is in a clear growth phase, with strong revenue acceleration and visible margin expansion over the last 3–4 years. Return ratios (ROE/ROCE ~20%) are healthy and leverage remains manageable, indicating sound balance sheet strength. The key concern lies in working capital intensity, which constrains free cash flow despite rising profits. Overall, the financial trajectory is improving, but sustained cash conversion improvement will be critical for long-term value creation."
+}

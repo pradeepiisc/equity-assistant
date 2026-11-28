@@ -1,0 +1,199 @@
+{
+  "investment_thesis": "Zelio E-Mobility Ltd is an early-stage, high-growth EV OEM focused on the slow-speed 2W and emerging 3W segments, with a differentiated Bharat-centric positioning built around affordability, dealer-led distribution, and non-subsidy demand (H1FY26 transcript). The company delivered ~80% YoY revenue growth to ₹134.8 Cr in H1 FY26 and guided FY26 revenue of ₹260–280 Cr and FY27 of ₹400–450 Cr, implying a 50%+ CAGR over the next two years (H1FY26). Earnings growth is supported by stable ~12–13% EBITDA margins in 2W and expected improvement in 3W margins to 7–8% post in-house fabrication (H1FY26). Zelio’s moat lies in its early scale in a fragmented slow-speed EV market, 300+ dealer network, and backward integration via Zelio Auto Components (H1FY26). However, the growth story is tempered by weak cash flow conversion (FY25 OCF/PAT -0.28) and aggressive, aspirational guidance with limited numerical precision (financial_snapshot, H1FY26). At ~₹497, the stock trades near base fair value (₹530) on FY27 earnings, suggesting growth is partly priced in but not fully derailed, warranting an Accumulate stance rather than aggressive buying (valuation_agent).",
+  "industry_and_market_position": {
+    "industry_overview": "India’s slow-speed electric 2W market is expected to grow at ~30% CAGR, reaching ~17.5 lakh units by FY28, driven by rural and Tier 2/3 mobility demand, low running costs, and minimal regulatory friction (H1FY26). Policy tailwinds include Make in India and EV adoption thrust, though slow-speed EVs do not benefit from PLI incentives (H1FY26). Key headwinds include commoditization risk and potential entry of large OEMs.",
+    "company_position": "Zelio holds ~4–5% market share in slow-speed E-2W, positioning itself as one of the few organized branded players in a fragmented market (H1FY26). Its competitive advantage stems from affordability (ASP ₹40–45k), zero subsidy reliance, and expanding dealer footprint (300+ dealers).",
+    "export_and_global": "Primarily domestic; management has not articulated any export strategy to date (H1FY26).",
+    "competitive_threats": "Large OEMs (Hero, TVS, Bajaj) could enter the segment with superior capital and brand strength (H1FY26). Chinese component dependence (~70% imports) exposes Zelio to cost volatility and supply risks. Pricing pressure may intensify as products commoditize."
+  },
+  "forward_revenue_path": {
+    "fy_current": {
+      "period": "FY26E",
+      "revenue_cr": 270,
+      "basis": "Management guidance of ₹260–280 Cr based on H1 FY26 run-rate of ₹134.8 Cr (H1FY26 transcript)."
+    },
+    "fy_next": {
+      "period": "FY27E",
+      "revenue_cr": 400,
+      "basis": "Capacity expansion (Odisha, Patan) and unit target of ~1 lakh, per management guidance (H1FY26)."
+    },
+    "fy_next2": {
+      "period": "FY28E",
+      "revenue_cr": null,
+      "basis": "No explicit revenue guidance beyond FY27 provided."
+    },
+    "earnings_trajectory": "EBITDA margins are expected to remain stable at ~12–13% in 2W, with incremental improvement as scale offsets logistics and sourcing costs (H1FY26). PAT growth should broadly track revenue growth, but cash earnings may lag due to working capital intensity (financial_snapshot).",
+    "key_assumptions": [
+      "FY27 revenue reaches ₹400 Cr as per guidance (H1FY26).",
+      "EBITDA margin sustains at ~12% despite competitive pricing (H1FY26).",
+      "No major equity dilution; share count remains ~2.1 Cr (valuation_agent).",
+      "Capacity expansion commissioned broadly on schedule (H1FY26)."
+    ],
+    "risk_to_estimates": "Delays in plant commissioning or slower dealer-led demand could push revenue below guidance. Persistent working capital stress could constrain growth funding (financial_snapshot)."
+  },
+  "sector_kpi_dashboard": [
+    {
+      "metric": "Revenue Growth YoY",
+      "value": "80% (H1 FY26)",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Confirms strong demand traction from a low base (H1FY26)."
+    },
+    {
+      "metric": "EBITDA Margin",
+      "value": "12–13%",
+      "assessment": "adequate",
+      "trend": "stable",
+      "comment": "Margins holding despite scale-up, but no operating leverage yet (H1FY26, financial_snapshot)."
+    },
+    {
+      "metric": "ROCE",
+      "value": "~52%",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "High capital efficiency, though partly inflated by small equity base (financial_snapshot)."
+    },
+    {
+      "metric": "Operating Cash Flow / PAT",
+      "value": "-0.28 (FY25)",
+      "assessment": "weak",
+      "trend": "declining",
+      "comment": "Weak cash conversion undermines quality of earnings (financial_snapshot)."
+    },
+    {
+      "metric": "Net Debt / Equity",
+      "value": "0.70",
+      "assessment": "adequate",
+      "trend": "stable",
+      "comment": "Leverage manageable but rising to fund growth (financial_snapshot)."
+    },
+    {
+      "metric": "Dealer Network",
+      "value": "300+ dealers",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Supports retail-led demand visibility (H1FY26)."
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Weak cash flow conversion",
+      "detail": "Operating cash flow has been negative despite reported profitability, with OCF/PAT at -0.28 in FY25, indicating working capital strain.",
+      "severity": "high",
+      "source": "financial_snapshot FY25",
+      "mitigation": "Management expects scale and localization to improve working capital efficiency (H1FY26)."
+    },
+    {
+      "risk": "Execution risk in capacity expansion",
+      "detail": "Aggressive timelines for Odisha and Patan plants may strain execution and utilization assumptions.",
+      "severity": "medium",
+      "source": "transcript_analysis H1FY26",
+      "mitigation": "Low capex (<₹3 Cr for Odisha) reduces financial risk (H1FY26)."
+    },
+    {
+      "risk": "Institutional exit",
+      "detail": "Sharp exit by FIIs and DIIs (FII holding down to 0.09%, DII to 2.13%) signals waning institutional confidence.",
+      "severity": "medium",
+      "source": "shareholding_analysis Mar 2026",
+      "mitigation": "Promoter holding remains high at 72.77%; select investors like Mukul Agrawal increased stake."
+    },
+    {
+      "risk": "Competitive entry by large OEMs",
+      "detail": "Potential entry of Hero/TVS/Bajaj could compress margins and market share.",
+      "severity": "medium",
+      "source": "transcript_analysis H1FY26",
+      "mitigation": "Focus on slow-speed niche and dealer relationships."
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Odisha plant commissioning",
+      "detail": "Operationalization could reduce logistics costs and support FY27 volume ramp-up.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "H1FY26 transcript"
+    },
+    {
+      "catalyst": "3W in-house fabrication",
+      "detail": "Patan plant could lift 3W EBITDA margins from low single digits to 7–8%.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "H1FY26 transcript"
+    },
+    {
+      "catalyst": "Cash flow improvement",
+      "detail": "Any visible improvement in OCF would materially rerate valuation confidence.",
+      "timeline": "near-term (0–3 months)",
+      "probability": "low",
+      "source": "financial_snapshot"
+    }
+  ],
+  "technical_position": {
+    "price_vs_50dma": "DMA data not available — run daily portfolio report to compute",
+    "price_vs_200dma": "DMA data not available — run daily portfolio report to compute",
+    "dma_crossover": "not available",
+    "momentum_assessment": "Technical indicators are unavailable; timing decisions should rely on fundamentals and valuation.",
+    "price_vs_52w": "Not available from provided data"
+  },
+  "decision_framework": {
+    "invest_more_triggers": [
+      "Price falls below ₹450 with no deterioration in growth or margins (valuation_agent).",
+      "Quarterly revenue run-rate exceeds ₹150 Cr, confirming acceleration (H1FY26 guidance).",
+      "Positive operating cash flow reported for a quarter."
+    ],
+    "stay_invested_reasons": [
+      "Management-guided revenue visibility to ₹400 Cr by FY27 (H1FY26).",
+      "Stable EBITDA margins despite rapid scale-up (financial_snapshot).",
+      "High promoter ownership unchanged at 72.77% (shareholding_analysis)."
+    ],
+    "partial_exit_triggers": [
+      "EBITDA margin drops below 10% for two consecutive quarters.",
+      "FY26 revenue misses guidance by >15%.",
+      "Price exceeds ₹680 without earnings upgrade (valuation_agent)."
+    ],
+    "complete_exit_triggers": [
+      "Promoter stake reduction.",
+      "Revenue miss >25% vs guidance.",
+      "Adverse governance event or auditor qualification."
+    ]
+  },
+  "monitoring_triggers": [
+    "Quarterly revenue vs ₹260–280 Cr FY26 guidance.",
+    "EBITDA margin trend vs 12% baseline.",
+    "Operating cash flow turning positive.",
+    "Net debt/equity exceeding 1.0.",
+    "Dealer count growth beyond 300+.",
+    "Progress updates on Odisha and Patan plants.",
+    "Institutional shareholding reversal."
+  ],
+  "overall_rating": "Accumulate",
+  "action_recommendation": "Hold existing positions and accumulate on dips below ₹450. Avoid aggressive buying at current levels (~₹497). Add meaningfully if cash flow shows improvement or revenue beats guidance. Start trimming above ₹650–680 if fundamentals do not upgrade. Reassess thesis if FY26 revenue or margins materially undershoot guidance.",
+  "fair_value_summary": "Fair value range ₹380–685 with base case around ₹530, derived using forward P/E and EV/EBITDA on FY27 estimates (valuation_agent).",
+  "transcript_evidence_map": [
+    {
+      "conclusion": "Strong revenue growth trajectory",
+      "supporting_evidence": "FY26 revenue guidance ₹260–280 Cr; H1 FY26 revenue ₹134.8 Cr",
+      "quarter_source": "H1FY26 transcript"
+    },
+    {
+      "conclusion": "Stable EBITDA margins",
+      "supporting_evidence": "Management commentary on ~13% 2W EBITDA margin",
+      "quarter_source": "H1FY26 transcript"
+    },
+    {
+      "conclusion": "Execution risk in expansion",
+      "supporting_evidence": "Aggressive timelines for Odisha and Patan plants",
+      "quarter_source": "H1FY26 transcript"
+    },
+    {
+      "conclusion": "Weak cash flow quality",
+      "supporting_evidence": "OCF/PAT -0.28 in FY25",
+      "quarter_source": "financial_snapshot FY25"
+    },
+    {
+      "conclusion": "Promoter confidence intact",
+      "supporting_evidence": "Promoter holding stable at 72.77%",
+      "quarter_source": "shareholding_analysis Mar 2026"
+    }
+  ]
+}

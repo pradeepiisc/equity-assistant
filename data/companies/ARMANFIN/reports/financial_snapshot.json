@@ -1,0 +1,40 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~27% 5-year CAGR; ~15% 3-year CAGR",
+    "commentary": "Revenue has compounded strongly over the long term, rising from ₹214 Cr in FY20 to ₹646 Cr in FY26 despite a dip in FY26. Growth has been largely organic, driven by loan book expansion typical of an NBFC. However, quarterly volatility and a YoY decline in FY26 indicate growth is becoming less consistent."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "compressing",
+    "ebitda_margin_direction": "compressing",
+    "pat_margin_direction": "compressing",
+    "latest_ebitda_margin": "12%",
+    "commentary": "Financing margins have structurally declined from 25–35% in earlier years to low-teens in FY25–FY26, with some quarters even reporting negative margins. Rising interest costs, higher operating expenses, and credit cost pressures (higher NPAs) are weighing on profitability."
+  },
+  "debt_situation": {
+    "net_debt_equity": "1.90",
+    "assessment": "stretched",
+    "commentary": "Borrowings have risen sharply from ₹721 Cr (FY21) to ₹1,776 Cr (FY26), pushing D/E to 1.9. Interest coverage is weak at 1.38x, leaving limited buffer against earnings volatility. While liquidity appears high, leverage materially constrains financial flexibility."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "weak",
+    "commentary": "Operating cash flows have been negative in most years due to loan book expansion and working capital absorption, despite reported profits. FY25 saw a one-off improvement, but cumulative free cash flow remains negative, indicating profits are not consistently backed by cash."
+  },
+  "key_ratios": {
+    "pe_ratio": "31.3",
+    "pb_ratio": "~1.9",
+    "roe": "6.26%",
+    "roce": "11.7%",
+    "debt_to_equity": "1.90",
+    "current_ratio": "5.05"
+  },
+  "red_flags": [
+    "Sharp increase in leverage with D/E at 1.9 and low interest coverage (1.38x)",
+    "Highly volatile quarterly profits, including loss-making quarters in FY25",
+    "Sustained negative operating and free cash flows over multiple years",
+    "Declining ROE from 30%+ in FY24 to ~6% in FY25–FY26",
+    "Rising Gross and Net NPA ratios since FY24"
+  ],
+  "summary": "Arman Financial has delivered strong long-term revenue growth, but recent performance shows slowing momentum and elevated volatility. Profitability has deteriorated meaningfully, with compressed margins, low ROE, and uneven quarterly earnings. High leverage and weak interest coverage increase balance sheet risk despite a high current ratio. Investors should closely watch asset quality trends, margin recovery, and cash flow normalization before taking a constructive view."
+}

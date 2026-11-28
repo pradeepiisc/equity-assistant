@@ -1,0 +1,81 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "While revenues and margins remain broadly stable, the core investment thesis is weakening due to persistent negative operating cash flows (FY25 CFO -₹8 Cr), worsening cash conversion cycle (287 days vs 250 days in FY24), and lack of quarterly profit growth. The latest quarter (Sep 2025) shows flat YoY and QoQ profitability, indicating growth has stalled. Institutional shareholding has declined sequentially, reducing external conviction support.",
+  "results_assessment": {
+    "quarter": "Sep 2025",
+    "revenue_vs_expectation": "met — Sales ₹76 Cr vs ₹73 Cr in Sep 2024 (~4.1% YoY growth)",
+    "margin_trend": "stable — OPM 15% in Sep 2025 vs 13% in Sep 2024",
+    "profit_growth_yoy": "Flat — Net Profit ₹6 Cr in Sep 2025 vs ₹6 Cr in Sep 2024; EPS ₹5.67 vs ₹4.99",
+    "profit_growth_qoq": "Flat — Net Profit ₹6 Cr vs ₹6 Cr in Mar 2025; EPS ₹5.67 vs ₹5.48",
+    "surprise_factor": "No positive surprise; earnings stagnation despite revenue growth",
+    "commentary": "Quarterly performance was operationally steady but lacked earnings leverage. Revenue growth did not translate into higher profits, highlighting margin ceiling and working capital drag."
+  },
+  "annual_metrics": {
+    "roce_trend": "Declining — FY25 ROCE 20.8% vs FY24 ~33%",
+    "roe_trend": "Stable — FY25 ROE 20.0% vs FY24 ~27%",
+    "debt_equity": "0.34",
+    "working_capital_days": "Deteriorated — 287 days in FY25 vs 250 days in FY24",
+    "cash_flow_from_operations": "Negative — FY25 CFO -₹8 Cr vs -₹5 Cr in FY24",
+    "commentary": "Annual return ratios remain healthy but are trending down, while balance sheet stress is evident through rising working capital intensity and sustained negative operating cash flows."
+  },
+  "management_consistency": {
+    "guidance_delivery": "no_prior_guidance",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [],
+    "new_developments": [
+      "Order book disclosed at ₹79.17 Cr in H1 FY26, above the ₹35 Cr monitoring threshold"
+    ],
+    "red_flags": [
+      "No commentary on working capital correction despite worsening CCC",
+      "No explicit margin or cash flow guidance"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 73.76%",
+    "institutional_trend": "bearish — DII holding fell from 4.67% (Sep 2025) to 3.45% (Mar 2026); FIIs exited",
+    "anchor_activity": "India Equity Fund 1 reduced stake from 4.09% to 2.84%",
+    "overall_signal": "Institutional investors are trimming exposure, signalling reduced near-term confidence."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Order book remains strong at ~₹79 Cr, well above ₹35 Cr threshold",
+      "Operating margins holding in mid-teens range"
+    ],
+    "at_risk_assumptions": [
+      "Operating cash flow turnaround",
+      "Working capital efficiency improvement"
+    ],
+    "new_positives": [
+      "Valuation compression — P/E down to 12.7, EV/EBITDA 8.2"
+    ],
+    "new_negatives": [
+      "Stalled profit growth on both YoY and QoQ basis",
+      "Rising CWIP and inventory without cash flow support",
+      "Institutional selling pressure"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": "5",
+    "previous_action_recommendation": "Accumulate on dips",
+    "updated_action": "Watch",
+    "action_rationale": "Despite reasonable valuations and a healthy order book, the lack of earnings momentum and continued cash flow stress warrant caution. Without evidence of working capital correction or profit acceleration, incremental capital deployment is not justified.",
+    "price_levels": {
+      "add_below": "₹120",
+      "trim_above": "₹200",
+      "stop_loss": "₹105"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue likely to remain stable supported by order book, but margins and profits expected to stay range-bound unless execution improves.",
+    "key_monitorables": [
+      "Operating cash flow turning positive (FY basis)",
+      "Working capital days below 220",
+      "Sustained quarterly PAT growth >10% YoY"
+    ],
+    "thesis_upgrade_trigger": "Clear evidence of cash flow turnaround with stable margins and renewed institutional accumulation",
+    "thesis_downgrade_trigger": "Further deterioration in cash flows or decline in order book below ₹35 Cr"
+  },
+  "one_line_summary": "Stable revenues but flat profits and worsening cash flows weaken the thesis — stay on watch, avoid adding until cash flow improves."
+}

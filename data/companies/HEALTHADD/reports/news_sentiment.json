@@ -1,0 +1,55 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Healthium Medtech appoints Vinod T. Varghese as Group CHRO",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "Healthium Medtech appointed Vinod T. Varghese as its Group Chief Human Resources Officer to lead people and culture initiatives."
+    },
+    {
+      "title": "Healthium Medtech acquires stake in Paramount Surgimed to expand surgical consumables business",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Healthium Medtech announced the acquisition of a stake in Paramount Surgimed to strengthen and expand its surgical consumables portfolio."
+    },
+    {
+      "title": "Healthium Medtech acquires controlling stake in Paramount Surgimed",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Healthium Medtech acquired a controlling stake in Paramount Surgimed, gaining management control of the surgical consumables manufacturer."
+    },
+    {
+      "title": "Healthium Medtech acquires controlling stake in Paramount Surgimed",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Healthium Medtech confirmed the acquisition of a controlling stake in Paramount Surgimed as part of its inorganic growth strategy."
+    },
+    {
+      "title": "Healthium Medtech doubles output with new Sri City facility",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Healthium Medtech commissioned a new manufacturing facility at Sri City, resulting in a doubling of its production capacity."
+    }
+  ],
+  "key_themes": [
+    "inorganic expansion through acquisition",
+    "capacity expansion",
+    "scale-up in surgical consumables",
+    "organizational leadership strengthening"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Rising demand for surgical consumables and medical devices",
+    "Capacity expansion supporting higher domestic and export supply"
+  ],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [],
+  "summary": "The recent news flow for Healthium Medtech is driven by confirmed, high-impact company events rather than analyst commentary. The acquisition of a controlling stake in Paramount Surgimed strengthens Healthium’s surgical consumables portfolio and signals a clear inorganic growth strategy. Additionally, commissioning the Sri City facility and doubling output materially enhances manufacturing capacity. Overall, the developments point to expansion-led growth with positive implications for scale and market reach."
+}

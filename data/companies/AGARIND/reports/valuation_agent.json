@@ -1,0 +1,84 @@
+{
+  "engine": "deterministic_v1",
+  "generated_at": "2026-03-02T09:12:58",
+  "fair_value_low": 511,
+  "fair_value_high": 852,
+  "fair_value_base": 681,
+  "current_price": 551,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 54.6,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "model_used": "pe",
+    "multiple_range_applied": "P/E 12.0x–20.0x on EPS(TTM)×(1+9%)",
+    "market_cap_cr": 824.0,
+    "ttm_sales_cr": 2070.0,
+    "ttm_operating_profit_cr": 138.0,
+    "ttm_net_profit_cr": 58.0,
+    "ttm_eps": 39.02,
+    "stock_pe": 14.1,
+    "book_value": 439.0,
+    "high_52w": 1103.0,
+    "low_52w": 539.0
+  },
+  "reasoning": {
+    "quantitative": [
+      "Model used: pe",
+      "52W high/low: ₹1103 / ₹539",
+      "Price vs 52W: 50.0% below high, 2.2% above low",
+      "TTM Sales: ₹2070 Cr",
+      "TTM Operating Profit: ₹138 Cr (OPM ~6.7%)",
+      "TTM Net Profit: ₹58 Cr",
+      "Current Stock P/E: 14.1x",
+      "TTM EPS: ₹39.02; Forward EPS assumption: ₹42.58 (growth 9%)",
+      "Multiple range applied: P/E 12.0x–20.0x on EPS(TTM)×(1+9%)"
+    ],
+    "qualitative": [
+      "Business: (scrape only) | Output industries: Unclassified"
+    ],
+    "sources": [
+      "financials/*.txt (Screener) for numeric inputs",
+      "master_report.md (if present) for qualitative thesis/catalysts/risks"
+    ]
+  },
+  "key_assumptions": [
+    "Forward growth assumption: 9% applied only where EPS is used.",
+    "EV approximated as Market Cap (net debt not derived from Screener text in this deterministic engine).",
+    "Operating Profit used as EBITDA proxy when EV/EBITDA is used."
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 852,
+      "probability": "30%",
+      "description": "Upper-end multiple applied."
+    },
+    {
+      "name": "Base",
+      "fair_value": 681,
+      "probability": "50%",
+      "description": "Mid multiple applied."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 511,
+      "probability": "20%",
+      "description": "Lower-end multiple applied."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Sector multiple compression in a risk-off market.",
+    "Forward growth assumption may not match company-specific reality."
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Price trades below fair value low.",
+      "Fundamentals remain intact (no major margin/ROE deterioration)."
+    ],
+    "exit": [
+      "Price trades materially above fair value high.",
+      "Thesis breaks (earnings downgrade / governance issues)."
+    ]
+  }
+}

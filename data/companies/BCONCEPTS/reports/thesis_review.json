@@ -1,0 +1,127 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "While the core recovery thesis (20%+ revenue growth and brand scaling) remains visible, the latest quarter shows margin volatility and weak profit delivery, directly pressuring the margin-recovery leg of the thesis. Q3 FY26 delivered strong 22.8% YoY revenue growth, but OPM fell to 7.36% and PAT declined YoY, indicating that manufacturing benefits are not yet flowing through. High leverage (D/E 2.39x, interest coverage 1.16x) and continued negative cash flows keep balance-sheet risk elevated, weakening near-term conviction.",
+  "results_assessment": {
+    "quarter": "Dec 2025 (Q3 FY26)",
+    "revenue_vs_expectation": "met — revenue ₹88.33 Cr vs ₹71.94 Cr in Dec 2024 (+22.8% YoY), in line with management’s guided 20–25% growth trajectory",
+    "margin_trend": "compressing — OPM declined to 7.36% vs 10.48% in Dec 2024 and 11.27% in Sep 2025",
+    "profit_growth_yoy": "Net profit declined YoY — ₹0.64 Cr in Dec 2025 vs ₹0.86 Cr in Dec 2024 (‑26% YoY); EPS ₹0.51 vs ₹0.77",
+    "profit_growth_qoq": "Sharp decline QoQ — PAT ₹0.64 Cr vs ₹2.34 Cr in Sep 2025; EPS ₹0.51 vs ₹1.87",
+    "surprise_factor": "Negative — despite strong revenue growth, margins and profits fell materially due to higher interest, depreciation, and operating cost absorption",
+    "commentary": "Top-line momentum remains intact, but earnings quality disappointed. The quarter highlights execution risk in translating scale and in-house manufacturing into stable margins, which was a key pillar of the investment thesis."
+  },
+  "annual_metrics": {
+    "roce_trend": "Declined — FY25 ROCE ~11% vs FY24 ~24% (annual)",
+    "roe_trend": "Declined — FY25 ROE ~7.2% vs FY24 ~10%+",
+    "debt_equity": "2.39x (FY25/FY26 TTM)",
+    "working_capital_days": "Elevated — CCC increased to ~191 days in FY25 vs ~140 days in FY24",
+    "cash_flow_from_operations": "Negative — FY25 CFO ₹‑3 Cr, same as FY24, indicating weak cash conversion",
+    "commentary": "Annual metrics confirm stress on returns and cash flows despite revenue scale-up, validating balance-sheet risk flagged in the original thesis."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Deliver 20–25% revenue growth post pricing correction",
+        "quarter_promised": "Q1–Q2 FY26",
+        "status": "delivered",
+        "evidence": "Q3 FY26 revenue grew 22.8% YoY"
+      },
+      {
+        "promise": "EBITDA margin recovery driven by in-house manufacturing",
+        "quarter_promised": "FY26–FY27",
+        "status": "delayed",
+        "evidence": "OPM fell to 7.36% in Q3 FY26 vs ~10–11% in earlier quarters"
+      }
+    ],
+    "new_developments": [
+      "Juicy Couture scaled to ₹17–18 Cr annualised run-rate by Q3 FY26",
+      "Initial launch of Superdry and Off-White planned in Q4 FY26",
+      "Hard luggage manufacturing running at ~25k–26k units/month capacity"
+    ],
+    "red_flags": [
+      "Management acknowledged sustained competitive pricing pressure",
+      "Working capital expected to remain elevated for multiple seasons"
+    ],
+    "inconsistencies": [
+      "Margin recovery narrative contrasts with actual Q3 margin compression"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 52.11% in Mar 2026",
+    "institutional_trend": "bearish — FII at 0%, DII reduced to 0.24% from >2% in FY24",
+    "anchor_activity": "No new institutional or anchor investor additions",
+    "overall_signal": "Lack of institutional participation continues to cap re-rating potential."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Sustained 20%+ revenue growth post pricing correction",
+      "Successful early scaling of Juicy Couture"
+    ],
+    "at_risk_assumptions": [
+      "Near-term EBITDA margin expansion toward 11%",
+      "Improvement in cash-flow conversion with scale"
+    ],
+    "new_positives": [
+      "Visibility of premium brand traction (Juicy Couture run-rate)",
+      "Upcoming launches of Superdry and Off-White"
+    ],
+    "new_negatives": [
+      "Q3 margin compression despite manufacturing scale-up",
+      "PAT volatility amplified by high leverage and interest costs"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "decreasing_with_floor",
+    "trend_summary": "The stock trades at ₹222, down ~23% vs 200-DMA and ~15% below investor cost, indicating a corrective phase with support near ₹200.",
+    "fundamental_drivers": [
+      {
+        "reason": "Profit and margin disappointment in Q3 FY26",
+        "evidence": "OPM 7.36% and PAT ₹0.64 Cr in Dec 2025",
+        "impact": "bearish"
+      },
+      {
+        "reason": "High leverage and weak interest coverage",
+        "evidence": "Debt/equity 2.39x; interest coverage 1.16x",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Absence of institutional buying",
+        "evidence": "FII 0%, DII 0.24% in Mar 2026",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Turnaround narrative still alive",
+        "evidence": "20%+ revenue growth and new brand launches",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market is pricing in execution risk and balance-sheet stress ahead of the margin recovery that management is guiding but has not yet delivered."
+  },
+  "updated_conviction": {
+    "score": 6,
+    "previous_action_recommendation": "Accumulate on declines, add below ₹200",
+    "updated_action": "Hold",
+    "action_rationale": "Revenue momentum supports the long-term story, but Q3 earnings volatility and leverage risks argue against aggressive adding until margins and cash flows show tangible improvement.",
+    "price_levels": {
+      "add_below": "₹200",
+      "trim_above": "₹300",
+      "stop_loss": "₹180"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Q4 FY26 likely to see continued revenue growth with initial contribution from Superdry and Off-White, but margins may remain volatile due to launch and operating costs.",
+    "key_monitorables": [
+      "EBITDA margin trajectory toward 9–10%+",
+      "Net debt stabilisation and interest coverage >1.5x",
+      "Operating cash flow turning positive"
+    ],
+    "thesis_upgrade_trigger": "Sustained EBITDA margin >10% with positive operating cash flow",
+    "thesis_downgrade_trigger": "Further margin erosion or rise in net debt beyond current levels"
+  },
+  "one_line_summary": "Q3 FY26 delivered strong 23% YoY revenue growth but sharp margin and profit decline; thesis weakens near term — hold and wait for margin and cash-flow confirmation."
+}

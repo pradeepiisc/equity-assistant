@@ -1,0 +1,80 @@
+{
+  "fair_value_low": 560,
+  "fair_value_high": 980,
+  "current_price": 703.9,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 28.5,
+  "valuation_method": "Forward P/E FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "us_revenue_cr": "~300",
+    "us_revenue_pct": "~43%",
+    "anda_pending_count": "N/A (API-focused; files DMFs, not ANDAs)",
+    "complex_anda_count": "N/A",
+    "usfda_status": "EIR Pending (no import alert; operations ongoing)",
+    "india_revenue_cr": "~125",
+    "ebitda_margin_pct": "~34–35%",
+    "rd_spend_pct_revenue": "~3–4% (estimated; not explicitly disclosed)",
+    "net_cash_debt_cr": "~+150 Cr (effectively debt-free)",
+    "biosimilar_pipeline": "None disclosed; no near-term biosimilar optionality",
+    "fy27e_revenue_cr": "~1,000",
+    "fy27e_eps": "₹32–34",
+    "pe_multiple_applied": "18x (base), 22–24x (bull), 15x (bear)"
+  },
+  "key_assumptions": [
+    "Revenue CAGR of ~18–20% over FY25–FY27 driven by scale-up of existing APIs, backward integration, and Ambernath capacity monetization",
+    "EBITDA margin sustains at ~34–35% as regulated market mix improves and raw material volatility normalizes",
+    "No adverse USFDA action; Ambernath facility gradually approved for regulated markets by FY27",
+    "US generics pricing stabilizes (low single-digit erosion) with modest volume growth"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 980,
+      "probability": "30%",
+      "description": "Ambernath facility receives timely regulatory clearance; 3–4 high-value niche APIs scaled in regulated markets; US pricing improves modestly; EBITDA margins sustain >35%. FY27E EPS ~₹34, valued at 24x."
+    },
+    {
+      "name": "Base",
+      "fair_value": 720,
+      "probability": "50%",
+      "description": "Management delivers ~₹1,000 Cr revenue by FY27 with stable margins; gradual regulated-market monetization; no major regulatory surprises. FY27E EPS ~₹32, valued at 18x."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 560,
+      "probability": "20%",
+      "description": "Delay in Ambernath approvals; prolonged US price erosion (~8–10%); growth moderates to low teens; margins slip to ~30–31%. FY27E EPS ~₹28, valued at 15x."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Regulatory delays or adverse observations at Ambernath or Lote facilities impacting regulated-market revenue",
+    "Sharp resurgence in US generic price erosion or customer destocking",
+    "Working-capital stretch and capex overruns constraining free cash flow"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "USFDA inspection closure with EIR and start of regulated supplies from Ambernath",
+      "Evidence of sustained >20% YoY export growth with stable margins"
+    ],
+    "exit": [
+      "Import alert or warning letter from USFDA",
+      "Sustained revenue growth falling below 10% with margin compression below 30%"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY25 EPS ₹23.35; FY27E EPS estimated at ₹32–34 implies ~17–19% CAGR, consistent with management’s ~₹1,000 Cr revenue ambition",
+      "Applying a base 18x FY27E P/E (API-focused, high-margin, debt-free but limited ANDA optionality) yields ~₹720 fair value",
+      "Cross-check: FY27E EBITDA ~₹350 Cr; EV/EBITDA ~14–16x at base valuation, in line with quality API peers"
+    ],
+    "qualitative": [
+      "Strong moat in antihistamine and niche APIs with high backward integration (~75–80%) supports margin resilience",
+      "Clean balance sheet, disciplined management guidance, and consistent execution track record reduce downside risk",
+      "Pipeline optionality is moderate rather than transformational (no ANDA/biosimilar kicker), capping valuation multiples but providing steady compounding visibility"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-11T10:41:23",
+  "sector_prompt_used": "pharma"
+}

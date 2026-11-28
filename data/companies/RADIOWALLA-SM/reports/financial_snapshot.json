@@ -1,0 +1,40 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~15% CAGR over FY20–FY25",
+    "commentary": "Revenue has more than doubled from ₹9.8 Cr in FY20 to ₹20.5 Cr in FY25, indicating strong growth off a small base. Growth appears largely organic, with steady scale-up post FY21 disruption. However, quarterly revenues show some lumpiness, suggesting dependence on project/order timing."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "compressing",
+    "pat_margin_direction": "compressing",
+    "latest_ebitda_margin": "7.95%",
+    "commentary": "Operating margins expanded steadily till FY24 (13.2%) but compressed sharply in FY25 and TTM (~8%), indicating rising cost pressures or operating deleverage. PAT margins are volatile due to fluctuating tax rates and higher depreciation. Margin stability remains a key monitorable."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.07",
+    "assessment": "comfortable",
+    "commentary": "Borrowings are low at ~₹1.4 Cr against a net worth of ~₹19 Cr (FY25), resulting in very conservative leverage. Interest costs are modest and well covered by operating profits. No signs of balance sheet stress."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "positive and growing",
+    "fcf_generation": "weak",
+    "commentary": "Operating cash flows are consistently positive and broadly track profits, indicating reasonable earnings quality. However, heavy capex in FY25 led to negative free cash flow (-₹2.7 Cr). Cash generation is adequate but reinvestment needs are high."
+  },
+  "key_ratios": {
+    "pe_ratio": "32.1",
+    "pb_ratio": "~1.2",
+    "roe": "5.93%",
+    "roce": "13.6%",
+    "debt_to_equity": "~0.07",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Sharp margin compression in FY25 after peak in FY24",
+    "Volatile and sometimes abnormal tax rates impacting net profit visibility",
+    "Negative free cash flow in FY25 due to high capex",
+    "High P/E multiple despite low ROE",
+    "Quarterly earnings volatility"
+  ],
+  "summary": "Radiowalla Network has demonstrated strong top-line growth over the last five years with a clean, low-debt balance sheet. However, profitability has weakened recently, with EBITDA and PAT margins compressing meaningfully in FY25. Cash flows from operations are positive, but aggressive capex has strained free cash flow. Valuation appears demanding relative to modest ROE, making margin recovery and cash generation the key factors for investors to track."
+}

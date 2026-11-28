@@ -1,0 +1,66 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "LinkedIn post praising Star Health’s claim settlement during COVID",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "positive",
+      "one_line": "A LinkedIn testimonial highlights Star Health’s prompt settlement of a large claim during COVID, reflecting positively on customer service but not constituting a company event."
+    },
+    {
+      "title": "Star Health Insurance Q4 profit surges to Rs 111 crore",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Star Health reported a Q4 profit of Rs 111 crore, indicating a sharp improvement in profitability."
+    },
+    {
+      "title": "Affordability key constraint in health insurance penetration: CEO",
+      "type": "management_statement",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The CEO stated that affordability remains the main barrier to deeper health insurance penetration in India."
+    },
+    {
+      "title": "Star Health launches ‘Value Plus’ affordable health insurance",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Star Health launched a new ‘Value Plus’ health insurance product with nearly 20% lower premiums to improve affordability."
+    },
+    {
+      "title": "Star Health schedules analyst meeting for Q4FY26",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The company announced the scheduling of an analyst meeting to discuss Q4FY26 performance, with no new operational disclosures."
+    }
+  ],
+  "key_themes": [
+    "strong quarterly profitability",
+    "affordable product launch",
+    "focus on insurance penetration",
+    "management emphasis on affordability"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [
+    {
+      "person": "CEO, Star Health and Allied Insurance",
+      "statement_summary": "Affordability is the primary constraint limiting wider health insurance penetration in India.",
+      "signal": "cautious"
+    }
+  ],
+  "sector_tailwinds": [
+    "Growing demand for affordable health insurance products",
+    "Increased awareness of health insurance post-COVID"
+  ],
+  "sector_headwinds": [
+    "Affordability constraints limiting insurance penetration"
+  ],
+  "analyst_opinions_ignored": [
+    "LinkedIn testimonial praising claim settlement — customer opinion, not a confirmed company event",
+    "Scheduling of analyst meeting — procedural disclosure with no new company developments"
+  ],
+  "summary": "Recent news flow for Star Health is driven by confirmed company events rather than analyst opinion. The company reported a strong Q4 profit of Rs 111 crore and launched a new lower-premium ‘Value Plus’ product, both positive for the investment thesis. Management commentary highlights affordability as a key challenge, underscoring competitive and pricing pressures but aligning with the new product strategy. Overall, factual developments point to improving financial performance and proactive steps to expand market reach."
+}

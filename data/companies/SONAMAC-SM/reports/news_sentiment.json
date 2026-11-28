@@ -1,0 +1,56 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Sona Machinery expands its presence in Nepal with a turnkey rice mill and parboiling dryer plant in Sarlahi Ishwarpur",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Sona Machinery announced expansion in Nepal through the supply of a turnkey rice mill and parboiling dryer plant in Sarlahi Ishwarpur."
+    },
+    {
+      "title": "Sona Machinery commissions full turnkey rice mill, parboiling dryer plant in Nepal",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company has commissioned a full turnkey rice mill and parboiling dryer plant in Nepal, indicating project completion and operational readiness."
+    },
+    {
+      "title": "Sona Comstar puts JV with China’s Jinnaite Machinery in abeyance, records highest-ever revenue in Q2",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Automotive component maker Sona Comstar put its China JV on hold while reporting record quarterly revenue, which is unrelated to Sona Machinery Ltd."
+    },
+    {
+      "title": "Sona Comstar puts China JV plans with Jinnaite Machinery on hold",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "This article discusses Sona Comstar’s decision to pause China JV plans and does not pertain to Sona Machinery’s operations or financials."
+    },
+    {
+      "title": "Should weakness in Sona Machinery Limited's stock be seen as a sign that market will correct the share price given decent financials?",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Simply Wall St published an opinion piece discussing recent stock price weakness versus fundamentals, without reporting any new company event."
+    }
+  ],
+  "key_themes": [
+    "International expansion in Nepal",
+    "Turnkey rice mill project execution",
+    "Commissioning of food processing plants"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Ongoing investment in rice milling and parboiling infrastructure in South Asia",
+    "Demand for turnkey food processing solutions in emerging markets"
+  ],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Simply Wall St article on share price weakness — analyst-style opinion with no new confirmed company event."
+  ],
+  "summary": "The confirmed news flow for Sona Machinery Ltd is constructive, led by expansion and successful commissioning of a turnkey rice mill and parboiling dryer plant in Nepal. These are high‑weight company events that signal execution capability and growing international presence. Other articles referencing Sona Comstar are unrelated and have no bearing on the company. Aside from one low‑weight analyst opinion piece, the news is driven by actual operational developments, supporting a positive near‑term investment narrative."
+}

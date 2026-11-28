@@ -1,0 +1,193 @@
+{
+  "investment_thesis": "Aequs Ltd is an aerospace-led precision manufacturing platform with long-cycle revenue visibility anchored by a USD 814m (~₹6,700–6,900 Cr) aerospace order book executable over ~5 years (Q3FY26 transcript). The core compounding driver is aerospace (86% of 9M FY26 revenue), where segment EBITDA margins of 20–24% have already been demonstrated (9M FY26 management commentary), supported by deep OEM qualifications (Airbus, Boeing, Safran) and a vertically integrated SEZ-based model. The near-term drag is the consumer electronics segment, currently loss-making due to low utilization (31% in Q3FY26), but management has confirmed programs are industrialised with revenues flowing from Q3FY26, positioning it as an operating leverage optionality rather than a demand risk. Financially, PAT remains negative due to front-loaded capex, depreciation and interest, but post-IPO deleveraging has reduced net debt-to-equity to ~0.1x (Q3FY26), improving the path to profitability. The company is in an ‘early-to-accelerating’ growth phase: aerospace is scaling steadily while consumer is in investment mode. At ₹184.6, the stock trades within the fair value band (₹120–240; valuation_agent) and does not fully price in a clean FY27 profitability inflection, justifying an accumulate-on-dips stance rather than aggressive buying today.",
+  "industry_and_market_position": {
+    "industry_overview": "The global aerospace precision engineering components (PEC) market is supported by structural tailwinds such as fleet replacement, single-aisle aircraft growth, and China+1 supply-chain diversification, with ~7% CAGR cited by management (Q3FY26 investor presentation). Policy support from ‘Make in India’ and defence indigenisation further strengthens India’s role in global aerospace manufacturing. Headwinds are mainly execution-related, including long equipment lead times and working-capital intensity.",
+    "company_position": "Aequs is positioned as a scaled Tier-1/2 aerospace supplier with high in-country value addition, operating a vertically integrated ecosystem within a single SEZ (Q3FY26). Its differentiation lies in breadth of capabilities (forging to machining to assembly) and deep OEM certifications, creating high switching costs.",
+    "export_and_global": "Export-oriented, with ~86% of revenue from exports and strong exposure to Airbus and Boeing platforms (Q3FY26).",
+    "competitive_threats": "Key threats include competition from more capital-efficient listed peers (MTAR, Data Patterns) with superior ROE, potential pricing pressure from global Tier-2 suppliers, and execution risk if global aerospace production rates slow (peer_comparison, cyclicality commentary)."
+  },
+  "forward_revenue_path": {
+    "fy_current": {
+      "period": "FY26E",
+      "revenue_cr": 1100,
+      "basis": "9M FY26 revenue run-rate of ₹863 Cr extrapolated with Q4 seasonality; valuation_agent assumption"
+    },
+    "fy_next": {
+      "period": "FY27E",
+      "revenue_cr": 1400,
+      "basis": "High-teens aerospace growth plus incremental consumer electronics ramp; valuation_agent FY27E range ₹1,350–1,450 Cr"
+    },
+    "fy_next2": {
+      "period": "FY28E",
+      "revenue_cr": null,
+      "basis": "Not explicitly guided; dependent on additional aerospace program wins and consumer utilization trajectory"
+    },
+    "earnings_trajectory": "EBITDA margins are expected to expand at the consolidated level toward ~15–16% by FY27E as utilization improves and operating leverage kicks in (valuation_agent, Q3FY26 margin commentary). PAT is expected to turn meaningfully positive in FY27 as interest costs decline post-deleveraging and depreciation normalises.",
+    "key_assumptions": [
+      "Aerospace order book of USD 814m executes broadly as scheduled over ~5 years (Q3FY26).",
+      "Aerospace EBITDA margins sustain at 20%+ steady-state (Q3FY26).",
+      "Consumer electronics utilization improves materially from 31% without major additional capex (Q3FY26).",
+      "No major OEM program cancellations or certification issues."
+    ],
+    "risk_to_estimates": "Slower-than-expected utilization ramp in consumer or global aerospace production cuts could delay margin expansion and PAT breakeven."
+  },
+  "sector_kpi_dashboard": [
+    {
+      "metric": "Aerospace Order Book",
+      "value": "USD 814m (~₹6,700–6,900 Cr)",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "Provides ~5 years of revenue visibility, anchoring downside protection (Q3FY26)."
+    },
+    {
+      "metric": "Aerospace Capacity Utilization",
+      "value": "71%",
+      "assessment": "adequate",
+      "trend": "improving",
+      "comment": "Indicates healthy ramp with headroom for growth without immediate capex (Q3FY26)."
+    },
+    {
+      "metric": "Consumer Capacity Utilization",
+      "value": "31%",
+      "assessment": "weak",
+      "trend": "improving",
+      "comment": "Primary reason for current losses; key swing factor for profitability (Q3FY26)."
+    },
+    {
+      "metric": "Aerospace EBITDA Margin",
+      "value": "20–24%",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "Demonstrates competitiveness versus global peers (9M FY26)."
+    },
+    {
+      "metric": "Net Debt to Equity",
+      "value": "~0.1x",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Post-IPO deleveraging materially reduces financial risk (Q3FY26)."
+    },
+    {
+      "metric": "Cash Conversion Cycle",
+      "value": "267 days",
+      "assessment": "weak",
+      "trend": "declining",
+      "comment": "Stretched working capital remains a structural concern (financial_snapshot)."
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Consumer Segment Losses",
+      "detail": "Consumer electronics utilization is only ~31%, and management has not committed to a breakeven timeline, prolonging consolidated losses.",
+      "severity": "high",
+      "source": "transcript_analysis Q3FY26",
+      "mitigation": "Focus on utilization ramp and deferring firm timelines until demand stabilises."
+    },
+    {
+      "risk": "Working Capital Stress",
+      "detail": "CCC at 267 days and volatile operating cash flows indicate capital intensity and execution risk.",
+      "severity": "medium",
+      "source": "financial_snapshot",
+      "mitigation": "Scale-driven absorption and tighter inventory management as volumes rise."
+    },
+    {
+      "risk": "Aerospace Capex Lead Times",
+      "detail": "Machine procurement lead times of up to a year require accurate demand forecasting.",
+      "severity": "medium",
+      "source": "transcript_analysis Q3FY26",
+      "mitigation": "Long-cycle OEM visibility allows advance planning."
+    },
+    {
+      "risk": "Customer Concentration",
+      "detail": "Dependence on a few global OEMs exposes Aequs to production rate changes.",
+      "severity": "medium",
+      "source": "valuation_agent, transcript_analysis",
+      "mitigation": "Diversification across platforms and gradual defence/MRO exposure."
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Consumer Utilization Ramp",
+      "detail": "Improvement beyond ~50% utilization would materially narrow losses and lift consolidated margins.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "Q3FY26 transcript"
+    },
+    {
+      "catalyst": "New Aerospace Program Wins",
+      "detail": "Incremental Airbus/Boeing work packages would extend order book visibility and growth.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "valuation_agent entry triggers"
+    },
+    {
+      "catalyst": "Operating Cash Flow Inflection",
+      "detail": "Sustained positive OCF would validate capital efficiency improvements.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "low",
+      "source": "financial_snapshot"
+    }
+  ],
+  "technical_position": {
+    "price_vs_50dma": "DMA data not available — run daily portfolio report to compute",
+    "price_vs_200dma": "DMA data not available — run daily portfolio report to compute",
+    "dma_crossover": "not available",
+    "momentum_assessment": "With current price ₹184.6 well above the 40-DMA of ₹136.85, momentum is positive but extended, suggesting better risk-reward on dips.",
+    "price_vs_52w": "Closer to upper half of 52-week range"
+  },
+  "decision_framework": {
+    "invest_more_triggers": [
+      "Price falls below ₹150 with aerospace order book intact (≈20% below fair value mid-point).",
+      "Quarterly revenue exceeds ₹350 Cr confirming acceleration.",
+      "Disclosure of consumer segment EBITDA breakeven or clear timeline."
+    ],
+    "stay_invested_reasons": [
+      "USD 814m aerospace order book provides multi-year visibility (Q3FY26).",
+      "Aerospace segment margins already at 20%+ (9M FY26).",
+      "Balance sheet materially strengthened post-IPO with low leverage."
+    ],
+    "partial_exit_triggers": [
+      "Consumer EBITDA losses widen for two consecutive quarters.",
+      "Operating cash flow remains negative despite revenue growth.",
+      "Price exceeds ₹240 (fair value high)."
+    ],
+    "complete_exit_triggers": [
+      "Major aerospace program cancellation or OEM production cut.",
+      "Promoter stake reduction.",
+      "Loss of critical certifications or governance red flag."
+    ]
+  },
+  "monitoring_triggers": [
+    "Quarterly consumer utilization >40%.",
+    "Aerospace order book additions or cancellations.",
+    "Consolidated EBITDA margin >14%.",
+    "Operating cash flow turning positive for two quarters.",
+    "Net debt remaining below 0.3x equity.",
+    "Inventory days reduction by >30 days YoY."
+  ],
+  "overall_rating": "Accumulate",
+  "action_recommendation": "Hold existing positions and accumulate gradually on declines toward ₹150–160. Avoid aggressive buying at current levels near fair value. Trim partially if price approaches ₹240 without commensurate improvement in cash flows. A clear consumer breakeven signal or strong aerospace order wins in the next 2–3 quarters would warrant re-rating.",
+  "fair_value_summary": "Fair value range of ₹120–240 based on FY27E forward P/E of ~40x. Current price implies fair valuation with upside contingent on execution.",
+  "transcript_evidence_map": [
+    {
+      "conclusion": "Aerospace provides long-term revenue visibility",
+      "supporting_evidence": "USD 814m order book executable over ~5 years",
+      "quarter_source": "Q3FY26"
+    },
+    {
+      "conclusion": "Consumer losses are utilization-driven",
+      "supporting_evidence": "Consumer utilization only 31%; profitability linked to scale",
+      "quarter_source": "Q3FY26"
+    },
+    {
+      "conclusion": "Strong aerospace margins",
+      "supporting_evidence": "Aerospace EBITDA margins 20–24%",
+      "quarter_source": "9M FY26 management commentary"
+    },
+    {
+      "conclusion": "Balance sheet risk reduced",
+      "supporting_evidence": "Net debt-to-equity reduced to ~0.1x post IPO",
+      "quarter_source": "Q3FY26"
+    }
+  ]
+}

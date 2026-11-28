@@ -1,0 +1,54 @@
+{
+  "overall_sentiment": "negative",
+  "news_breakdown": [
+    {
+      "title": "Manappuram Finance shares fall as CEO Deepak Reddy goes on medical leave - CNBC TV18",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "CEO Deepak Reddy of Manappuram Finance has gone on medical leave, leading to a decline in the company's share price."
+    },
+    {
+      "title": "Manappuram Finance Ltd Technical Momentum Shifts Amid Mixed Market Signals - Markets Mojo",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Article discusses technical momentum and mixed market signals for Manappuram Finance, with no confirmed company event."
+    },
+    {
+      "title": "Manappuram CEO takes medical leave as Bain Capital gains nomination rights - Business Standard",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "CEO Deepak Reddy has taken medical leave while Bain Capital has gained nomination rights in Manappuram Finance."
+    },
+    {
+      "title": "Manappuram Finance: CEO Leave Sparks Governance Fears Amid Bain Capital Deal - Whalesbook",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "negative",
+      "one_line": "The CEO's medical leave has raised governance concerns in the context of Bain Capital's involvement with Manappuram Finance."
+    },
+    {
+      "title": "Manappuram Finance Ltd is Rated Hold - Markets Mojo",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Markets Mojo rates Manappuram Finance as 'Hold', which is an analyst opinion without a confirmed company event."
+    }
+  ],
+  "key_themes": [
+    "CEO medical leave",
+    "Bain Capital nomination rights",
+    "corporate governance concerns"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Manappuram Finance Ltd Technical Momentum Shifts Amid Mixed Market Signals — analyst opinion, no new company event",
+    "Manappuram Finance Ltd is Rated Hold — analyst opinion, no new company event"
+  ],
+  "summary": "Recent news flow for Manappuram Finance Ltd is dominated by the confirmed event of CEO Deepak Reddy taking medical leave, which has negatively impacted share price and sparked governance concerns, especially as Bain Capital gains nomination rights. There are no new regulatory or sector-level developments, and no management statements have been reported. Most other coverage consists of analyst opinions, which do not materially affect the investment thesis. The overall sentiment is negative due to the leadership uncertainty and governance issues highlighted by these events."
+}

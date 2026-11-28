@@ -1,0 +1,104 @@
+{
+  "fair_value_low": 180,
+  "fair_value_high": 320,
+  "current_price": 207.25,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 39,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "8–10%",
+    "ebitda_margin_pct": "14–15% (normalized)",
+    "roce_pct": "26.8%",
+    "roe_pct": "20.5%",
+    "net_de_ratio": "0.03",
+    "ocf_to_pat_ratio": "~0.9",
+    "working_capital_days": "~19 days",
+    "order_book_or_visibility": "No disclosed order book; demand visibility linked to housing, irrigation, infra spend",
+    "fy27e_revenue_cr": "1,020",
+    "fy27e_eps": "₹26–28",
+    "pe_applied": "14–16× forward",
+    "ev_ebitda_applied": "6× FY27E EBITDA"
+  },
+  "key_assumptions": [
+    "Revenue growth of ~15% CAGR over FY25–FY27 driven by PVC pipe demand from housing, agri, and infra.",
+    "EBITDA margins normalize to 14–15% as recent TTM margin compression reverses partially.",
+    "Capex already incurred in FY24–FY25 supports incremental volume without major balance-sheet stress.",
+    "No material increase in leverage; tax rate stabilizes ~25%."
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 320,
+      "probability": "30%",
+      "description": "Strong PVC demand, margin recovery to ~16%, earnings CAGR >20%, rerating to ~16× forward P/E with renewed institutional interest."
+    },
+    {
+      "name": "Base",
+      "fair_value": 260,
+      "probability": "50%",
+      "description": "Steady 15% revenue growth, normalized margins ~14–15%, valuation at ~14× FY27E EPS."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 180,
+      "probability": "20%",
+      "description": "Growth slows to high-single digits, margins remain compressed near 12–13%, valuation de-rates to ~11× forward EPS."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Sustained PVC resin price volatility leading to margin pressure.",
+    "Demand slowdown in housing/agriculture impacting volume growth.",
+    "Continued absence of institutional investors limiting valuation rerating.",
+    "Execution risk in scaling capacity and managing working capital."
+  ],
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock has corrected sharply from the ₹430 peak and is consolidating in the ₹180–230 range, reflecting earnings volatility and margin concerns.",
+    "fundamental_drivers": [
+      {
+        "reason": "Recent margin compression in TTM results",
+        "evidence": "TTM OPM down to ~9–10% vs 16% in FY24–FY25",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Strong balance sheet and ROCE",
+        "evidence": "ROCE 26.8%, net D/E 0.03",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "FII exit and lack of DII participation",
+        "evidence": "FII holding down to 0.43%, DII at 0.01%",
+        "impact": "bearish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market appears to be pricing behind normalized earnings power, assuming current margin weakness is structural."
+  },
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock dips below ₹190 with no deterioration in fundamentals.",
+      "Clear evidence of margin recovery or strong YoY earnings growth."
+    ],
+    "exit": [
+      "Price moves above ₹320 without commensurate earnings upgrade.",
+      "Sharp margin deterioration or aggressive promoter selling."
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EPS of ₹26–28 based on ₹1,020 Cr revenue and 14–15% EBITDA margin.",
+      "Base-case valuation at ~14× forward EPS implies ~₹260 fair value.",
+      "EV/EBITDA at ~6× FY27E supports similar valuation given low leverage."
+    ],
+    "qualitative": [
+      "PPL benefits from long-term PVC pipe demand driven by housing, irrigation, and infrastructure.",
+      "Strong ROCE/ROE and conservative balance sheet provide downside protection.",
+      "Promoter creeping acquisition signals confidence, but lack of institutional ownership caps near-term rerating."
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T21:12:41",
+  "sector_prompt_used": "generic"
+}

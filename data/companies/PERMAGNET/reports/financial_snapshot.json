@@ -1,0 +1,40 @@
+{
+  "revenue_trend": {
+    "direction": "stable",
+    "cagr_estimate": "~1% over last 2 years",
+    "commentary": "Revenue has remained largely flat at ₹201–205 Cr over FY24–FY25 and TTM, indicating limited volume or pricing growth. Quarterly sales show volatility but no clear upward trajectory. Growth appears organic with no signs of inorganic expansion."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "compressing",
+    "pat_margin_direction": "compressing",
+    "latest_ebitda_margin": "16%",
+    "commentary": "Operating margins declined from 17% in FY24 to 15% in FY25, with TTM at 16%. PAT margins have compressed more sharply due to higher depreciation and interest. Quarterly margins are volatile, suggesting cost pressures and limited operating leverage."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.19",
+    "assessment": "manageable",
+    "commentary": "Borrowings increased to ₹29 Cr by Sep 2025, but balance sheet remains lightly leveraged against net worth of ~₹151 Cr. Interest costs are rising but still modest, and interest coverage appears adequate."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "positive and growing",
+    "fcf_generation": "moderate",
+    "commentary": "Operating cash flow improved from ₹23 Cr in FY24 to ₹38 Cr in FY25, exceeding reported operating profit. However, rising working capital days and capex keep free cash flow moderate rather than strong."
+  },
+  "key_ratios": {
+    "pe_ratio": "53.3",
+    "pb_ratio": "~4.8",
+    "roe": "11.5%",
+    "roce": "15.2%",
+    "debt_to_equity": "~0.19",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Stagnant revenue growth over multiple years",
+    "Declining operating and net profit margins",
+    "Rising depreciation and interest burden",
+    "Elongating cash conversion cycle and working capital days",
+    "High valuation (P/E >50x) despite muted growth"
+  ],
+  "summary": "Permanent Magnets Ltd shows a financially stable but low-growth profile. Revenues have plateaued while margins and profits have trended down due to cost pressures and higher depreciation. The balance sheet and cash flows remain healthy, with manageable debt and good cash conversion. However, the current valuation looks demanding given flat growth and volatile quarterly performance. Investors should closely watch margin recovery and any tangible revenue growth catalysts."
+}

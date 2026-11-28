@@ -1,0 +1,82 @@
+{
+  "fair_value_low": 210,
+  "fair_value_high": 380,
+  "current_price": 140.36,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 114,
+  "valuation_method": "P/B multiple on FY27E Book Value",
+  "entry_signal": "Buy Now",
+  "sector_kpis": {
+    "loan_book_cr": "₹155,000–160,000 (FY27E)",
+    "loan_growth_guided_pct": "16–18%",
+    "nim_pct": "3.4–3.6%",
+    "casa_ratio_pct": "41–43%",
+    "gnpa_pct": "~3.0%",
+    "nnpa_pct": "<1.0%",
+    "credit_cost_pct": "0.6–0.8%",
+    "roa_pct": "1.4–1.6%",
+    "roe_pct": "15–17%",
+    "car_pct": ">15%",
+    "pcr_pct": "~75%",
+    "fy27e_eps": "₹23–25",
+    "fy27e_book_value_per_share": "₹165–170",
+    "pb_multiple_applied": "Base: 1.8x | Bull: 2.2x | Bear: 1.3x"
+  },
+  "key_assumptions": [
+    "Loan growth sustains at 16–18% driven by retail, agriculture and ROI expansion",
+    "NIM stabilises in the 3.4–3.6% range as deposit repricing catches up",
+    "Credit costs normalise below 0.8% with GNPA around 3% and NNPA <1%",
+    "RoE sustains at 15–17% supported by operating leverage and low provisions"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 380,
+      "probability": "30%",
+      "description": "Loan growth >20%, NIM recovery toward 3.7%, credit cost <0.5% and RoE >18% drive re-rating to ~2.2x FY27E BV."
+    },
+    {
+      "name": "Base",
+      "fair_value": 300,
+      "probability": "50%",
+      "description": "Steady 16–18% growth, stable NIMs and RoE ~16% support valuation at ~1.8x FY27E BV."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 210,
+      "probability": "20%",
+      "description": "Margin pressure and higher credit cost (~1.5%) cap RoE near 12–13%, limiting valuation to ~1.3x FY27E BV."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Sustained NIM compression due to faster asset repricing than deposits",
+    "CASA ratio dilution increasing cost of funds",
+    "Re-emergence of asset quality stress or higher slippages",
+    "Regional concentration risks linked to J&K economic or security disruptions"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "GNPA remains below 3% with low incremental slippages",
+      "Sequential NIM stabilisation within guided 3.4–3.6% band"
+    ],
+    "exit": [
+      "GNPA rises above 3% with sustained increase in credit costs >1.5%",
+      "Material governance or management instability or promoter dilution"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E BV of ~₹165–170 compounded from current BV ₹141 at ~16% RoE and ~10–12% retention",
+      "Applying 1.8x P/B for a 15–17% RoE bank implies base fair value ~₹300",
+      "Current price implies <1.0x P/B despite normalized earnings and ~16% RoE"
+    ],
+    "qualitative": [
+      "Clear turnaround with sustained profitability, strong asset quality clean-up and credible management delivery",
+      "Above-system loan growth visibility from agriculture, retail and Rest-of-India expansion",
+      "Market yet to fully price in normalized earnings power due to legacy PSU perception and past stress"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T21:32:42",
+  "sector_prompt_used": "banking"
+}

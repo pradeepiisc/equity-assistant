@@ -1,0 +1,81 @@
+{
+  "fair_value_low": 135,
+  "fair_value_high": 215,
+  "current_price": 160,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 22.0,
+  "valuation_method": "Forward EV/EBITDA FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "installed_mw": "≈20–25 MW (operational solar IPP assets acquired; management has not disclosed exact MW)",
+    "pipeline_mw": "≈80–100 MW equivalent (solar EPC + IPP + hybrid opportunities, inferred from renewable revenue guidance of ₹500 Cr by FY27)",
+    "avg_cuf_pct": "20–22% (solar, conservative assumption)",
+    "avg_ppa_rate_per_kwh": "₹2.7–3.2 (SECI/state DISCOM mix; no merchant exposure disclosed)",
+    "debt_per_mw_cr": "₹3.5–4.0 Cr/MW (estimated, consistent with Indian solar project norms)",
+    "ebitda_per_mw_cr": "₹0.9–1.1 Cr/MW (IPP basis; EPC margins excluded)",
+    "dscr": "≈1.3–1.4x (inferred from low leverage and high ROCE)",
+    "merchant_power_pct": "<5%",
+    "fy27e_revenue_cr": "₹1,500–1,650 Cr",
+    "fy27e_ebitda_cr": "₹390–430 Cr",
+    "ev_ebitda_multiple_applied": "10–12x"
+  },
+  "key_assumptions": [
+    "Core water EPC + O&M business grows at ~15% CAGR from FY25 base, materially lower than historical but aligned with recent execution reality.",
+    "Renewable (solar EPC + IPP) revenue reaches ₹350–400 Cr by FY27 vs management’s aspirational ₹500 Cr, reflecting back-ended commissioning risk.",
+    "EBITDA margin sustains at 25–26% driven by in-house design, CETP/ZLD mix, and O&M annuity income.",
+    "No meaningful merchant power exposure; PPAs largely with government-backed counterparties.",
+    "Net debt remains <0.4x equity; no aggressive balance-sheet-funded capacity build-out."
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 215,
+      "probability": "30%",
+      "description": "Renewable EPC + IPP ramps faster (₹450–500 Cr revenue), solar assets commissioned on schedule, water EPC order inflows normalize, and EV/EBITDA re-rates to 12x on improved visibility."
+    },
+    {
+      "name": "Base",
+      "fair_value": 175,
+      "probability": "50%",
+      "description": "Moderate execution with ₹1,550 Cr FY27 revenue, EBITDA ~₹400 Cr, and valuation held at 10.5x EV/EBITDA given mixed growth credibility but strong margins."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 135,
+      "probability": "20%",
+      "description": "Renewable execution delayed, water EPC growth stays in low teens, working-capital stress persists, and multiple compresses to ~9x EV/EBITDA."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Renewable capacity and PPA details remain under-disclosed, limiting confidence in forward IPP cash flows.",
+    "Persistent negative operating cash flow due to working-capital intensity in EPC projects.",
+    "Management credibility risk from repeated growth guidance slippage.",
+    "Institutional exit (DII/FII) keeps valuation multiples capped despite strong ROCE."
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Disclosure of MW-wise renewable capacity under construction with signed PPAs.",
+      "Sustained improvement in operating cash flow and reduction in receivable days."
+    ],
+    "exit": [
+      "Debt-funded aggressive IPP expansion pushing net debt/equity beyond 0.7x.",
+      "Further sharp slowdown in order inflows or margin erosion below 22% EBITDA."
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY25 revenue ₹1,066 Cr and TTM EBITDA margin ~27% imply strong profitability; FY27E EBITDA of ~₹410 Cr at mid-cycle assumptions.",
+      "At current market cap ₹2,808 Cr and net debt ~₹300 Cr, EV ≈₹3,100 Cr, implying ~7.5x TTM EBITDA and ~10–11x FY27E EBITDA.",
+      "Fair value derived using 10–12x EV/EBITDA, appropriate for a high-ROCE infra EPC with limited but emerging renewable IPP exposure."
+    ],
+    "qualitative": [
+      "Core strength lies in water recycling, CETP, ZLD, and O&M annuity projects with structurally high margins and strong government tailwinds.",
+      "Renewable foray provides optionality but is not yet large or transparent enough to justify a pure-play green premium.",
+      "India’s 500 GW renewable target and ISTS waiver are long-term positives, but EIEL is still early-stage in capturing this opportunity.",
+      "Promoter confidence is intact, but lack of institutional sponsorship caps near-term re-rating."
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-03-13T13:02:05",
+  "sector_prompt_used": "power_energy"
+}

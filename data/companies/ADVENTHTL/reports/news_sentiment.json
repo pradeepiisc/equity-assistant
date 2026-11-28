@@ -1,0 +1,60 @@
+{
+  "overall_sentiment": "neutral",
+  "news_breakdown": [
+    {
+      "title": "Advani Hotels Board to Decide FY26 Results and Dividend on May 22",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "The board of Advani Hotels & Resorts (India) Ltd scheduled a meeting on May 22 to consider FY26 financial results and a dividend."
+    },
+    {
+      "title": "Advani Hotels & Resorts (India) standalone net profit rises 2.09% in the March 2026 quarter",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company reported a 2.09% year-on-year increase in standalone net profit for the March 2026 quarter."
+    },
+    {
+      "title": "Advani Hotels & Resorts (India) Ltd is Rated Hold",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Markets Mojo assigned a Hold rating to Advani Hotels & Resorts based on its assessment."
+    },
+    {
+      "title": "Advani Hotels FY26 profit falls, declares dividend",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "The company reported a decline in profit for FY26 while declaring a dividend for shareholders."
+    },
+    {
+      "title": "Advani Hotels Standalone March 2026 Net Sales at Rs 35.51 crore, up 5.95% Y-o-Y",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Standalone net sales for the March 2026 quarter rose 5.95% year-on-year to Rs 35.51 crore."
+    }
+  ],
+  "key_themes": [
+    "FY26 financial performance",
+    "Quarterly revenue growth",
+    "Profit volatility",
+    "Dividend declaration",
+    "Board review of results"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Sustained domestic travel demand supporting hotel revenues",
+    "Gradual recovery in tourism-related spending"
+  ],
+  "sector_headwinds": [
+    "Margin pressure impacting profitability in the hospitality sector"
+  ],
+  "analyst_opinions_ignored": [
+    "Markets Mojo Hold rating — analyst opinion with no new confirmed company event"
+  ],
+  "summary": "The recent news flow for Advani Hotels & Resorts (India) Ltd is driven primarily by confirmed financial disclosures. While the March 2026 quarter showed modest profit growth and nearly 6% revenue expansion, the company reported a decline in overall FY26 profit, tempering the positive momentum. The declaration of a dividend provides some support, but overall developments point to a mixed operating picture rather than a clear positive or negative shift. Most actionable information comes from actual results rather than analyst commentary."
+}

@@ -1,0 +1,60 @@
+{
+  "overall_sentiment": "neutral",
+  "news_breakdown": [
+    {
+      "title": "₹169: That's What Analysts Think Paradeep Phosphates Limited Is Worth After Its Latest Results",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article discusses an analyst-derived fair value estimate of ₹169 for Paradeep Phosphates following its latest results, without reporting any new company action."
+    },
+    {
+      "title": "Paradeep Phosphates Ltd is Rated Hold",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Markets Mojo assigns a Hold rating to Paradeep Phosphates, representing a brokerage opinion rather than a confirmed company event."
+    },
+    {
+      "title": "Paradeep Phosphates Ltd is Rated Sell",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Markets Mojo issues a Sell rating on Paradeep Phosphates, reflecting analyst opinion with no new factual development."
+    },
+    {
+      "title": "Akshay Poddar declares no encumbrance on Paradeep Phosphates shares in FY26",
+      "type": "management_statement",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "Promoter Akshay Poddar disclosed that there is no encumbrance on his shareholding in Paradeep Phosphates during FY26."
+    },
+    {
+      "title": "Paradeep Phosphates Employees Conduct Cleanliness Drive at Hollant Beach",
+      "type": "company_event",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Employees of Paradeep Phosphates undertook a cleanliness drive as part of an environmental awareness initiative."
+    }
+  ],
+  "key_themes": [
+    "promoter shareholding transparency",
+    "corporate governance disclosure"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [
+    {
+      "person": "Akshay Poddar (Promoter)",
+      "statement_summary": "Declared that his shareholding in Paradeep Phosphates has no encumbrance in FY26.",
+      "signal": "bullish"
+    }
+  ],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Simplywall.st fair value estimate of ₹169 — analyst valuation opinion with no new company event",
+    "Markets Mojo Hold rating — brokerage recommendation without factual development",
+    "Markets Mojo Sell rating — brokerage recommendation without factual development"
+  ],
+  "summary": "The recent news flow for Paradeep Phosphates is dominated by analyst ratings and valuation opinions, which do not constitute confirmed company events. The only material factual development is the promoter’s disclosure of zero encumbrance on shares in FY26, a modest positive for corporate governance and balance-sheet comfort. Other items are limited to low-impact CSR activity. Overall, the news flow lacks high-impact operational or financial events and remains largely neutral from an investment perspective."
+}

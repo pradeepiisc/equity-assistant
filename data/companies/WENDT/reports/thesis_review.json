@@ -1,0 +1,129 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The core franchise and balance sheet strengths remain intact, but the near-term earnings trajectory has weakened materially. Mar 2026 saw an 18% YoY revenue decline and ~40% YoY PAT drop, contradicting the assumption of steady ~8% growth and margin stabilisation around ~23%. While management strategy and long-term positioning are unchanged, execution slippage and margin volatility are eroding confidence, especially at a still-rich valuation (~60x P/E).",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "missed — revenue ₹57.83 Cr vs ₹70.49 Cr in Mar 2025 (‑18.0% YoY), well below the implied steady-growth trajectory",
+    "margin_trend": "compressing — OPM 22.32% vs 25.32% in Mar 2025",
+    "profit_growth_yoy": "Net profit ₹7.46 Cr vs ₹12.47 Cr in Mar 2025 (‑40.2% YoY); EPS ₹37.30 vs ₹62.35",
+    "profit_growth_qoq": "Net profit ₹7.46 Cr vs ₹5.79 Cr in Dec 2025 (+28.8% QoQ); EPS ₹37.30 vs ₹28.95",
+    "surprise_factor": "Negative: sharper-than-expected YoY revenue and profit decline despite high capacity utilisation disclosures in prior periods",
+    "commentary": "QoQ recovery was visible, but YoY performance was weak across revenue, margins, and earnings. The quarter highlights cyclicality and execution risks in Machines and Precision Products, keeping near-term visibility low."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 13.4% vs FY25 ~17.3% (annual decline)",
+    "roe_trend": "FY26 ROE 10.0% vs FY25 ~17.1%",
+    "debt_equity": "0.00",
+    "working_capital_days": "Not disclosed",
+    "cash_flow_from_operations": "FY26 CFO positive (₹34 Cr TTM), but FCF negative (₹‑21 Cr)",
+    "commentary": "Annual returns have deteriorated meaningfully, reflecting margin pressure and lower profitability, though the balance sheet remains debt-free and liquid."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Stabilise EBITDA margins around ~23% post FY25",
+        "quarter_promised": "FY25",
+        "status": "delayed",
+        "evidence": "OPM fell to 19% in FY26 and 22.32% in Mar 2026"
+      },
+      {
+        "promise": "Export recovery toward mid‑20% of revenue",
+        "quarter_promised": "FY25",
+        "status": "missed",
+        "evidence": "Export share declined to ~21.9% in FY25 with no recovery indicated in FY26 data"
+      }
+    ],
+    "new_developments": [
+      "No new capacity, large orders, or client wins disclosed post FY25 presentations"
+    ],
+    "red_flags": [
+      "Lack of updated forward guidance for FY26–FY27 after weak quarters"
+    ],
+    "inconsistencies": [
+      "High capacity utilisation narrative not translating into revenue growth in Mar 2026"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 37.50%",
+    "institutional_trend": "bullish — DII holding rose from 9.83% (Dec 2025) to 12.76% (Mar 2026)",
+    "anchor_activity": "SBI Contra Fund increased to 8.32%; Mirae Asset Small Cap Fund marginally increased",
+    "overall_signal": "Domestic institutions are accumulating, partially offsetting promoter dilution concerns."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Debt-free balance sheet and liquidity strength",
+      "Continued R&D investment (~2.6% of sales in FY25)"
+    ],
+    "at_risk_assumptions": [
+      "Steady ~8% revenue CAGR",
+      "Margin stabilisation around ~23%",
+      "Export recovery to ~25% of revenue"
+    ],
+    "new_positives": [
+      "DII accumulation despite weak price performance"
+    ],
+    "new_negatives": [
+      "Sharp YoY earnings decline in Mar 2026",
+      "ROCE/ROE compression at the annual level"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "decreasing_with_floor",
+    "trend_summary": "CMP ₹6,892 is ~5% below 200 DMA and ~3% below average cost, but holding above the 52‑week low of ₹5,842, indicating selling pressure with a perceived valuation floor.",
+    "fundamental_drivers": [
+      {
+        "reason": "Earnings contraction",
+        "evidence": "Mar 2026 PAT ‑40% YoY; FY26 net profit ₹23 Cr vs ₹38 Cr in FY25",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Margin volatility",
+        "evidence": "OPM fell from 25.32% (Mar 2025) to 22.32% (Mar 2026)",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Return ratio deterioration",
+        "evidence": "ROCE down to 13.4% and ROE to 10.0% in FY26",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Valuation de‑rating from highs",
+        "evidence": "Stock down sharply from 52‑week high ₹13,000 as growth cooled",
+        "impact": "bearish"
+      },
+      {
+        "reason": "DII accumulation providing downside support",
+        "evidence": "DII stake up ~300 bps between Dec 2025 and Mar 2026",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market is ahead of near-term fundamentals on the downside, pricing in muted growth and margin uncertainty, while long-term quality is preventing a deeper collapse."
+  },
+  "updated_conviction": {
+    "score": "5",
+    "previous_action_recommendation": "Hold",
+    "updated_action": "Hold",
+    "action_rationale": "Despite weak YoY results, structural strengths and institutional support argue against an exit at current levels. However, lack of growth visibility and high valuation cap upside, warranting only a cautious hold.",
+    "price_levels": {
+      "add_below": "5800",
+      "trim_above": "9000",
+      "stop_loss": "5400"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Expect modest sequential recovery but muted YoY growth unless Machines/Precision Products orders improve.",
+    "key_monitorables": [
+      "EBITDA margin >23% for at least one quarter",
+      "Export share recovery toward >25%",
+      "Revenue growth turning positive YoY"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of >24% EBITDA margin with YoY revenue growth",
+    "thesis_downgrade_trigger": "EBITDA margin <20% for two consecutive quarters or further ROCE decline below 12%"
+  },
+  "one_line_summary": "Mar 2026 results showed sharp YoY decline in revenue and profits; long-term story intact but thesis weakening — hold and wait for margin and growth recovery."
+}

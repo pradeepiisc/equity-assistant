@@ -1,0 +1,59 @@
+{
+  "overall_sentiment": "neutral",
+  "news_breakdown": [
+    {
+      "title": "DCX Systems share price skyrockets 17% after purchase order from HAL",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "DCX Systems received a confirmed purchase order from Hindustan Aeronautics Ltd (HAL), triggering a sharp positive market reaction."
+    },
+    {
+      "title": "DCX Systems Limited Reports Earnings Results for the Full Year Ended March 31, 2026",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "DCX Systems formally announced its audited financial results for FY26 without additional corporate actions disclosed in the report headline."
+    },
+    {
+      "title": "DCX Systems shares soar 22% in a month; up in 18 of 24 sessions - 'Buy'?",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article discusses recent share price momentum and analyst commentary without citing any new company-specific event."
+    },
+    {
+      "title": "Sell DCX Systems Ltd for the Target Rs.150 by Choice Institutional Equities",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "A brokerage issued a sell recommendation and target price, representing analyst opinion rather than a confirmed company development."
+    },
+    {
+      "title": "DCX Systems Ltd Reports Sharp Decline in Quarterly Performance Amid Sector Challenges",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "DCX Systems reported a sharp decline in quarterly performance, attributed to broader sector-level challenges."
+    }
+  ],
+  "key_themes": [
+    "new defence order win",
+    "quarterly earnings weakness",
+    "FY26 financial results disclosure",
+    "impact of sector challenges on performance"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Continued defence procurement by Indian PSUs such as HAL"
+  ],
+  "sector_headwinds": [
+    "Sector-wide challenges impacting aerospace and defence electronics companies"
+  ],
+  "analyst_opinions_ignored": [
+    "MSN article suggesting a 'Buy' after recent share price rally — analyst commentary with no new company event",
+    "Choice Institutional Equities sell recommendation — brokerage opinion without fresh factual developments"
+  ],
+  "summary": "Recent news flow for DCX Systems is driven primarily by confirmed company events rather than analyst commentary. A significant positive is the purchase order received from HAL, reinforcing DCX’s positioning in defence electronics. This is offset by reported weakness in quarterly performance amid sector challenges, as well as mixed signals from the FY26 results announcement. Overall, confirmed positives and negatives balance out, resulting in a neutral near-term news-driven investment signal."
+}

@@ -1,0 +1,96 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Institutional owners may be pleased with recent gains after 12% loss over the past year",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article comments on Aptus Value Housing Finance’s recent share price performance and ownership trends without reporting any new company event."
+    },
+    {
+      "title": "From 6x to 2x book: Are housing finance stocks worth a look now?",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "This is a valuation-focused discussion on housing finance stocks as a sector, with no specific confirmed event for Aptus."
+    },
+    {
+      "title": "Aptus Value Housing FY26 Profit Soars 25.52%, Revenue Up 24.86%",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Aptus reported FY26 results showing a 25.52% year-on-year rise in profit and 24.86% growth in revenue."
+    },
+    {
+      "title": "Aptus Value Housing Finance Q4FY26: AUM Rises 21% to ₹13,107 Cr, PAT Up 26% YoY",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "For Q4FY26, Aptus reported 21% growth in AUM to ₹13,107 crore and a 26% year-on-year increase in profit after tax."
+    },
+    {
+      "title": "Aptus Value Housing Finance Q4 profit up 26% to ₹261-cr",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "BusinessLine reported that Aptus’ Q4FY26 net profit rose 26% year-on-year to ₹261 crore."
+    },
+    {
+      "title": "Aptus Value Shares Surge 9% In Trade — Should You Buy, Hold, Or Sell?",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article discusses a sharp stock price move and trading opinions following results, without new fundamental disclosures."
+    },
+    {
+      "title": "Strong Q4 numbers keep analysts bullish on Aptus Value Housing; stock up 4%",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "This piece highlights analyst reactions and share price movement after Q4 results, rather than reporting new company actions."
+    },
+    {
+      "title": "Aptus Value Housing Finance India Ltd is Rated Hold",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Markets Mojo assigned a ‘Hold’ rating to Aptus, which is an analyst view with no new company event."
+    },
+    {
+      "title": "Aptus Value Housing Finance India Ltd is Rated Hold (repeat)",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A repeat Markets Mojo article reiterating a ‘Hold’ rating without additional factual developments."
+    },
+    {
+      "title": "10 Stocks To Buy For Long Term: Analysts recommend largecap and midcap scrips",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "This analyst recommendation list does not report any confirmed development specific to Aptus Value Housing Finance."
+    }
+  ],
+  "key_themes": [
+    "Strong FY26 earnings growth",
+    "Robust Q4FY26 profitability",
+    "AUM expansion in housing finance portfolio",
+    "Operational performance momentum"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Sustained demand for affordable housing finance reflected in sector-wide AUM growth",
+    "Improving profitability trends among housing finance companies"
+  ],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Markets Mojo ‘Hold’ ratings — analyst opinion with no new company event",
+    "Business Standard article citing analyst bullishness — commentary based on results already disclosed",
+    "NDTV Profit buy/hold/sell discussion — trading-oriented opinion without fresh fundamentals",
+    "Value Research valuation article — sector-level opinion, not a company-specific event",
+    "Zee Business long-term stock picks — analyst recommendations unrelated to Aptus events"
+  ],
+  "summary": "The recent news flow for Aptus Value Housing Finance is driven by confirmed, strong operating results. The company reported FY26 profit growth of over 25%, Q4FY26 PAT growth of 26%, and a 21% rise in AUM, indicating healthy loan growth and profitability momentum. These are high-weight, positive company events that underpin the investment case. Most other coverage during the period is analyst commentary or market reaction, with limited incremental information beyond the reported results."
+}

@@ -1,0 +1,34 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "No peer valuation data has been provided, so relative P/E, P/B, and EV/EBITDA comparisons cannot be established. On a standalone basis, Websol trades at ~15.6x P/E and ~10.9x EV/EBITDA despite very high ROE/ROCE, which appears reasonable but cannot be judged as premium or discount without peer benchmarks."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available (no peers provided)",
+    "earnings_growth_rank": "not available (no peers provided)",
+    "commentary": "Peer growth data is unavailable. In absolute terms, Websol has delivered strong growth, with revenue rising from ₹575 Cr to ₹1,049 Cr and net profit nearly doubling from ₹155 Cr to ₹303 Cr between FY25 and FY26, indicating a sharp acceleration phase."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available (no peers provided)",
+    "pat_margin_rank": "not available (no peers provided)",
+    "roe_rank": "not available (no peers provided)",
+    "commentary": "Without peer margin data, relative efficiency cannot be ranked. Standalone margins are very strong, with EBITDA margins above 40% and ROE/ROCE of ~67%/63%, suggesting superior profitability versus a typical manufacturing/solar equipment profile."
+  },
+  "competitive_position": {
+    "moat_assessment": "weak moat",
+    "key_differentiators": [
+      "Exceptionally high ROE and ROCE driven by operating leverage and asset efficiency",
+      "Low debt (D/E ~0.21) and strong interest coverage (23.6x)",
+      "Sharp recent scale-up in revenues and profits"
+    ],
+    "threats_from_peers": [
+      "Solar manufacturing is structurally competitive with limited pricing power",
+      "Larger, better-capitalized peers could pressure margins during industry downcycles",
+      "High promoter pledge (89.4%) may weaken competitive perception versus peers"
+    ]
+  },
+  "summary": "A formal peer comparison is constrained by the absence of peer data, so investors cannot conclusively prefer or avoid Websol on a relative basis. On an absolute basis, the company shows exceptional profitability, rapid growth, and conservative leverage, which support its current valuation. However, the business appears to operate in a weak-moat, competitive solar segment, and high promoter pledging is a key risk. The valuation looks reasonable given performance, but whether it is superior to peers cannot be determined without comparable data."
+}

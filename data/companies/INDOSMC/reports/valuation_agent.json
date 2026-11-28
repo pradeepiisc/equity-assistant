@@ -1,0 +1,104 @@
+{
+  "fair_value_low": 220,
+  "fair_value_high": 360,
+  "current_price": 281.1,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 28,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "486% (from very low base; normalising ahead)",
+    "ebitda_margin_pct": "16–18%",
+    "roce_pct": "47.7%",
+    "roe_pct": "74.5%",
+    "net_de_ratio": "1.0",
+    "ocf_to_pat_ratio": "-0.9 (weak; growth working capital absorption)",
+    "working_capital_days": "34 days (FY25, improving)",
+    "order_book_or_visibility": "₹142.45 Cr confirmed order book + ₹54 Cr fresh orders; visibility improves but still limited",
+    "fy27e_revenue_cr": "390",
+    "fy27e_eps": "₹23",
+    "pe_applied": "12–16×",
+    "ev_ebitda_applied": "8–10×"
+  },
+  "key_assumptions": [
+    "FY27 revenue reaches ~₹390 Cr (partial achievement of ₹450 Cr management aspiration)",
+    "EBITDA margin sustains at ~16% with operating leverage but no major expansion",
+    "PAT margin ~10–11% as guided",
+    "No significant equity dilution; debt remains manageable"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 360,
+      "probability": "30%",
+      "description": "Revenue ramps toward ₹450 Cr with strong execution, export traction, and sustained margins; market assigns ~16× FY27 EPS."
+    },
+    {
+      "name": "Base",
+      "fair_value": 280,
+      "probability": "50%",
+      "description": "Partial achievement of guidance, stable margins, and continued working-capital improvement; valuation at ~12× FY27 EPS."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 220,
+      "probability": "20%",
+      "description": "Order inflow slows, utilisation disappoints, and cash flows remain weak; multiple compresses to ~10× FY27 EPS."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Limited disclosure and short execution track record post rapid scale-up",
+    "Negative operating cash flows due to working-capital intensity",
+    "Dependence on utility-led tender-based demand with potential delays",
+    "Competition from larger, better-capitalised peers"
+  ],
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "The stock has re-rated sharply from earlier levels, reflecting optimism on guided growth, but faces resistance as execution visibility remains limited.",
+    "fundamental_drivers": [
+      {
+        "reason": "Sharp revenue and profit scale-up from FY24–FY25 onward",
+        "evidence": "Revenue rose from ₹28 Cr (FY24) to ₹139 Cr (FY25); quarterly FY26 run-rate >₹350 Cr annualised",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Weak cash flow quality",
+        "evidence": "FY25 OCF of -₹14 Cr despite PAT of ₹15 Cr",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Small-cap manufacturing re-rating on utility capex theme",
+        "evidence": "High ROCE/ROE optics and rapid growth narrative",
+        "impact": "bullish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is broadly in line with base-case fundamentals, not pricing full bull-case execution."
+  },
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock falls below ₹250 without deterioration in order inflow",
+      "Evidence of sustained positive operating cash flows"
+    ],
+    "exit": [
+      "Price exceeds ₹360 without corresponding earnings upgrade",
+      "Order book weakens or margins fall below 14–15% EBITDA"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "Base FY27E EPS of ~₹23 valued at 12× implies ~₹275–280 fair value",
+      "Bull case applies 16× on ₹23–25 EPS, yielding ~₹360",
+      "EV/EBITDA at 8–10× FY27E EBITDA (~₹60 Cr) corroborates ₹260–340 range"
+    ],
+    "qualitative": [
+      "Strong structural tailwinds from power distribution and composite substitution",
+      "High ROCE/ROE indicate scalability, but sustainability depends on cash conversion",
+      "Management guidance is ambitious but execution history is short, warranting a valuation discount"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T21:40:35",
+  "sector_prompt_used": "generic"
+}

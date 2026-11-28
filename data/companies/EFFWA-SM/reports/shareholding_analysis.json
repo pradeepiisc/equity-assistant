@@ -1,0 +1,35 @@
+{
+  "promoter_trend": {
+    "direction": "increasing",
+    "latest_holding_pct": 73.03,
+    "change_over_period": 0.04,
+    "commentary": "Promoter holding has remained largely stable with a marginal increase over the period, indicating no dilution. Absence of reduction suggests promoters are retaining control and displaying confidence. No data indicates promoter pledging or stress."
+  },
+  "fii_trend": {
+    "direction": "decreasing",
+    "latest_holding_pct": 0.13,
+    "change_over_period": -2.07,
+    "commentary": "FIIs have sharply reduced exposure, with a steep exit concentrated in Dec 2024. The consistently declining and now negligible FII holding suggests weak global institutional interest and low foreign participation."
+  },
+  "dii_trend": {
+    "direction": "increasing",
+    "latest_holding_pct": 4.04,
+    "change_over_period": 2.56,
+    "commentary": "DIIs have meaningfully increased their stake, especially between Sep–Dec 2024, and continued gradual accumulation thereafter. This indicates growing domestic institutional conviction, likely based on business fundamentals or growth visibility."
+  },
+  "notable_changes": [
+    "Dec 2024: FII holding dropped sharply from 2.20% to 0.27% (−1.93 pp QoQ).",
+    "Dec 2024: DII holding jumped from 1.48% to 3.58% (+2.10 pp QoQ).",
+    "Dec 2025: Entry of public anchor investor Nandana Ajay Kasotia with a 1.30% stake."
+  ],
+  "red_flags": [
+    "Sharp FII exit in Dec 2024 without a subsequent recovery indicates lack of foreign investor confidence.",
+    "Very low absolute FII holding (0.13%) reduces institutional liquidity and global validation."
+  ],
+  "positive_signals": [
+    "Strong and sustained DII accumulation over multiple quarters.",
+    "Promoter holding stability with marginal increase, indicating commitment to the company.",
+    "Entry of a sizeable public/anchor investor in Dec 2025 adds depth to the shareholder base."
+  ],
+  "summary": "The shareholding pattern shows stable promoter commitment and strong domestic institutional accumulation, which is a constructive signal. However, the near-complete exit of FIIs reflects limited foreign interest and could cap near-term rerating. Overall, the picture is moderately healthy, driven by DIIs rather than global investors, suggesting selective smart-money support."
+}

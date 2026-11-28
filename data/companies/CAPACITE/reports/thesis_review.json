@@ -1,0 +1,126 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "Q3 FY26 results were largely in line with management guidance on revenue growth and margins, while order book visibility strengthened further to ₹13,188 Cr (~5.5x TTM revenue). EBITDA margin stayed within the guided 16.5–17.5% band at ~16%, validating the execution-led growth thesis. However, PAT growth lagged due to higher interest and lower JV contribution, and working-capital stress remains unresolved, preventing a clear thesis upgrade.",
+  "results_assessment": {
+    "quarter": "Dec 2025 (Q3 FY26)",
+    "revenue_vs_expectation": "met — revenue ₹675 Cr vs management commentary of steady acceleration; YoY +14.4% vs ₹590 Cr in Dec 2024",
+    "margin_trend": "stable — OPM ~16% in Q3 FY26 vs ~15% in Dec 2024, within guided 16.5–17.5% band",
+    "profit_growth_yoy": "Net profit ₹50 Cr vs ₹52 Cr in Dec 2024 (YoY -3.8%); EPS ₹5.91 vs ₹6.15",
+    "profit_growth_qoq": "Net profit flat to marginally down vs ₹51 Cr in Sep 2025; EPS ₹5.91 vs ₹5.80",
+    "surprise_factor": "Negative — PAT declined YoY despite double-digit revenue growth due to finance costs and muted JV profit contribution",
+    "commentary": "Operationally solid quarter with highest-ever quarterly revenue and stable margins, but earnings conversion below expectations. Results confirm execution strength but highlight that PAT compounding is still constrained by below-the-line factors."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE ~18% vs FY24 ~18% — stable (annual)",
+    "roe_trend": "FY25 ROE ~12.6% vs FY24 ~10.8% — improving (annual)",
+    "debt_equity": "0.23x (latest reported)",
+    "working_capital_days": "FY25 ~169 days vs FY24 higher — improving but still elevated",
+    "cash_flow_from_operations": "FY25 CFO +₹52 Cr — positive but weak relative to PAT",
+    "commentary": "Annual return ratios remain stable to improving and leverage is contained, but cash flow generation continues to lag accounting profits due to high receivables."
+  },
+  "management_consistency": {
+    "guidance_delivery": "delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Maintain EBITDA margin in 16.5–17.5% range",
+        "quarter_promised": "Q2 FY26",
+        "status": "delivered",
+        "evidence": "Q3 FY26 EBITDA margin reported at ~16% and 9M FY26 margin at 16.6%"
+      },
+      {
+        "promise": "Order inflow of ~₹3,500 Cr+ in FY26",
+        "quarter_promised": "Q2 FY26",
+        "status": "delivered",
+        "evidence": "YTD order bookings ₹3,909 Cr as of Dec 2025"
+      }
+    ],
+    "new_developments": [
+      "Order book expanded to ₹13,188 Cr with 61% public sector mix",
+      "Further reduction in borrowing costs with lead bank rate at 9.65%, benefits expected from FY27",
+      "Recovery of ~₹38 Cr from long-outstanding receivables achieved YTD, balance expected by FY-end"
+    ],
+    "red_flags": [
+      "PAT decline YoY despite revenue growth",
+      "Receivable recovery still gradual relative to balance size"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 31.69%",
+    "institutional_trend": "bullish — FII stake increased from 14.09% (Dec 2025) to 14.96% (Mar 2026)",
+    "anchor_activity": "Altitude Investment Fund and Valiant Mauritius increased stakes in Mar 2026",
+    "overall_signal": "Smart money continues to accumulate gradually despite near-term earnings volatility."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Order book remains above 5x revenue providing multi-year visibility",
+      "EBITDA margins structurally higher than pre-COVID levels",
+      "Management delivering on revenue and margin guidance"
+    ],
+    "at_risk_assumptions": [
+      "Faster improvement in working capital days",
+      "Smooth PAT compounding without finance/JV drag"
+    ],
+    "new_positives": [
+      "Order inflow exceeded full-year guidance ahead of schedule",
+      "Clear visibility on lower finance costs from FY27"
+    ],
+    "new_negatives": [
+      "YoY PAT decline in Q3 FY26",
+      "JV profit contribution remains lumpy and lower than earlier expectations"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock trades around ₹232, below 200 DMA (~₹244) but slightly above 50 DMA, reflecting consolidation after a sharp correction; investor is at ~7% unrealized loss.",
+    "fundamental_drivers": [
+      {
+        "reason": "Strong order book and revenue visibility",
+        "evidence": "Order book ₹13,188 Cr as of Dec 2025; management commentary Q3 FY26",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Weak cash flow conversion and high receivables",
+        "evidence": "FY25 CFO only ₹52 Cr vs PAT ₹204 Cr; working capital ~169 days",
+        "impact": "bearish"
+      },
+      {
+        "reason": "PAT growth lagging revenue growth",
+        "evidence": "Q3 FY26 PAT ₹50 Cr vs ₹52 Cr in Q3 FY25 despite +14% revenue",
+        "impact": "neutral"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Sector re-rating muted due to concerns on EPC cash flows",
+        "evidence": "Valuation at ~10x P/E despite growth; investor focus on cash conversion",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market appears to be discounting execution and earnings growth due to persistent working-capital risk; fundamentals are ahead of price but require cash-flow validation."
+  },
+  "updated_conviction": {
+    "score": 7,
+    "previous_action_recommendation": "Strong Buy / Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "Results validate the core growth and execution thesis but do not yet resolve the key overhang of cash-flow conversion. With the stock still below intrinsic estimates but lacking near-term catalysts, holding and adding only on deeper dips is prudent.",
+    "price_levels": {
+      "add_below": "₹210",
+      "trim_above": "₹400",
+      "stop_loss": "₹175"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Q4 FY26 likely to see further revenue acceleration and stable margins, with potential upside from JV contributions and receivable recovery.",
+    "key_monitorables": [
+      "Operating cash flow turning meaningfully positive (>₹50 Cr per quarter)",
+      "Receivables/revenue ratio trending below 40%",
+      "Sustained EBITDA margin ≥16.5%"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of strong positive operating cash flow alongside margin stability.",
+    "thesis_downgrade_trigger": "EBITDA margin slipping below 15% or receivables rising above 55% of revenue with higher debt."
+  },
+  "one_line_summary": "Q3 FY26 results were operationally solid but earnings conversion disappointed; thesis intact — hold and accumulate selectively on dips below ₹210."
+}

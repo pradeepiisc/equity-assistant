@@ -1,0 +1,83 @@
+{
+  "fair_value_low": 120,
+  "fair_value_high": 240,
+  "current_price": 184.6,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 30,
+  "valuation_method": "Forward P/E FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_backlog_cr": "≈₹6,700–6,900 Cr (USD 814m aerospace order book; ~5-year visibility)",
+    "program_mix": "Structural assemblies & precision components (dominant), limited avionics/space components, nascent MRO exposure",
+    "oem_qualifications": "Airbus, Boeing, Safran, Collins; Indian defence/space exposure via HAL/ISRO suppliers",
+    "mro_revenue_pct": "Low (<5% currently); optional upside lever rather than core driver",
+    "ebitda_margin_pct": "Aerospace segment 20–24% (9M FY26); consolidated 14–15% trajectory",
+    "key_certifications": "AS9100D, NADCAP, global OEM-specific qualifications",
+    "defence_vs_civil_mix": "Predominantly civil aerospace (~80–85%); defence/space balance provides stability but not dominant",
+    "fy27e_revenue_cr": "₹1,350–1,450 Cr",
+    "fy27e_eps": "₹3.5",
+    "pe_multiple_applied": "40x (base case)"
+  },
+  "key_assumptions": [
+    "FY26 revenue closes around ₹1,100–1,150 Cr based on 9M FY26 run-rate of ₹863 Cr",
+    "Aerospace programs (86% of revenue) grow at high-teens CAGR with stable execution",
+    "Consolidated EBITDA margin improves to ~15–16% by FY27E as utilization rises",
+    "Interest costs decline modestly post-IPO deleveraging; PAT turns meaningfully positive in FY27",
+    "No major program cancellation from Airbus/Boeing/Safran"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 240,
+      "probability": "30%",
+      "description": "Faster aerospace ramp, additional Airbus/Boeing work packages, early MRO scale-up, EBITDA margin >17%, FY27E EPS ~₹5 with 45x P/E"
+    },
+    {
+      "name": "Base",
+      "fair_value": 140,
+      "probability": "50%",
+      "description": "Steady execution of existing order book, consumer losses narrow but persist, FY27E EPS ~₹3.5 with 40x P/E"
+    },
+    {
+      "name": "Bear",
+      "fair_value": 120,
+      "probability": "20%",
+      "description": "Global aerospace production delays, slower utilization ramp, margin stagnation; FY27E EPS ~₹2 with 30x P/E"
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Customer concentration risk with a few global aerospace OEMs",
+    "Execution and working-capital stress as capacity scales across multiple clusters",
+    "Delayed profitability and cash burn in non-aerospace (consumer) segment",
+    "Cyclicality in global commercial aerospace production rates"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "New Airbus/Boeing program win or expansion of scope on existing platforms",
+      "Clear disclosure of consumer segment breakeven or positive FCF inflection",
+      "Evidence of recurring MRO revenue ramp"
+    ],
+    "exit": [
+      "Program cancellation or sharp production cut by a key OEM",
+      "Material quality lapse or loss of critical certifications",
+      "Sustained negative operating cash flow despite revenue growth"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E revenue estimated at ₹1,350–1,450 Cr based on FY26 run-rate and high-teens aerospace growth",
+      "FY27E EPS ~₹3.5 derived from ~15–16% EBITDA margin, lower interest burden, and ~58.2 Cr shares outstanding",
+      "Applied 40x forward P/E reflects long-cycle aerospace visibility but discounts weak cash flows and ROCE",
+      "Cross-check: implied EV/Sales ~3.5–4x and EV/EBITDA ~22–25x, in line with quality aerospace manufacturers in ramp-up phase"
+    ],
+    "qualitative": [
+      "Deep OEM qualifications (Airbus/Boeing/Safran) and 5,000+ aerospace SKUs create high switching costs",
+      "USD 814m order book provides multi-year revenue visibility and downside protection",
+      "India’s DPIIT and global supply-chain diversification strongly favor Aequs’ SEZ-based model",
+      "Offsetting positives are weak cash conversion, high inventory intensity, and still-subscale recurring MRO revenue"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-23T19:39:18",
+  "sector_prompt_used": "aerospace"
+}

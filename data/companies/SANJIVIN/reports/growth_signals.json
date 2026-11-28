@@ -1,0 +1,35 @@
+{
+  "growth_bucket": "low",
+  "growth_score": 4,
+  "trajectory": "steady",
+  "bottom_line_outlook": "stable",
+  "revenue_growth_signal": "There is no disclosed quantitative evidence of recent or forward revenue growth, making momentum unclear and likely subdued.",
+  "margin_signal": "Margin direction cannot be assessed due to absence of operating or cost data; no evidence of operating leverage or expansion is available.",
+  "visibility_signal": "No order book, capacity utilisation, bed expansion, or repeat patient visibility data is disclosed, resulting in low earnings visibility.",
+  "management_confidence": "low",
+  "guidance_track_record": "no_data",
+  "key_growth_drivers": [
+    "Potential demand tailwinds from India’s long-term healthcare consumption growth",
+    "Scope for improved utilisation if hospital capacity exists",
+    "Possible pricing support from specialised treatments (not evidenced)"
+  ],
+  "key_risks": [
+    "Lack of financial disclosure limits assessment of growth and profitability",
+    "Healthcare cost inflation could pressure margins if pricing power is weak",
+    "Competitive intensity from larger hospital chains"
+  ],
+  "sector_tailwinds": [
+    "Structural increase in healthcare demand due to ageing population",
+    "Rising insurance penetration in India"
+  ],
+  "red_flags": [
+    "Severe data opacity with no usable financial or operating metrics",
+    "Screener insights show manufacturing-style capacity metrics that do not clearly align with a hospital business, raising disclosure quality concerns"
+  ],
+  "screener_insights_summary": "Screener insights are largely unavailable behind login restrictions, with no visible revenue, margin, or balance sheet metrics; overall growth trajectory cannot be quantitatively assessed.",
+  "overall_summary": "Based on available data, Sanjivin Hospitals’ growth and bottom-line trajectory appears stable but lacks evidence of acceleration. There are no disclosed trends on revenue growth, margins, or capacity expansion, resulting in very low forward visibility on earnings. While sector tailwinds exist for hospitals in India, the absence of financial disclosure and unclear operating metrics constrain confidence in the growth story. Key catalyst would be improved transparency or evidence of capacity-led growth, while the main risk remains earnings stagnation masked by limited data.",
+  "data_quality": "thin",
+  "data_sources_used": [
+    "screener_insights"
+  ]
+}

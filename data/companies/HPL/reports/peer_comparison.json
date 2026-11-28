@@ -1,0 +1,34 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "No explicit peer valuation data has been provided, so direct relative valuation assessment is not possible. On a standalone basis, HPL trades at ~22x P/E with ROE of ~11%, which appears broadly reasonable rather than cheap. Valuation comfort depends more on sustainability of recent earnings recovery than peer comparison."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "cannot be ranked (no peer data provided)",
+    "earnings_growth_rank": "cannot be ranked (no peer data provided)",
+    "commentary": "HPL has delivered a strong revenue recovery post FY21, with sales rising from ₹875 Cr in FY21 to ₹1,700 Cr in FY25 and ₹1,784 Cr TTM. PAT has also rebounded sharply, indicating operating leverage. However, without peer growth data, relative growth leadership cannot be established."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "cannot be ranked (no peer data provided)",
+    "pat_margin_rank": "cannot be ranked (no peer data provided)",
+    "roe_rank": "cannot be ranked (no peer data provided)",
+    "commentary": "Standalone EBITDA margins have improved to ~15–16% TTM, the highest level in a decade, reflecting better scale and cost control. ROE at ~10.8% remains moderate, constrained by high working capital and leverage. Relative efficiency versus peers cannot be assessed due to missing peer benchmarks."
+  },
+  "competitive_position": {
+    "moat_assessment": "moderate moat",
+    "key_differentiators": [
+      "Integrated presence across metering, switchgear, and LED lighting products",
+      "Long operating history and established relationships with utilities and government bodies",
+      "Improving operating margins driven by scale benefits and product mix"
+    ],
+    "threats_from_peers": [
+      "Larger electrical equipment players with stronger balance sheets",
+      "Price-based competition in metering and switchgear segments",
+      "Working-capital-light competitors with superior ROE profiles"
+    ]
+  },
+  "summary": "In the absence of peer data, HPL Electric & Power Ltd cannot be conclusively ranked against its sector on valuation, growth, or profitability. Standalone fundamentals show a clear earnings and margin recovery, but ROE remains modest due to heavy working capital and leverage. Current valuation appears fair rather than compelling given these constraints. Investors may prefer HPL if they expect continued margin expansion and balance sheet improvement, but relative attractiveness versus peers remains unproven without comparative data."
+}

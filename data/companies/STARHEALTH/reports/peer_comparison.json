@@ -1,0 +1,34 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "No peer valuation data has been provided, so relative P/E, P/B, and EV/EBITDA comparisons cannot be made. On an absolute basis, Star Health trades at a high P/E of 55.8x and EV/EBITDA of 40.7x despite modest ROE of 6.7%. This suggests valuations already price in long-term growth and profitability improvement."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available",
+    "earnings_growth_rank": "not available",
+    "commentary": "Peer growth data is unavailable, preventing ranking. On a standalone basis, Star Health has delivered strong topline expansion, with 5-year sales CAGR implied by 28.7% growth and revenues rising from ₹5,050 Cr in FY21 to ₹17,825 Cr in FY26. However, earnings growth has been volatile, with losses in FY21–22 and uneven profit recovery thereafter."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available",
+    "pat_margin_rank": "not available",
+    "roe_rank": "not available",
+    "commentary": "Margin comparison versus peers is not possible due to lack of data. Star Health’s operating margins remain thin and volatile, with OPM at ~4% in FY26 and ROE at 6.7%. This indicates suboptimal underwriting profitability and capital efficiency on an absolute basis."
+  },
+  "competitive_position": {
+    "moat_assessment": "moderate moat",
+    "key_differentiators": [
+      "Pure-play health insurance focus with large and growing premium base",
+      "Strong distribution footprint reflected in sustained high revenue growth",
+      "Low leverage balance sheet with debt-to-equity of 0.05"
+    ],
+    "threats_from_peers": [
+      "Aggressive pricing and scale benefits from larger diversified insurers",
+      "Peers with superior underwriting discipline and higher ROE",
+      "Margin pressure from industry-wide medical inflation and claims ratios"
+    ]
+  },
+  "summary": "In the absence of peer data, a definitive relative preference cannot be established. Star Health stands out for its strong revenue growth and leading position as a focused health insurer, but this is offset by volatile profitability, low ROE, and thin margins. Valuations appear demanding on an absolute basis given a 55.8x P/E and 40.7x EV/EBITDA without commensurate returns. Investors may require clearer evidence of sustained margin and ROE improvement before preferring Star Health over sector alternatives."
+}

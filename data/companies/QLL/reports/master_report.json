@@ -1,0 +1,68 @@
+{
+  "investment_thesis": "Qualitek Labs offers a high-growth services-led story within testing and certification, having scaled revenues from ₹6.35 Cr in FY21 to ₹70.23 Cr in FY25 (~80%+ CAGR) with EBITDA margins expanding to ~23%. Recent PSU order wins (₹10 Cr from Indian Oil) and capacity ramp-up underpin visibility for ~18–20% growth through FY27E. Entry of marquee investors and an FII post promoter dilution adds credibility, while promoter holding has stabilised since Mar 2025. However, the business is capital-intensive with modest ROE (7.25%) and volatile cash flows, making execution and capital efficiency critical. Valuation at ~20–22x FY27E EPS places the stock near its base fair value (~₹310), implying balanced risk–reward rather than deep value. Ownership makes sense for investors seeking growth optionality in contract testing services with a medium-term horizon.",
+  "key_risks": [
+    {
+      "risk": "Cash flow and working-capital risk",
+      "detail": "Debtor days are elevated and operating cash flows have been volatile despite profit growth, which could strain liquidity as scale increases.",
+      "severity": "high",
+      "source": "financial_snapshot"
+    },
+    {
+      "risk": "Leverage and interest cost risk",
+      "detail": "Net debt has risen to ~₹60–65 Cr with further headroom via approved ₹650 Cr NCD issuance, increasing sensitivity to interest rates.",
+      "severity": "medium",
+      "source": "news_sentiment"
+    },
+    {
+      "risk": "Governance and promoter dilution overhang",
+      "detail": "Sharp ~19% promoter dilution in FY25 without detailed context raises governance questions, despite subsequent stability.",
+      "severity": "medium",
+      "source": "shareholding_analysis"
+    },
+    {
+      "risk": "Valuation de-rating risk",
+      "detail": "High absolute valuation (P/E ~57x trailing) with low ROE leaves limited margin of safety if growth or margins disappoint.",
+      "severity": "high",
+      "source": "valuation_agent"
+    },
+    {
+      "risk": "Competitive intensity",
+      "detail": "Weak moat versus larger testing peers could lead to pricing pressure and cap margin upside.",
+      "severity": "medium",
+      "source": "peer_comparison"
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Sustained PSU/private order wins",
+      "detail": "Repeat large-ticket orders similar to the IOCL contract would improve revenue visibility and utilisation.",
+      "timeline": "near-term (0–3 months)"
+    },
+    {
+      "catalyst": "Improvement in cash flow conversion",
+      "detail": "Reduction in debtor days and positive free cash flow would materially improve investor confidence.",
+      "timeline": "medium-term (3–12 months)"
+    },
+    {
+      "catalyst": "ROCE inflection post capex",
+      "detail": "As new labs mature, ROCE trending toward >15% would support re-rating.",
+      "timeline": "medium-term (3–12 months)"
+    },
+    {
+      "catalyst": "Investor communication and transparency",
+      "detail": "Clear articulation of capital allocation and debt strategy in IR interactions could reduce governance discount.",
+      "timeline": "near-term (0–3 months)"
+    }
+  ],
+  "monitoring_triggers": [
+    "Debtor days trending down consistently below ~120 days",
+    "Net debt rising materially beyond current ~₹65 Cr without ROCE improvement",
+    "Price crossing above ₹360 (bull-case fair value) — consider trimming",
+    "Price falling below ₹240–250 with fundamentals intact — consider adding",
+    "Any adverse regulatory or accreditation-related development impacting labs",
+    "Evidence of further promoter stake reduction"
+  ],
+  "overall_rating": "Hold",
+  "action_recommendation": "At the current price of ~₹310, Qualitek Labs is fairly valued with balanced upside and downside. Existing investors should hold and track cash flow conversion, receivables, and leverage closely. Fresh exposure is best considered on dips toward ₹240–260, where risk–reward improves meaningfully. Trim positions if the stock moves beyond ₹360 without corresponding improvement in ROCE and free cash flow.",
+  "fair_value_summary": "Fair value range is ₹220–360, with a base case around ₹310 using a forward FY27E P/E valuation approach. Upside depends on execution, cash-flow improvement, and capital efficiency rather than new product or regulatory optionality."
+}

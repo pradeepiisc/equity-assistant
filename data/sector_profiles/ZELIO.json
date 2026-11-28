@@ -1,0 +1,17 @@
+{
+  "symbol": "ZELIO",
+  "name": "ZELIO",
+  "exchange": "NSE",
+  "screener_url": "",
+  "industry_tag": "",
+  "business_description": "ZELIO appears to manufacture and sell electric two‑wheelers, generating revenue primarily from the sale of finished EV scooters through dealers and retail channels. The company’s income is tied to unit sales volumes and pricing of its electric mobility products.",
+  "key_products": [
+    "Electric scooters / electric two-wheelers"
+  ],
+  "input_sensitivity": "Cost risks are driven mainly by battery cells (lithium-ion), power electronics, motors, steel/plastics, and labour, along with import dependence for components and exposure to currency movements. Revenue demand is directly linked to electric two-wheeler adoption trends, government EV subsidies/incentives, fuel prices, and consumer affordability in the personal mobility segment.",
+  "output_industries": [
+    "Electric Two-Wheeler Manufacturing"
+  ],
+  "output_note": "Dealers and end consumers pay the company for the purchase of electric scooters and related electric two‑wheeler products.",
+  "fetched_date": "2026-05-05T22:04:22.135120"
+}

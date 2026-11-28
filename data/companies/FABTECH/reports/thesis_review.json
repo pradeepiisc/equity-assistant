@@ -1,0 +1,130 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "FY26 closed broadly in line with the core growth thesis: revenues reached ₹411 Cr vs guidance of ₹380–400 Cr, validating execution despite quarterly volatility. Q4FY26 showed a sharp rebound (₹159 Cr revenue, ₹22 Cr PAT), supporting management’s claim of shipment-led deferrals rather than demand weakness. However, margin compression (FY26 OPM 9% vs 12% in FY25) and still-weak cash flow conversion temper conviction, keeping the thesis intact but not strengthened.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — revenue ₹159 Cr vs Mar 2025 ₹135 Cr; strong Q4 execution aligned with deferred shipments commentary",
+    "margin_trend": "stable — OPM 14% in Mar 2026 vs 14% in Mar 2025, recovery from -18% in Dec 2025",
+    "profit_growth_yoy": "PAT up ~47% YoY — ₹22 Cr in Mar 2026 vs ₹15 Cr in Mar 2025",
+    "profit_growth_qoq": "PAT swung positive — ₹22 Cr in Mar 2026 vs loss of ₹6 Cr in Dec 2025",
+    "surprise_factor": "Positive surprise was the sharp Q4 rebound in both revenue and profitability after two weak quarters; negative was full-year margin compression despite scale.",
+    "commentary": "Quarterly results validate management’s explanation of timing-related volatility, with deferred revenues landing in Q4. While growth visibility remains strong, the quality of earnings is still uneven due to margin and cash flow variability."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 14% vs FY25 ROCE 22% (annual decline)",
+    "roe_trend": "FY26 ROE 12.5% vs FY25 ~20% (annual decline)",
+    "debt_equity": "0.17x in FY26",
+    "working_capital_days": "Working capital days worsened to ~90 days in FY26 vs ~53 days in FY25",
+    "cash_flow_from_operations": "FY26 CFO ₹0 Cr vs -₹36 Cr in FY25 — improvement but still weak conversion",
+    "commentary": "Balance sheet strength improved post equity infusion, but returns ratios diluted and working capital intensity remains a structural drag in FY26."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Deliver FY26 revenue of ₹380–400 Cr despite quarterly deferrals",
+        "quarter_promised": "Q3FY26",
+        "status": "delivered",
+        "evidence": "FY26 revenue reported at ₹411 Cr"
+      },
+      {
+        "promise": "Stabilise margins annually around mid-teens EBITDA",
+        "quarter_promised": "Q1–Q3FY26",
+        "status": "delayed",
+        "evidence": "FY26 OPM fell to 9% vs 12% in FY25"
+      }
+    ],
+    "new_developments": [
+      "₹230 Cr equity infusion strengthened balance sheet and liquidity (Apr 2026 transcript)",
+      "Management guided for ~25% growth and PAT margin improvement to ~9.9–10.5% going forward"
+    ],
+    "red_flags": [
+      "Receivables elevated at ₹204 Cr with explicit management acknowledgment of collection stress"
+    ],
+    "inconsistencies": [
+      "Earlier emphasis on stable margins contrasts with FY26 margin compression despite higher scale"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 68.94%",
+    "institutional_trend": "neutral — marginal DII increase to 2.15%, FIIs negligible at 0.08%",
+    "anchor_activity": "No exit by key DII (Mavira Growth Opportunities Fund stable at 1.17%)",
+    "overall_signal": "Smart money stance is neutral-to-hold, with no strong accumulation or exit signals."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Order-driven growth can translate into annual revenue delivery despite quarterly lumpiness",
+      "Export-led demand from MENA/GCC/Africa remains intact"
+    ],
+    "at_risk_assumptions": [
+      "Sustained EBITDA margins of 14–15%",
+      "Improvement in working capital cycle during growth phase"
+    ],
+    "new_positives": [
+      "Stronger balance sheet post equity raise with high cash buffer",
+      "Q4 execution rebound restores near-term confidence"
+    ],
+    "new_negatives": [
+      "ROCE/ROE dilution due to capital infusion and margin compression",
+      "Receivables and cash flow conversion remain weak"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock trades around ₹153, well below 52-week high of ₹263 and above the low of ₹126, indicating consolidation below long-term averages.",
+    "fundamental_drivers": [
+      {
+        "reason": "Annual revenue growth delivered as guided",
+        "evidence": "FY26 revenue ₹411 Cr vs FY25 ₹327 Cr (+26%)",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Margin and return ratio compression",
+        "evidence": "FY26 OPM 9% vs FY25 12%; ROCE down to 14%",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Balance sheet strengthened via equity infusion",
+        "evidence": "₹230 Cr equity raised; cash balance ₹208 Cr (Apr 2026 transcript)",
+        "impact": "neutral"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Investor fatigue with volatile quarterly earnings",
+        "evidence": "Two loss-making quarters in FY26 before Q4 rebound",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Limited institutional participation",
+        "evidence": "FIIs at 0.08%, DIIs only 2.15%",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market appears to be pricing in execution and cash-flow risk more heavily than growth visibility; fundamentals are ahead of price but require cleaner cash conversion to unlock re-rating."
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "FY26 delivery and Q4 rebound support staying invested, but margin dilution and working capital stress argue against aggressive adds at current prices.",
+    "price_levels": {
+      "add_below": "140",
+      "trim_above": "260",
+      "stop_loss": "120"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue growth momentum to continue with management guiding ~25% growth and PAT margin improvement as deferred projects execute.",
+    "key_monitorables": [
+      "Operating cash flow turning sustainably positive over next 2 quarters",
+      "Receivable days reduction from current elevated levels",
+      "Order book movement towards ₹1,000 Cr+ with milestone-based billing"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of positive CFO with EBITDA margin recovery above 12–13%",
+    "thesis_downgrade_trigger": "Renewed quarterly losses or FY27 margin slippage below guided 9–10% PAT"
+  },
+  "one_line_summary": "Q4 rebound validates execution and FY26 revenue delivery; thesis intact but margin and cash-flow risks keep stance at Hold, with adds only on dips below ₹140."
+}

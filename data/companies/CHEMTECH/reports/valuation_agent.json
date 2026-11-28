@@ -1,0 +1,86 @@
+{
+  "fair_value_low": 100,
+  "fair_value_high": 195,
+  "current_price": 98.78,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 60,
+  "valuation_method": "Forward EV/EBITDA FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "capacity_ktpa": "Not disclosed (valves/engineered products; capacity expressed via order execution, not tonnage)",
+    "utilisation_pct": "Not disclosed; inferred volatile due to project-based execution",
+    "new_capacity_ktpa": "NA (product development-led expansion, not bulk capacity)",
+    "commissioning_date": "Ongoing FY26–FY28 via engineered valve expansion",
+    "realisation_per_mt": "NA",
+    "ebitda_per_mt": "NA",
+    "ebitda_margin_pct": "FY27E ~18%",
+    "spread_trend": "Stable to Expanding (mix-driven, specialty valves)",
+    "export_revenue_pct": "Low; primarily domestic steel & industrial capex",
+    "specialty_mix_pct": "Increasing; patented and mission‑critical valves emphasized",
+    "backward_integration_status": "Not disclosed; no clear backward integration milestones communicated",
+    "fy27e_revenue_cr": 80,
+    "fy27e_ebitda_cr": 14,
+    "ev_ebitda_multiple_applied": "12x (Bear) – 18x (Bull); Base 16x"
+  },
+  "key_assumptions": [
+    "Revenue grows from ~₹40 Cr FY25 to ~₹80 Cr by FY27 driven by steel capex, import substitution and execution normalization",
+    "EBITDA margin sustains ~18% as higher share of patented/specialty valves offsets input volatility",
+    "Net cash balance broadly maintained; no large debt-funded capex",
+    "Share count stable at ~1.79 Cr shares (post dilution)"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 195,
+      "probability": "30%",
+      "description": "Faster execution, strong steel-sector order inflow, patented DN1500 valve success, EBITDA margin >20%, EV/EBITDA re-rates to 18x"
+    },
+    {
+      "name": "Base",
+      "fair_value": 155,
+      "probability": "50%",
+      "description": "Order inflows normalize, FY27 revenue ~₹80 Cr, margins ~18%, valued at 16x EV/EBITDA"
+    },
+    {
+      "name": "Bear",
+      "fair_value": 100,
+      "probability": "20%",
+      "description": "Execution delays persist, revenue ~₹60 Cr, margin compression to ~15%, valuation de-rates to 12x EV/EBITDA"
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Sustained lumpiness in project execution leading to volatile revenues and cash flows",
+    "High reliance on other income in certain quarters masking core margin sustainability",
+    "Promoter dilution and governance perception limiting valuation re-rating",
+    "Working capital stretch leading to weak free cash flow despite accounting profits"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Consistent quarterly revenue >₹12–15 Cr without other-income distortion",
+      "New large steel-sector or import-substitution orders announced",
+      "Improvement in operating cash flow conversion"
+    ],
+    "exit": [
+      "Two to three consecutive quarters of revenue decline despite strong industry capex",
+      "EBITDA margin falling below 14% on a sustained basis",
+      "Renewed equity dilution or adverse governance developments"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EBITDA ~₹14 Cr on ₹80 Cr revenue at ~18% margin",
+      "Base valuation at 16x EV/EBITDA implies EV ~₹224 Cr; adding ~₹60 Cr net cash gives equity value ~₹284 Cr",
+      "Per‑share base fair value ~₹155 vs current ₹98.78",
+      "Current market implies ~10–11x FY27E EV/EBITDA, below mid‑tier specialty engineering peers"
+    ],
+    "qualitative": [
+      "Shift toward patented, mission‑critical valves supports margin resilience and differentiation",
+      "Import substitution opportunity in steel and heavy industry provides multi‑year demand tailwind",
+      "Debt‑free balance sheet materially reduces financial risk",
+      "However, promoter dilution, cash‑flow volatility, and execution timing risk justify a discounted multiple vs top‑tier specialty players"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-05T23:02:01",
+  "sector_prompt_used": "chemicals"
+}

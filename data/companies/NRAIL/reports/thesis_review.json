@@ -1,0 +1,91 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The latest quarter shows clear revenue recovery and sequential margin improvement, broadly validating the thesis of a gradual margin-repair phase rather than a sharp upcycle. Mar-26 revenue of ₹605 Cr grew ~30% YoY and OPM improved to ~9% vs 6% a year ago, in line with expectations of stabilising conversion spreads. However, leverage remains elevated (D/E ~1.01) and margins are still below the >10% confirmation threshold, keeping the upside capped and the thesis intact but not upgraded.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — revenue ₹605 Cr vs ₹466 Cr in Mar 2025 (~30% YoY), consistent with FY26E trajectory toward ~₹2,000 Cr",
+    "margin_trend": "expanding — OPM ~9% in Mar 2026 vs ~6% in Mar 2025",
+    "profit_growth_yoy": "PAT up ~100% YoY — ₹14 Cr in Mar 2026 vs ~₹7 Cr loss in Mar 2025; EPS ₹8.34 vs -₹4.01",
+    "profit_growth_qoq": "flat QoQ — PAT ₹14 Cr in Mar 2026 vs ₹14 Cr in Dec 2025; EPS ₹8.34 vs ₹8.48",
+    "surprise_factor": "Positive surprise on revenue momentum and YoY profitability swing; margins still short of double-digit confirmation",
+    "commentary": "Results indicate demand recovery with strong YoY growth and sequential margin improvement. Profitability has normalised YoY but remains volatile QoQ, reflecting ongoing sensitivity to input costs and leverage."
+  },
+  "annual_metrics": {
+    "roce_trend": "Improved to ~8.47% in FY26 vs ~5.6% in FY25 (annual)",
+    "roe_trend": "Improved to ~6.0% in FY26 vs ~2–3% in FY25",
+    "debt_equity": "1.01x (FY26)",
+    "working_capital_days": "Not explicitly disclosed; CCC previously ~18 days",
+    "cash_flow_from_operations": "Positive — FY26 CFO positive (trend improving vs FY25)",
+    "commentary": "Annual metrics show early signs of recovery in ROCE/ROE, but leverage remains high post-capex, constraining valuation rerating."
+  },
+  "management_consistency": {
+    "guidance_delivery": "no_prior_guidance",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Focus on utilisation and margin recovery post-capex",
+        "quarter_promised": "FY25 commentary",
+        "status": "on_track",
+        "evidence": "OPM improved from ~6% in Mar 2025 to ~9% in Mar 2026; revenues recovered to ₹605 Cr quarterly"
+      },
+      {
+        "promise": "No aggressive new capex, prioritise stabilisation",
+        "quarter_promised": "FY25",
+        "status": "on_track",
+        "evidence": "CWIP reduced vs Mar 2025, no major capex announcement in FY26 data"
+      }
+    ],
+    "new_developments": [],
+    "red_flags": [
+      "Continued lack of explicit forward guidance"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "increasing — 74.28% in Mar 2026 vs 73.97% a year ago",
+    "institutional_trend": "neutral — FII ~0.39%, DII ~0.02%, no meaningful change",
+    "anchor_activity": "Mukul Mahavir Agrawal holding stable at ~2.06%",
+    "overall_signal": "Promoter confidence is rising, but lack of institutional participation limits near-term rerating."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Revenue recovery toward ~₹2,000 Cr run-rate is visible",
+      "Margins are gradually improving from FY25 trough"
+    ],
+    "at_risk_assumptions": [
+      "Rapid deleveraging — D/E still ~1.0x",
+      "Sustained EBITDA margin >10% not yet achieved"
+    ],
+    "new_positives": [
+      "Strong YoY revenue growth (~30%) in Mar 2026",
+      "ROCE improvement to mid-single digits/high-single digits"
+    ],
+    "new_negatives": [
+      "QoQ profit stagnation",
+      "Interest coverage still modest (~2x)"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Hold / Accumulate on dips",
+    "updated_action": "Hold",
+    "action_rationale": "The quarter confirms recovery but not a decisive margin inflection or deleveraging. With the stock near fair value and leverage still elevated, incremental risk-reward favours holding rather than adding aggressively.",
+    "price_levels": {
+      "add_below": "₹400",
+      "trim_above": "₹560",
+      "stop_loss": "₹330"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue momentum likely to sustain, with margins expected in the 8–10% band barring input cost shocks",
+    "key_monitorables": [
+      "EBITDA margin >10% for two consecutive quarters",
+      "Net debt/EBITDA trending below 2.5x",
+      "Interest cost stabilisation or decline QoQ"
+    ],
+    "thesis_upgrade_trigger": "Clear margin confirmation above 10% with visible deleveraging",
+    "thesis_downgrade_trigger": "Margins slipping back below 7% or leverage worsening beyond current levels"
+  },
+  "one_line_summary": "Strong YoY recovery with improving margins keeps the thesis intact, but high leverage and sub-10% margins argue for holding rather than adding at current prices."
+}

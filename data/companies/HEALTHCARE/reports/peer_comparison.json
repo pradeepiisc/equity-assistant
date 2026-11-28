@@ -1,0 +1,33 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "expensive vs peers",
+    "commentary": "No peer valuation data has been provided, so direct comparison is not possible. However, Healthcare Global Enterprises trades at an extremely high standalone P/E of ~331x and EV/EBITDA of ~21.8x despite weak ROE (2.6%) and volatile profits. On an absolute basis, valuations appear stretched relative to fundamentals."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available",
+    "earnings_growth_rank": "not available",
+    "commentary": "Peer growth data is unavailable, preventing ranking. On a standalone basis, Healthcare Global has delivered strong revenue CAGR (5Y sales growth ~20%), but earnings growth has been inconsistent with losses in multiple years and low profit variability over 3 years (-1.3%). Growth quality remains mixed."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available",
+    "pat_margin_rank": "not available",
+    "roe_rank": "not available",
+    "commentary": "Peer margin benchmarks are not available. Healthcare Global’s EBITDA margins are healthy and stable (~17–18%), but high depreciation and interest costs suppress PAT margins. ROE remains structurally weak at ~2–4%, indicating inefficient capital utilization."
+  },
+  "competitive_position": {
+    "moat_assessment": "moderate moat",
+    "key_differentiators": [
+      "Established oncology-focused hospital network with pan-India presence",
+      "Consistent top-line expansion driven by capacity additions",
+      "Negative working capital cycle supporting operating cash flows"
+    ],
+    "threats_from_peers": [
+      "Larger hospital chains with stronger balance sheets and higher ROE",
+      "Peers with better asset-light models and lower leverage"
+    ]
+  },
+  "summary": "A peer comparison is constrained due to the absence of peer data, limiting relative rankings. On an absolute basis, Healthcare Global Enterprises shows strong revenue growth and stable operating margins but suffers from high leverage, weak ROE, and volatile profitability. The current valuation appears expensive given subdued returns and high financial risk. Unless profitability and return ratios improve materially, the valuation premium is difficult to justify versus likely sector alternatives."
+}

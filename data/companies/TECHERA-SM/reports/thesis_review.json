@@ -1,0 +1,99 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The core thesis of Techera transitioning to higher-value aerospace/defence work remains intact, supported by strong YoY revenue growth and sustained >19% operating margins in the latest quarter. However, quarterly execution remains lumpy and cash-flow/working-capital stress persists, while valuation remains demanding. Positives from flying parts validation and capability ramp are offset by weak institutional ownership and promoter dilution.",
+  "results_assessment": {
+    "quarter": "Sep 2025",
+    "revenue_vs_expectation": "met — revenue of ₹24.30 Cr vs ₹17.58 Cr in Sep 2024 (+38.2% YoY), broadly in line with 30–40% growth guidance",
+    "margin_trend": "stable — OPM at 19.42% vs 2.16% in Sep 2024 and lower than Mar 2025 peak of 25.52%",
+    "profit_growth_yoy": "PAT improved from -₹1.23 Cr (Sep 2024) to ₹1.31 Cr (Sep 2025); EPS from -₹0.74 to ₹0.79",
+    "profit_growth_qoq": "QoQ decline — PAT ₹1.31 Cr vs ₹4.33 Cr in Mar 2025; EPS ₹0.79 vs ₹2.62",
+    "surprise_factor": "Negative surprise from QoQ profit decline and higher tax rate (43.97%), despite healthy revenue growth",
+    "commentary": "Top-line momentum is strong YoY, validating demand traction, but earnings volatility remains high quarter-to-quarter. Margins are structurally better than FY25 average but not yet stable at guided 22–25%."
+  },
+  "annual_metrics": {
+    "roce_trend": "ROCE improved to 13.3% in FY25 vs not meaningfully disclosed in FY24",
+    "roe_trend": "ROE at 10.2% in FY25, still modest and below cost of capital",
+    "debt_equity": "0.48x (FY25)",
+    "working_capital_days": "CCC largely flat at ~122 days in FY25 vs ~123 days in FY24",
+    "cash_flow_from_operations": "₹4.65 Cr positive in FY25, improved vs ₹3.24 Cr in FY24 but insufficient to fund capex",
+    "commentary": "Annual metrics show early operating leverage but balance sheet remains stretched due to heavy capex and working capital needs."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "30–40% revenue growth",
+        "quarter_promised": "FY26",
+        "status": "on_track",
+        "evidence": "Sep 2025 revenue up 38.2% YoY"
+      },
+      {
+        "promise": "Entry into flying parts manufacturing",
+        "quarter_promised": "Q2 FY26",
+        "status": "delivered",
+        "evidence": "Management confirmed first flying part validated and fitted in IAF aircraft (Nov 2025 call)"
+      }
+    ],
+    "new_developments": [
+      "First flying part delivered and validated by IAF",
+      "Entry into space tooling via Skyroot Aerospace",
+      "Large-format 6m 5-axis machine commissioned and operational"
+    ],
+    "red_flags": [
+      "Working capital strain due to lack of advances on PSU projects",
+      "Long gestation (18–24 months) for higher-value assembly monetisation"
+    ],
+    "inconsistencies": [
+      "Strong medium-term opportunity narrative but limited near-term visibility on order book conversion"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — promoters down to 36.89% in Mar 2026 from 42.25% in Sep 2024",
+    "institutional_trend": "bearish signal — FIIs and DIIs largely exited",
+    "anchor_activity": "Selective HNI interest; Ashish Kacholia increased stake to 3.51%",
+    "overall_signal": "Smart money signal is mixed-to-negative, with retail ownership rising and institutions absent."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Sustained >30% YoY revenue growth",
+      "Capability upgrade via large 5-axis machine",
+      "Defence/aerospace demand tailwinds intact"
+    ],
+    "at_risk_assumptions": [
+      "Rapid scaling of annuity-like flying parts revenue",
+      "Improvement in cash flows and working capital discipline"
+    ],
+    "new_positives": [
+      "Successful flying part validation for IAF",
+      "Expansion into space and satellite tooling"
+    ],
+    "new_negatives": [
+      "QoQ earnings volatility persists",
+      "Continued promoter stake dilution"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "The long-term thesis remains credible with strong YoY growth and strategic milestones achieved, but near-term volatility, stretched valuation, and weak institutional support argue against aggressive adding at current prices.",
+    "price_levels": {
+      "add_below": "₹150–160",
+      "trim_above": "₹260–280",
+      "stop_loss": "₹135"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Continued YoY growth with margins in the 19–22% range; profits likely to remain lumpy",
+    "key_monitorables": [
+      "Quarterly revenue crossing ₹18–20 Cr consistently",
+      "EBITDA margin sustaining above 22%",
+      "Order book expansion beyond ₹40 Cr"
+    ],
+    "thesis_upgrade_trigger": "Disclosure of a large multi-year flying part or assembly contract with clear revenue visibility",
+    "thesis_downgrade_trigger": "Revenue growth falling below 15% YoY or EBITDA margin below 18% for two consecutive quarters"
+  },
+  "one_line_summary": "Strong 38% YoY growth and flying-part milestone achieved, but earnings volatility and weak shareholding keep the thesis intact rather than strengthened — hold and add only on deep dips."
+}

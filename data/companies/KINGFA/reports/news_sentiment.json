@@ -1,0 +1,21 @@
+{
+  "overall_sentiment": "neutral",
+  "news_breakdown": [
+    {
+      "title": "Kingfa Expanding in Step with New Energy Vehicle Growth in China",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article discusses Kingfa’s expansion alongside new energy vehicle growth in China, without citing any specific contracts, capacity additions, or events for the Indian listed entity."
+    }
+  ],
+  "key_themes": [],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Rising demand for plastics and polymer materials driven by new energy vehicle growth"
+  ],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [],
+  "summary": "The current news flow contains only a single sector-level article referencing Kingfa’s alignment with new energy vehicle growth in China. There are no confirmed company-specific events, contracts, financial results, or regulatory developments related to KING FA Science and Technology (India) Ltd. As a result, the news is not materially actionable for the Indian entity, and overall sentiment remains neutral."
+}

@@ -1,0 +1,55 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Yaari Digital Integrated Services Ltd. Share Price, Stock Analysis, Annual Report",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A general stock information and analysis page without any new or confirmed company event."
+    },
+    {
+      "title": "Yaari Digital Integrated Services Completes Major Merger Scheme, Rebrands as Indiabulls Limited",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company completed a major merger scheme and formally rebranded itself as Indiabulls Limited."
+    },
+    {
+      "title": "Yaari Digital Shares Jump 4.99% as Dhani Merger Takes Effect",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "Shares rose nearly 5% following the effective completion of the Dhani merger."
+    },
+    {
+      "title": "Yaari Digital Integrated Services Reports Profit After Major Merger and Board Restructuring",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company reported profitability following the merger along with a restructuring of its board."
+    },
+    {
+      "title": "INDIABULLS LIMITED Share Price Today - Live IBULLSLTD Stock Price for NSE/BSE",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A live share price tracking page for Indiabulls Limited with no new company-specific developments."
+    }
+  ],
+  "key_themes": [
+    "completion of major merger",
+    "corporate rebranding",
+    "return to profitability",
+    "board restructuring"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Value Research stock analysis page — general analysis with no confirmed company event",
+    "Upstox live share price page — market data only, no new information"
+  ],
+  "summary": "Recent news flow for Yaarii Digital Integrated Services Ltd is driven by confirmed, high-impact corporate actions rather than analyst opinion. The company has completed a major merger, rebranded as Indiabulls Limited, and subsequently reported profitability alongside board restructuring. Market reaction to the merger has been positive, as reflected in a sharp share price move. Overall, the news supports a constructive investment narrative anchored in executed corporate events."
+}

@@ -1,0 +1,191 @@
+{
+  "investment_thesis": "M&B Engineering Ltd (MBEL) is an accelerating-growth industrial engineering company benefiting from strong domestic infrastructure demand and rapidly scaling exports, particularly to North America. Management has consistently guided FY26 revenue of ₹1,225–1,250 Cr with EBITDA margins of ~12.75–13%, and execution through 9MFY26 (₹896 Cr revenue, +33% YoY) supports delivery (Q1–Q3FY26 transcripts). A robust order book of ₹1,059 Cr (~9 months visibility) and a ₹212 Cr marquee US export order underpin near-term revenue compounding (Q3FY26). Competitive differentiation stems from AISC/CWB certifications, leadership in self-supported roofing (~75% market share cited by management), and complex project execution capability (Q1FY26). The company is in an accelerating growth phase, supported by capacity additions at Cheyyar and Sanand, though margins face near-term tariff and FX headwinds. At ~₹330, the stock trades below the base fair value of ~₹400, implying the market is partially discounting execution and margin risks despite strong ROCE/ROE (>26%).",
+  "industry_and_market_position": {
+    "industry_overview": "The pre-engineered buildings (PEB) and industrial steel engineering industry benefits from structural tailwinds including industrial capex revival, railways infrastructure, agri-warehousing, and faster project execution preferences. Government focus on railway safety and logistics infrastructure provides demand visibility, though steel price volatility and global trade tariffs remain headwinds (Q1–Q3FY26). The industry is moderately cyclical and sensitive to macro capex trends.",
+    "company_position": "MBEL is a leading domestic player in self-supported roofing with ~75% market share (management estimate, Q1FY26) and a growing export franchise. Certifications such as AISC and CWB create entry barriers and enable access to high-margin North American markets.",
+    "export_and_global": "Exports are emerging as a key growth driver, rising 107% YoY to ₹120 Cr in 9MFY26, with management targeting 20–25% of revenue over time (Q3FY26).",
+    "competitive_threats": "Key risks include pricing pressure from larger EPC peers, competition from US local and Mexican suppliers in exports, and potential commoditization in domestic EPC contracts (Q2–Q3FY26)."
+  },
+  "forward_revenue_path": {
+    "fy_current": {
+      "period": "FY26",
+      "revenue_cr": 1250,
+      "basis": "Management guidance reiterated across Q2FY26 and Q3FY26, supported by ₹1,059 Cr order book and strong Q4 visibility."
+    },
+    "fy_next": {
+      "period": "FY27",
+      "revenue_cr": 1500,
+      "basis": "Valuation agent estimate assuming ~20% growth driven by export scaling and capacity ramp-up (Sanand, Cheyyar)."
+    },
+    "fy_next2": {
+      "period": "FY28",
+      "revenue_cr": null,
+      "basis": null
+    },
+    "earnings_trajectory": "EBITDA margins are expected to remain ~12.5–13% in FY26–FY27, with export mix benefits offsetting tariffs and FX volatility (Q2–Q3FY26). PAT/EPS growth should outpace revenue due to operating leverage and low interest burden.",
+    "key_assumptions": [
+      "Order book execution without major delays",
+      "Tariffs do not worsen beyond FY26 levels",
+      "Sanand expansion commissioned by Q1/Q2FY27",
+      "Working capital remains elevated but stable"
+    ],
+    "risk_to_estimates": "Higher-than-expected tariffs, execution delays, or sustained margin compression below 11% could derail growth assumptions."
+  },
+  "sector_kpi_dashboard": [
+    {
+      "metric": "Order Book",
+      "value": "₹1,059 Cr",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Provides ~9 months revenue visibility, supporting FY26 guidance (Q3FY26)."
+    },
+    {
+      "metric": "EBITDA Margin",
+      "value": "~12.7%",
+      "assessment": "adequate",
+      "trend": "stable",
+      "comment": "Stable despite tariffs, indicating pricing discipline (Q3FY26)."
+    },
+    {
+      "metric": "ROCE",
+      "value": "26.1%",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "High capital efficiency justifies premium valuation (financial_snapshot)."
+    },
+    {
+      "metric": "Net Debt/Equity",
+      "value": "~0.19",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Low leverage reduces balance sheet risk (financial_snapshot)."
+    },
+    {
+      "metric": "Working Capital Days",
+      "value": "~120 days",
+      "assessment": "weak",
+      "trend": "declining",
+      "comment": "Elevated WC constrains cash flow conversion (valuation_agent)."
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Tariff Impact on Exports",
+      "detail": "US sectoral tariffs led to quantified margin hits (₹12.95 Cr tariffs in Q2FY26), limiting margin expansion.",
+      "severity": "high",
+      "source": "transcript_analysis Q2FY26",
+      "mitigation": "Gradual pass-through and export mix optimization."
+    },
+    {
+      "risk": "FX Volatility",
+      "detail": "Imported Proflex raw materials caused ₹2.15 Cr FX loss in Q2FY26.",
+      "severity": "medium",
+      "source": "transcript_analysis Q2FY26",
+      "mitigation": "Natural hedge via exports and buyer’s credit."
+    },
+    {
+      "risk": "Weak Cash Flow Conversion",
+      "detail": "Negative FCF in FY24–FY25 due to capex and WC build-up.",
+      "severity": "medium",
+      "source": "financial_snapshot",
+      "mitigation": "Stabilization post-capex cycle."
+    },
+    {
+      "risk": "Institutional Selling",
+      "detail": "DII holding dropped 3.22% QoQ in Dec 2025.",
+      "severity": "medium",
+      "source": "shareholding_analysis",
+      "mitigation": "Delivery on guidance to restore confidence."
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Strong Q4FY26 Results",
+      "detail": "Confirmation of ₹1,250 Cr FY26 revenue and ~12.75% EBITDA margin.",
+      "timeline": "near-term (0–3 months)",
+      "probability": "high",
+      "source": "Q3FY26 guidance"
+    },
+    {
+      "catalyst": "Sanand Expansion Commissioning",
+      "detail": "20,000 MT brownfield capacity operational, enabling FY27 growth.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "Q1FY26, Q3FY26"
+    },
+    {
+      "catalyst": "Export Mix Improvement",
+      "detail": "Exports rising toward 20–25% of revenue, improving margins.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "Q3FY26"
+    }
+  ],
+  "technical_position": {
+    "price_vs_50dma": "Above short-term DMA40 (~₹296) — near-term bullish",
+    "price_vs_200dma": "Near long-term DMA100 (~₹333) — neutral trend",
+    "dma_crossover": "not available",
+    "momentum_assessment": "Momentum is neutral-to-positive; stock consolidating near long-term averages, offering accumulation opportunity on dips.",
+    "price_vs_52w": "~15–20% below 52-week high"
+  },
+  "decision_framework": {
+    "invest_more_triggers": [
+      "Price falls below ₹310 with order book >₹1,000 Cr intact",
+      "FY26 revenue ≥₹1,250 Cr confirmed",
+      "Order book exceeds ₹1,200 Cr"
+    ],
+    "stay_invested_reasons": [
+      "Consistent delivery vs guidance (Q1–Q3FY26)",
+      "Strong order book visibility (Q3FY26)",
+      "High ROCE/ROE with low leverage (financial_snapshot)"
+    ],
+    "partial_exit_triggers": [
+      "EBITDA margin <11% for 2 consecutive quarters",
+      "Further DII exit >2% in a quarter",
+      "Price >₹480 without earnings upgrade"
+    ],
+    "complete_exit_triggers": [
+      "Revenue miss >25% vs guidance",
+      "Promoter stake reduction",
+      "Major governance or auditor red flag"
+    ]
+  },
+  "monitoring_triggers": [
+    "Quarterly order book level (>₹1,000 Cr)",
+    "EBITDA margin trend vs 12.5%",
+    "Export revenue share progression",
+    "Working capital days (>130 days risk)",
+    "Institutional shareholding changes",
+    "Sanand expansion timeline updates"
+  ],
+  "overall_rating": "Accumulate",
+  "action_recommendation": "Accumulate at current levels (~₹330) with a 12–18 month horizon. Add aggressively on dips below ₹310. Begin trimming if price approaches ₹480–₹500 without earnings upgrades. Reassess thesis if FY26 margins fall below 11% or order book momentum weakens in the next 2 quarters.",
+  "fair_value_summary": "Fair value range ₹300–₹500 with base case ~₹400, derived from forward P/E (20× FY27E EPS) and EV/EBITDA.",
+  "transcript_evidence_map": [
+    {
+      "conclusion": "FY26 revenue guidance credible",
+      "supporting_evidence": "₹1,225–1,250 Cr guidance reiterated with strong Q4 visibility",
+      "quarter_source": "Q2FY26, Q3FY26"
+    },
+    {
+      "conclusion": "Strong revenue visibility",
+      "supporting_evidence": "Order book ₹1,059 Cr, up 38% YoY",
+      "quarter_source": "Q3FY26"
+    },
+    {
+      "conclusion": "Margins under tariff pressure",
+      "supporting_evidence": "₹12.95 Cr tariff impact in Q2FY26",
+      "quarter_source": "Q2FY26"
+    },
+    {
+      "conclusion": "Export scaling is a key growth driver",
+      "supporting_evidence": "Exports up 107% YoY to ₹120 Cr in 9MFY26",
+      "quarter_source": "Q3FY26"
+    },
+    {
+      "conclusion": "Balance sheet strength",
+      "supporting_evidence": "Net debt/equity ~0.19, post-IPO deleveraging",
+      "quarter_source": "financial_snapshot"
+    }
+  ]
+}

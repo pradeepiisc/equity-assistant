@@ -1,0 +1,55 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Neogen Chemicals' (NSE:NEOGEN) Problems Go Beyond Weak Profit",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Simply Wall St published an opinion piece highlighting concerns around Neogen Chemicals’ profitability and broader business issues."
+    },
+    {
+      "title": "Neogen Chemicals Q4FY26 revenue rises 22% to INR 247 crore",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Neogen Chemicals reported Q4FY26 revenue growth of 22% year-on-year to INR 247 crore."
+    },
+    {
+      "title": "Neogen Chemicals, Balaji Amines shares soar up to 11%; here's why",
+      "type": "sector_news",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "Neogen Chemicals’ share price rose sharply, up to 11%, alongside Balaji Amines, following positive market triggers."
+    },
+    {
+      "title": "Neogen Chemicals Ltd is Rated Hold",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Markets Mojo maintained a ‘Hold’ rating on Neogen Chemicals without citing any new company-specific event."
+    },
+    {
+      "title": "Broad-Based Technical Strength Lifts Neogen Chemicals Ltd to 52-Week High of Rs 1885",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "positive",
+      "one_line": "Markets Mojo noted that technical factors and buying momentum pushed Neogen Chemicals’ stock to a 52-week high."
+    }
+  ],
+  "key_themes": [
+    "strong quarterly revenue growth",
+    "positive stock price reaction to earnings",
+    "market momentum following results"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Simply Wall St article flagging business concerns — opinion-based analysis with no new confirmed company event",
+    "Markets Mojo ‘Hold’ rating — brokerage view without new factual development",
+    "Markets Mojo technical analysis citing 52-week high — price-action commentary, not a business event"
+  ],
+  "summary": "The key confirmed development for Neogen Chemicals is a strong Q4FY26 performance, with revenue rising 22% year-on-year to INR 247 crore, which is a clear positive fundamental signal. The stock reacted positively, rallying sharply in late May, indicating favorable market response to the results. Other recent news flow is dominated by analyst opinions and technical commentary, which do not constitute new company events. Overall, the current investment signal is driven primarily by improved revenue momentum rather than structural or strategic announcements."
+}

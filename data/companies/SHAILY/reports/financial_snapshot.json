@@ -1,0 +1,38 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~11% CAGR (FY22–FY25)",
+    "commentary": "Revenue has grown consistently from ₹568 Cr in FY22 to ₹787 Cr in FY25, with TTM at ₹972 Cr indicating further acceleration. Growth appears largely organic, driven by scale-up with key global clients and capacity additions. Quarterly trajectory shows steady sequential improvement with limited lumpiness."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "expanding",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "28%",
+    "commentary": "Operating margins expanded meaningfully from 15% in FY22 to 22% in FY25 and 28% on TTM, reflecting operating leverage and better product mix. PAT margins have followed a similar trend, aided by stable interest costs and controlled tax rates. Recent quarters show some volatility but trend remains positive."
+  },
+  "debt_situation": {
+    "net_debt_equity": "0.33x",
+    "assessment": "comfortable",
+    "commentary": "Borrowings have remained broadly stable (~₹190 Cr) despite significant asset growth, indicating prudent leverage. Rising reserves have strengthened the equity base, keeping D/E low. Interest costs are flat and well-covered by operating profits."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "positive and growing",
+    "fcf_generation": "moderate",
+    "commentary": "Operating cash flows have grown from ₹55 Cr in FY22 to ₹110 Cr in FY25, broadly tracking profits. FCF has turned positive in FY25 after multiple years of capex-driven outflows. However, working capital intensity has increased, with CCC rising to 114 days."
+  },
+  "key_ratios": {
+    "pe_ratio": "55.1",
+    "pb_ratio": "13.8",
+    "roe": "18.5%",
+    "roce": "19.5%",
+    "debt_to_equity": "0.33",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "High valuation with P/E above 55x leaves limited margin for error",
+    "Rising inventory and debtor days have stretched the cash conversion cycle",
+    "FCF generation has only recently turned positive after sustained capex"
+  ],
+  "summary": "Shaily Engineering Plastics shows strong financial health with consistent revenue growth and sharp margin expansion over FY22–FY25. Returns ratios (ROE ~18.5%, ROCE ~19.5%) indicate efficient capital use, supported by comfortable leverage. Cash flows are improving, though working capital intensity has risen and needs monitoring. The key investor consideration is valuation — current multiples price in sustained high growth and margin discipline."
+}

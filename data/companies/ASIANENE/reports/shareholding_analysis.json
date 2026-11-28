@@ -1,0 +1,38 @@
+{
+  "promoter_trend": {
+    "direction": "decreasing",
+    "latest_holding_pct": 56.16,
+    "change_over_period": -6.91,
+    "commentary": "Promoter holding has declined materially from 63.07% in Sep 2023 to 56.16% in May 2026. The sharp ~4.6% drop in the latest quarter is driven by Oilmax Energy Pvt Ltd reducing stake, indicating a significant dilution or sell-down. This is a confidence-negative signal unless clearly explained by a strategic transaction."
+  },
+  "fii_trend": {
+    "direction": "decreasing",
+    "latest_holding_pct": 1.18,
+    "change_over_period": 1.13,
+    "commentary": "FII ownership spiked sharply in late 2023 but has been steadily trending down since mid-2024. Recent quarters show low and volatile FII presence, suggesting global funds have largely exited after an earlier tactical allocation."
+  },
+  "dii_trend": {
+    "direction": "increasing",
+    "latest_holding_pct": 0.75,
+    "change_over_period": 0.75,
+    "commentary": "DIIs were absent until mid-2025 and have gradually built a small position. While the absolute holding remains modest, the steady increase indicates early-stage domestic institutional interest."
+  },
+  "notable_changes": [
+    "Promoter holding dropped sharply by ~4.6% QoQ in May 2026 (from 60.75% to 56.16%).",
+    "Public shareholding jumped by ~4.8% in May 2026, mirroring promoter dilution.",
+    "FII holding fell sharply from 2.33% in Jun 2025 to 0.94% in Sep 2025 (>1% drop).",
+    "Entry of Ashish Kacholia with a 1.18% stake in May 2026.",
+    "Titagarh Enterprises Ltd entered public shareholding with 1.35% in May 2026."
+  ],
+  "red_flags": [
+    "Large and sudden promoter stake reduction in May 2026 without corresponding promoter buying elsewhere.",
+    "FII participation peaked early and has consistently declined, indicating lack of sustained global institutional conviction.",
+    "Rising public shareholding coinciding with promoter exit increases supply risk."
+  ],
+  "positive_signals": [
+    "Gradual increase in DII holding from zero to 0.75% suggests early domestic institutional accumulation.",
+    "Entry of well-known investor Ashish Kacholia (1.18%) is a sentiment-positive signal.",
+    "Presence of multiple named public investors indicates growing market interest."
+  ],
+  "summary": "The shareholding pattern shows mixed signals. While domestic institutions and marquee public investors are beginning to accumulate, the sharp promoter stake reduction in the latest quarter is a key overhang. FIIs have largely exited after a brief period of accumulation. Overall, the structure warrants caution until clarity emerges on promoter intent behind the dilution."
+}

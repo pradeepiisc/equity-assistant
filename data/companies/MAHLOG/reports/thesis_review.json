@@ -1,0 +1,10 @@
+{
+  "thesis_status": "unknown",
+  "thesis_status_rationale": "LLM call failed: LLM returned empty content.",
+  "updated_conviction": {
+    "score": 5,
+    "updated_action": "Hold",
+    "action_rationale": "Review manually."
+  },
+  "one_line_summary": "LLM analysis failed — manual review needed."
+}

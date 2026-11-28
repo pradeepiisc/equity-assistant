@@ -1,0 +1,38 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~12–13% 5-year CAGR",
+    "commentary": "Revenue has grown from ₹303 Cr in FY20 to ₹552 Cr in FY25 with TTM at ₹604 Cr, indicating steady organic growth. Growth appears largely volume- and execution-led rather than acquisition-driven. Quarterly revenues show some lumpiness but the medium-term trajectory remains upward."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "stable",
+    "pat_margin_direction": "stable",
+    "latest_ebitda_margin": "14%",
+    "commentary": "Operating margins have fluctuated within a 13–18% band over recent years, with FY25 EBITDA margin at ~16% and TTM at ~14%. Margin volatility is visible quarter-to-quarter, likely due to raw material costs and project mix, but no structural deterioration is evident."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.10",
+    "assessment": "comfortable",
+    "commentary": "Borrowings stood at ~₹30 Cr in FY25 against equity (capital + reserves) of ~₹298 Cr, implying low leverage. Interest costs are modest and well covered by operating profits. Debt levels have declined from FY23, indicating balance sheet discipline."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "positive and growing",
+    "fcf_generation": "moderate",
+    "commentary": "Operating cash flows have strengthened materially, rising to ₹73 Cr in FY25, broadly tracking profit growth. However, free cash flow is moderated by consistent capex and high working capital intensity, reflected in elevated cash conversion cycles."
+  },
+  "key_ratios": {
+    "pe_ratio": "34.0",
+    "pb_ratio": "~5.3",
+    "roe": "18.2%",
+    "roce": "22.1%",
+    "debt_to_equity": "~0.10",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "High and rising working capital days with cash conversion cycle at ~168 days in FY25",
+    "Quarterly margin volatility indicating sensitivity to costs and project mix",
+    "Valuation appears rich at ~34x earnings relative to mid-teens revenue growth"
+  ],
+  "summary": "Thejo Engineering is financially healthy with consistent revenue growth, solid ROCE (~22%), and low leverage. Cash flows from operations are strong, but working capital intensity remains a structural drag on free cash flow. Margins are stable but volatile on a quarterly basis, requiring monitoring. At ~34x P/E, the stock pricing assumes continued execution and margin stability, making valuation discipline critical for new investors."
+}

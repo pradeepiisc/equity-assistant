@@ -1,0 +1,18 @@
+{
+  "symbol": "APTUS",
+  "name": "Aptus Value Housing Finance India Ltd",
+  "exchange": "NSE",
+  "screener_url": "https://www.screener.in/company/APTUS/",
+  "industry_tag": "",
+  "business_description": "Aptus Value Housing Finance India Ltd is a housing finance NBFC that provides long-term home loans primarily to self-employed and low-to-middle income borrowers. It earns money mainly through interest income on housing loans, funded by borrowings and equity capital.",
+  "key_products": [
+    "Affordable housing loans",
+    "Loan against property (LAP)"
+  ],
+  "input_sensitivity": "Cost risks are driven mainly by interest rates and cost of borrowings, which directly affect net interest margins. Revenue demand depends on housing affordability, residential property transactions in semi-urban/rural markets, and credit availability for self-employed borrowers.",
+  "output_industries": [
+    "Affordable Housing Finance / Housing Loans NBFC"
+  ],
+  "output_note": "Individual homebuyers and property owners directly pay the company interest and fees for housing loans and loan-against-property financing.",
+  "fetched_date": "2026-05-11T15:55:09.714358"
+}

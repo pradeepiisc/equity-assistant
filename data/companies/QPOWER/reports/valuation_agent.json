@@ -1,0 +1,78 @@
+{
+  "fair_value_low": 900,
+  "fair_value_high": 1800,
+  "current_price": 1373.85,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 31,
+  "valuation_method": "Forward P/E FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "order_book_cr": "₹830–895",
+    "order_book_to_revenue_x": "1.2–1.3x FY26E",
+    "order_intake_trend": "Accelerating",
+    "ebitda_margin_pct": "~22%",
+    "capacity_utilisation_pct": "High (capacity constrained, >80% implied)",
+    "backward_integration_status": "Partial (HVDC coils, magnet wire; expanding)",
+    "rm_pass_through": "Partial",
+    "export_order_pct": "~30–35%",
+    "net_de_ratio": "~0.08x",
+    "fy27e_revenue_cr": "₹1,350–1,450",
+    "fy27e_eps": "₹19–21",
+    "pe_multiple_applied": "Base 45x (range 35–60x)"
+  },
+  "key_assumptions": [
+    "FY27 revenue ramps to ~₹1,400 Cr driven by execution of ₹895 Cr order book plus continued HVDC/FACTS order inflows.",
+    "Sustainable consolidated EBITDA margin of ~22% supported by operating leverage and favorable HVDC/FACTS mix.",
+    "Shares outstanding ~12 Cr, tax rate ~25%, low leverage maintained."
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 1800,
+      "probability": "30%",
+      "description": "Faster commissioning of Sangli/Mehru expansions, strong export wins in HVDC/FACTS, EBITDA margins sustain at 23–24%, and FY27 EPS reaches ₹23–25 with market assigning ~60x P/E."
+    },
+    {
+      "name": "Base",
+      "fair_value": 1350,
+      "probability": "50%",
+      "description": "Order book execution broadly on plan, FY27 revenue ~₹1,400 Cr, EPS ~₹20, and valuation normalizes to ~45x forward P/E reflecting premium but maturing growth."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 900,
+      "probability": "20%",
+      "description": "Execution delays, working-capital stress, or margin compression to ~18–19% leads to FY27 EPS ~₹15 and de-rating to ~30–35x P/E."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Supply-chain tightness in HVDC coils, magnet wire, and critical components delaying execution.",
+    "Commodity price volatility (copper, aluminum, steel) without full pass-through impacting margins.",
+    "Geopolitical and regulatory risks linked to overseas projects and Sangli environmental approvals."
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Large HVDC/FACTS export order wins or Power Grid / utility mega-orders.",
+      "Commissioning of Sangli coil factory and visible backward-integration benefits."
+    ],
+    "exit": [
+      "Order intake slows for two consecutive quarters.",
+      "Sustained EBITDA margin drops below ~18% or capacity utilisation falls below ~70%."
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY26 TTM revenue ₹775 Cr and PAT ₹165 Cr indicate sharp acceleration; FY27E revenue assumed at ~₹1,400 Cr based on order book and execution history.",
+      "At FY27E EPS of ~₹20 and justified premium P/E of ~45x for HVDC/FACTS-led growth, intrinsic base value computes to ~₹1,350.",
+      "Current price ₹1,373.85 already discounts much of FY27 growth, limiting near-term upside."
+    ],
+    "qualitative": [
+      "QPOWER is positioned in the sweet spot of India’s and global grid-modernisation and HVDC/FACTS supercycle with high entry barriers and limited approved suppliers.",
+      "Management credibility has improved with consistent delivery on revenue and margin guidance, while promoter holding remains high.",
+      "However, rich valuation, rising working-capital intensity, and institutional selling temper enthusiasm, justifying a ‘fairly valued’ stance rather than outright buy."
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-23T23:56:12",
+  "sector_prompt_used": "electrical_equipment"
+}

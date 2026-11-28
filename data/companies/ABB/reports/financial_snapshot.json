@@ -1,0 +1,38 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~8% YoY growth from FY2024 to FY2025; insufficient data for multi-year CAGR",
+    "commentary": "Revenue increased from ₹12,188 Cr in FY2024 to ₹13,203 Cr in FY2025, indicating steady growth. Quarterly sales also show an upward trajectory through CY2024–25. Growth appears largely organic, driven by strong execution rather than acquisitions, though quarterly performance can be mildly project-driven."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "compressing",
+    "ebitda_margin_direction": "compressing",
+    "pat_margin_direction": "compressing",
+    "latest_ebitda_margin": "15%",
+    "commentary": "Operating margin declined from 19% in FY2024 to 15% in FY2025, indicating margin normalization after a peak year. Quarterly margins also show volatility, falling from ~20% to mid-teens. Cost pressures and mix normalization appear to be the key drivers, though margins remain structurally higher than historical levels."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.01",
+    "assessment": "comfortable",
+    "commentary": "Borrowings remain very low at ₹85 Cr against a net worth of ~₹7,836 Cr in FY2025. Interest costs are negligible and well covered by operating profits. The balance sheet is effectively near debt-free, providing significant financial flexibility."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "positive and stable",
+    "fcf_generation": "strong",
+    "commentary": "Operating cash flow was strong at ₹1,220 Cr in FY2025, broadly in line with reported profits. Free cash flow remained healthy at ₹980 Cr despite dividend payouts. Cash conversion is robust, supported by a low cash conversion cycle and controlled receivables."
+  },
+  "key_ratios": {
+    "pe_ratio": "87.4",
+    "pb_ratio": "~18.6",
+    "roe": "22.4%",
+    "roce": "29.9%",
+    "debt_to_equity": "~0.01",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Valuation is stretched with P/E above 85x, leaving limited margin for earnings disappointment",
+    "Operating margins have declined meaningfully from FY2024 highs",
+    "Inventory days have increased compared to earlier periods, indicating some working capital pressure"
+  ],
+  "summary": "ABB India is financially very strong, with a near debt-free balance sheet, high ROCE (~30%), and solid cash generation. Revenue growth remains healthy, though not exceptional, and appears largely organic. Margins have moderated from peak levels, which is a key trend to monitor going forward. The biggest concern for investors is valuation, as current multiples already price in sustained high profitability and growth."
+}

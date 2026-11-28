@@ -1,0 +1,40 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~20% 3-year CAGR; ~19% 5-year CAGR",
+    "commentary": "Revenue has grown consistently from ₹626 Cr (FY21) to ₹1,418 Cr (FY25) and ₹1,660 Cr TTM, indicating largely organic growth. Quarterly sales show momentum but some lumpiness. Growth appears driven by capacity expansion and demand recovery rather than acquisitions."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "compressing",
+    "ebitda_margin_direction": "stable",
+    "pat_margin_direction": "stable",
+    "latest_ebitda_margin": "9%",
+    "commentary": "Operating margins have declined structurally from ~11% (FY20) to ~9–10% in recent years, reflecting input cost pressure and higher operating leverage. Margins have stabilized over the last 6–8 quarters but show no clear expansion trend. Rising interest costs cap PAT margin improvement."
+  },
+  "debt_situation": {
+    "net_debt_equity": "0.84",
+    "assessment": "manageable",
+    "commentary": "Borrowings have increased steadily to ₹422 Cr (FY25) and ₹480 Cr (Sep-25), funding capex and working capital. Interest coverage at 2.65x is adequate but not comfortable. Debt is manageable but rising leverage raises sensitivity to margin or cash flow shocks."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "negative",
+    "commentary": "Operating cash flows are inconsistent, with negative CFO in FY22 and FY25 despite reported profits. Free cash flow has been negative for several years due to heavy capex and working capital needs. Profitability is not consistently translating into cash."
+  },
+  "key_ratios": {
+    "pe_ratio": "25.9",
+    "pb_ratio": "2.39",
+    "roe": "10.3%",
+    "roce": "13.4%",
+    "debt_to_equity": "0.84",
+    "current_ratio": "1.40"
+  },
+  "red_flags": [
+    "Persistently negative free cash flow",
+    "Rising debt levels over the last 5 years",
+    "Interest coverage below 3x",
+    "High working capital intensity and long cash conversion cycle",
+    "Equity pledge of 17.2%"
+  ],
+  "summary": "Salzer Electronics is a structurally growing company with ~20% revenue CAGR and improving scale, but financial quality is mixed. Margins have stabilized but remain lower than historical levels, and higher debt has increased interest burden. Cash flow conversion is weak, with negative free cash flow despite profit growth. Investors should focus on debt moderation, cash flow improvement, and margin resilience to justify current valuation."
+}

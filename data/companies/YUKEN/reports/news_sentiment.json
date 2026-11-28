@@ -1,0 +1,68 @@
+{
+  "overall_sentiment": "negative",
+  "news_breakdown": [
+    {
+      "title": "Yuken India Appoints New Company Secretary and Boosts Promoter Stake through Preferential Allotment",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Yuken India appointed a new Company Secretary and increased promoter shareholding via a preferential equity allotment."
+    },
+    {
+      "title": "Board of Yuken India allots 5.84 lakh equity shares on preferential basis",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "The board approved and completed the allotment of 5.84 lakh equity shares on a preferential basis."
+    },
+    {
+      "title": "Board of Yuken India allots 5.84 lakh equity shares on preferential basis (duplicate)",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "neutral",
+      "one_line": "A repeat report confirming the preferential allotment of 5.84 lakh equity shares by Yuken India."
+    },
+    {
+      "title": "Yuken India Posts Q3 Loss; Consolidated PAT Plunges 100%+",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "Yuken India reported a consolidated net loss in Q3 with PAT declining over 100% year-on-year."
+    },
+    {
+      "title": "Yuken India Posts Q3 Loss; Consolidated PAT Plunges 100%+ (duplicate)",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "negative",
+      "one_line": "A duplicate report highlighting Yuken India’s Q3 consolidated loss and sharp PAT decline."
+    },
+    {
+      "title": "Yuken India Ltd is Rated Strong Sell",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "Markets Mojo issued a Strong Sell rating on Yuken India based on its internal analysis."
+    },
+    {
+      "title": "Yuken India Ltd is Rated Strong Sell (repeat)",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "A repeat Markets Mojo article reiterating its Strong Sell rating on Yuken India."
+    }
+  ],
+  "key_themes": [
+    "preferential equity allotment",
+    "promoter stake increase",
+    "management change",
+    "weak quarterly financial performance"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Markets Mojo Strong Sell rating — analyst opinion without any new confirmed company event."
+  ],
+  "summary": "Recent news flow for Yuken India is dominated by confirmed company events rather than analyst commentary. While the company completed a preferential allotment that increased promoter stake and appointed a new Company Secretary, these governance-positive actions are outweighed by a confirmed weak Q3 performance with a consolidated net loss. No regulatory or sector-level catalysts were reported. Overall sentiment remains negative due to deteriorating profitability despite balance sheet and ownership changes."
+}

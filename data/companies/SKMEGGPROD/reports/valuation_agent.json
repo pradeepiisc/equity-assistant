@@ -1,0 +1,103 @@
+{
+  "fair_value_low": 150,
+  "fair_value_high": 260,
+  "current_price": 204.18,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 27.3,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "≈5–6%",
+    "ebitda_margin_pct": "18–21%",
+    "roce_pct": "30%",
+    "roe_pct": "29.7%",
+    "net_de_ratio": "0.36",
+    "ocf_to_pat_ratio": "≈0.8–0.9",
+    "working_capital_days": "≈95–110 days",
+    "order_book_or_visibility": "No formal order book; visibility driven by export demand and full capacity utilization",
+    "fy27e_revenue_cr": "≈830",
+    "fy27e_eps": "₹17",
+    "pe_applied": "9× (bear) to 15× (bull); 12× base",
+    "ev_ebitda_applied": "7× (bear) to 9× (bull)"
+  },
+  "key_assumptions": [
+    "FY27 revenue growth limited to ~8% due to near-full capacity utilization",
+    "EBITDA margin normalizes to ~18% from FY26 peak as export realizations moderate",
+    "No major adverse bird flu or trade disruption impacting exports",
+    "Capex benefits (EC sheds) accrue gradually, stabilizing margins rather than boosting volumes"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 260,
+      "probability": "30%",
+      "description": "Sustained export tightness, strong realizations, margins stay near 20%+, and market assigns higher multiple as capacity expansion visibility improves."
+    },
+    {
+      "name": "Base",
+      "fair_value": 205,
+      "probability": "50%",
+      "description": "Moderate growth constrained by capacity, margins normalize, earnings plateau after FY26 peak; valuation anchored near current levels."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 150,
+      "probability": "20%",
+      "description": "Sharp correction in global egg prices, margin compression to mid-teens, and cyclical de-rating."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "High cyclicality of export realizations linked to global bird flu dynamics",
+    "Near-term growth capped due to full capacity and delayed expansion",
+    "Working capital intensity and inventory volatility impacting cash flows"
+  ],
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "Stock has re-rated sharply post FY26 earnings but is now capped near prior highs as market discounts peak-cycle earnings.",
+    "fundamental_drivers": [
+      {
+        "reason": "Record FY26 profitability and ROCE expansion",
+        "evidence": "FY26 PAT ₹104 Cr, ROCE ~30%",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Capacity fully utilized limiting near-term growth",
+        "evidence": "Management commentary Q4FY26",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Limited institutional participation",
+        "evidence": "FII holding <1%, modest DII entry",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is largely pricing in peak FY26 fundamentals with limited credit for long-term capacity-led growth."
+  },
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock corrects below ₹170 without deterioration in margins",
+      "Clear announcement and execution timeline of capacity expansion"
+    ],
+    "exit": [
+      "Price exceeds ₹260 without earnings upgrade",
+      "Evidence of structural margin erosion or promoter selling"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY26 EPS ₹19.7 appears near cyclical peak; FY27E EPS conservatively estimated at ~₹17",
+      "At current price, stock trades at ~12× normalized forward earnings, in line with fair value for a cyclical exporter",
+      "EV/EBITDA of ~7–8× on FY27E supports valuation band of ₹190–240"
+    ],
+    "qualitative": [
+      "Company has strong export franchise (~50% share of India egg powder exports) and high ROCE business model",
+      "Management guidance is conservative and capacity-linked, reducing risk of over-promising",
+      "However, earnings remain heavily exposed to global supply disruptions rather than structural domestic demand"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T18:18:01",
+  "sector_prompt_used": "generic"
+}

@@ -1,0 +1,34 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "No peer valuation data has been provided, so relative P/E, P/B, and EV/EBITDA comparisons cannot be established. On a standalone basis, HARIOMPIPE trades at ~16x P/E and ~7.2x EV/EBITDA, which appear reasonable for a mid-cap steel pipes manufacturer with mid-teens ROCE. Any premium or discount versus peers cannot be assessed without comparable data."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available",
+    "earnings_growth_rank": "not available",
+    "commentary": "Peer growth data is unavailable, preventing a formal ranking. Standalone, Hariom Pipe has delivered steady revenue growth (FY24–FY26 sales CAGR ~11%) and stronger PAT growth, supported by margin expansion. Growth appears stable rather than aggressive, typical of a capacity-led metals business."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available",
+    "pat_margin_rank": "not available",
+    "roe_rank": "not available",
+    "commentary": "Without peer margin and ROE data, relative efficiency cannot be ranked. On an absolute basis, EBITDA margins have improved to ~13% in FY26, while ROE remains moderate at 12.4%, indicating reasonable but not best-in-class operational efficiency."
+  },
+  "competitive_position": {
+    "moat_assessment": "commodity player",
+    "key_differentiators": [
+      "Improving operating margins driven by scale-up and better capacity utilization",
+      "Integrated presence across pipes, tubes, and related steel products",
+      "Healthy operating cash flow generation in FY26 after a capex-heavy phase"
+    ],
+    "threats_from_peers": [
+      "Larger steel pipe manufacturers with stronger balance sheets and pricing power",
+      "High competition from unorganized and regional players in standard pipe segments",
+      "Cyclicality in steel prices impacting margins across all players"
+    ]
+  },
+  "summary": "A peer comparison is constrained by the absence of any peer financial or valuation data. On a standalone basis, Hariom Pipe Industries shows steady growth, improving margins, and reasonable leverage, but ROE remains only moderate. The current valuation appears fair rather than compelling, given its commodity-like business profile and limited moat. Investors would need peer benchmarks to justify a clear preference; based on available data alone, HARIOMPIPE looks like a steady, mid-cycle industrial play rather than a standout versus peers."
+}

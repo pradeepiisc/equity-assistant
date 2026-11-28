@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~280% 2-year CAGR (FY23–FY25)",
+    "commentary": "Revenue has scaled sharply from ₹8 Cr in FY23 to ₹115 Cr in FY25 and ₹138 Cr TTM, indicating a strong ramp-up phase. Growth appears organic but highly lumpy, likely driven by project-based execution rather than steady annuity revenues. Quarterly volatility suggests dependence on order timing and execution milestones."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "stable",
+    "pat_margin_direction": "stable",
+    "latest_ebitda_margin": "41%",
+    "commentary": "Operating margins are structurally high, with OPM ranging 36–45% over FY24–TTM, reflecting strong pricing power or IP-led offerings. Margins have normalized from very high levels but remain robust. No immediate margin compression visible despite revenue scaling."
+  },
+  "debt_situation": {
+    "net_debt_equity": "0.22",
+    "assessment": "comfortable",
+    "commentary": "Borrowings rose to ₹48 Cr by Sep-25 but remain modest relative to net worth (~₹222 Cr). Interest costs are low (₹1 Cr annually), indicating manageable servicing burden. Balance sheet leverage is not a near-term concern."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "negative",
+    "fcf_generation": "negative",
+    "commentary": "Despite reported profitability, operating cash flows have deteriorated sharply, reaching -₹115 Cr in FY25. This reflects heavy working capital absorption, with very high debtor and inventory days. Profit quality is weak and not yet backed by cash generation."
+  },
+  "key_ratios": {
+    "pe_ratio": "13.5",
+    "pb_ratio": "2.6",
+    "roe": "21.0%",
+    "roce": "26.2%",
+    "debt_to_equity": "0.22",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Consistently negative operating cash flows despite strong reported profits",
+    "Very high debtor and inventory days indicating stretched working capital",
+    "Rapid revenue scaling with lumpy quarterly performance",
+    "Sharp increase in borrowings in FY25 to fund working capital needs"
+  ],
+  "summary": "C2C Advanced Systems shows explosive top-line growth and industry-leading operating margins, indicating a strong underlying business model. Balance sheet leverage remains comfortable and return ratios (ROE/ROCE) are healthy. However, cash flow quality is a major concern, with profits not converting into cash due to heavy working capital intensity. For investors, the key monitorables are cash conversion improvement, sustainability of margins, and stability of revenue execution."
+}

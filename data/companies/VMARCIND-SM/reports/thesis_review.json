@@ -1,0 +1,127 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "FY26 and Mar 2026 results strongly validate the core growth thesis with ~98% YoY revenue growth in Mar 2026 (₹1,106 Cr vs ₹560 Cr) and ~156% YoY PAT growth (₹64 Cr vs ₹25 Cr). EBITDA margins remained stable at ~11%, meeting management’s stated operating leverage expectations. However, valuation has run ahead of the original fair value band (CMP ₹1,090 vs prior ceiling ₹980) and promoter pledge at 43.2% introduces incremental risk, preventing a ‘strengthened’ call.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "beat — Sales ₹1,106 Cr vs ₹560 Cr in Mar 2025 (+97.6% YoY), well ahead of the 40–50% FY26 growth guidance trajectory",
+    "margin_trend": "stable — OPM flat at 11% in Mar 2026 vs 11% in Mar 2025 and Sep 2025",
+    "profit_growth_yoy": "PAT up 156% YoY — ₹64 Cr in Mar 2026 vs ₹25 Cr in Mar 2025; EPS ₹26.05 vs ₹10.13",
+    "profit_growth_qoq": "PAT up ~78% QoQ — ₹64 Cr in Mar 2026 vs ₹36 Cr in Sep 2025; EPS ₹26.05 vs ₹14.92",
+    "surprise_factor": "Positive surprise from sharp operating cash flow improvement (CFO ₹109 Cr for FY26) and faster working capital cycle",
+    "commentary": "The quarter delivered across all key metrics with exceptional YoY growth and clean margin stability. Profit conversion improved materially despite higher interest costs, indicating scale benefits kicking in."
+  },
+  "annual_metrics": {
+    "roce_trend": "ROCE improved to ~41% in FY26 vs ~22% in FY25 (annual)",
+    "roe_trend": "ROE expanded to ~41.8% in FY26 vs ~19% in FY25",
+    "debt_equity": "0.74x in FY26 (improving vs prior year)",
+    "working_capital_days": "CCC reduced sharply to ~42 days in FY26 vs ~85 days in FY25",
+    "cash_flow_from_operations": "CFO positive and strong at ₹109 Cr in FY26 vs ₹23 Cr in FY25",
+    "commentary": "FY26 shows a clear step-change in capital efficiency and cash generation, supporting balance sheet sustainability despite growth-led capex."
+  },
+  "management_consistency": {
+    "guidance_delivery": "delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Sustain 40–50% revenue growth with operating leverage benefits",
+        "quarter_promised": "H1 FY26",
+        "status": "delivered",
+        "evidence": "FY26 revenue grew ~99% YoY to ₹1,797 Cr with EBITDA margin expansion to 11.2%"
+      },
+      {
+        "promise": "Improve working capital efficiency during scale-up",
+        "quarter_promised": "FY25",
+        "status": "delivered",
+        "evidence": "CCC reduced from ~85 days (FY25) to ~42 days (FY26)"
+      }
+    ],
+    "new_developments": [
+      "Maiden export contribution mentioned in FY26 presentation",
+      "Dealer network expanded to 1,200+ dealers and presence across 21+ states"
+    ],
+    "red_flags": [
+      "High promoter pledge at 43.2% disclosed in latest data"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 64.87% in Mar 2026 (no further dilution after Oct 2024)",
+    "institutional_trend": "neutral — FII holding negligible at 0.02%, no DII presence",
+    "anchor_activity": "Ashish Kacholia stake stable at 2.71%",
+    "overall_signal": "Smart money remains invested but there is no fresh institutional accumulation signal yet."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Ability to scale revenues at >40% while holding EBITDA margins ~11%",
+      "Operating leverage translating into sharp ROCE/ROE improvement"
+    ],
+    "at_risk_assumptions": [
+      "Balance sheet comfort given rising absolute debt and high promoter pledge"
+    ],
+    "new_positives": [
+      "Sharp improvement in operating cash flows and working capital cycle",
+      "Export initiation adds optionality to growth"
+    ],
+    "new_negatives": [
+      "Stock trading above earlier fair value ceiling",
+      "Promoter pledge remains elevated"
+    ],
+    "growth_trajectory_change": "accelerating"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "The stock has rallied strongly to ₹1,090, well above prior fair value, indicating an uptrend that is now facing valuation resistance after a sharp run-up.",
+    "fundamental_drivers": [
+      {
+        "reason": "Earnings hyper-growth driving re-rating",
+        "evidence": "Mar 2026 PAT +156% YoY and FY26 PAT ₹100 Cr vs ₹36 Cr in FY25",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Capital efficiency inflection",
+        "evidence": "FY26 ROCE ~41% vs ~22% in FY25; CCC reduced to ~42 days",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Margin stability despite scale-up",
+        "evidence": "OPM steady at ~11% across FY26 quarters",
+        "impact": "neutral"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Sectoral tailwinds in cables & wires",
+        "evidence": "Industry expected 12–14% CAGR with govt capex uptrend (management presentations)",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Valuation awareness emerging",
+        "evidence": "CMP ₹1,090 vs earlier fair value ceiling ₹980",
+        "impact": "bearish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market is slightly ahead of fundamentals, pricing in sustained hyper-growth and margin expansion beyond what is currently visible."
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate on dips",
+    "updated_action": "Hold",
+    "action_rationale": "While business performance remains excellent, the stock has moved beyond the earlier valuation comfort zone. Holding is prudent until either earnings catch up or the price corrects.",
+    "price_levels": {
+      "add_below": "₹900",
+      "trim_above": "₹1,150–1,200",
+      "stop_loss": "₹780"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Management commentary suggests continued strong demand with stable margins; YoY growth will normalise but remain healthy.",
+    "key_monitorables": [
+      "EBITDA margin sustaining >12% for two consecutive halves",
+      "Debt/Equity moving below 0.7x",
+      "Promoter pledge reduction from 43.2%"
+    ],
+    "thesis_upgrade_trigger": "Sustained >12% EBITDA margin with pledge reduction and continued cash flow strength",
+    "thesis_downgrade_trigger": "Margin slip below 10% or any promoter stake/pledge deterioration"
+  },
+  "one_line_summary": "Mar 2026 results delivered exceptional growth and cash flow improvement; thesis intact but valuation stretched — hold and wait for better entry points."
+}

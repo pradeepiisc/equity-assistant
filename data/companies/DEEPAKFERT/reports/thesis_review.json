@@ -1,0 +1,126 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The core investment thesis remains intact despite a weak Q3 FY26. While earnings disappointed due to transient factors (extended monsoon, ammonia cost spike, IPA weakness), the structural elements of the thesis — TAN demand strength, specialty mix improvement, and capex nearing completion — are unchanged. Management reaffirmed commissioning timelines (Gopalpur ~91%, Dahej ~79% complete) and expects meaningful contribution from H2 FY26 onward, supporting medium-term earnings recovery.",
+  "results_assessment": {
+    "quarter": "Dec 2025 (Q3 FY26)",
+    "revenue_vs_expectation": "met — Revenue ₹2,830 Cr vs ₹2,579 Cr in Dec 2024 (+9.7% YoY), broadly in line with management commentary of 10% YoY growth",
+    "margin_trend": "compressing — OPM declined to 12% vs 19% in Dec 2024",
+    "profit_growth_yoy": "Net profit declined 44% YoY — ₹141 Cr (Dec 2025) vs ₹253 Cr (Dec 2024); EPS ₹11.21 vs ₹19.86",
+    "profit_growth_qoq": "Net profit declined 34% QoQ — ₹141 Cr vs ₹214 Cr in Sep 2025",
+    "surprise_factor": "Negative — sharper-than-expected EBITDA compression due to higher ammonia costs, weak IPA realizations, and monsoon-led volume softness across TAN and CNB",
+    "commentary": "Topline resilience masked significant margin pressure. This was a quality miss on profitability, but management clearly attributed it to temporary, largely exogenous factors rather than structural demand or execution issues."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE ~15.7% vs FY24 ~16% (broadly stable, below 18–20% target)",
+    "roe_trend": "FY25 ROE 15.6% vs FY24 ~16% (stable)",
+    "debt_equity": "0.68x (FY25)",
+    "working_capital_days": "22 days (FY25, stable)",
+    "cash_flow_from_operations": "₹1,880 Cr (FY25, strong and positive)",
+    "commentary": "Annual metrics remain stable through peak capex, with strong operating cash flows cushioning leverage. ROCE remains below management’s medium-term target, leaving upside contingent on new asset ramp-up."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "cautious",
+    "key_promise_tracker": [
+      {
+        "promise": "Commission Gopalpur TAN and Dahej Nitric Acid by Q4 FY26",
+        "quarter_promised": "Q4 FY25",
+        "status": "on_track",
+        "evidence": "Q3 FY26 call: Gopalpur 91% complete, Dahej 79% complete; contribution expected for at least half of FY26"
+      },
+      {
+        "promise": "Improve specialty mix to structurally lift margins",
+        "quarter_promised": "FY25–FY27",
+        "status": "on_track",
+        "evidence": "Q3 FY26: Specialty + Croptek at 33% of CNB revenue; B2C mining at 16%"
+      }
+    ],
+    "new_developments": [
+      "Confirmation of partial earnings contribution from Gopalpur TAN and Dahej Acid projects starting H2 FY26",
+      "Benefit from 15-year LNG contract with Equinor expected to start flowing from FY27",
+      "Recovery signs in IPA pricing per ICIS Asia-Pacific data (Jan 2026)"
+    ],
+    "red_flags": [
+      "Net debt/EBITDA elevated at 2.27x during weak earnings quarter"
+    ],
+    "inconsistencies": [
+      "Earlier margin normalization expectations contrasted with sharper Q3 FY26 margin compression"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 45.63%",
+    "institutional_trend": "bullish — DII stake increased from 10.02% (Sep 2024) to 13.24% (Mar 2026) while FII declined",
+    "anchor_activity": "SBI Small Cap Fund holds 5.25% as of Mar 2026",
+    "overall_signal": "Domestic institutions continue to accumulate, signaling confidence in medium-term capex-led earnings recovery."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "TAN demand remains structurally strong with YTD volumes up 11% YoY (Q3 FY26)",
+      "Specialty mix continues to rise, supporting long-term margin resilience",
+      "Capex execution timelines largely on track"
+    ],
+    "at_risk_assumptions": [
+      "Near-term EBITDA margin recovery to >17% may be delayed",
+      "Ammonia price volatility still impacts earnings despite backward integration"
+    ],
+    "new_positives": [
+      "Visibility of LNG contract benefit improving medium-term cost structure",
+      "Strong DII accumulation through weak quarters"
+    ],
+    "new_negatives": [
+      "Weather volatility (extended monsoon) revealed earnings sensitivity across all three segments"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "Stock trades at ₹1,318, ~16% above 200-DMA and ~34% above 50-DMA, indicating strong momentum but with valuation resistance near upper fair value band.",
+    "fundamental_drivers": [
+      {
+        "reason": "Upcoming capacity commissioning and earnings inflection expectation",
+        "evidence": "Management guidance Q3 FY26: Gopalpur TAN and Dahej Acid to contribute from H2 FY26",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Rising specialty and B2C mix improving long-term earnings quality",
+        "evidence": "Q3 FY26: Specialty 33% of CNB revenue; B2C 16% of mining revenue",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Strong DII accumulation offsets weak quarterly numbers",
+        "evidence": "DII stake up from 11.33% (Mar 2025) to 13.24% (Mar 2026)",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Capex completion narrative attracting mid-cycle investors",
+        "evidence": "Management repeatedly highlighting ‘last leg of capex’ across FY26 calls",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is pricing in a forward recovery from H2 FY26 onward, ahead of reported earnings. Near-term fundamentals lag sentiment, explaining capped upside despite weak Q3 results."
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "Q3 FY26 earnings were weak, but the miss was driven by transient factors and does not impair the medium-term capex-led recovery thesis. At ~19x P/E and near mid-to-upper fair value, risk-reward favors holding and adding only on meaningful dips.",
+    "price_levels": {
+      "add_below": "₹1,100",
+      "trim_above": "₹1,450",
+      "stop_loss": "₹950"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Q4 FY26 expected to show sequential recovery in volumes and margins with post-monsoon mining rebound and early contribution from new capacities.",
+    "key_monitorables": [
+      "EBITDA margin recovery to ≥15% in Q4 FY26",
+      "Commissioning confirmation of Gopalpur TAN by Q4 FY26",
+      "Net debt trajectory post capex peak (<₹4,500 Cr)"
+    ],
+    "thesis_upgrade_trigger": "Sustained EBITDA margin >17% with visible ROCE improvement post commissioning",
+    "thesis_downgrade_trigger": "Delay in Gopalpur/Dahej beyond FY26 or EBITDA margin <15% for two consecutive quarters"
+  },
+  "one_line_summary": "Q3 FY26 was a margin-led miss, but capex execution and specialty mix remain on track — thesis intact; hold and accumulate only on dips below ₹1,100."
+}

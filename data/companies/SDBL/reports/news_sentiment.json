@@ -1,0 +1,54 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Woodpecker subsidiary launches India’s first twist-cap beer in Pondicherry",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "SDBL’s subsidiary Woodpecker Distilleries and Breweries launched its twist-cap beer brand in Pondicherry, marking a product and geographic expansion."
+    },
+    {
+      "title": "CEO pay analysis by SimplyWall.st",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article evaluates whether Som Distilleries’ CEO compensation is justified, without reporting any new company action or decision."
+    },
+    {
+      "title": "Board approves ₹49.99 crore rights issue for Woodpecker Greenagri acquisition",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Som Distilleries’ board approved a ₹49.99 crore rights issue to fund the acquisition of Woodpecker Greenagri, indicating an inorganic expansion move."
+    },
+    {
+      "title": "Why Woodpecker by SOM Distilleries is winning hearts across Bangalore",
+      "type": "company_event",
+      "weight": "low",
+      "signal": "positive",
+      "one_line": "The article highlights consumer acceptance and brand traction of SDBL’s Woodpecker beer in Bangalore, without announcing a specific corporate action."
+    },
+    {
+      "title": "Board clears Q3 results and related-party transaction mandate",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "Som Distilleries’ board approved its Q3 financial results and sanctioned a mandate for related-party transactions."
+    }
+  ],
+  "key_themes": [
+    "inorganic growth via acquisition",
+    "equity fundraising through rights issue",
+    "new product launch and brand expansion",
+    "board-level financial approvals"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "SimplyWall.st CEO pay justification article — analyst-style commentary with no new confirmed company event"
+  ],
+  "summary": "Recent news flow for Som Distilleries is driven mainly by confirmed corporate actions rather than analyst commentary. The most material development is the board-approved ₹49.99 crore rights issue to fund the Woodpecker Greenagri acquisition, signalling expansion ambitions. Product launches under the Woodpecker brand add incremental positives on market presence, while Q3 results approval is procedurally neutral. Overall, the confirmed events tilt the news sentiment positively."
+}

@@ -1,0 +1,55 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Vishnu Chemicals Reports 44% Jump in Q2 Net Profit, Driven by Strong Revenue Growth",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Vishnu Chemicals reported a 44% year-on-year increase in Q2 net profit, attributed to strong revenue growth."
+    },
+    {
+      "title": "Vishnu Chemicals posts Q2 FY26 PAT 44% higher at Rs. 32.8 Cr",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Vishnu Chemicals posted a 44% year-on-year increase in Q2 FY26 profit after tax, reaching Rs. 32.8 crore."
+    },
+    {
+      "title": "Vishnu Chemicals Limited (NSE:VISHNU) CEO Cherukuri Murthy, the company's largest shareholder sees 10% reduction in holdings value",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "negative",
+      "one_line": "The CEO and largest shareholder of Vishnu Chemicals saw a 10% reduction in the value of his holdings."
+    },
+    {
+      "title": "Vishnu Chemicals Ltd is Rated Hold - Markets Mojo (Feb 10, 2026)",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Markets Mojo rated Vishnu Chemicals Ltd as 'Hold', reflecting an analyst opinion with no new company event."
+    },
+    {
+      "title": "Vishnu Chemicals Ltd is Rated Hold - Markets Mojo (Feb 21, 2026)",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "Markets Mojo reiterated a 'Hold' rating for Vishnu Chemicals Ltd, which is an analyst opinion without a confirmed event."
+    }
+  ],
+  "key_themes": [
+    "strong quarterly earnings growth",
+    "shareholder value fluctuation"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Strong revenue growth in specialty chemicals sector"
+  ],
+  "sector_headwinds": [],
+  "analyst_opinions_ignored": [
+    "Markets Mojo 'Hold' rating (Feb 10, 2026) — analyst opinion, no new company event",
+    "Markets Mojo 'Hold' rating (Feb 21, 2026) — analyst opinion, no new company event"
+  ],
+  "summary": "Recent news flow for Vishnu Chemicals Ltd is dominated by confirmed company events, notably a 44% year-on-year jump in Q2 net profit driven by strong revenue growth, which is a clear positive for the investment thesis. There is a medium-weight negative signal from a reported 10% reduction in the CEO's holdings value, but this is outweighed by robust operational performance. Most other news consists of analyst opinions, which have been deprioritized. Overall, the sentiment is positive, supported by strong earnings momentum."
+}

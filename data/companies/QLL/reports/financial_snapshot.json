@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~80%+ CAGR (FY21–FY25)",
+    "commentary": "Revenue has grown sharply from ₹6.35 Cr in FY21 to ₹70.23 Cr in FY25, indicating a phase of rapid scale-up. Growth appears largely organic, supported by asset expansion, but is likely lumpy given project-based testing/certification revenues. Recent quarterly sales (Sep 2025: ₹54.24 Cr) suggest continued momentum."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "expanding",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "23.31%",
+    "commentary": "Operating margins have expanded materially, with OPM rising from ~11% in FY21 to ~23% in FY25, reflecting operating leverage. PAT margins have also improved as scale benefits offset higher interest and depreciation. However, margins dipped sequentially in Sep 2025, suggesting some near-term pressure."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.5x",
+    "assessment": "manageable",
+    "commentary": "Borrowings increased to ₹72.41 Cr by Sep 2025 alongside aggressive capacity expansion. While leverage has risen, the equity base has also strengthened via retained earnings, keeping D/E manageable. Interest costs are rising and will need monitoring as assets ramp up."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "weak",
+    "commentary": "Operating cash flow has been inconsistent, with negative OCF in FY22 and recovery in FY25. Large capex outflows (₹60+ Cr in FY25) have kept free cash flow weak. Rising debtor days point to working-capital absorption despite reported profit growth."
+  },
+  "key_ratios": {
+    "pe_ratio": "57.4",
+    "pb_ratio": "~2.5",
+    "roe": "7.25%",
+    "roce": "N/A",
+    "debt_to_equity": "~0.5",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Very high valuation (P/E ~57x) relative to current ROE (~7%)",
+    "Sharp increase in debtor days and cash conversion cycle",
+    "Rising debt and interest costs alongside heavy capex",
+    "Volatile operating cash flows despite strong reported profits"
+  ],
+  "summary": "Qualitek Labs has delivered exceptional top-line growth and strong margin expansion as it scales operations. Financial leverage remains manageable, but debt has risen quickly to fund capex, and cash flow conversion is uneven. Valuation is demanding given modest ROE and working-capital stress. Investors should closely track cash flows, receivables discipline, and return metrics as new capacities mature."
+}

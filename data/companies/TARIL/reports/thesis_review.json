@@ -1,0 +1,131 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The core thesis remains intact as FY26 execution and margin delivery are broadly aligned with management guidance, despite minor quarterly volatility. Q4 FY26 revenue of ₹783 Cr and OPM of 15% keep the full-year revenue (~₹2,509 Cr) and EBITDA margin (~15–16%) close to the guided ₹2,600 Cr and ~16%. Order book remains strong (~₹5,450 Cr), backward integration and capacity expansions are on track, but margin volatility and cash flow quality prevent a clear thesis upgrade.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — revenue ₹783 Cr vs implied quarterly run-rate needed for FY26 guidance (~₹700–750 Cr)",
+    "margin_trend": "stable — OPM 15% in Mar 2026 vs 17% in Dec 2025 and 19% in Mar 2025",
+    "profit_growth_yoy": "PAT down ~3% YoY — ₹91 Cr in Mar 2026 vs ₹94 Cr in Mar 2025; EPS ₹2.97 vs ₹3.14",
+    "profit_growth_qoq": "PAT up ~20% QoQ — ₹91 Cr in Mar 2026 vs ₹76 Cr in Dec 2025; EPS ₹2.97 vs ₹2.46",
+    "surprise_factor": "Slight YoY PAT decline despite revenue growth due to lower operating margin and higher tax rate",
+    "commentary": "Operational performance remains healthy with strong execution volumes, but margin normalization from peak levels tempers earnings momentum. Results are good enough to sustain guidance but not strong enough to trigger re-rating."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE ~23.3% vs FY25 ~28% (annual, marginal moderation due to capital employed increase)",
+    "roe_trend": "FY26 ROE ~19.1% vs FY25 ~23.4%",
+    "debt_equity": "0.30x in FY26",
+    "working_capital_days": "CCC ~94 days in FY26 (broadly stable vs FY25)",
+    "cash_flow_from_operations": "FY26 CFO positive but modest; OCF ₹157 Cr vs PAT ₹272 Cr indicates weak conversion",
+    "commentary": "Annual profitability remains structurally higher than pre-FY25, but returns dipped marginally due to expansion capex and working capital drag."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Achieve ~₹2,600 Cr revenue with ~16% EBITDA margin in FY26",
+        "quarter_promised": "Q3 FY26",
+        "status": "on_track",
+        "evidence": "FY26 revenue ₹2,509 Cr with ~15–16% OPM; management reiterated guidance in Jan 2026 call"
+      },
+      {
+        "promise": "Progress on backward integration and capacity expansion",
+        "quarter_promised": "Q2–Q3 FY26",
+        "status": "on_track",
+        "evidence": "CTC, pressboard, RIP bushings plants scheduled FY27; Changodar Q1 FY27, Moraiya Q2 FY27"
+      }
+    ],
+    "new_developments": [
+      "First-ever HVDC repair order from PowerGrid announced in Q3 FY26",
+      "Management reiterated strong H2 order inflow with inquiry pipeline ~₹8,000 Cr+"
+    ],
+    "red_flags": [
+      "Margin volatility quarter-to-quarter remains high",
+      "Cash flow conversion continues to lag earnings"
+    ],
+    "inconsistencies": [
+      "Long-term $1bn revenue ambition reiterated, but intermediate milestones remain vague"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 64.36% in Mar 2026",
+    "institutional_trend": "neutral — FII up to 8.33% but DII declined to 1.77%",
+    "anchor_activity": "Some FII churn (Goldman Sachs India Equity Portfolio reduced from 1.49% to 1.21%)",
+    "overall_signal": "Institutional interest persists but conviction is mixed, indicating wait-and-watch rather than aggressive accumulation."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Order book provides multi-year revenue visibility (~₹5,450 Cr UEOB)",
+      "EBITDA margin structurally improved versus pre-FY25 levels"
+    ],
+    "at_risk_assumptions": [
+      "Sustained >16% EBITDA margin without volatility",
+      "Rapid improvement in cash conversion cycle"
+    ],
+    "new_positives": [
+      "HVDC repair order strengthens technology credibility",
+      "Capacity and backward integration timelines largely intact"
+    ],
+    "new_negatives": [
+      "YoY PAT decline in a strong execution quarter",
+      "Return ratios (ROCE/ROE) have peaked near term"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "decreasing_with_floor",
+    "trend_summary": "The stock trades at ~₹301, well below the 52-week high of ₹579 but above the recent low of ₹224, indicating a consolidation with downside support.",
+    "fundamental_drivers": [
+      {
+        "reason": "Revenue growth sustained but not accelerating",
+        "evidence": "Mar 2026 revenue ₹783 Cr vs ₹676 Cr in Mar 2025 (+16% YoY)",
+        "impact": "neutral"
+      },
+      {
+        "reason": "Margins normalized from peak levels",
+        "evidence": "OPM 15% in Mar 2026 vs 19% in Mar 2025",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Strong order book supports medium-term growth visibility",
+        "evidence": "UEOB ~₹5,450 Cr as of Q3 FY26",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Valuation still demanding for mid-cycle margins",
+        "evidence": "P/E ~34x and EV/EBITDA ~21x at CMP ₹301",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Sector tailwinds priced in earlier",
+        "evidence": "Electrical equipment stocks corrected from 2024–25 highs",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market is slightly ahead of near-term fundamentals, having already priced in a smooth execution and margin sustainability that are still playing out unevenly."
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "Results support the long-term story but do not justify aggressive buying at current valuations given margin volatility and weaker cash conversion. Holding is prudent until clearer margin and cash flow consistency emerges.",
+    "price_levels": {
+      "add_below": "₹280",
+      "trim_above": "₹475",
+      "stop_loss": "₹220"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Q1 FY27 likely to see steady execution with revenue run-rate ~₹650–700 Cr and margins in the 15–16% band.",
+    "key_monitorables": [
+      "EBITDA margin sustaining >16% for two consecutive quarters",
+      "Order intake momentum and UEOB staying >₹5,000 Cr",
+      "Commissioning updates on Changodar and Moraiya facilities"
+    ],
+    "thesis_upgrade_trigger": "Clear evidence of sustained >16% margins with improving cash flow conversion",
+    "thesis_downgrade_trigger": "EBITDA margin falling below 14% or meaningful order intake slowdown"
+  },
+  "one_line_summary": "Q4 FY26 results were broadly in line with guidance; growth story intact but margin volatility persists — hold and add only on meaningful dips below ₹280."
+}

@@ -1,2 +1,2 @@
 # Transcripts Fetch Flag — Mar 2026
-Updated: 2026-04-13
+Updated: 2026-06-26

@@ -1,0 +1,79 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "While FY25 shows strong scale-up (revenue ₹70.2 Cr, OPM 23.3%), the latest available quarterly data is only for Sep 2025 with no YoY/QoQ comparatives provided, limiting confirmation of momentum. Balance sheet risk has increased with borrowings rising to ₹72.4 Cr (D/E 0.51) and debtor days deteriorating to ~150 days, breaching a key monitoring trigger. Concurrently, smart money trimming (Ashish Kacholia ↓ from 5.07% to 4.35%) and lack of management guidance weaken conviction despite high margins.",
+  "results_assessment": {
+    "quarter": "Sep 2025",
+    "revenue_vs_expectation": "met — Sales ₹54.24 Cr (no explicit management guidance available for comparison)",
+    "margin_trend": "stable — OPM 20.69% in Sep 2025 vs FY25 OPM 23.31%",
+    "profit_growth_yoy": "not_available — comparable Sep 2024 quarter data not provided",
+    "profit_growth_qoq": "not_available — immediately preceding quarter data not provided",
+    "surprise_factor": "Negative: lack of YoY visibility and continued high finance costs (interest ₹1.92 Cr in the quarter)",
+    "commentary": "Quarterly profitability remains healthy with PAT ₹4.77 Cr and EPS ₹4.09, but absence of comparative data prevents confirmation of acceleration. Quality of earnings is tempered by rising interest and capital intensity."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE 5.53% (prior FY data not available)",
+    "roe_trend": "FY25 ROE 7.25% vs ~7.2% earlier — broadly flat",
+    "debt_equity": "0.51 in latest period",
+    "working_capital_days": "Debtor days worsened to ~150 days in FY25 vs ~67 days in FY22",
+    "cash_flow_from_operations": "FY25 CFO ₹10.5 Cr — positive but FCF negative at ₹-12.8 Cr",
+    "commentary": "Annual metrics indicate profitable growth but low returns on capital and stretched working capital. Rising debt-funded capex without ROCE improvement is a concern."
+  },
+  "management_consistency": {
+    "guidance_delivery": "no_prior_guidance",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [],
+    "new_developments": [],
+    "red_flags": [
+      "No quarterly earnings call or forward guidance provided",
+      "Limited disclosure on utilization and capex payoff timeline"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "increasing — 56.46% in Mar 2026 vs 54.19% in Sep 2025",
+    "institutional_trend": "bearish — FIIs marginally reduced to 1.60%, DIIs negligible",
+    "anchor_activity": "Ashish Kacholia reduced stake from 5.07% to 4.35%; multiple public anchors trimmed",
+    "overall_signal": "Promoter support is positive, but anchor and smart-money trimming signals caution."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Ability to scale revenues with strong operating margins"
+    ],
+    "at_risk_assumptions": [
+      "Working capital efficiency improving",
+      "Debt-funded expansion leading to higher ROCE"
+    ],
+    "new_positives": [
+      "Promoter stake increase in Mar 2026",
+      "Sustained OPM above 20%"
+    ],
+    "new_negatives": [
+      "Debtor days elevated ~150",
+      "Rising leverage and negative free cash flow",
+      "Anchor investor stake reductions"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "updated_conviction": {
+    "score": "5",
+    "previous_action_recommendation": "Hold / Avoid at high valuations",
+    "updated_action": "Watch",
+    "action_rationale": "Despite strong FY25 scale-up, lack of quarterly comparatives, deteriorating working capital, and smart-money trimming cap upside at current valuation (P/E ~66). Clear evidence of ROCE improvement and cash-flow normalization is needed before adding.",
+    "price_levels": {
+      "add_below": "250",
+      "trim_above": "360",
+      "stop_loss": "230"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Expect stable revenues with OPM around ~20%, but finance costs likely to remain elevated unless debt moderates.",
+    "key_monitorables": [
+      "Debtor days trending below 120",
+      "Net debt stabilizing below ₹75 Cr with ROCE improvement >10%",
+      "Any formal revenue/volume guidance from management"
+    ],
+    "thesis_upgrade_trigger": "Consistent YoY quarterly growth with improving ROCE and working capital, plus renewed institutional accumulation.",
+    "thesis_downgrade_trigger": "Further spike in receivables or debt without margin/return improvement, or continued anchor exits."
+  },
+  "one_line_summary": "FY25 scale-up and strong margins persist, but rising debt, stretched receivables and smart-money trimming weaken conviction — stay on watch, add only on deep corrections below ₹250."
+}

@@ -1,0 +1,83 @@
+{
+  "fair_value_low": 330,
+  "fair_value_high": 520,
+  "current_price": 409.95,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 14,
+  "valuation_method": "Forward P/E FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_mix": "Home textiles (finished products) ~90% / Others ~10% (no yarn or fabric commodity exposure)",
+    "realisation_trend": "Improving",
+    "cotton_cost_trend": "Stable",
+    "ebitda_margin_pct": "FY27E ~12%",
+    "export_revenue_pct": "~95%",
+    "branded_revenue_pct": "~0–5% (largely B2B private-label exports)",
+    "working_capital_days": "~210 days",
+    "capacity_utilisation_pct": "~75–80% post recent capex",
+    "pli_status": "Indirect beneficiary via MMF / export-focused textile incentives",
+    "fy27e_revenue_cr": "₹1,100 Cr",
+    "fy27e_eps": "₹21",
+    "pe_multiple_applied": "16–25x depending on scenario"
+  },
+  "key_assumptions": [
+    "FY27 revenue CAGR of ~13–15% driven by export order scale-up and China+1 sourcing shift",
+    "EBITDA margin recovery to ~12% as operating leverage offsets higher depreciation and interest",
+    "No major cotton or synthetic fiber price spike; input costs broadly stable",
+    "INR remains range-bound vs USD/EUR, limiting forex MTM volatility"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 520,
+      "probability": "30%",
+      "description": "FTA benefits with UK/EU, strong US retailer restocking, EBITDA margin expands to 14%, market assigns 25x FY27E P/E on visible earnings upcycle."
+    },
+    {
+      "name": "Base",
+      "fair_value": 430,
+      "probability": "50%",
+      "description": "Export growth normalises to low-teens, margins recover to ~12%, valuation at 20x FY27E P/E reflecting integrated export manufacturer."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 330,
+      "probability": "20%",
+      "description": "US/EU demand slowdown, continued working capital stress, margins stuck near 10%, valuation derates to 16x FY27E P/E."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "High customer concentration with top 12 customers contributing ~80% of revenue",
+    "Sustained high working capital cycle leading to cash flow stress and higher debt",
+    "Forex volatility causing MTM losses and earnings noise",
+    "Delayed margin recovery despite revenue growth"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Evidence of sustained EBITDA margin improvement above 12%",
+      "Reduction in working capital days below 170",
+      "Large multi-year export contract or FTA-driven order win"
+    ],
+    "exit": [
+      "EBITDA margin remains below 10% for multiple quarters",
+      "Debt continues to rise without commensurate cash flow improvement",
+      "Sharp export demand contraction in US/EU markets"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EPS estimated at ~₹21 based on ₹1,100 Cr revenue and ~12% EBITDA margin",
+      "Base-case valuation applies 20x FY27E P/E, in line with export-oriented home textile peers with moderate ROCE (~12%)",
+      "Current price implies ~19.5x FY27E EPS, already discounting margin recovery"
+    ],
+    "qualitative": [
+      "Faze Three operates in finished home textiles, a higher value-add segment versus yarn/fabric, supporting better long-term margins",
+      "China+1 sourcing shift and strong relationships with US/EU retailers provide revenue visibility",
+      "Promoter stake increase signals confidence, but weak cash flow conversion tempers rerating potential",
+      "Absence of branded retail limits margin upside compared to consumer-facing textile peers"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-03-16T20:16:38",
+  "sector_prompt_used": "textiles"
+}

@@ -1,0 +1,91 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The core turnaround thesis is weakening as the latest quarter (Dec 2025) shows a clear deceleration in growth and deterioration in operating performance. Revenue declined YoY and margins slipped back to deeper losses, contradicting the expectation of sustained 18–20% growth and gradual operating leverage. While promoter commitment remains strong, execution on profitability and growth conversion has again fallen short, increasing the risk of a prolonged loss-making phase.",
+  "results_assessment": {
+    "quarter": "Dec 2025",
+    "revenue_vs_expectation": "missed — revenue ₹131 Cr vs ₹148 Cr in Dec 2024 (YoY -11.6%), materially below the implied growth trajectory of the thesis",
+    "margin_trend": "compressing — OPM -8% in Dec 2025 vs -11% in Dec 2024 and -5% in Sep 2025",
+    "profit_growth_yoy": "Net loss widened to ₹-27 Cr in Dec 2025 vs ₹-25 Cr in Dec 2024; EPS -₹3.18 vs -₹2.93",
+    "profit_growth_qoq": "Net loss worsened from ₹-14 Cr in Sep 2025 to ₹-27 Cr in Dec 2025; EPS declined from -₹1.69 to -₹3.18",
+    "surprise_factor": "Negative — sharp QoQ deterioration in profitability and return to double-digit negative OPM",
+    "commentary": "The quarter represents a clear operational setback, with both topline contraction and margin slippage. The expected operating leverage from scale has not materialised, and losses remain volatile."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY25 ROCE -12.8% vs FY24 ROCE -10% (approx.) — deterioration",
+    "roe_trend": "FY25 ROE -22.6% vs FY24 ROE ~-18% — deterioration",
+    "debt_equity": "0.67x",
+    "working_capital_days": "Not explicitly disclosed for FY25; current ratio at 0.98 indicates continued tight liquidity",
+    "cash_flow_from_operations": "FY25 CFO negative (₹-59 Cr TTM) — worsening cash generation",
+    "commentary": "Annual metrics underline that despite revenue growth over FY24–FY25, capital efficiency and cash flows remain deeply negative, increasing balance sheet strain."
+  },
+  "management_consistency": {
+    "guidance_delivery": "missed",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Sustain 18–20% revenue growth post FY24",
+        "quarter_promised": "Q1 FY24",
+        "status": "missed",
+        "evidence": "Dec 2025 revenue declined 11.6% YoY vs Dec 2024"
+      },
+      {
+        "promise": "Gradual improvement towards EBITDA breakeven",
+        "quarter_promised": "FY25",
+        "status": "delayed",
+        "evidence": "OPM still at -8% in Dec 2025; TTM OPM ~-5%"
+      }
+    ],
+    "new_developments": [],
+    "red_flags": [
+      "Repeated deferral of profitability inflection",
+      "High promoter pledge at ~70.5%"
+    ],
+    "inconsistencies": [
+      "Earlier commentary suggested operating leverage with scale, but margins deteriorated sequentially despite lower revenue base"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 74.96% in Mar 2026",
+    "institutional_trend": "neutral — FII 0.08%, DII 0.03% with no meaningful accumulation",
+    "anchor_activity": "No new anchor or institutional entry visible",
+    "overall_signal": "Promoter commitment is strong, but lack of institutional participation signals low external conviction."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Promoter commitment and control remains intact (~75% holding)"
+    ],
+    "at_risk_assumptions": [
+      "Sustained 18–20% revenue CAGR",
+      "Operating leverage leading to EBITDA breakeven by FY26"
+    ],
+    "new_positives": [],
+    "new_negatives": [
+      "YoY revenue contraction in Dec 2025",
+      "Sharp QoQ and YoY deterioration in profitability",
+      "Persistently negative operating cash flows"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": "4",
+    "previous_action_recommendation": "Hold",
+    "updated_action": "Trim",
+    "action_rationale": "The single most important negative is the breakdown of revenue momentum alongside worsening margins, which materially weakens the turnaround timeline. With profitability still elusive and growth now volatile, risk-reward has turned unfavourable at current prices.",
+    "price_levels": {
+      "add_below": "₹35–40",
+      "trim_above": "₹55",
+      "stop_loss": "₹34"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Near-term performance likely to remain volatile with no clear visibility on margin recovery",
+    "key_monitorables": [
+      "YoY revenue growth returning to >15%",
+      "OPM improvement towards >-3%",
+      "Reduction in net debt or positive CFO quarter"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive quarters of positive EBITDA with revenue growth >20% YoY",
+    "thesis_downgrade_trigger": "Another YoY revenue decline or net debt/equity moving above 1x"
+  },
+  "one_line_summary": "Dec 2025 results show YoY revenue decline and margin slippage; turnaround timeline pushed out — thesis weakening, trim exposure and reassess on clearer growth revival."
+}

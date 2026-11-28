@@ -1,0 +1,38 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~25% CAGR over FY17–FY25; ~55–60% CAGR over FY22–FY25",
+    "commentary": "Revenue has accelerated sharply post-FY22, driven by capacity expansion and volume growth rather than inorganic actions. Growth is strong but somewhat volatile on a quarterly basis, reflecting seasonality and state-wise liquor demand dynamics."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "stable",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "12%",
+    "commentary": "EBITDA margins have largely stabilized around 11–13% after recovering from losses in FY21–FY22. PAT margins have expanded due to operating leverage and lower interest costs, though recent quarters show some margin softness."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.23",
+    "assessment": "comfortable",
+    "commentary": "Borrowings have declined from FY23 peaks despite ongoing capex, supported by rising internal accruals. Interest coverage has improved materially, though absolute interest costs remain meaningful given expansion-led capex."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "weak",
+    "commentary": "Operating cash flows have been inconsistent and often lag reported profits, indicating working-capital intensity. Free cash flow remains negative in most recent years due to sustained capital expenditure."
+  },
+  "key_ratios": {
+    "pe_ratio": "19.8",
+    "pb_ratio": "~2.1",
+    "roe": "16.2%",
+    "roce": "18.0%",
+    "debt_to_equity": "~0.23",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Volatile operating cash flows and weak free cash flow generation",
+    "High capital intensity with sustained capex requirements",
+    "Quarterly margin volatility despite stable annual margins"
+  ],
+  "summary": "Som Distilleries shows strong top-line momentum with a sharp revenue acceleration post-FY22 and improving profitability. Balance sheet leverage is comfortable, and return ratios have normalized to healthy mid-teen levels. However, cash flow quality remains a concern, as profits are not consistently converting into free cash due to heavy capex and working capital needs. Investors should closely track cash generation, margin sustainability, and returns from recent expansions."
+}

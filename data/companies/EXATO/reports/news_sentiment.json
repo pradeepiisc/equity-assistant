@@ -1,0 +1,95 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Exato Technologies IPO Date, Review, Price, Allotment Details",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The article covers the launch details and process for Exato Technologies' IPO."
+    },
+    {
+      "title": "Exato Technologies IPO 2025: Price, GMP & Key Details",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "neutral",
+      "one_line": "The report provides IPO pricing, grey market premium and issue-related details for Exato Technologies."
+    },
+    {
+      "title": "Exato Technologies IPO GMP Soars Over 100%; Subscription Crosses 200 Times On Day 2",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "Exato Technologies' IPO saw subscription exceeding 200 times with strong grey market premium demand indicators."
+    },
+    {
+      "title": "Exato Technologies IPO: The Rs 37-Crore SME IPO Gets Bids Worth Rs 23,600 Crore; GMP Surges To 114%",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "The SME IPO attracted bids worth Rs 23,600 crore against a Rs 37 crore issue, indicating very strong investor demand."
+    },
+    {
+      "title": "Exato Technologies IPO allotment: How to check status online on KFin Technologies, NSE; listing date, time revealed",
+      "type": "company_event",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "The article explains IPO allotment status procedures and listing timelines for Exato Technologies."
+    },
+    {
+      "title": "Exato Technologies Limited Reports 35% Revenue Growth and 67% PAT Growth YoY in FY26; Builds a Record INR 600 Crore Order Book",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Exato Technologies reported 35% YoY revenue growth, 67% PAT growth and a record Rs 600 crore order book in FY26."
+    },
+    {
+      "title": "Vijay Kedia portfolio SME stock Exato Technologies zooms 66% in 3 days",
+      "type": "sector_news",
+      "weight": "low",
+      "signal": "positive",
+      "one_line": "Exato Technologies shares surged 66% in three trading sessions amid market interest in the SME stock."
+    },
+    {
+      "title": "Exato Technologies subsidiary partners AmplifAI for AI sales",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "An Exato Technologies subsidiary entered into a partnership with AmplifAI focused on AI-driven sales solutions."
+    },
+    {
+      "title": "Exato Technologies joins HPE Partner Ready Program",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Exato Technologies joined the HPE Partner Ready Program, potentially expanding enterprise technology collaboration opportunities."
+    },
+    {
+      "title": "Exato Technologies touches roof after enrolled as HPE Partner under HPE Partner Ready Program",
+      "type": "company_event",
+      "weight": "medium",
+      "signal": "positive",
+      "one_line": "The stock reacted positively after Exato Technologies enrolled in the HPE Partner Ready Program."
+    }
+  ],
+  "key_themes": [
+    "Strong FY26 earnings growth",
+    "Record order book expansion",
+    "High investor demand during IPO",
+    "Strategic AI partnership initiatives",
+    "Enterprise ecosystem partnerships"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "Strong investor appetite for SME technology IPOs",
+    "Growing enterprise adoption of AI-enabled sales solutions",
+    "Partnership ecosystem opportunities with global enterprise IT players like HPE"
+  ],
+  "sector_headwinds": [
+    "Elevated SME stock volatility following sharp post-listing price movements",
+    "Dependence on sustaining order book execution amid rapid growth expectations"
+  ],
+  "analyst_opinions_ignored": [],
+  "summary": "News flow for Exato Technologies is dominated by confirmed positive company developments rather than analyst commentary. The strongest signals are FY26 financial performance with 35% revenue growth, 67% PAT growth and a record Rs 600 crore order book, alongside strategic partnerships with AmplifAI and HPE. IPO-related news also reflected exceptionally strong investor demand through heavy oversubscription. Overall, the current news cycle supports a positive growth and execution narrative for the company."
+}

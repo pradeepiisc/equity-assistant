@@ -1,0 +1,38 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~15% CAGR over FY19–FY25",
+    "commentary": "Revenue has grown from ₹341 Cr in FY19 to ₹780 Cr in FY25, indicating solid mid-teens growth over six years. Growth appears largely organic, driven by volume expansion rather than acquisitions. However, quarterly sales have been somewhat lumpy, with recent YoY and QoQ fluctuations."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "compressing",
+    "pat_margin_direction": "stable",
+    "latest_ebitda_margin": "16%",
+    "commentary": "Operating margins expanded structurally from ~10–12% in FY19–FY23 to ~16% in FY24–FY25, aided by scale and operating leverage. However, TTM EBITDA margin has dropped to ~9–10%, reflecting recent cost pressures. PAT margins remain resilient due to low interest burden."
+  },
+  "debt_situation": {
+    "net_debt_equity": 0.03,
+    "assessment": "comfortable",
+    "commentary": "The balance sheet is conservatively leveraged, with debt-to-equity of just 0.03 and high interest coverage of 18.6x. Borrowings have risen for capex but remain easily serviceable. No near-term solvency risk is evident."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "positive and growing",
+    "fcf_generation": "moderate",
+    "commentary": "Operating cash flows have strengthened meaningfully, reaching ₹73 Cr in FY25, broadly tracking profit growth. Cash conversion is healthy, with CFO/OP at ~90% in FY25. Free cash flow has been positive but volatile due to periodic capex and working capital swings."
+  },
+  "key_ratios": {
+    "pe_ratio": 12.4,
+    "pb_ratio": 1.08,
+    "roe": "20.5%",
+    "roce": "26.8%",
+    "debt_to_equity": 0.03,
+    "current_ratio": 4.44
+  },
+  "red_flags": [
+    "Recent quarterly EBITDA margins have compressed sharply from FY24 highs",
+    "Quarterly revenue growth has turned negative at times, indicating demand volatility",
+    "Inventory and cash conversion cycle have lengthened over the last few years"
+  ],
+  "summary": "Prakash Pipes Ltd. is financially healthy with strong ROE/ROCE, low leverage, and solid long-term revenue growth. The balance sheet strength and high interest coverage provide downside protection. However, recent margin compression and uneven quarterly performance warrant monitoring. Key investor focus areas are margin sustainability and consistency of demand growth."
+}

@@ -1,0 +1,33 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "No peer valuation data has been provided, so Ganesh Consumer Products Ltd cannot be quantitatively benchmarked on P/E, P/B, or EV/EBITDA. At ~21x P/E with ~16% ROE and ~19% ROCE, the stock appears broadly reasonable on a standalone basis rather than clearly expensive or cheap."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available (no peers specified)",
+    "earnings_growth_rank": "not available (no peers specified)",
+    "commentary": "In the absence of peer data, relative growth ranking cannot be established. Standalone performance shows revenue growth from ₹455 Cr (FY22) to ₹873 Cr (TTM) with modest but improving PAT, indicating a steady, not aggressive, growth trajectory."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available (no peers specified)",
+    "pat_margin_rank": "not available (no peers specified)",
+    "roe_rank": "not available (no peers specified)",
+    "commentary": "Peer margin comparison is not possible due to missing data. On a standalone basis, EBITDA margins have remained stable around 8–10%, while ROE of ~15.8% and ROCE of ~19% suggest average operational efficiency for a consumer products business."
+  },
+  "competitive_position": {
+    "moat_assessment": "moderate moat",
+    "key_differentiators": [
+      "Stable operating margins despite input cost volatility",
+      "Improving scale with consistent revenue growth post-FY22",
+      "Healthy ROCE profile for a mid-cap consumer products company"
+    ],
+    "threats_from_peers": [
+      "Larger branded FMCG players with stronger distribution and marketing spend",
+      "Regional competitors competing aggressively on pricing"
+    ]
+  },
+  "summary": "Due to the absence of specified peers, a formal relative comparison is not possible, and investment preference versus peers cannot be decisively concluded. Ganesh Consumer Products Ltd demonstrates steady growth, stable margins, and reasonable return ratios on a standalone basis. Valuation at ~21x earnings appears fair given mid-teens ROE and improving scale, but lacks a clear margin of safety. Investors may consider the stock for stable compounding rather than outperformance, pending clearer peer benchmarking."
+}

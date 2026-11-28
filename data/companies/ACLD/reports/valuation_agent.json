@@ -1,0 +1,80 @@
+{
+  "fair_value_low": 50,
+  "fair_value_high": 110,
+  "current_price": 150.55,
+  "current_vs_fair": "Overvalued",
+  "upside_pct": -27,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Trim",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "≈20%",
+    "ebitda_margin_pct": "5–9%",
+    "roce_pct": "7.6%",
+    "roe_pct": "3.3%",
+    "net_de_ratio": "~0.1x",
+    "ocf_to_pat_ratio": "<0.5 (volatile)",
+    "working_capital_days": "~70 days",
+    "order_book_or_visibility": "No disclosed order book; low visibility",
+    "fy27e_revenue_cr": "≈350",
+    "fy27e_eps": "₹3.0–3.5",
+    "pe_applied": "18–22x FY27E",
+    "ev_ebitda_applied": "8–10x FY27E"
+  },
+  "key_assumptions": [
+    "Revenue grows at ~15% CAGR FY25–FY27 driven by utilization ramp-up, not new capacity",
+    "EBITDA margins normalize gradually toward 8–9% but remain below management’s 11–13% aspiration",
+    "No material dilution; balance sheet remains low-debt",
+    "Working-capital intensity stays elevated, limiting free cash flow"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 110,
+      "probability": "30%",
+      "description": "Sustained EBITDA margins >10%, smooth execution of Phase 2 by-products, and improved cash-flow conversion; valuation re-rates to ~22x FY27E EPS."
+    },
+    {
+      "name": "Base",
+      "fair_value": 80,
+      "probability": "50%",
+      "description": "Steady volume-led growth with margins stabilizing at 8–9%, but ROCE remains sub-10%; valuation anchored around 18–20x FY27E EPS."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 50,
+      "probability": "20%",
+      "description": "Margin slippage back to 5–6%, commodity volatility, weak cash flows, and de-rating to ~15x earnings."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Lack of forward visibility and absence of order book or concrete guidance",
+    "Commodity price volatility without proven pass-through",
+    "Weak cash-flow conversion and high working-capital intensity",
+    "Execution delays in Phase 2/3 projects"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Stock corrects below ₹70–80 with no deterioration in operating metrics",
+      "Two consecutive quarters of EBITDA margin >9% with positive operating cash flow"
+    ],
+    "exit": [
+      "Price sustains above ₹120 without earnings upgrade",
+      "Renewed margin compression or negative operating cash flow in successive quarters"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "At ₹150.55, ACLD trades at >40x TTM EPS despite ROE of 3.3% and ROCE of 7.6%",
+      "Base FY27E EPS of ₹3.0–3.5 implies fair value of ~₹60–80 at 18–22x P/E",
+      "EV/EBITDA at current price exceeds 14x on normalized EBITDA, rich for a low-visibility, commodity-linked business"
+    ],
+    "qualitative": [
+      "Operational turnaround is real, but still early and heavily reliant on management execution",
+      "Sector tailwinds exist, yet ACLD lacks evidence of durable competitive advantage versus larger peers",
+      "Improving balance sheet is a positive, but weak cash-flow quality limits intrinsic value uplift"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-04-23T19:21:34",
+  "sector_prompt_used": "generic"
+}

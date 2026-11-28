@@ -1,0 +1,34 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "No explicit peer valuation data has been provided, limiting direct comparison. Qualitek Labs trades at a high absolute P/E of ~57x with modest ROE of 7.25%, suggesting expectations of sustained high growth. In absence of peer benchmarks, valuation appears balanced only if recent scale-up and margin expansion are sustained."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available",
+    "earnings_growth_rank": "not available",
+    "commentary": "Peer growth data is unavailable; however, Qualitek Labs has demonstrated strong standalone growth, with revenues rising from ₹12 Cr (FY22) to ₹70.2 Cr (FY25). Net profit scaled sharply to ₹7.7 Cr, indicating rapid operating leverage, albeit from a low base."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available",
+    "pat_margin_rank": "not available",
+    "roe_rank": "not available",
+    "commentary": "Peer margin and ROE data are not provided. On a standalone basis, Qualitek Labs’ operating margin expanded materially to ~23% in FY25, but ROE remains modest at 7.25%, reflecting heavy capital investment and rising leverage."
+  },
+  "competitive_position": {
+    "moat_assessment": "weak moat",
+    "key_differentiators": [
+      "Strong recent revenue and operating profit scale-up",
+      "Improving operating margins with higher utilisation",
+      "Presence in testing and certification services with regulatory linkage"
+    ],
+    "threats_from_peers": [
+      "Larger, established testing and certification players with stronger brand and client stickiness",
+      "Peers with superior ROE and balance-sheet efficiency",
+      "Pricing pressure in commoditised testing segments"
+    ]
+  },
+  "summary": "Due to the absence of peer-level financial and valuation data, a definitive peer preference cannot be established. Qualitek Labs stands out for its rapid revenue growth and sharp margin expansion over FY22–FY25, but this is accompanied by rising borrowings and relatively low ROE. The stock trades at a rich absolute valuation, which is only justified if growth momentum and profitability continue to scale. Investors may prefer Qualitek Labs for growth optionality, but relative attractiveness versus peers remains unproven without comparative data."
+}

@@ -1,0 +1,30 @@
+{
+  "promoter_trend": {
+    "direction": "stable",
+    "latest_holding_pct": 32.54,
+    "change_over_period": 0.0,
+    "commentary": "Only one quarter of data (Mar 2026) is available, so no directional trend can be inferred. Promoter holding at 32.54% is moderate and suggests reasonable skin in the game but not dominant control. No evidence of recent creeping acquisition or dilution is visible from the available data."
+  },
+  "fii_trend": {
+    "direction": "stable",
+    "latest_holding_pct": 1.61,
+    "change_over_period": 0.0,
+    "commentary": "FII ownership is very low at 1.61%, indicating limited participation from global institutional investors. With no historical comparison, it is unclear whether FIIs are accumulating or exiting. At present, the stock is largely off the radar for foreign funds."
+  },
+  "dii_trend": {
+    "direction": "stable",
+    "latest_holding_pct": 7.89,
+    "change_over_period": 0.0,
+    "commentary": "DII holding of 7.89% is meaningful for a small/mid-cap infrastructure company and includes AIFs and domestic funds. However, without prior-quarter data, conviction buildup or trimming cannot be assessed. Presence of multiple AIFs suggests selective, higher-risk domestic capital participation."
+  },
+  "notable_changes": [],
+  "red_flags": [
+    "Only a single quarter of shareholding data is available, limiting visibility on promoter or institutional behaviour over time.",
+    "Promoter holding is relatively low at ~32.5%, which can increase vulnerability to volatility if large public shareholders exit."
+  ],
+  "positive_signals": [
+    "Strong presence of well-known public investor Mukul Mahavir Agrawal with a sizable 13.94% stake signals high-conviction bet from a seasoned market participant.",
+    "Concentration of holdings among a few large public/anchor investors suggests informed capital rather than fragmented retail ownership."
+  ],
+  "summary": "The shareholding picture is neutral-to-cautiously positive based on the latest snapshot. Promoters hold a moderate stake, while FIIs remain marginal participants. The key positive is the presence of high-conviction marquee and AIF investors within the public and DII categories. However, lack of multi-quarter data limits trend analysis, and future disclosures should be tracked closely for promoter or institutional movement."
+}

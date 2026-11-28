@@ -1,0 +1,33 @@
+{
+  "relative_valuation": {
+    "pe_vs_peers": "not available",
+    "pb_vs_peers": "not available",
+    "ev_ebitda_vs_peers": "not available",
+    "valuation_verdict": "fairly valued",
+    "commentary": "No sector peer valuation data has been provided, so direct relative comparison is not possible. Suba Hotels trades at ~19x P/E with high ROE (37.9%) and ROCE (24.2%), which appears reasonable on a standalone basis. Valuation looks fair assuming current growth and margin trajectory is sustained."
+  },
+  "relative_growth": {
+    "revenue_growth_rank": "not available (no peer data)",
+    "earnings_growth_rank": "not available (no peer data)",
+    "commentary": "In absence of peer growth data, assessment is standalone. Suba Hotels has delivered strong revenue CAGR (₹35 Cr to ₹79 Cr from FY23–FY25) and PAT growth (₹3 Cr to ₹15 Cr). Growth has been materially higher than typical mature hotel assets, indicating an expansion phase."
+  },
+  "relative_margins": {
+    "ebitda_margin_rank": "not available (no peer data)",
+    "pat_margin_rank": "not available (no peer data)",
+    "roe_rank": "not available (no peer data)",
+    "commentary": "Peer margin benchmarks are unavailable. On an absolute basis, EBITDA margins have improved to ~29% in FY25, and ROE is elevated at ~38%. This suggests strong operating leverage, though sustainability versus peers cannot be validated."
+  },
+  "competitive_position": {
+    "moat_assessment": "moderate moat",
+    "key_differentiators": [
+      "High ROE and ROCE relative to asset-heavy hotel business model",
+      "Improving operating margins with scale benefits",
+      "Focused portfolio enabling faster growth off a smaller base"
+    ],
+    "threats_from_peers": [
+      "Larger branded hotel chains with stronger balance sheets",
+      "Peers with superior access to capital and premium locations"
+    ]
+  },
+  "summary": "A direct peer comparison is constrained due to lack of peer data. On a standalone basis, Suba Hotels demonstrates strong growth, improving margins, and superior return ratios, which support its current valuation. The stock does not appear expensive given its expansion phase, but lack of peer benchmarking limits conviction on relative attractiveness. Investors may prefer Suba Hotels for growth-oriented exposure, while remaining mindful of competitive pressures from larger hotel operators."
+}

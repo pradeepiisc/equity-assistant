@@ -1,0 +1,59 @@
+{
+  "overall_sentiment": "positive",
+  "news_breakdown": [
+    {
+      "title": "Jyoti Structures posts strong financial performance in Q3FY26",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "Jyoti Structures reported strong financial performance for Q3FY26, indicating improved operating and financial metrics."
+    },
+    {
+      "title": "Jyoti Structures Successfully Completes 400 kV Multi-Circuit LILO Project for Renewable Energy Evacuation",
+      "type": "company_event",
+      "weight": "high",
+      "signal": "positive",
+      "one_line": "The company completed a 400 kV multi-circuit LILO transmission project aimed at renewable energy evacuation."
+    },
+    {
+      "title": "Jyoti Structures bankruptcy shows how revival can drag for nearly a decade",
+      "type": "sector_news",
+      "weight": "medium",
+      "signal": "negative",
+      "one_line": "The article discusses Jyoti Structures’ past bankruptcy and the prolonged nature of its revival process."
+    },
+    {
+      "title": "Jyoti Structures Ltd Opens with Significant Gap Down Amid Market Concerns",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "negative",
+      "one_line": "The stock opened with a sharp gap down, attributed to broader market concerns rather than a specific company event."
+    },
+    {
+      "title": "Jyoti Structures Ltd. Share Price Today - Stock Price Live NSE/BSE",
+      "type": "analyst_opinion",
+      "weight": "low",
+      "signal": "neutral",
+      "one_line": "A live share price update with no new company-specific developments reported."
+    }
+  ],
+  "key_themes": [
+    "strong quarterly financial performance",
+    "execution and completion of transmission projects",
+    "ongoing recovery following historical bankruptcy"
+  ],
+  "regulatory_mentions": [],
+  "management_mentions": [],
+  "sector_tailwinds": [
+    "increased investment in power transmission infrastructure",
+    "growth in renewable energy evacuation projects requiring high-voltage transmission lines"
+  ],
+  "sector_headwinds": [
+    "lingering investor caution due to past insolvency cases in EPC sector"
+  ],
+  "analyst_opinions_ignored": [
+    "Markets Mojo gap-down commentary — market movement analysis with no confirmed company event",
+    "CNBC TV18 live share price update — price information only, no new factual development"
+  ],
+  "summary": "Recent news flow for Jyoti Structures is driven primarily by confirmed positive company events, notably strong Q3FY26 financial results and successful completion of a major 400 kV transmission project for renewable energy evacuation. These developments signal improving execution capability and financial health. Negative coverage largely relates to historical bankruptcy context or short-term stock price movements, which do not introduce new fundamental information. Overall, the balance of factual news is supportive of the investment thesis."
+}

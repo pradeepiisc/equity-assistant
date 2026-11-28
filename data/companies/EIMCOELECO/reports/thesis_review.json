@@ -1,0 +1,82 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "While operating margins in Mar 2026 remain healthy at ~19.3%, earnings momentum has weakened with PAT down sharply YoY (₹6.36 Cr vs ₹14.87 Cr in Mar 2025). Revenue growth is modest and inconsistent, and the sharp decline in disclosed order book (₹39 Cr in Q1 FY26 vs ₹125 Cr in Q1 FY25) raises concerns on near-term growth visibility. With no management commentary to reaffirm growth guidance, the original growth-led thesis is losing strength.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — Revenue at ₹66.88 Cr vs ₹64.29 Cr in Mar 2025 (~4% YoY growth), broadly in line with recent run-rate",
+    "margin_trend": "stable — OPM at 19.33% vs 28.23% in Mar 2025 and 15.70% in Sep 2025; still above the 16% thesis threshold",
+    "profit_growth_yoy": "Net Profit declined ~57% YoY: ₹6.36 Cr (Mar 2026) vs ₹14.87 Cr (Mar 2025); EPS ₹11.03 vs ₹25.78",
+    "profit_growth_qoq": "Net Profit declined ~49% QoQ: ₹6.36 Cr vs ₹12.52 Cr in Dec 2025; EPS ₹11.03 vs ₹21.70",
+    "surprise_factor": "Negative — sharp YoY and QoQ PAT decline despite reasonable margins, driven partly by lower other income (-₹1.31 Cr vs +₹4.15 Cr in Mar 2025)",
+    "commentary": "Operationally margins held up, but earnings quality weakened with profits heavily dependent on volatile other income in prior quarters. Revenue growth remains low single-digit, insufficient to offset profit volatility."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE ~11.3% vs FY25 ~11.3% (flat, annual)",
+    "roe_trend": "FY26 ROE ~8.61% vs FY25 ~8.6% (flat, annual)",
+    "debt_equity": "0.01 (FY26)",
+    "working_capital_days": "~450 days (FY26, elevated and unchanged vs prior year)",
+    "cash_flow_from_operations": "₹22 Cr in FY26 — positive but modest relative to profits, indicating working capital drag",
+    "commentary": "Annual balance sheet remains strong with negligible debt, but returns remain sub-par and working capital intensity continues to constrain cash generation."
+  },
+  "management_consistency": {
+    "guidance_delivery": "no_prior_guidance",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [],
+    "new_developments": [
+      "Order book disclosed at ₹39 Cr as of Q1 FY26, significantly lower than ₹125 Cr in Q1 FY25"
+    ],
+    "red_flags": [
+      "No recent management commentary or guidance despite earnings volatility",
+      "Sharp decline in order book without explanation"
+    ],
+    "inconsistencies": [
+      "Earlier margin expansion not translating into consistent profit growth"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable at reduced level — 48.96%",
+    "institutional_trend": "bullish — FIIs increased to 3.10% and DIIs to 1.05% by Mar 2026",
+    "anchor_activity": "Aegis Investment Fund increased stake from 2.32% to 2.57%",
+    "overall_signal": "Institutions are selectively accumulating, partially offsetting concerns from weaker earnings."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Balance sheet strength with negligible leverage",
+      "Ability to sustain ~18–20% operating margins"
+    ],
+    "at_risk_assumptions": [
+      "Sustained earnings growth driven by mining capex upcycle",
+      "Order inflow momentum supporting revenue visibility"
+    ],
+    "new_positives": [
+      "Continued institutional accumulation despite price correction"
+    ],
+    "new_negatives": [
+      "57% YoY PAT decline in Mar 2026",
+      "Order book contraction to ₹39 Cr"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": "5",
+    "previous_action_recommendation": "HOLD",
+    "updated_action": "Watch",
+    "action_rationale": "Although margins and balance sheet remain supportive, the sharp earnings decline and weak order book visibility materially increase execution risk. Without management guidance or evidence of order inflow recovery, adding exposure is premature.",
+    "price_levels": {
+      "add_below": "1300",
+      "trim_above": "1800",
+      "stop_loss": "1200"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Expect flattish revenues with margins around 17–19%, but earnings likely volatile unless order inflows improve",
+    "key_monitorables": [
+      "Order book recovery above ₹80–100 Cr",
+      "OPM sustained above 16% for next two quarters",
+      "Improvement in quarterly PAT above ₹10 Cr"
+    ],
+    "thesis_upgrade_trigger": "Clear disclosure of strong order wins restoring growth visibility",
+    "thesis_downgrade_trigger": "Another quarter of YoY PAT decline or OPM falling below 16%"
+  },
+  "one_line_summary": "Mar 2026 margins held but profits fell 57% YoY and order book weakened sharply; thesis weakening — stay on watch and await growth visibility."
+}

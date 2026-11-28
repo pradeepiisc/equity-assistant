@@ -1,0 +1,129 @@
+{
+  "thesis_status": "strengthened",
+  "thesis_status_rationale": "Despite a weak headline Q4 PAT due to one-off legacy receivable write-offs, the core operating thesis has strengthened. FY26 delivered 55% YoY revenue growth to ₹891 Cr with EBITDA up 61% (management presentation, May 2026), well ahead of the original FY26 ~₹800 Cr guidance. Structural improvements—receivable days reduced to 131 (from 275), ROCE up to ~19%, and EBITDA margins sustained ~45%—validate the annuity-style, high-return transition outlined in the thesis.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "beat — ₹248.7 Cr vs implied ₹200+ Cr quarterly run-rate; +49% YoY (₹167.2 Cr in Mar 2025)",
+    "margin_trend": "stable to slightly compressing — OPM 32.9% vs 33.9% in Mar 2025; sequentially down due to cost normalization and incident-related impact",
+    "profit_growth_yoy": "improved but still weak — PAT -₹7.2 Cr vs -₹206.7 Cr in Mar 2025 (loss narrowed materially due to absence of prior-year large exceptional)",
+    "profit_growth_qoq": "sharp decline — PAT -₹7.2 Cr vs +₹71.4 Cr in Dec 2025 due to non-recurring receivable write-offs",
+    "surprise_factor": "Negative — large non-cash legacy receivable write-off and PEC incident timing shift led to headline PAT loss",
+    "commentary": "Operationally strong quarter with record revenues, but earnings optics were distorted by deliberate balance-sheet clean-up. Core EBITDA and revenue momentum remain intact and aligned with management’s long-term guidance."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ~19.3% vs FY25 ~13.1% (annual improvement of ~620 bps)",
+    "roe_trend": "FY26 ~21.9% vs FY25 ~12.0%",
+    "debt_equity": "0.10–0.13 (FY26, low leverage maintained)",
+    "working_capital_days": "Improved — receivables reduced to ~131 days in FY26 from ~275 days in FY25 (management presentation)",
+    "cash_flow_from_operations": "Positive and improving — ₹270 Cr in FY26 vs ₹210 Cr in FY25",
+    "commentary": "FY26 marks a step-change in capital efficiency, cash generation, and balance-sheet quality, directly supporting the long-duration annuity thesis."
+  },
+  "management_consistency": {
+    "guidance_delivery": "delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Sustain EBITDA margins in 45–48% range",
+        "quarter_promised": "Q2 FY26",
+        "status": "delivered",
+        "evidence": "FY26 EBITDA margin ~47% (management presentation, May 2026)"
+      },
+      {
+        "promise": "Improve working capital and clean up legacy receivables",
+        "quarter_promised": "Q4 FY25",
+        "status": "delivered",
+        "evidence": "Receivables days reduced to 131 in FY26; legacy receivables written off (May 2026 PPT)"
+      }
+    ],
+    "new_developments": [
+      "Formal balance-sheet strengthening via non-cash write-off of legacy receivables",
+      "PEC incident disclosed transparently; 5–6 month timeline shift but no contract risk",
+      "Single-client dependency reduced below 40% of revenue"
+    ],
+    "red_flags": [
+      "PEC production enhancement timeline shifted by 5–6 months due to safety incident"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 63.49%",
+    "institutional_trend": "neutral to mildly bullish — DIIs stable at ~1.1%, FIIs fluctuating ~1.8%",
+    "anchor_activity": "Mavira Growth Opportunities Fund continues to hold ~1.03%",
+    "overall_signal": "Smart money is holding steady; no exit signals despite volatility, suggesting confidence in long-term fundamentals."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Order book conversion and revenue scaling",
+      "Sustained high EBITDA margins despite growth capex",
+      "Balance-sheet risk remains contained with low leverage"
+    ],
+    "at_risk_assumptions": [
+      "Smooth PEC execution timelines (short-term delays evident)"
+    ],
+    "new_positives": [
+      "Receivable days sharply reduced, improving cash conversion",
+      "ROCE/ROE inflection confirms operating leverage",
+      "Diversification reduced client concentration risk"
+    ],
+    "new_negatives": [
+      "Headline PAT volatility due to aggressive clean-up accounting"
+    ],
+    "growth_trajectory_change": "accelerating"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "decreasing_with_floor",
+    "trend_summary": "Stock corrected from ~₹578 highs to ~₹446 CMP, but appears to be forming a base well above the 52-week low (~₹327), indicating downside support despite weak headline Q4 earnings.",
+    "fundamental_drivers": [
+      {
+        "reason": "Strong revenue and EBITDA growth but distorted PAT",
+        "evidence": "FY26 revenue +55% YoY; Q4 PAT loss due to write-offs (Mar 2026)",
+        "impact": "neutral"
+      },
+      {
+        "reason": "Improving balance sheet and cash flows",
+        "evidence": "Receivables days down to 131; CFO ₹270 Cr in FY26",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Order book plateau around ₹3,000 Cr",
+        "evidence": "Order book ₹2,967–3,050 Cr across FY26 quarters",
+        "impact": "neutral"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Market overreacting to Q4 loss optics",
+        "evidence": "Stock P/E compressed to ~7.7x despite normalized earnings power",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Oil & gas services not a high-momentum sector currently",
+        "evidence": "Limited FII flows; sector rotation away from energy services",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is behind fundamentals; price is discounting PAT volatility while ignoring normalized EBITDA, cash flow, and ROCE improvement."
+  },
+  "updated_conviction": {
+    "score": "8",
+    "previous_action_recommendation": "Buy / Accumulate below fair value",
+    "updated_action": "Add",
+    "action_rationale": "The Q4 loss is non-recurring and balance-sheet accretive, while FY26 performance exceeded growth, margin, and return expectations. Current valuation (~7–8× normalized earnings) offers an attractive entry for a business with multi-year visibility.",
+    "price_levels": {
+      "add_below": "₹480",
+      "trim_above": "₹900",
+      "stop_loss": "₹320"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Normalized PAT recovery as exceptional items fade; revenue run-rate to remain >₹220–240 Cr per quarter with EBITDA margins ~45%+.",
+    "key_monitorables": [
+      "PEC revenue ramp-up toward ₹140–150 Cr annualized",
+      "Order book expansion beyond ₹3,200 Cr",
+      "Sustained receivable days <150"
+    ],
+    "thesis_upgrade_trigger": "Clear evidence of PEC ramp-up and order book growth with continued margin discipline",
+    "thesis_downgrade_trigger": "EBITDA margin <40% or renewed working-capital stress"
+  },
+  "one_line_summary": "Q4 optics weak due to one-offs, but FY26 execution beat guidance; balance sheet and ROCE inflect — thesis strengthened, accumulate on dips below ₹480."
+}

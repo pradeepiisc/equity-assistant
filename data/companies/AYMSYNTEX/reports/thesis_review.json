@@ -1,0 +1,94 @@
+{
+  "thesis_status": "weakening",
+  "thesis_status_rationale": "The latest quarter shows revenue contraction and margin volatility, contradicting the thesis assumption of stable utilisation-led growth. Dec 2025 sales declined 14.3% YoY and EBITDA margins remained sub-scale at 7.23%, below the 8%+ sustainability threshold. While the balance sheet remains manageable and exports structurally higher, earnings compounding and capital efficiency have not yet materialised, weakening conviction at current valuations.",
+  "results_assessment": {
+    "quarter": "Dec 2025",
+    "revenue_vs_expectation": "missed — Dec 2025 revenue ₹323.7 Cr vs Dec 2024 ₹377.7 Cr (-14.3% YoY), below the implied steady quarterly run-rate of ~₹360–380 Cr from the FY26E path",
+    "margin_trend": "volatile — OPM 7.23% in Dec 2025 vs 7.66% in Dec 2024 and 5.56% in Sep 2025",
+    "profit_growth_yoy": "decline — PAT ₹1.48 Cr in Dec 2025 vs ₹3.40 Cr in Dec 2024 (‑56% YoY); EPS ₹0.25 vs ₹0.58",
+    "profit_growth_qoq": "improvement — PAT ₹1.48 Cr in Dec 2025 vs -₹0.39 Cr in Sep 2025; EPS ₹0.25 vs -₹0.07",
+    "surprise_factor": "Negative — sharp YoY revenue decline and continued earnings fragility despite prior expectations of export-led stability",
+    "commentary": "While QoQ profitability recovered from a loss, the YoY contraction in sales and profits highlights demand and margin instability. The quarter does not support a re-rating case and reinforces the view that earnings remain highly sensitive to volumes and costs."
+  },
+  "annual_metrics": {
+    "roce_trend": "stable — FY25 ROCE ~8% vs ~7% in FY24 (annual)",
+    "roe_trend": "flat — FY25 ROE ~2.5% vs ~2% in FY24",
+    "debt_equity": "0.41x (FY25)",
+    "working_capital_days": "worsened — FY25 ~44 days vs ~22 days in FY24",
+    "cash_flow_from_operations": "positive — FY25 CFO ₹108 Cr vs ₹64 Cr in FY24",
+    "commentary": "Annual balance sheet and cash flows are stable, but low ROE/ROCE and rising working capital intensity continue to cap valuation upside."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Sustain ~80%+ utilisation without major capex",
+        "quarter_promised": "FY21 onwards",
+        "status": "on_track",
+        "evidence": "No major capex undertaken; fixed assets largely stable"
+      },
+      {
+        "promise": "EBITDA margin improvement via specialty mix",
+        "quarter_promised": "FY22–FY25",
+        "status": "delayed",
+        "evidence": "OPM fluctuates between 5–8%; TTM OPM only 6%"
+      }
+    ],
+    "new_developments": [],
+    "red_flags": [
+      "Lack of recent detailed forward guidance or updated margin outlook",
+      "Earnings volatility despite operational stability claims"
+    ],
+    "inconsistencies": [
+      "Export-led stability narrative not reflected in Dec 2025 YoY revenue decline"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable_to_decreasing — 65.86% in Mar 2026 vs ~73% in mid-2024",
+    "institutional_trend": "neutral — FIIs increased to ~3.4% post Dec 2024 but no acceleration recently",
+    "anchor_activity": "Key public investors (e.g., Mukul Mahavir Agrawal ~3.93%) stable",
+    "overall_signal": "Smart money presence is stable but not aggressively increasing, indicating wait-and-watch."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Balance sheet leverage remains manageable (D/E ~0.41)",
+      "Exports remain a structurally important revenue stream (~50% historically)"
+    ],
+    "at_risk_assumptions": [
+      "Revenue growth resuming to low single-digit CAGR",
+      "Sustained EBITDA margins of ~8%+"
+    ],
+    "new_positives": [
+      "QoQ return to profitability in Dec 2025",
+      "Operating cash flows remain strong at the annual level"
+    ],
+    "new_negatives": [
+      "14% YoY revenue decline in Dec 2025",
+      "Continued low ROE and weak interest coverage (~1.0x)"
+    ],
+    "growth_trajectory_change": "decelerating"
+  },
+  "updated_conviction": {
+    "score": "4",
+    "previous_action_recommendation": "Reduce / Trim",
+    "updated_action": "Trim",
+    "action_rationale": "The quarter reinforces that earnings visibility remains weak and margins are not yet structural. With the stock at ₹228—near the upper end of assessed fair value—and fundamentals not upgrading, risk-reward favours trimming exposure.",
+    "price_levels": {
+      "add_below": "160",
+      "trim_above": "220–240",
+      "stop_loss": "140"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Expect continued volatility in revenues and margins; meaningful YoY improvement unlikely without demand recovery or margin surprise",
+    "key_monitorables": [
+      "EBITDA margin >8% for at least two consecutive quarters",
+      "Quarterly revenue back above ₹360 Cr",
+      "Export share disclosure trending toward >55%"
+    ],
+    "thesis_upgrade_trigger": "Clear evidence of sustained margin expansion (>8.5%) with stable revenues",
+    "thesis_downgrade_trigger": "Another YoY revenue decline or EBITDA margin <6% in the next quarter"
+  },
+  "one_line_summary": "Dec 2025 results saw a 14% YoY revenue and 56% PAT decline; thesis weakening — trim exposure at current prices."
+}

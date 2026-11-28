@@ -1,0 +1,40 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~45% 5-year CAGR (FY20–TTM, low base effect)",
+    "commentary": "Revenue has scaled from ₹15 Cr in FY20 to ₹129 Cr TTM, reflecting strong growth off a small base. Growth appears largely organic, driven by volume expansion, but has been uneven across years. Quarterly sales volatility suggests some lumpiness rather than a smooth demand curve."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "12%",
+    "commentary": "Operating margins have recovered sharply from losses in FY20–21 to low double-digits in FY23–TTM. EBITDA margin improved from 4% in FY22 to ~12% TTM, indicating operating leverage. However, margins remain volatile quarter-to-quarter and are still modest for the valuation."
+  },
+  "debt_situation": {
+    "net_debt_equity": "0.80",
+    "assessment": "manageable",
+    "commentary": "Debt has risen steadily alongside expansion, with borrowings increasing to ~₹48 Cr by Sep 2025. Interest coverage at 2.74x is adequate but not comfortable. Balance sheet leverage limits financial flexibility if profitability weakens."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "volatile",
+    "fcf_generation": "negative",
+    "commentary": "Operating cash flows have been inconsistent and often negative despite reported profits, indicating weak cash conversion. Free cash flow has remained negative due to sustained capex and working capital absorption. Rising inventory and receivables are key drags on cash generation."
+  },
+  "key_ratios": {
+    "pe_ratio": "38.2",
+    "pb_ratio": "~3.7",
+    "roe": "6.08%",
+    "roce": "8.55%",
+    "debt_to_equity": "0.80",
+    "current_ratio": "1.54"
+  },
+  "red_flags": [
+    "High valuation (P/E ~38x) despite low ROE and ROCE",
+    "Consistently negative free cash flow",
+    "Rising working capital cycle and inventory days",
+    "Thin interest coverage limits downside protection",
+    "Earnings volatility with losses as recently as FY22"
+  ],
+  "summary": "Inflame Appliances has delivered strong top-line growth and a turnaround in operating profitability over the last three years. However, returns remain weak (ROE ~6%, ROCE ~9%) and do not justify the current premium valuation on fundamentals alone. Cash flow quality is a key concern, with profits not consistently translating into operating or free cash flow. For investors, sustainability of margins, working capital discipline, and deleveraging are critical factors to monitor before a clear buy case emerges."
+}

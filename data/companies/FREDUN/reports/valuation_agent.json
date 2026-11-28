@@ -1,0 +1,79 @@
+{
+  "fair_value_low": 2000,
+  "fair_value_high": 3200,
+  "current_price": 2495.55,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 28.2,
+  "valuation_method": "Forward P/E FY27E",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "us_revenue_cr": "Not disclosed; estimated <20% of total based on API-heavy profile",
+    "us_revenue_pct": "~15–20% (estimate)",
+    "anda_pending_count": "Not disclosed (assumed low-single digit optionality)",
+    "complex_anda_count": "None disclosed",
+    "usfda_status": "EIR Pending / No adverse action reported",
+    "india_revenue_cr": "~500+ (majority of FY26 revenue)",
+    "ebitda_margin_pct": "14% (FY26 reported)",
+    "rd_spend_pct_revenue": "Not disclosed (assumed <5%)",
+    "net_cash_debt_cr": "Net debt ~₹170 Cr",
+    "biosimilar_pipeline": "None disclosed",
+    "fy27e_revenue_cr": "780",
+    "fy27e_eps": "₹75",
+    "pe_multiple_applied": "26–32x"
+  },
+  "key_assumptions": [
+    "FY27 revenue growth of ~22% driven by domestic API scale-up and limited export traction",
+    "EBITDA margin expands modestly to ~15% on operating leverage, offset by interest costs",
+    "No major USFDA adverse event; no material biosimilar or complex generic upside priced in"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 3200,
+      "probability": "30%",
+      "description": "Sustained >25% revenue growth, margin expansion to 16%, successful USFDA inspection and at least one higher-value export/ANDA approval leading to re-rating."
+    },
+    {
+      "name": "Base",
+      "fair_value": 2500,
+      "probability": "50%",
+      "description": "Domestic-led growth continues ~20%, margins stable at 14–15%, balance sheet gradually improves; valuation remains near current levels."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 2000,
+      "probability": "20%",
+      "description": "Working capital stress returns, interest costs rise, growth normalizes to mid-teens; valuation compresses to ~22x FY27E EPS."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Lack of disclosed ANDA / complex pipeline limits premium multiple justification",
+    "High leverage and weak historical cash conversion could constrain growth",
+    "Any USFDA warning/import alert would materially impair export optionality"
+  ],
+  "entry_exit_triggers": {
+    "buy": [
+      "Clear disclosure/approval of complex ANDA or specialty export product",
+      "Meaningful debt reduction with sustained positive free cash flow"
+    ],
+    "exit": [
+      "EBITDA margin compression below 12%",
+      "Sharp increase in debt or adverse regulatory action"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY26 EPS ₹59.6; FY27E EPS ₹75 implies ~26x P/E at ₹1950–2000 floor",
+      "ROE/ROCE >23% supports premium to API peers but EBITDA margin (14%) caps upside",
+      "EV/EBITDA ~17.4x is already at upper end for non-complex API players"
+    ],
+    "qualitative": [
+      "Fredun shows a clear FY26 operational inflection with strong revenue momentum and improving margins",
+      "However, absence of visible complex generics, biosimilars, or deep US pipeline limits long-term optionality versus larger pharma peers",
+      "Valuation largely reflects near-term growth; re-rating requires evidence of specialty/regulated-market scalability"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T21:05:21",
+  "sector_prompt_used": "pharma"
+}

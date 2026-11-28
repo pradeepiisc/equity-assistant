@@ -1,0 +1,34 @@
+{
+  "growth_bucket": "high",
+  "growth_score": 9,
+  "trajectory": "accelerating",
+  "bottom_line_outlook": "improving",
+  "revenue_growth_signal": "Revenue growth remains strong and sustained at ~44–49% YoY across Q1–Q3 FY26, driven by higher visa application volumes, rising net revenue per application, and consolidation of iDATA, Citizenship Invest, and Aadifidelis.",
+  "margin_signal": "Margins are structurally higher and largely stabilized around 28–29% EBITDA, supported by operating leverage, transition from partner-run to self-managed centers, and favorable mix shift toward higher-margin visa contracts.",
+  "visibility_signal": "Multi-year contracts (e.g., 5-year Slovak global visa contract, 6-year UIDAI Aadhaar Seva Kendras worth ~INR 2,000+ crores, MEA China mandate) provide strong medium-term revenue visibility.",
+  "management_confidence": "high",
+  "guidance_track_record": "consistently_delivers",
+  "key_growth_drivers": [
+    "Sustained global travel recovery driving visa application volumes",
+    "Self-managed model transition improving net revenue per application and margins",
+    "Large, long-duration government contracts in visa outsourcing and digital services"
+  ],
+  "key_risks": [
+    "Dependence on government contracts and policy/regulatory changes",
+    "Execution and integration risk from rapid inorganic expansion",
+    "Any slowdown in global travel or geopolitical disruptions impacting visa volumes"
+  ],
+  "sector_tailwinds": [
+    "Global visa outsourcing market expected to grow ~14% CAGR to 2028",
+    "Rapid expansion of e-governance, Aadhaar, and financial inclusion initiatives in India"
+  ],
+  "red_flags": [],
+  "screener_insights_summary": "Screener metrics (where visible) indicate improving scale indicators such as visa applications processed, expanding digital touchpoints, and rising net revenue per visa application, consistent with management disclosures; detailed numeric values are not publicly visible.",
+  "overall_summary": "BLS International is in a high-growth, accelerating phase with revenue up ~45% YoY and PAT up ~33–36% YoY through 9MFY26, nearly matching FY25 revenues within nine months. Bottom-line momentum is improving, supported by structurally higher margins (~28–29% EBITDA) from the self-managed model and operating leverage. Key catalysts include execution of long-duration global visa and Aadhaar contracts and continued increase in net revenue per application (Q3FY26: INR 3,383 vs INR 2,841 YoY). The primary risk lies in execution and policy dependence inherent to government-linked outsourcing businesses.",
+  "data_quality": "rich",
+  "data_sources_used": [
+    "transcripts",
+    "ppts",
+    "screener_insights"
+  ]
+}

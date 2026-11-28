@@ -1,0 +1,130 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The core turnaround thesis remains intact as asset quality has clearly improved in the latest quarter, with GNPA declining sharply to 7.71% in Mar 2026 from 11.05% in Dec 2025 and 9.43% in Mar 2025. Management has delivered on the key operational promises of improving collections (X-bucket at 99.7%) and reducing JLG exposure while raising secured loans to 51% of the book. However, profitability remains deeply negative (₹188 Cr loss in Mar 2026), indicating the recovery is still in the balance-sheet repair phase rather than earnings recovery.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — revenue of ₹837 Cr vs ₹880 Cr in Mar 2025 (-4.9% YoY), broadly in line with stabilization-focused guidance",
+    "margin_trend": "compressing — financing margin deteriorated to -42% in Mar 2026 vs -31% in Mar 2025 due to heavy interest reversals and provisioning",
+    "profit_growth_yoy": "Net loss widened to ₹-188 Cr (EPS -₹1.06) vs profit of ₹3 Cr (EPS ₹0.02) in Mar 2025",
+    "profit_growth_qoq": "Loss narrowed to ₹-188 Cr (EPS -₹1.06) vs ₹-375 Cr (EPS -₹2.11) in Dec 2025",
+    "surprise_factor": "Positive surprise on asset quality with GNPA down ~330 bps QoQ; negative surprise remains the still-elevated loss despite operational improvement",
+    "commentary": "Quarter reflects balance-sheet clean-up rather than earnings normalization. While losses persist, the sharp QoQ improvement in GNPA and lower fresh slippages suggest the worst of credit stress is behind."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 1.46% vs FY25 ROCE ~7.2% (annual deterioration due to losses)",
+    "roe_trend": "FY26 ROE -40.4% vs FY25 ROE ~0.8%",
+    "debt_equity": "9.0x (annual, elevated but typical for banking structure)",
+    "working_capital_days": "not applicable for banking",
+    "cash_flow_from_operations": "FY26 CFO positive ₹876 Cr, indicating operating cash generation despite accounting losses",
+    "commentary": "Annual metrics remain weak due to elevated provisioning, but capital adequacy at 17.7% and positive operating cash flow suggest solvency and liquidity are not under threat."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Stabilize asset quality and improve collections",
+        "quarter_promised": "Q3 FY26",
+        "status": "delivered",
+        "evidence": "GNPA reduced to 7.71% in Mar 2026 from 12.42% in Dec 2025; X-bucket collections improved to 99.7%"
+      },
+      {
+        "promise": "Reduce JLG dependence and increase secured lending",
+        "quarter_promised": "FY26",
+        "status": "delivered",
+        "evidence": "Secured loans now 51% of gross loan book vs 43% a year ago; JLG down to ~28%"
+      }
+    ],
+    "new_developments": [
+      "ARC sale of stressed JLG portfolio completed",
+      "CGFMU coverage expanded to ~70% of microfinance disbursements",
+      "Rights issue of ₹950 Cr completed in Nov 2025",
+      "Reverse merger with holding company pending NCLT approval"
+    ],
+    "red_flags": [
+      "Profitability guidance for FY27 remains dependent on sharp credit cost normalization not yet visible in reported numbers"
+    ],
+    "inconsistencies": [
+      "Earlier optimism on quicker earnings recovery has been pushed out, though asset quality guidance has held"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "decreasing — promoter stake at 42.67%",
+    "institutional_trend": "bullish — FIIs increased to 11.49% and DIIs to 9.56% by Mar 2026",
+    "anchor_activity": "Cohesion MK, India Capital Fund, MIT continue to hold meaningful stakes",
+    "overall_signal": "Institutional accumulation post-rights issue indicates confidence in medium-term turnaround despite promoter dilution."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "GNPA has peaked and is declining quarter-on-quarter",
+      "Secured loan mix crossing 50% improves portfolio resilience"
+    ],
+    "at_risk_assumptions": [
+      "Speed of profitability normalization and ROE recovery to 15% by FY27"
+    ],
+    "new_positives": [
+      "Sharp reduction in fresh NPA slippages to ~₹170 Cr in Q4 FY26 vs ~₹710 Cr in Q4 FY25",
+      "Cost of funds reduced to 7.9% in Q4 FY26"
+    ],
+    "new_negatives": [
+      "Revenue growth remains muted with YoY decline in quarterly revenue"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock is trading around ₹13.5, near book value of ₹15.3 and close to 100-DMA, indicating consolidation after a steep correction from 52-week highs.",
+    "fundamental_drivers": [
+      {
+        "reason": "Asset quality inflection visible",
+        "evidence": "GNPA down to 7.71% in Mar 2026 from 11.05% in Dec 2025",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Earnings still deeply negative",
+        "evidence": "Net loss of ₹1,151 Cr in FY26; ROE -40.4%",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Balance sheet de-risking underway",
+        "evidence": "Secured loans 51% of book; CGFMU cover ~70% of microfinance disbursements",
+        "impact": "neutral"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Turnaround banking theme cautiously favored",
+        "evidence": "Institutional inflows post-rights issue and ARC sale",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Retail skepticism due to sustained losses",
+        "evidence": "Stock remains ~40% below 52-week high of ₹22.8",
+        "impact": "bearish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is slightly ahead on asset-quality optimism but still discounts earnings recovery, keeping valuation capped near book value."
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "With asset quality clearly improving but profitability still absent, the risk-reward is balanced at current prices. Incremental adds are better timed on deeper corrections once earnings visibility improves.",
+    "price_levels": {
+      "add_below": "₹12",
+      "trim_above": "₹27",
+      "stop_loss": "₹9"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Expect further GNPA and NNPA reduction, lower fresh slippages, and continued losses but at a narrowing run-rate.",
+    "key_monitorables": [
+      "GNPA sustained below 7% over next 2 quarters",
+      "Credit cost trending toward <4%",
+      "Sequential improvement in PPoP"
+    ],
+    "thesis_upgrade_trigger": "Two consecutive profitable quarters with GNPA <6% and credit cost <3.5%",
+    "thesis_downgrade_trigger": "GNPA reversal above 9% or renewed spike in slippages"
+  },
+  "one_line_summary": "Q4 FY26 confirms asset-quality turnaround but earnings remain weak; thesis intact — hold and add only on dips below ₹12."
+}

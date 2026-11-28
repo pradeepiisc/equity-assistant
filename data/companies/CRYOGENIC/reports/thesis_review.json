@@ -1,0 +1,132 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "FY26 results broadly validate the core thesis of margin-led growth and export execution, but quarterly momentum has moderated versus the aggressive growth implied earlier. Mar 2026 revenues of ₹20 Cr were flat YoY and slightly lower QoQ, even as OPM improved to 29%, indicating execution timing rather than margin stress. Management continues to execute on turnkey/export strategy (Egypt, Honeywell Nigeria), but order-to-revenue conversion speed and working capital intensity remain watch points. Overall, the thesis is intact but not meaningfully strengthened this quarter.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "met — revenue of ₹20 Cr vs ₹19 Cr in Mar 2025 (YoY +5%), but below implied ₹25 Cr+ quarterly run-rate assumed in bull case",
+    "margin_trend": "expanding — OPM at 29% vs 22% in Mar 2025 and 27% in Sep 2025",
+    "profit_growth_yoy": "Net profit ₹4 Cr vs ₹3 Cr in Mar 2025 (YoY +33%); EPS ₹3.13 vs ₹3.15 (flat due to higher equity base)",
+    "profit_growth_qoq": "Net profit declined from ₹6 Cr in Sep 2025 to ₹4 Cr in Mar 2026 (QoQ -33%), EPS ₹3.13 vs ₹3.87",
+    "surprise_factor": "Positive margin expansion despite flat revenues; negative surprise was QoQ profit decline",
+    "commentary": "Quarter shows strong margin resilience but revenue recognition appears lumpy. Profitability remains healthy, but growth momentum did not accelerate sequentially."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 26.9% vs FY25 32% (decline, annual)",
+    "roe_trend": "FY26 ROE 22.1% vs FY25 ~23% (slight decline)",
+    "debt_equity": "0.15 in FY26",
+    "working_capital_days": "91 days in FY26 vs 95 days in FY25 (improving but still elevated)",
+    "cash_flow_from_operations": "₹8 Cr positive in FY26 vs ₹2 Cr in FY25 (strong improvement)",
+    "commentary": "Annual metrics show strong profitability and cash generation, though ROCE moderated due to scale-up and higher working capital."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Execute first end-to-end international turnkey projects",
+        "quarter_promised": "H1 FY26",
+        "status": "delivered",
+        "evidence": "Honeywell Nigeria turnkey project completed and in shipment stage (Jan 2026 transcript)"
+      },
+      {
+        "promise": "Large Egypt truck loading skid export execution",
+        "quarter_promised": "H1 FY26",
+        "status": "on_track",
+        "evidence": "Execution of 143 truck loading skids for Egypt ongoing (May 2026 presentation)"
+      }
+    ],
+    "new_developments": [
+      "Execution of LNG metering skid for Honeywell (USA model)",
+      "11 metering skids for Emerson in Libya",
+      "Progress on ADNOC and ASME U-Stamp approvals",
+      "Meter-run manufacturing for global ultrasonic flowmeter OEMs"
+    ],
+    "red_flags": [
+      "No quantified forward revenue or order book guidance in latest presentation"
+    ],
+    "inconsistencies": [
+      "High-growth narrative not yet visible in quarterly revenue trajectory"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "increasing — promoters at 74.29% in Mar 2026 vs 73.52% in Jun 2025",
+    "institutional_trend": "bearish signal — FIIs exited fully (0% in Mar 2026) and DIIs reduced to 1.65%",
+    "anchor_activity": "Minor trimming by named anchor investors; no fresh large institutional entry",
+    "overall_signal": "Promoter confidence is strong, but institutional risk appetite has cooled post-listing."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "EBITDA margins sustained near ~28–30%",
+      "Capability to execute complex international turnkey projects"
+    ],
+    "at_risk_assumptions": [
+      "Linear quarterly revenue ramp-up towards FY27 targets",
+      "Rapid order book conversion into reported revenues"
+    ],
+    "new_positives": [
+      "Strong FY26 operating cash flow (₹8 Cr)",
+      "Progress on global certifications and OEM integration"
+    ],
+    "new_negatives": [
+      "QoQ profit volatility",
+      "Exit of FIIs and reduction in DII holding"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "Stock trades around ₹213, well below the 52-week high of ₹268 but above post-IPO lows, indicating consolidation after initial enthusiasm.",
+    "fundamental_drivers": [
+      {
+        "reason": "Revenue growth has slowed sequentially",
+        "evidence": "Mar 2026 revenue ₹20 Cr vs ₹21 Cr in Sep 2025",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Margins remain strong at peak levels",
+        "evidence": "OPM 29% in Mar 2026 vs 22% in Mar 2025",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Cash flow improvement offsets working capital concerns",
+        "evidence": "FY26 CFO ₹8 Cr vs ₹2 Cr in FY25",
+        "impact": "neutral"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Institutional exit post-IPO",
+        "evidence": "FII holding reduced from 1.51% (Sep 2025) to 0% (Mar 2026)",
+        "impact": "bearish"
+      },
+      {
+        "reason": "Small-cap capex names seeing selective risk-off",
+        "evidence": "Public shareholding rising to 24.06% indicates retail dominance",
+        "impact": "neutral"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market appears to be waiting for visible revenue acceleration and order inflow confirmation before re-rating, despite strong margins."
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate on dips",
+    "updated_action": "Hold",
+    "action_rationale": "While margins and execution capability remain strong, the absence of clear quarterly revenue acceleration and institutional support suggests waiting for confirmation before adding.",
+    "price_levels": {
+      "add_below": "190",
+      "trim_above": "400",
+      "stop_loss": "160"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Revenue growth expected as Egypt and Honeywell projects move closer to billing milestones; margins likely to remain in high-20s.",
+    "key_monitorables": [
+      "Quarterly revenue crossing ₹25 Cr",
+      "Confirmed export order inflow >₹20 Cr",
+      "Working capital days sustained below 100"
+    ],
+    "thesis_upgrade_trigger": "Consistent QoQ revenue growth with maintained >26% EBITDA margins",
+    "thesis_downgrade_trigger": "Two consecutive quarters of revenue stagnation or EBITDA margin <24%"
+  },
+  "one_line_summary": "Strong margins and export execution keep the thesis intact, but revenue momentum needs to visibly accelerate — hold and add only on meaningful dips."
+}

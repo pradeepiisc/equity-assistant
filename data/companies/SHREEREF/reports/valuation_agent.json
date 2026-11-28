@@ -1,0 +1,102 @@
+{
+  "fair_value_low": 210,
+  "fair_value_high": 280,
+  "current_price": 260.35,
+  "current_vs_fair": "Fairly Valued",
+  "upside_pct": 7.5,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "≈25–30%",
+    "ebitda_margin_pct": "20–22% (normalised forward)",
+    "roce_pct": "≈18%",
+    "roe_pct": "≈15.5%",
+    "net_de_ratio": "Net cash (borrowings ₹24 Cr vs investments ₹61 Cr as of Sep-25)",
+    "ocf_to_pat_ratio": "<0 (weak; negative OCF driven by working-capital build-up)",
+    "working_capital_days": "≈345 days (elevated)",
+    "order_book_or_visibility": "₹327 Cr executable defence order book providing ~2–3 years visibility (H1FY26)",
+    "fy27e_revenue_cr": "₹190 Cr",
+    "fy27e_eps": "₹6.3",
+    "pe_applied": "35x (base), 45x (bull)",
+    "ev_ebitda_applied": "18–22x"
+  },
+  "key_assumptions": [
+    "FY26 revenue of ₹140–150 Cr achieved with H2-weighted execution, scaling to ~₹190 Cr in FY27",
+    "EBITDA margins normalise to 20–22% as defence mix and operating leverage improve",
+    "No major execution delays or cancellations in naval HVAC projects"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 280,
+      "probability": "30%",
+      "description": "Faster defence execution, margin recovery to ~22%, sustained order inflows and re-rating to 45x forward EPS."
+    },
+    {
+      "name": "Base",
+      "fair_value": 235,
+      "probability": "50%",
+      "description": "Order book executes broadly as guided, margins stabilise near 21%, valuation holds at ~35–38x forward EPS."
+    },
+    {
+      "name": "Bear",
+      "fair_value": 210,
+      "probability": "20%",
+      "description": "Execution delays, working-capital stress, margins stuck below 20% leading to de-rating toward ~30x EPS."
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Back-ended project execution leading to revenue and cash-flow volatility",
+    "Sustained working-capital intensity impacting free cash flow and return ratios",
+    "Dependence on defence ordering cycles and limited customer diversification"
+  ],
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "Stock has re-rated sharply from sub-₹180 levels, now consolidating near prior highs as earnings visibility is largely priced in.",
+    "fundamental_drivers": [
+      {
+        "reason": "Strong defence-led order book and guided revenue ramp",
+        "evidence": "₹327 Cr order book and FY26 revenue guidance of ₹140–150 Cr",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Margin compression in recent quarters",
+        "evidence": "OPM declined to ~11% in Sep-25 quarter",
+        "impact": "bearish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Defence manufacturing thematic premium",
+        "evidence": "Sector-wide re-rating of defence ancillaries in Indian markets",
+        "impact": "bullish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is pricing slightly ahead of near-term fundamentals but aligned with medium-term earnings potential."
+  },
+  "entry_exit_triggers": {
+    "buy": [
+      "Price dips below ₹230 without deterioration in order book or guidance",
+      "Positive earnings surprise with margin recovery toward 20%+"
+    ],
+    "exit": [
+      "Price exceeds ₹280 without commensurate upgrade in earnings visibility",
+      "Material order execution delays or sharp rise in leverage"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "FY27E EPS estimated at ~₹6.3 based on ₹190 Cr revenue and ~21% EBITDA margin",
+      "Base valuation at ~35x forward EPS and ~20x EV/EBITDA yields fair value ~₹235",
+      "Bull-case re-rating to 45x EPS supports upside toward ~₹280"
+    ],
+    "qualitative": [
+      "Strong competitive moat in naval HVAC with certifications and track record",
+      "Defence capex tailwinds support multi-year growth visibility",
+      "Execution and working-capital risks justify limited margin of safety at current price"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T21:33:12",
+  "sector_prompt_used": "generic"
+}

@@ -1,0 +1,131 @@
+{
+  "thesis_status": "strengthened",
+  "thesis_status_rationale": "Q4 FY26 results materially exceeded the toned-down PAT guidance given in earlier quarters, with PAT at ₹42 Cr (+75% YoY, +31% QoQ), restoring confidence in earnings scalability. AUM accelerated to ₹3,936 Cr (+75% YoY) versus ~₹3,210 Cr in Q3FY26, validating the growth engine. Asset quality remains pristine (nil GNPA), and promoter holding rose to 52.9%, strengthening governance comfort despite elevated valuation.",
+  "results_assessment": {
+    "quarter": "Mar 2026",
+    "revenue_vs_expectation": "beat — revenue ₹105 Cr vs implied ~₹90–95 Cr run-rate from prior quarters",
+    "margin_trend": "stable — financing margin ~53% vs ~50% in Dec 2025",
+    "profit_growth_yoy": "PAT ₹42 Cr vs ₹24 Cr in Mar 2025 (+75% YoY); EPS ₹6.48 vs ₹4.26",
+    "profit_growth_qoq": "PAT ₹42 Cr vs ₹32 Cr in Dec 2025 (+31% QoQ); EPS ₹6.48 vs ₹5.81",
+    "surprise_factor": "Sharper-than-expected PAT jump driven by operating leverage and higher disbursement churn",
+    "commentary": "This was a clean beat quarter with strong topline momentum and disproportionate bottom-line growth. Importantly, growth was driven by core SCF scale-up rather than one-offs, improving confidence in FY27 earnings trajectory."
+  },
+  "annual_metrics": {
+    "roce_trend": "FY26 ROCE 9.32% vs FY25 ~9.3% (flat, annual)",
+    "roe_trend": "FY26 ROE 10.3% vs FY25 ~10.1% (marginal improvement)",
+    "debt_equity": "1.85x (FY26)",
+    "working_capital_days": "not disclosed",
+    "cash_flow_from_operations": "FY26 CFO -₹1,571 Cr (negative, widening due to AUM growth)",
+    "commentary": "Annual profitability ratios remain sub-scale but stable; leverage is rising in line with growth. Negative CFO is structural for a fast-growing NBFC and not yet a red flag given adequate capital and borrowing headroom."
+  },
+  "management_consistency": {
+    "guidance_delivery": "partially_delivered",
+    "tone_shift": "more_confident",
+    "key_promise_tracker": [
+      {
+        "promise": "Maintain nil NPAs",
+        "quarter_promised": "Q2 FY26",
+        "status": "delivered",
+        "evidence": "Zero GNPA maintained through Mar 2026 across ₹50,000+ Cr cumulative disbursements"
+      },
+      {
+        "promise": "AUM scale-up post license and leadership transition",
+        "quarter_promised": "Q3 FY26",
+        "status": "delivered",
+        "evidence": "AUM rose from ₹3,210 Cr (Dec 2025) to ₹3,936 Cr (Mar 2026)"
+      }
+    ],
+    "new_developments": [
+      "Factoring business commercialised in March 2026",
+      "Management now aspirationally guiding 35–40% AUM growth for FY27",
+      "Loan book churn cycle highlighted at ~45 days, supporting ROA resilience"
+    ],
+    "red_flags": [
+      "Historically inconsistent PAT guidance still lingers in investor memory"
+    ],
+    "inconsistencies": [
+      "Medium-term AUM CAGR guidance oscillated between 20% and 30% across quarters"
+    ]
+  },
+  "shareholding_signal": {
+    "promoter_trend": "increasing — 52.91%",
+    "institutional_trend": "neutral to mildly bullish (DII steady ~3.25%, FIIs negligible)",
+    "anchor_activity": "Small trimming by marquee public investors (Ashish Kacholia, Kitara Piin) but no large exits",
+    "overall_signal": "Promoter accumulation offsets mild public investor trimming, signalling internal confidence."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "AUM growth acceleration with operating leverage",
+      "Sustained nil GNPA despite rapid scaling",
+      "Cost discipline enabling PAT to outgrow revenue"
+    ],
+    "at_risk_assumptions": [
+      "ROE improvement to mid-teens still not visible in reported numbers",
+      "Funding dependence rising with negative operating cash flows"
+    ],
+    "new_positives": [
+      "Factoring rollout adds optional growth lever",
+      "FY26 exit run-rate PAT (~₹168 Cr annualised) higher than revised guidance"
+    ],
+    "new_negatives": [
+      "Valuation now above base-case fair value on near-term metrics"
+    ],
+    "growth_trajectory_change": "accelerating"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "Stock has rallied strongly toward the upper end of its 52-week range (₹579 vs high ₹650), reflecting earnings momentum but with valuation capping near-term upside.",
+    "fundamental_drivers": [
+      {
+        "reason": "Sharp PAT acceleration",
+        "evidence": "Q4 FY26 PAT ₹42 Cr (+75% YoY, +31% QoQ)",
+        "impact": "bullish"
+      },
+      {
+        "reason": "AUM growth re-accelerated",
+        "evidence": "Loan book ₹3,936 Cr in Mar 2026 vs ₹3,210 Cr in Dec 2025",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Stable margins despite scale",
+        "evidence": "Financing margin ~53% in Mar 2026 vs ~50% in Dec 2025",
+        "impact": "neutral"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Promoter confidence signal",
+        "evidence": "Promoter holding increased from 48.4% (FY25) to 52.9% (Apr 2026)",
+        "impact": "bullish"
+      },
+      {
+        "reason": "NBFC/SCF theme in favour",
+        "evidence": "Policy push toward formalised SCF and invoice financing (management commentary)",
+        "impact": "bullish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market is slightly ahead of near-term ROE fundamentals, pricing in FY27–FY28 earnings acceleration and sustained asset quality."
+  },
+  "updated_conviction": {
+    "score": 8,
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "The business has clearly delivered on growth and profitability after a shaky guidance phase, strengthening the core thesis. However, at ~₹579, the stock discounts much of the near-term upside, warranting patience rather than fresh aggression.",
+    "price_levels": {
+      "add_below": "₹500",
+      "trim_above": "₹680",
+      "stop_loss": "₹450"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Moderate sequential growth with AUM crossing ₹4,100–4,200 Cr and stable margins as factoring gains traction.",
+    "key_monitorables": [
+      "Quarterly ROE trajectory toward >12%",
+      "Any slippage in GNPA from 0%",
+      "Funding cost trend as leverage rises beyond 2x"
+    ],
+    "thesis_upgrade_trigger": "ROE sustainably crosses 13% with AUM >₹4,500 Cr",
+    "thesis_downgrade_trigger": "Any GNPA emergence >1% or renewed guidance cuts"
+  },
+  "one_line_summary": "Q4 FY26 delivered a clean earnings beat with strong AUM momentum; thesis strengthened but valuation calls for holding and adding only on meaningful dips."
+}

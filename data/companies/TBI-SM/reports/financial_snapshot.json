@@ -1,0 +1,39 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~25% over ~2 years",
+    "commentary": "Revenue has increased from ₹158 Cr (Mar 2024) to ₹254 Cr (TTM), indicating strong topline momentum. Growth appears largely organic, reflected consistently across annual and quarterly numbers. However, the business shows some quarter-to-quarter lumpiness."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "stable",
+    "ebitda_margin_direction": "stable",
+    "pat_margin_direction": "stable",
+    "latest_ebitda_margin": "11%",
+    "commentary": "Operating margins have remained stable at ~11% over the last two years despite revenue growth. Quarterly margins fluctuate (9–14%), suggesting some sensitivity to cost or pricing dynamics. Net margins have broadly tracked operating performance without material expansion."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~0.78",
+    "assessment": "manageable",
+    "commentary": "Borrowings have risen from ₹46 Cr (Mar 2024) to ₹87 Cr (Sep 2025), funding growth and working capital. While leverage is increasing, ROCE of ~19% suggests capital is being deployed reasonably well. Interest costs are rising but not yet stressing profitability."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "negative",
+    "fcf_generation": "negative",
+    "commentary": "Operating cash flow has been negative in both reported years, deteriorating to -₹30 Cr in Mar 2025. Rising working capital days (86 → 143) indicate poor cash conversion. Reported profits are not currently backed by operating cash generation."
+  },
+  "key_ratios": {
+    "pe_ratio": "6.28",
+    "pb_ratio": "~0.92",
+    "roe": "18.9%",
+    "roce": "18.6%",
+    "debt_to_equity": "~0.78",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Consistently negative operating cash flows despite reported profits",
+    "Sharp increase in working capital days",
+    "Rising debt levels to support growth",
+    "Quarterly margin volatility"
+  ],
+  "summary": "TBI Corn Ltd shows strong revenue growth and stable margins, delivering healthy ROE and ROCE near 19%. Valuations appear inexpensive with a sub-7x P/E and P/B below 1. However, the quality of earnings is a concern due to persistently negative operating cash flows and stretched working capital. Debt has increased materially, though still manageable. Investors should closely monitor cash conversion and leverage as growth continues."
+}

@@ -1,0 +1,40 @@
+{
+  "revenue_trend": {
+    "direction": "growing",
+    "cagr_estimate": "~45–50% CAGR from FY22 to TTM (very low base)",
+    "commentary": "Revenue collapsed sharply between FY16–FY21 due to business stress and has only recently recovered from near-zero levels. The current growth is driven by revival of execution and order inflows, but remains lumpy and base-effect driven rather than a normalized growth trajectory."
+  },
+  "margin_trend": {
+    "gross_margin_direction": "expanding",
+    "ebitda_margin_direction": "expanding",
+    "pat_margin_direction": "expanding",
+    "latest_ebitda_margin": "~6%",
+    "commentary": "Margins have turned positive after years of deep losses, with EBITDA margin improving to mid-single digits. Recovery is supported by lower interest burden and operating leverage, but margins remain structurally weak versus industry norms."
+  },
+  "debt_situation": {
+    "net_debt_equity": "~3.9x",
+    "assessment": "stretched",
+    "commentary": "Borrowings remain very high relative to equity despite restructuring and equity infusion. Interest costs have reduced sharply, but leverage remains elevated and balance sheet flexibility is limited."
+  },
+  "cash_flow_quality": {
+    "operating_cf_trend": "negative",
+    "fcf_generation": "negative",
+    "commentary": "Operating cash flows have remained negative even during the recent profit recovery, indicating weak cash conversion. Extremely stretched working capital cycles continue to absorb cash, raising questions on earnings quality."
+  },
+  "key_ratios": {
+    "pe_ratio": 25.0,
+    "pb_ratio": "~2.5",
+    "roe": "13.3%",
+    "roce": "1.61%",
+    "debt_to_equity": "~3.9",
+    "current_ratio": "N/A"
+  },
+  "red_flags": [
+    "Very high leverage despite equity dilution and restructuring",
+    "Operating cash flows remain negative despite reported profits",
+    "Extremely stretched working capital and debtor days",
+    "ROCE remains near-zero, indicating poor capital efficiency",
+    "Revenue recovery is from a very low base and may not be sustainable"
+  ],
+  "summary": "Jyoti Structures is emerging from a prolonged financial distress phase, with revenues and margins turning positive only in the last 2–3 years. While profitability has improved, returns on capital remain very weak and leverage is still stretched. Cash flows do not yet support reported earnings due to severe working capital inefficiencies. Investors should view the stock as a high-risk turnaround play, highly dependent on sustained execution improvement and balance sheet repair."
+}

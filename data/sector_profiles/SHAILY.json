@@ -1,0 +1,15 @@
+{
+  "symbol": "SHAILY",
+  "name": "Shaily Engineering Plastics Ltd",
+  "exchange": "BSE",
+  "screener_url": "https://www.screener.in/company/SHAILY/",
+  "industry_tag": "",
+  "business_description": "Shaily Engineer. · Mkt Cap: 13,750 Crore (up 48.2% in 1 year) · Revenue: 921 Cr · Profit: 161 Cr · Stock is trading at 21.2 times its book value · Promoter Holding: 43.4%",
+  "key_products": [],
+  "input_sensitivity": "(skipped — run without --no-llm)",
+  "output_industries": [
+    "Unclassified"
+  ],
+  "output_note": "",
+  "fetched_date": "2026-05-31T21:35:08.655892"
+}

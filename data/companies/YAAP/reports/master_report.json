@@ -1,0 +1,216 @@
+{
+  "investment_thesis": "Yaarii Digital Integrated Services Ltd (now rebranded as Indiabulls Limited) represents a post-merger turnaround and scaling story in the digital integrated services space, transitioning from losses to sustained profitability over the last two years. Revenue has compounded at ~38% CAGR from FY21–FY26, reaching ₹185 Cr in FY26, while EBITDA margins expanded to ~15% (financial_snapshot FY26), evidencing operating leverage. Valuation at ~22.7x trailing P/E and current price ₹200 is below the forward fair value range of ₹260–380 estimated by the valuation_agent, suggesting the market is discounting cash flow volatility rather than earnings growth. The business appears to be in an accelerating-to-early-mature growth phase post-merger, with improving scale but still uneven cash conversion. Competitive differentiation stems from integrated digital offerings and improved cost discipline, though the moat remains weak versus larger peers (peer_comparison). With FY27E revenue guided implicitly by valuation_agent at ₹230–235 Cr, earnings are expected to compound provided margins hold and working capital normalises. Overall, the stock offers asymmetric upside if cash flow quality improves, but requires close monitoring of execution risks.",
+  "industry_and_market_position": {
+    "industry_overview": "The digital integrated services and fintech-adjacent sector in India benefits from structural tailwinds such as digital adoption, platformisation, and enterprise outsourcing, supporting mid-to-high teens industry growth. However, the space is competitive, fragmented, and increasingly demanding on compliance and capital discipline. Policy support for digital infrastructure is positive, but pricing pressure remains a headwind.",
+    "company_position": "Yaarii operates as a relatively small but fast-growing player with improving profitability metrics (ROE 28.2%, ROCE 30.9% in FY26; financial_snapshot). Its integrated service model supports cross-selling, but limited scale constrains bargaining power versus larger incumbents.",
+    "export_and_global": "Primarily domestic, with no explicit disclosure of material export or international revenue streams (financial_snapshot).",
+    "competitive_threats": "Key risks include competition from larger digital services firms with stronger brands and more stable cash flows, as well as technology-driven disruption that could compress margins. Weak moat assessment highlights vulnerability to pricing and client concentration risks (peer_comparison)."
+  },
+  "forward_revenue_path": {
+    "fy_current": {
+      "period": "FY26",
+      "revenue_cr": 185,
+      "basis": "Reported revenue per financial_snapshot FY26"
+    },
+    "fy_next": {
+      "period": "FY27E",
+      "revenue_cr": 232,
+      "basis": "Valuation_agent estimate of ₹230–235 Cr assuming ~25% YoY growth"
+    },
+    "fy_next2": null,
+    "earnings_trajectory": "PAT is expected to grow in line with revenue with modest margin expansion, as EBITDA margins are projected to improve to ~16% by FY27E (valuation_agent). Operating leverage should support EPS growth to ₹13–14, though volatility may persist due to project-based revenue.",
+    "key_assumptions": [
+      "Revenue growth moderates to ~25% YoY in FY27E from a higher historical CAGR (valuation_agent)",
+      "EBITDA margins sustain at 15–16% with no major cost shocks",
+      "No further equity dilution beyond FY26 increase",
+      "Working capital discipline improves modestly from FY26 levels"
+    ],
+    "risk_to_estimates": "Estimates could be derailed by sustained high debtor days and weak operating cash flow conversion, or by revenue lumpiness typical of project-driven models (financial_snapshot)."
+  },
+  "sector_kpi_dashboard": [
+    {
+      "metric": "Revenue CAGR (3–5 yr)",
+      "value": "~38–40%",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "Indicates strong topline momentum from a small base (financial_snapshot, valuation_agent)."
+    },
+    {
+      "metric": "EBITDA Margin",
+      "value": "15% (FY26)",
+      "assessment": "adequate",
+      "trend": "improving",
+      "comment": "Margin expansion reflects operating leverage, though still below best-in-class peers (financial_snapshot)."
+    },
+    {
+      "metric": "ROCE",
+      "value": "30.9%",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "High capital efficiency supports valuation despite scale limitations (financial_snapshot)."
+    },
+    {
+      "metric": "Net Debt/Equity",
+      "value": "0.29",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "Comfortable leverage provides balance sheet flexibility (financial_snapshot)."
+    },
+    {
+      "metric": "Operating Cash Flow to PAT",
+      "value": "~0.3",
+      "assessment": "weak",
+      "trend": "declining",
+      "comment": "Poor cash conversion is the key fundamental overhang on valuation (valuation_agent, financial_snapshot)."
+    },
+    {
+      "metric": "Revenue Visibility",
+      "value": "Medium-term, project-driven",
+      "assessment": "adequate",
+      "trend": "stable",
+      "comment": "Absence of disclosed order book limits forward visibility (valuation_agent)."
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Weak cash flow conversion",
+      "detail": "Operating cash flows have been volatile, including negative CFO in FY25 and elevated debtor days of 156 in FY26, raising concerns on earnings quality.",
+      "severity": "high",
+      "source": "financial_snapshot FY25–FY26",
+      "mitigation": "Improvement in collections and tighter working capital management."
+    },
+    {
+      "risk": "Revenue lumpiness",
+      "detail": "Project-based revenue has led to historical volatility in growth and margins, increasing forecasting risk.",
+      "severity": "medium",
+      "source": "financial_snapshot commentary",
+      "mitigation": "Diversification of client base and service mix."
+    },
+    {
+      "risk": "Equity dilution",
+      "detail": "Equity capital jumped in FY26, indicating potential dilution risk if growth requires further capital.",
+      "severity": "medium",
+      "source": "financial_snapshot red_flags",
+      "mitigation": "Funding growth through internal accruals as profitability scales."
+    },
+    {
+      "risk": "Competitive intensity",
+      "detail": "Weak moat and limited scale expose the company to competition from larger, better-capitalised peers.",
+      "severity": "medium",
+      "source": "peer_comparison",
+      "mitigation": "Focus on niche integrated offerings and margin discipline."
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Sustained margin expansion",
+      "detail": "EBITDA margins sustaining above 16% would confirm operating leverage and improve valuation confidence.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "valuation_agent assumptions"
+    },
+    {
+      "catalyst": "Improvement in operating cash flows",
+      "detail": "Reduction in debtor days and positive CFO would address the key investor concern on earnings quality.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "financial_snapshot"
+    },
+    {
+      "catalyst": "Post-merger integration benefits",
+      "detail": "Realisation of synergies from the completed merger and rebranding could support revenue acceleration.",
+      "timeline": "near-term (0–3 months)",
+      "probability": "high",
+      "source": "news_sentiment company_event"
+    }
+  ],
+  "technical_position": {
+    "price_vs_50dma": "DMA data not available — run daily portfolio report to compute",
+    "price_vs_200dma": "DMA data not available — run daily portfolio report to compute",
+    "dma_crossover": "not available",
+    "momentum_assessment": "Technical momentum cannot be conclusively assessed due to missing DMA data. However, recent price recovery post-merger news suggests improving sentiment.",
+    "price_vs_52w": "Trading below recent highs around ₹210–215, above recent lows (valuation_agent)."
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "The stock has rebounded from lows on merger and profitability news but faces resistance near prior highs.",
+    "fundamental_drivers": [
+      {
+        "reason": "Profitability turnaround",
+        "evidence": "PAT improved to ₹22 Cr in FY26 from losses earlier; EBITDA margin 15%",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Positive merger and rebranding sentiment",
+        "evidence": "Completion of major merger and board restructuring reported in news",
+        "impact": "bullish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market appears behind fundamentals, pricing in cash flow risks more heavily than earnings growth potential (valuation_agent)."
+  },
+  "decision_framework": {
+    "invest_more_triggers": [
+      "Price falls below ₹190 with EBITDA margins holding above 15%",
+      "Quarterly operating cash flow turns positive with reduction in debtor days",
+      "FY27 revenue run-rate exceeds ₹230 Cr confirming growth"
+    ],
+    "stay_invested_reasons": [
+      "Strong revenue CAGR of ~38% over FY21–FY26 (financial_snapshot)",
+      "Sustained profitability and margin expansion to 15% EBITDA (financial_snapshot)",
+      "Undervalued versus fair value range of ₹260–380 (valuation_agent)",
+      "Comfortable leverage with net D/E of 0.29 (financial_snapshot)"
+    ],
+    "partial_exit_triggers": [
+      "EBITDA margin falls below 13% for two consecutive quarters",
+      "Debtor days remain above 150 without improvement",
+      "Price exceeds ₹380 without earnings upgrade"
+    ],
+    "complete_exit_triggers": [
+      "Revenue growth drops below 10% YoY with margin compression",
+      "Material governance issue or promoter stake reduction",
+      "Sharp rise in leverage beyond D/E of 0.6"
+    ]
+  },
+  "monitoring_triggers": [
+    "Quarterly EBITDA margin trend versus 15–16% threshold",
+    "Operating cash flow and OCF/PAT ratio each quarter",
+    "Debtor days movement from FY26 level of 156",
+    "Revenue growth versus ₹230–235 Cr FY27E target",
+    "Any further equity issuance or dilution",
+    "Promoter/FII/DII holding changes quarter-on-quarter",
+    "Net debt/equity exceeding 0.4",
+    "Disclosure of order book or revenue visibility"
+  ],
+  "overall_rating": "Buy",
+  "action_recommendation": "Initiate or add to position at current levels around ₹200, given meaningful upside to the ₹260–380 fair value range. Accumulate more aggressively on dips below ₹190 if margins remain intact. Begin trimming if the stock approaches ₹350–380 without corresponding improvement in cash flows. The key event to watch over the next 1–2 quarters is a clear improvement in operating cash flow and working capital discipline, which would justify a re-rating.",
+  "fair_value_summary": "Fair value estimated at ₹260–380 based on forward P/E (22–27x) and EV/EBITDA (11–14x) applied to FY27E earnings (valuation_agent).",
+  "transcript_evidence_map": [
+    {
+      "conclusion": "Company has delivered a strong profitability turnaround",
+      "supporting_evidence": "EBITDA margin expanded to 15% and PAT improved to ₹22 Cr in FY26",
+      "quarter_source": "financial_snapshot FY26"
+    },
+    {
+      "conclusion": "Valuation appears undervalued versus growth",
+      "supporting_evidence": "Current price ₹200 versus fair value ₹260–380",
+      "quarter_source": "valuation_agent"
+    },
+    {
+      "conclusion": "Cash flow quality is the key risk",
+      "supporting_evidence": "Negative CFO in FY25 and high debtor days in FY26",
+      "quarter_source": "financial_snapshot FY25–FY26"
+    },
+    {
+      "conclusion": "Balance sheet is comfortable",
+      "supporting_evidence": "Net debt/equity of 0.29 and interest coverage 17.2x",
+      "quarter_source": "financial_snapshot FY26"
+    },
+    {
+      "conclusion": "Market sentiment improved post-merger",
+      "supporting_evidence": "Positive price reaction and news on merger completion and rebranding",
+      "quarter_source": "news_sentiment 2026"
+    }
+  ]
+}

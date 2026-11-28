@@ -1,0 +1,125 @@
+{
+  "thesis_status": "intact",
+  "thesis_status_rationale": "The core healthcare-led growth thesis remains intact with Q3FY26 healthcare revenue growing ~87% YoY and EBITDA margins sustaining at a strong 26–29% range. Management continues to execute on capacity expansion and customer onboarding as promised, reinforcing long-term visibility. However, valuation has expanded sharply (P/E ~80×), meaning near-term upside is more dependent on flawless execution than fresh re-rating.",
+  "results_assessment": {
+    "quarter": "Dec 2025 (Q3 FY26)",
+    "revenue_vs_expectation": "met — Revenue of ₹250 Cr vs ₹198 Cr in Q3FY25 (+27% YoY), broadly in line with the forward trajectory implied in the FY26E ₹1,050 Cr estimate",
+    "margin_trend": "slightly_compressing — OPM at ~26% in Q3FY26 vs ~28–31% in the immediately preceding quarters, but still structurally higher than FY25 levels",
+    "profit_growth_yoy": "PAT grew to ₹37 Cr in Q3FY26 vs ₹25 Cr in Q3FY25 (+48% YoY); EPS ₹8.13 vs ₹5.48",
+    "profit_growth_qoq": "PAT declined QoQ to ₹37 Cr from ₹51 Cr in Sep 2025; EPS down from ₹11.15 — reflecting normalisation after an exceptionally strong Q2",
+    "surprise_factor": "Negative QoQ profit decline despite revenue stability; offset by continued strong YoY healthcare growth",
+    "commentary": "Results were solid on a YoY basis with healthcare momentum intact, but QoQ softness in margins and PAT indicates that earnings growth may not be linear at current scale."
+  },
+  "annual_metrics": {
+    "roce_trend": "ROCE improved to ~20% in FY25 vs ~14% in FY24 (annual)",
+    "roe_trend": "ROE improved to ~18.5% in FY25 vs ~14% in FY24",
+    "debt_equity": "0.30× (FY25)",
+    "working_capital_days": "Working capital days increased to ~21 days in FY25 vs single-digit levels in FY24",
+    "cash_flow_from_operations": "FY25 CFO positive at ₹110 Cr, improving YoY",
+    "commentary": "Annual metrics show improving capital efficiency and cash generation, though working capital intensity has inched up with scale."
+  },
+  "management_consistency": {
+    "guidance_delivery": "delivered",
+    "tone_shift": "unchanged",
+    "key_promise_tracker": [
+      {
+        "promise": "Healthcare revenue to grow >30% YoY",
+        "quarter_promised": "Q2FY26",
+        "status": "delivered",
+        "evidence": "Healthcare revenue up ~87% YoY in Q3FY26 presentation"
+      },
+      {
+        "promise": "Pen capacity expansion towards 80m units by end-FY26",
+        "quarter_promised": "Q2FY26",
+        "status": "on_track",
+        "evidence": "19 new machines installed; management reiterated capacity ramp in Feb 2026 presentation"
+      }
+    ],
+    "new_developments": [
+      "Appointment of experienced COO (Healthcare) from SHL Medical",
+      "Announcement of Abu Dhabi medical device facility with ~75m pen capacity (FY28 timeline)",
+      "Two new GLP-1 customers onboarded in Q3FY26"
+    ],
+    "red_flags": [
+      "QoQ margin volatility as scale increases",
+      "No explicit volume guidance despite elevated valuation"
+    ],
+    "inconsistencies": []
+  },
+  "shareholding_signal": {
+    "promoter_trend": "stable — 43.39%",
+    "institutional_trend": "bullish — FII holding increased sharply from ~12% to 16.73% in Mar 2026",
+    "anchor_activity": "Smallcap World Fund increased stake from 5.09% to 7.43%",
+    "overall_signal": "Smart money accumulation by FIIs supports long-term conviction despite rich valuation."
+  },
+  "thesis_delta": {
+    "validated_assumptions": [
+      "Healthcare segment driving disproportionate growth and margins",
+      "Ability to win and scale global GLP-1 pen injector contracts"
+    ],
+    "at_risk_assumptions": [
+      "Near-term linear EPS growth at elevated valuation",
+      "Sustained >30% margins every quarter"
+    ],
+    "new_positives": [
+      "Global expansion via Abu Dhabi facility",
+      "Strengthening of healthcare leadership team"
+    ],
+    "new_negatives": [
+      "Valuation stretch with P/E above 80× trailing",
+      "QoQ earnings volatility emerging"
+    ],
+    "growth_trajectory_change": "on_track"
+  },
+  "price_trend_reasoning": {
+    "trend_classification": "increasing_with_cap",
+    "trend_summary": "The stock has rallied sharply, trading ~25–34% above 50/200 DMA and ~25% above average cost, but is showing signs of resistance near ₹2,800–2,850.",
+    "fundamental_drivers": [
+      {
+        "reason": "Strong healthcare-led revenue and margin expansion",
+        "evidence": "Healthcare revenue +87% YoY in Q3FY26; EBITDA margins ~26–29%",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Improving ROCE and multi-year contract visibility",
+        "evidence": "ROCE ~20% FY25; ₹423 Cr multi-year pen injector contract",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "GLP-1 thematic premium and FII accumulation",
+        "evidence": "FII stake rose to 16.73% by Mar 2026",
+        "impact": "bullish"
+      },
+      {
+        "reason": "Valuation overhang at ~80× P/E",
+        "evidence": "Current P/E significantly above historical and peer range",
+        "impact": "bearish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "The market is pricing in several years of flawless healthcare execution; fundamentals are strong but may lag the optimism embedded in the current price."
+  },
+  "updated_conviction": {
+    "score": "7",
+    "previous_action_recommendation": "Accumulate",
+    "updated_action": "Hold",
+    "action_rationale": "While the business execution and strategic direction remain strong, the current price already discounts much of the medium-term upside. Risk-reward is now balanced rather than asymmetric.",
+    "price_levels": {
+      "add_below": "₹2,000",
+      "trim_above": "₹2,850",
+      "stop_loss": "₹1,900"
+    }
+  },
+  "forward_outlook": {
+    "next_quarter_expectations": "Moderate YoY growth with margins in the high-20% range; healthcare share expected to continue rising gradually.",
+    "key_monitorables": [
+      "Healthcare revenue growth >30% YoY",
+      "Machine utilisation crossing 55%",
+      "Any regulatory or launch delays in GLP-1 markets"
+    ],
+    "thesis_upgrade_trigger": "Sustained quarterly revenue >₹300 Cr with margins >30% and faster utilisation ramp",
+    "thesis_downgrade_trigger": "Two consecutive quarters of margin <25% or healthcare growth <20% YoY"
+  },
+  "one_line_summary": "Q3FY26 delivered strong YoY growth but showed QoQ volatility; long-term healthcare thesis intact, but at current valuations the stock is a HOLD rather than an add."
+}

@@ -1,0 +1,210 @@
+{
+  "investment_thesis": "Advait Infrastructure Ltd is a high-growth power transmission EPC and niche manufacturing company riding India’s grid expansion and energy transition capex cycle. The core earnings engine is Power Transmission Solutions (PTS), where management has demonstrated strong execution credibility with a sustained ₹1,000+ Cr order book and delivery ahead of schedule (Q2FY26, Q3FY26). Management guides 40–45% revenue growth on a higher base for FY26, supported by order visibility of ~1.5x FY26E revenue (Q3FY26). New & Renewable Energy (NRE)—including electrolyzers and BESS—is currently margin-dilutive, but management has been transparent that normalization will take 2–3 years (Q3FY26). The company is in an accelerating growth phase transitioning from pure EPC to EPC + manufacturing, which can structurally lift ROCE over time. At ~45x trailing P/E, valuation already prices in strong growth but not full success of NRE optionality; returns will hinge on margin stabilization and execution discipline rather than just topline growth (financial_snapshot, valuation_agent).",
+  "industry_and_market_position": {
+    "industry_overview": "India’s power transmission and grid modernization industry is in a structural upcycle, driven by rising power demand, renewable integration, and policy support such as RDSS and interstate transmission expansion. Management cited a transmission sector CAGR of 15–20% (Q3FY25). The energy transition adds optional growth via storage, green hydrogen, and electrolyzers, supported by PLI schemes. Headwinds include EPC pricing pressure and periodic tender slowdowns in solar due to grid stability issues (Q2FY26).",
+    "company_position": "Advait is positioned as a niche, execution-focused player with integrated EPC and manufacturing capabilities. Management claims top-5 positioning in live-line OPGW EPC, a high-entry-barrier niche (Q3FY25). Its ability to execute complex projects underpins repeat orders and supports order book sustainability.",
+    "export_and_global": "Exports remain limited (<10%), with selective presence in Malaysia, Ethiopia, and Kazakhstan for OPGW and tools (Q3FY25). The business is primarily domestic at this stage.",
+    "competitive_threats": "Large conglomerates such as Adani and Reliance pose bidding and balance-sheet strength risks (market_landscape, Q3FY25). In electrolyzers, Chinese and European technology leaders create pricing and technology pressure (Q3FY25). Commoditization risk in EPC can cap margins if differentiation erodes."
+  },
+  "forward_revenue_path": {
+    "fy_current": {
+      "period": "FY26E",
+      "revenue_cr": 560,
+      "basis": "40–45% YoY growth guided by management on FY25 revenue of ₹399 Cr, backed by ₹1,000+ Cr order book (Q3FY26, financial_snapshot)."
+    },
+    "fy_next": {
+      "period": "FY27E",
+      "revenue_cr": 950,
+      "basis": "Valuation agent base-case estimate assuming continued execution of order book and steady inflows (valuation_agent)."
+    },
+    "fy_next2": {
+      "period": "FY28E",
+      "revenue_cr": null,
+      "basis": "Insufficient explicit management guidance beyond FY27; NRE monetization timelines still evolving."
+    },
+    "earnings_trajectory": "Near-term EBITDA margins are expected to remain in the 11–13% range due to NRE investments (Q3FY26). As PTS continues to dominate mix and NRE losses narrow, margins are guided to normalize toward ~14% by FY27, enabling EPS expansion to ~₹55 (valuation_agent).",
+    "key_assumptions": [
+      "Order book remains above ₹1,000 Cr with no major cancellations (Q3FY26).",
+      "PTS margins remain stable at ~14–16% (management commentary, Q3FY26).",
+      "Electrolyzer commissioning proceeds broadly as revised timelines (30 MW by Mar’26).",
+      "No major equity dilution; net debt/equity stays below 0.5x (valuation_agent)."
+    ],
+    "risk_to_estimates": "Execution delays, prolonged NRE losses, or working-capital stress from utility receivables could derail both revenue timing and margin recovery (Q2FY26, financial_snapshot)."
+  },
+  "sector_kpi_dashboard": [
+    {
+      "metric": "Order Book",
+      "value": "₹1,048 Cr",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "Provides multi-quarter revenue visibility and underpins FY26–FY27 growth (Q3FY26)."
+    },
+    {
+      "metric": "Order Book / Revenue",
+      "value": "~1.5x FY26E",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "Above sector comfort levels, reducing downside risk to revenues (valuation_agent)."
+    },
+    {
+      "metric": "EBITDA Margin (Consolidated)",
+      "value": "11%",
+      "assessment": "adequate",
+      "trend": "stable",
+      "comment": "Below historical peak due to NRE scale-up; recovery is key for rerating (Q3FY26)."
+    },
+    {
+      "metric": "ROCE",
+      "value": "26.9%",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "Indicates efficient capital deployment despite margin compression (financial_snapshot)."
+    },
+    {
+      "metric": "Net Debt / Equity",
+      "value": "~0.35x",
+      "assessment": "adequate",
+      "trend": "stable",
+      "comment": "Balance sheet can support growth but leaves limited room for shocks (financial_snapshot)."
+    },
+    {
+      "metric": "Export Revenue Share",
+      "value": "<10%",
+      "assessment": "weak",
+      "trend": "stable",
+      "comment": "Limited diversification; upside optionality remains untapped (Q3FY25)."
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Margin Dilution from NRE",
+      "detail": "Consolidated EBITDA margins have fallen from ~17% peak to ~11% due to low-margin NRE qualification projects. Management expects normalization only in 2–3 years.",
+      "severity": "high",
+      "source": "transcript_analysis Q3FY26, financial_snapshot",
+      "mitigation": "Gradual shift back to higher-margin PTS mix and scaling NRE manufacturing."
+    },
+    {
+      "risk": "Working Capital Stress",
+      "detail": "Rapid EPC scale-up has increased receivables, especially from utilities, leading to volatile operating cash flows.",
+      "severity": "high",
+      "source": "transcript_analysis Q2FY26, financial_snapshot",
+      "mitigation": "Tighter project selection and improved billing/collection discipline."
+    },
+    {
+      "risk": "Electrolyzer Execution Delays",
+      "detail": "Repeated re-phasing of electrolyzer capacity raises risk of delayed revenue and cost overruns.",
+      "severity": "medium",
+      "source": "transcript_analysis Q3FY25, Q3FY26",
+      "mitigation": "Phased commissioning and PLI-linked incentives reduce downside."
+    },
+    {
+      "risk": "Promoter Dilution",
+      "detail": "Promoter stake declined from 73.5% to 66.0% over three years without strong FII offset.",
+      "severity": "medium",
+      "source": "shareholding_analysis",
+      "mitigation": "Promoter control still intact; monitor further dilution closely."
+    },
+    {
+      "risk": "High Valuation",
+      "detail": "Trading at ~45x P/E, leaving little margin for execution slippage.",
+      "severity": "medium",
+      "source": "financial_snapshot, valuation_agent",
+      "mitigation": "Sustain high growth and demonstrate margin recovery."
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Large PGCIL / Interstate Order Win",
+      "detail": "Order win taking order book beyond ₹1,300 Cr would extend revenue visibility and support rerating.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "valuation_agent, transcript_analysis Q3FY26"
+    },
+    {
+      "catalyst": "Electrolyzer 30 MW Commissioning",
+      "detail": "On-schedule commissioning by Mar’26 would validate NRE strategy and reduce execution risk.",
+      "timeline": "near-term (0–3 months)",
+      "probability": "medium",
+      "source": "transcript_analysis Q3FY26"
+    },
+    {
+      "catalyst": "Margin Stabilization Above 13%",
+      "detail": "Two consecutive quarters of EBITDA margin >13% would signal NRE drag easing.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "valuation_agent"
+    }
+  ],
+  "technical_position": {
+    "price_vs_50dma": "Not available — 50 DMA not provided",
+    "price_vs_200dma": "Not available — 200 DMA not provided",
+    "dma_crossover": "not available",
+    "momentum_assessment": "Price is well above medium-term averages (above 40-DMA and 100-DMA equivalents), indicating strong momentum but also near-term overextension risk.",
+    "price_vs_52w": "Trading closer to upper half of 52-week range, not at extreme lows."
+  },
+  "decision_framework": {
+    "invest_more_triggers": [
+      "Price falls below ₹1,700 (near fair value low) with order book intact.",
+      "Quarterly revenue run-rate exceeds ₹180 Cr, confirming acceleration.",
+      "EBITDA margin sustains above 13% for two consecutive quarters.",
+      "Order book increases beyond ₹1,300 Cr with PTS dominance."
+    ],
+    "stay_invested_reasons": [
+      "₹1,000+ Cr order book maintained across Q2FY26–Q3FY26.",
+      "Management has exceeded or delivered on past guidance (guidance_vs_delivery).",
+      "Strong ROCE of ~27% despite margin compression (financial_snapshot).",
+      "Structural tailwinds from transmission capex cycle remain intact (Q3FY25)."
+    ],
+    "partial_exit_triggers": [
+      "EBITDA margin drops below 10% for two consecutive quarters.",
+      "Net debt/equity rises above 0.6x.",
+      "Order intake declines for two consecutive quarters.",
+      "Price trades above ₹2,700 without corresponding earnings upgrade."
+    ],
+    "complete_exit_triggers": [
+      "Revenue misses management guidance by >25%.",
+      "Major order cancellation exceeding ₹200 Cr.",
+      "Further promoter stake reduction below 60% or governance red flag."
+    ]
+  },
+  "monitoring_triggers": [
+    "Quarterly order book level and mix (PTS vs NRE).",
+    "EBITDA margin trend with 13% as key threshold.",
+    "Debtor days and operating cash flow vs PAT.",
+    "Net debt/equity each quarter (<0.5x comfort).",
+    "Electrolyzer commissioning milestones vs guidance.",
+    "Promoter and DII shareholding changes each quarter.",
+    "Capex spend vs planned ₹180–200 Cr.",
+    "Export order announcements or lack thereof."
+  ],
+  "overall_rating": "Accumulate",
+  "action_recommendation": "Hold existing position and accumulate on meaningful dips. Add incrementally below ₹1,700–1,800 where risk-reward improves versus fair value low of ₹1,600. Avoid aggressive buying above ₹2,400 unless margin recovery is visible. Start trimming if price approaches ₹2,700 without earnings upgrades. A clear margin improvement or electrolyzer commissioning success in the next 1–2 quarters would turn the view more constructive.",
+  "fair_value_summary": "Fair value range ₹1,600–₹2,700 based on forward FY27E P/E methodology. Base case centers around ~₹1,900 assuming ~₹55 EPS and 35x multiple (valuation_agent).",
+  "transcript_evidence_map": [
+    {
+      "conclusion": "Order book provides strong revenue visibility",
+      "supporting_evidence": "Order book sustained at ~₹1,048 Cr",
+      "quarter_source": "Q3FY26"
+    },
+    {
+      "conclusion": "Margins diluted due to NRE expansion",
+      "supporting_evidence": "Management guided 2–3 year margin normalization",
+      "quarter_source": "Q3FY26"
+    },
+    {
+      "conclusion": "Management has delivered on growth guidance",
+      "supporting_evidence": "9MFY26 revenue up 138% YoY vs earlier guidance",
+      "quarter_source": "Q3FY26 vs Q3FY25 guidance"
+    },
+    {
+      "conclusion": "Electrolyzer timelines have been re-phased",
+      "supporting_evidence": "30 MW commissioning by Mar’26, 100 MW by FY27",
+      "quarter_source": "Q3FY26"
+    },
+    {
+      "conclusion": "Working capital is a key risk",
+      "supporting_evidence": "Rising receivables acknowledged by management",
+      "quarter_source": "Q2FY26"
+    }
+  ]
+}

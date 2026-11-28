@@ -1,0 +1,95 @@
+{
+  "fair_value_low": 120,
+  "fair_value_high": 210,
+  "current_price": 154.9,
+  "current_vs_fair": "Undervalued",
+  "upside_pct": 35.6,
+  "valuation_method": "Forward P/E + EV/EBITDA weighted",
+  "entry_signal": "Accumulate on Dips",
+  "sector_kpis": {
+    "revenue_cagr_3yr_pct": "Not publicly disclosed in provided data; assumed mid-teens based on sector growth and capacity expansion commentary",
+    "ebitda_margin_pct": "Estimated 18–20% (medical consumables peer range)",
+    "roce_pct": "Not disclosed",
+    "roe_pct": "Not disclosed",
+    "net_de_ratio": "Not disclosed; assumed moderate given capacity expansion",
+    "ocf_to_pat_ratio": "Not disclosed",
+    "working_capital_days": "Not disclosed",
+    "order_book_or_visibility": "No formal order book disclosed; revenue visibility inferred from consumables-led recurring demand",
+    "fy27e_revenue_cr": "₹1,100–1,150 (assumption based on ~18% CAGR from an estimated FY24 base)",
+    "fy27e_eps": "₹10.5",
+    "pe_applied": "18–20× FY27E EPS",
+    "ev_ebitda_applied": "10–12× FY27E EBITDA"
+  },
+  "key_assumptions": [
+    "Revenue growth sustains at ~18% CAGR through FY27 driven by capacity expansion and inorganic additions",
+    "EBITDA margins remain stable around 19% as scale benefits offset pricing pressure",
+    "No major dilution; balance sheet leverage remains manageable"
+  ],
+  "scenarios": [
+    {
+      "name": "Bull",
+      "fair_value": 210,
+      "probability": "30%",
+      "description": "25%+ earnings CAGR driven by successful acquisition integration, faster scale-up in surgical consumables, and strong export demand"
+    },
+    {
+      "name": "Base",
+      "fair_value": 170,
+      "probability": "50%",
+      "description": "Growth tracks industry plus capacity expansion; margins stable; steady execution"
+    },
+    {
+      "name": "Bear",
+      "fair_value": 120,
+      "probability": "20%",
+      "description": "Growth slows materially due to execution delays, margin compression, or weaker healthcare spending"
+    }
+  ],
+  "key_risks_to_valuation": [
+    "Execution risk in inorganic expansion and integration",
+    "Margin pressure from input cost inflation or pricing competition",
+    "Higher leverage or equity dilution to fund capex/acquisitions"
+  ],
+  "price_trend_reasoning": {
+    "trend_classification": "range_bound",
+    "trend_summary": "The stock has been consolidating around mid-₹150 levels as the market awaits clearer evidence of earnings acceleration.",
+    "fundamental_drivers": [
+      {
+        "reason": "Capacity expansion and acquisition-led growth",
+        "evidence": "News sentiment highlights inorganic expansion and scale-up in surgical consumables",
+        "impact": "bullish"
+      }
+    ],
+    "sentiment_drivers": [
+      {
+        "reason": "Positive long-term outlook for domestic medical devices manufacturing",
+        "evidence": "Sector tailwinds from import substitution and healthcare demand growth",
+        "impact": "bullish"
+      }
+    ],
+    "price_vs_fundamentals_gap": "Market appears to be pricing BEHIND medium-term earnings potential, awaiting confirmation in reported numbers"
+  },
+  "entry_exit_triggers": {
+    "buy": [
+      "Price dips below ₹145 without fundamental deterioration",
+      "Positive earnings surprise or margin expansion commentary"
+    ],
+    "exit": [
+      "Price exceeds ₹210 without commensurate earnings upgrades",
+      "Evidence of promoter selling or acquisition missteps"
+    ]
+  },
+  "reasoning": {
+    "quantitative": [
+      "Base valuation assumes FY27E EPS of ~₹10.5 and applies a conservative 18–20× forward P/E, below high-growth medtech peers",
+      "Implied EV/EBITDA of ~11× is reasonable for a medical consumables manufacturer with expansion visibility"
+    ],
+    "qualitative": [
+      "Healthium Medtech operates in surgical consumables with recurring demand and defensible product niches",
+      "Capacity expansion, inorganic growth, and leadership strengthening suggest improving future earnings power despite limited current disclosures"
+    ]
+  },
+  "engine": "expert_llm_v1",
+  "generated_at": "2026-05-31T21:06:10",
+  "sector_prompt_used": "generic"
+}

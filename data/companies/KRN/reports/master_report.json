@@ -1,0 +1,190 @@
+{
+  "investment_thesis": "KRN Heat Exchanger and Refrigeration Ltd is a fast-scaling industrial HVAC heat exchanger manufacturer in an accelerating growth phase, driven by capacity expansion (600,000 sq. ft. Neemrana plant), rising export penetration, and entry into high-growth verticals such as data centers (~15% of revenue in Q3FY26) and bus air-conditioning (Q3FY26). Management execution has largely matched revised guidance, with new facilities commissioned and utilization ramping to ~20% by Q3FY26 (transcript_analysis Q3FY26). Medium-term EBITDA margins are guided at ~18–20%, supported by export mix, PLI incentives (₹141.72 Cr sanctioned, Q4FY25), and operating leverage post ramp-up (Q1FY26). Financially, revenue has compounded ~30–35% over the last two years to ₹552 Cr TTM, with ROCE at 20.8% and low net debt (~0.06x, financial_snapshot). However, the market is aggressively pricing this growth: at ₹1,284, the stock trades ~60–65x FY27E EPS versus a fair value range of ₹520–820 (valuation_agent). While the business quality and growth visibility remain strong, current valuation discounts near-flawless execution over multiple years, limiting margin of safety.",
+  "industry_and_market_position": {
+    "industry_overview": "The Indian fin-and-tube heat exchanger and commercial HVAC market is estimated at >₹4,000 Cr, growing at ~20–25%, with data center cooling demand growing >30% (transcript_analysis market_landscape). Structural tailwinds include data center build-out, infrastructure, energy efficiency norms, and electrification of transport. Policy support via PLI, Make in India, and state incentives like RIPS further supports domestic manufacturers, though BIS compliance can cause delays.",
+    "company_position": "KRN positions itself as a leading domestic player in commercial HVAC heat exchangers, with strengths in customization, export competitiveness (15–20% price advantage), and scale post Neemrana commissioning (Q3FY26). Barriers to entry include customer qualification cycles, capex intensity, and process know-how.",
+    "export_and_global": "Exports to Europe, North America, and the UAE are a key growth lever, with exports carrying 3–4% higher margins than domestic sales (margin_commentary, Q2FY25–Q1FY26).",
+    "competitive_threats": "Key risks include price competition from Chinese mass manufacturers, potential commoditization in standard products, and larger domestic peers with stronger pricing power. Technology disruption risk is moderate, as core fin-and-tube technology evolves incrementally rather than disruptively."
+  },
+  "forward_revenue_path": {
+    "fy_current": {
+      "period": "FY26E",
+      "revenue_cr": 700,
+      "basis": "Run-rate from ₹552 Cr TTM plus incremental Neemrana contribution at ~20% utilization (Q3FY26 management commentary)"
+    },
+    "fy_next": {
+      "period": "FY27E",
+      "revenue_cr": 1000,
+      "basis": "Valuation_agent FY27E estimate assuming Neemrana utilization ramps to ~50% and continued export/data center growth"
+    },
+    "fy_next2": {
+      "period": "FY28E",
+      "revenue_cr": 1200,
+      "basis": "Implied continuation of utilization ramp and adjacent vertical scaling; not explicitly guided by management"
+    },
+    "earnings_trajectory": "EBITDA margins are expected to normalize near 19–20% by FY27 as ramp-up costs subside and operating leverage kicks in (Q1FY26, Q3FY26). PAT growth should outpace revenue growth over FY26–FY27 as depreciation and interest stabilize.",
+    "key_assumptions": [
+      "Neemrana plant utilization reaches ~50% by FY27 (management target, Q3FY26)",
+      "Export mix continues to rise, supporting margins",
+      "PLI and RIPS incentives accrue as planned from FY27",
+      "No major customer approval delays beyond current timelines"
+    ],
+    "risk_to_estimates": "Delays in customer audits, slower utilization ramp, or commodity inflation without timely pass-through could materially derail revenue and margin assumptions."
+  },
+  "sector_kpi_dashboard": [
+    {
+      "metric": "Capacity utilization (new plant)",
+      "value": "~20%",
+      "assessment": "adequate",
+      "trend": "improving",
+      "comment": "Early-stage ramp achieved; critical to reach 40–50% for earnings inflection (Q3FY26)."
+    },
+    {
+      "metric": "EBITDA margin",
+      "value": "18–20%",
+      "assessment": "strong",
+      "trend": "stable",
+      "comment": "In line with management’s sustainable margin band despite ramp-up volatility."
+    },
+    {
+      "metric": "Net debt to equity",
+      "value": "~0.06",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "Balance sheet strength provides resilience during expansion."
+    },
+    {
+      "metric": "Working capital days",
+      "value": "125–150 days",
+      "assessment": "weak",
+      "trend": "stable",
+      "comment": "Project-led nature strains cash flow and limits valuation multiple."
+    },
+    {
+      "metric": "Data center revenue mix",
+      "value": "~15%",
+      "assessment": "strong",
+      "trend": "improving",
+      "comment": "High-growth vertical supporting above-industry growth (Q3FY26)."
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Valuation risk",
+      "detail": "At ~60–65x FY27E EPS, valuation leaves little room for execution slippage.",
+      "severity": "high",
+      "source": "valuation_agent, financial_snapshot",
+      "mitigation": "Sustained delivery on utilization and margins could partially justify premium."
+    },
+    {
+      "risk": "Ramp-up delays",
+      "detail": "Customer audits and approvals have historically delayed billing from new facilities.",
+      "severity": "medium",
+      "source": "transcript_analysis Q1FY26",
+      "mitigation": "Expanded QA processes and Thermotech lab commissioning."
+    },
+    {
+      "risk": "Working capital intensity",
+      "detail": "Inventory build-up and receivables have led to negative FCF despite profits.",
+      "severity": "medium",
+      "source": "financial_snapshot",
+      "mitigation": "Scale-driven bargaining power and process optimization."
+    },
+    {
+      "risk": "Commodity price volatility",
+      "detail": "High exposure to copper and aluminum can cause quarterly margin swings.",
+      "severity": "medium",
+      "source": "transcript_analysis Q3FY25, Q1FY26",
+      "mitigation": "Quarterly pass-through mechanisms and sourcing diversification."
+    }
+  ],
+  "key_catalysts": [
+    {
+      "catalyst": "Neemrana utilization ramp",
+      "detail": "Utilization moving from ~20% toward 35–40% would materially lift revenue and margins.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "high",
+      "source": "transcript_analysis Q3FY26"
+    },
+    {
+      "catalyst": "Data center order wins",
+      "detail": "Further increase in data center mix beyond 15% could accelerate topline growth.",
+      "timeline": "medium-term (3–12 months)",
+      "probability": "medium",
+      "source": "transcript_analysis Q3FY26"
+    },
+    {
+      "catalyst": "PLI incentive realization",
+      "detail": "Recognition of PLI benefits would support margin stability from FY27.",
+      "timeline": "long-term (12+ months)",
+      "probability": "medium",
+      "source": "transcript_analysis Q4FY25"
+    }
+  ],
+  "technical_position": {
+    "price_vs_50dma": "Approximately 34% above short-term DMA — extended",
+    "price_vs_200dma": "Significantly above long-term DMA — strong but overheated trend",
+    "dma_crossover": "not available",
+    "momentum_assessment": "Momentum remains strong but appears overextended, increasing risk of mean reversion.",
+    "price_vs_52w": "Near 52-week highs"
+  },
+  "decision_framework": {
+    "invest_more_triggers": [
+      "Price corrects toward ₹650–700 with fundamentals intact",
+      "Quarterly revenue exceeds ₹250 Cr confirming acceleration",
+      "Neemrana utilization disclosed above 35%"
+    ],
+    "stay_invested_reasons": [
+      "Strong execution track record on capacity expansion (Q3FY26)",
+      "Healthy balance sheet with low leverage",
+      "Structural tailwinds from data centers and exports"
+    ],
+    "partial_exit_triggers": [
+      "Price sustains >₹1,300 without earnings upgrades",
+      "EBITDA margin falls below 17% for two consecutive quarters",
+      "Working capital days exceed 170"
+    ],
+    "complete_exit_triggers": [
+      "Management misses utilization ramp materially (<30% by FY27)",
+      "Promoter stake reduction or governance red flag"
+    ]
+  },
+  "monitoring_triggers": [
+    "Quarterly Neemrana utilization disclosure",
+    "EBITDA margin trend vs 18–20% band",
+    "Data center revenue share",
+    "Working capital days >150",
+    "FII holding trend below 4%",
+    "Capex or dilution announcements"
+  ],
+  "overall_rating": "Reduce",
+  "action_recommendation": "At the current price of ₹1,284, the stock is materially above the fair value range of ₹520–820 (valuation_agent). Existing investors should trim 25–50% to lock in gains and reduce valuation risk. Fresh additions should only be considered on a sharp correction toward ₹650–700. Over the next 1–2 quarters, sustained utilization ramp and margin stability are critical; failure on these would warrant further reduction.",
+  "fair_value_summary": "Fair value range estimated at ₹520–820 using forward FY27E P/E of 26–38x. Current price implies significant overvaluation versus justified growth-adjusted multiples.",
+  "transcript_evidence_map": [
+    {
+      "conclusion": "Neemrana plant ramp-up is progressing",
+      "supporting_evidence": "Utilization ~20% achieved by Q3FY26",
+      "quarter_source": "Q3FY26 transcript"
+    },
+    {
+      "conclusion": "Margins sustainable at ~18–20%",
+      "supporting_evidence": "Management guidance and Q3FY26 EBITDA ~20.3%",
+      "quarter_source": "Q1FY26, Q3FY26"
+    },
+    {
+      "conclusion": "Data centers are a key growth driver",
+      "supporting_evidence": "Revenue mix increased from ~7% to ~15%",
+      "quarter_source": "Q3FY26"
+    },
+    {
+      "conclusion": "Balance sheet risk is low",
+      "supporting_evidence": "Net debt/equity ~0.06",
+      "quarter_source": "financial_snapshot"
+    },
+    {
+      "conclusion": "Stock is overvalued",
+      "supporting_evidence": "Current price ₹1,284 vs fair value high ₹820",
+      "quarter_source": "valuation_agent"
+    }
+  ]
+}
