@@ -36,3 +36,11 @@ env/
 
 # Downloaded PDFs (large files — store locally, don't commit)
 # data/companies/*/transcripts/*.pdf
+
+# Swing book (swing/): the NSE price caches and the derived panel re-download (~168 MB);
+# the live book, plans and logs are the evening job's local state
+data/swing/bhav_nse/
+data/swing/corp_actions/
+data/swing/panel.*
+data/swing/live/
+data/swing/logs/
