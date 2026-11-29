@@ -248,7 +248,7 @@ def exit_trade(A: dict, j: int, i0: int, entry: float, atr: float, ex: Exit) -> 
             return k, c[k, j] * (1 - SLIP), "time"
         if ex.sma5 and c[k, j] > s5[k, j]:
             return k, c[k, j] * (1 - SLIP), "sma5"
-    return k, c[k, j] * (1 - SLIP), "open"     # still open at the end of the data
+    return k, c[k, j] * (1 - SLIP), "data end"  # still held when the data ends ("open" = sold at the open)
 
 
 def arrays(ind: dict) -> dict[str, np.ndarray]:
@@ -441,7 +441,7 @@ def simulate(ind: dict, A: dict, setup: Setup, ex: Exit, start: str, end: str, c
                 if p.get("exit") is None:
                     p["exit"] = exit_trade(A, p["j"], p["i0"], p["entry"], p["atr"], ex)
                 k, xp, why = p["exit"]
-                if why == "open":                                 # no exit yet: the data ends first
+                if why == "data end":                             # no exit yet: the data ends first
                     keep.append(p)
                     continue
                 if k == i and (s, day) in hold:                   # the rule's exit didn't happen: held on
