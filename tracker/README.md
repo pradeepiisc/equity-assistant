@@ -231,6 +231,20 @@ now moves files to the Trash — skipping any the tracker hasn't read — instea
   on it (no alert, no order row, no second read) — and a filing that only intimates carries the figures of the filing
   filed next to it ("… (figures from the filing at 18:27)"). An event created more than three days ago, or a filing
   dated more than three days back, never alerts, whatever re-reads it later.
+- **One file, one read — within one company** (`documents.fold_twins`, since 2026-11-29). The same PDF bytes under
+  another link are read once, but only as the same company's: two companies filing one file (a joint scheme, a group
+  press release) each read it, and `feeds.mark_copy` never makes one company's event a copy of another's. Files read
+  twice before that check existed — a research folder's transcript saved under `ppt/` and `transcripts/`, or under two
+  months' names (E2ERAIL, AEQUS, HFCL, KMEW, QPOWER … 44 files), and duplicates still holding their own read's rows —
+  become one document. The copy kept is a read one, a duplicate an earlier rule set aside included: the one dated
+  nearest the date the PDF prints ("Date: 31.10.2026", "31st October, 2026"; a re-saved or misdated copy loses —
+  Texel's results filed 31 Oct, not Screener's 30 Sep; KAYNES's Q2 results, not its copy filed as an acquisition), then
+  the presentation over a transcript-labelled copy of it, then the read that stored most. The other read's rows are
+  matched one by one: an order of the same value, an order-book figure of the same scope, guidance of the same period,
+  scope and range, a fact of the same section and value (or the same point reworded), the same commitment — dropped,
+  the better-checked of the two kept; anything only it found moves to the kept document (KMEW's two port orders,
+  MATRIMONY's H2 FY27 guidance). Its events become copies of the kept read's, or point at the kept document; a
+  transcripts/ file whose copy was read counts as read. Part of `insights-backfill`.
 - **XBRL-only filings** (`xbrl_notes.py`, since 2026-11-29). Many disclosures reach NSE's feed only as XBRL — change in
   directors / KMP / auditors, regulatory actions and fines, allotments and preferential issues, analyst meets and call
   recordings, acquisitions / incorporations / mergers / sales, AGM / EGM / postal-ballot notices, buybacks,

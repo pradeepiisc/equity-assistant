@@ -22,8 +22,9 @@ TRASH = Path.home() / ".Trash"
 def inventory() -> dict:
     files = sorted(COMPANIES_DIR.glob("*/transcripts/*.pdf"))
     with session() as conn:
-        st = {r["path"]: r["status"] for r in conn.execute(
-            "SELECT path, status FROM documents WHERE path LIKE '%/transcripts/%'")}
+        st = {r["path"]: r["status"] for r in conn.execute(     # a duplicate of a file that was read counts as read
+            "SELECT d.path, CASE WHEN d.status='duplicate' AND k.status='extracted' THEN 'extracted' ELSE d.status END "
+            "AS status FROM documents d LEFT JOIN documents k ON k.id = d.dup_of WHERE d.path LIKE '%/transcripts/%'")}
     read, unread = [], []
     for f in files:
         rel = str(f.relative_to(ROOT))

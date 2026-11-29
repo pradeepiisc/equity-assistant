@@ -310,8 +310,8 @@ def mark_copy(conn: sqlite3.Connection, copy_id: int, primary_id: int) -> None:
         return
     c = conn.execute("SELECT * FROM events WHERE id=?", (copy_id,)).fetchone()
     p = conn.execute("SELECT * FROM events WHERE id=?", (root,)).fetchone()
-    if c is None or p is None:
-        return
+    if c is None or p is None or c["sid"] != p["sid"]:
+        return                            # never one company's filing as a copy of another's
     cd = json.loads(c["data"] or "{}") if c["data"] else {}
     cd.pop("pending_ai", None)
     cd.pop("sev0", None)

@@ -309,6 +309,212 @@ def score_pages(pages: list[str]) -> dict[int, dict[str, int]]:
     return hits
 
 
+TWIN_FACTS = ("orders", "order_book_history", "guidance", "doc_facts", "commitment_checks", "company_notes")
+
+
+_GENERIC_PARTY = {"ltd", "limited", "pvt", "private", "the", "of", "and", "india", "indian", "company", "co", "corporation",
+                  "customer", "client", "unnamed", "leading", "large", "a", "an", "from", "inc", "llc", "plc", "group"}
+
+
+def _same_fact(t: str, a: sqlite3.Row, b: sqlite3.Row) -> bool:
+    """Two reads of one file stored the same thing (the second read words it differently, or a misdated copy dates it
+    by its own filing): the same order value, order-book figure and scope, guidance range for the same period and
+    scope, fact value in the same section, commitment, or note period."""
+    from .company_notes import _same, ckey
+
+    def r1(x):
+        try:
+            return None if x is None else round(float(x), 1)
+        except (TypeError, ValueError):
+            return x
+
+    def low(x) -> str:
+        return str(x or "").strip().lower()
+
+    if t == "orders":
+        if a["value_cr"] or b["value_cr"]:     # same value, unless both name customers with no word in common
+            wa, wb = (set(ckey(x["customer"]).split()) - _GENERIC_PARTY for x in (a, b))
+            return r1(a["value_cr"]) == r1(b["value_cr"]) and not (wa and wb and not wa & wb)
+        return _same(ckey(a["customer"]), ckey(b["customer"]))
+    if t == "order_book_history":
+        return low(a["scope"] or "total") == low(b["scope"] or "total") and r1(a["value_cr"]) == r1(b["value_cr"])
+    if t == "guidance":
+        if low(a["period"]) != low(b["period"]) or low(a["scope"] or "total") != low(b["scope"] or "total") \
+                or (r1(a["low"]), r1(a["high"])) != (r1(b["low"]), r1(b["high"])):
+            return False
+        if a["metric"] and b["metric"] and a["metric"] != b["metric"]:
+            return False                  # NII growth 35–40% is not PAT growth 35–40%
+        return (a["metric"] == b["metric"] and (a["low"] is not None or a["high"] is not None)) \
+            or _same(ckey(a["text"]), ckey(b["text"]))
+    if t == "doc_facts":
+        if a["section"] != b["section"] or (a["period"] and b["period"] and low(a["period"]) != low(b["period"])):
+            return False
+        if a["metric"] and b["metric"] and low(a["metric"]) != low(b["metric"]) \
+                and not _same(ckey(a["metric"]), ckey(b["metric"])):
+            return False                  # two capex projects of ₹1,600 Cr each
+        if a["value"] is not None or b["value"] is not None:
+            return r1(a["value"]) == r1(b["value"])
+        return _same(ckey(a["text"]), ckey(b["text"]))
+    if t == "commitment_checks":
+        return _same(ckey(a["commitment"]), ckey(b["commitment"]))
+    return low(a["period"]) == low(b["period"])          # company_notes: one note per period
+
+
+def fold_twin(conn: sqlite3.Connection, dup_id: int, keep_id: int) -> dict:
+    """Document `dup_id` is the same file as `keep_id` (one company, the same bytes): it becomes a duplicate of it.
+    What a read of it stored is not counted twice and not lost: a row the kept read also stored is dropped, any other
+    moves to the kept document; the events made from it become copies of the kept read's (or point at the kept
+    document)."""
+    from .feeds import mark_copy
+
+    d = conn.execute("SELECT * FROM documents WHERE id=?", (dup_id,)).fetchone()
+    k = conn.execute("SELECT * FROM documents WHERE id=?", (keep_id,)).fetchone()
+    out = {"moved": 0, "dropped": 0}
+    if d is None or k is None or dup_id == keep_id or d["sid"] != k["sid"]:
+        return out
+    for t in TWIN_FACTS:
+        kept = list(conn.execute(f"SELECT * FROM {t} WHERE doc_id=?", (keep_id,)).fetchall())
+        for r in conn.execute(f"SELECT * FROM {t} WHERE doc_id=?", (dup_id,)).fetchall():
+            same = [x for x in kept if _same_fact(t, r, x)]
+            # the better-checked row of one fact replaces the kept read's — only a one-to-one match (a row that matches
+            # two kept facts never replaces both)
+            better = len(same) == 1 and "verified" in r.keys() and (r["verified"] or 0) > (same[0]["verified"] or 0)
+            if same and not better:
+                continue                  # the kept read has it, as well checked: dropped below
+            if t == "order_book_history":    # UNIQUE(sid, as_of, doc_id, scope): only the row it replaces may hold the slot
+                clash = conn.execute("SELECT id FROM order_book_history WHERE doc_id=? AND as_of=? AND scope IS ?",
+                                     (keep_id, r["as_of"], r["scope"])).fetchone()
+                if clash is not None and clash["id"] not in {x["id"] for x in same}:
+                    continue
+            for x in same:
+                out["dropped"] += conn.execute(f"DELETE FROM {t} WHERE id=?", (x["id"],)).rowcount
+            kept = [x for x in kept if x["id"] not in {y["id"] for y in same}] + [r]
+            out["moved"] += conn.execute(f"UPDATE {t} SET doc_id=? WHERE id=?", (keep_id, r["id"])).rowcount
+        out["dropped"] += conn.execute(f"DELETE FROM {t} WHERE doc_id=?", (dup_id,)).rowcount   # the same facts
+    for e in conn.execute("SELECT id, dedupe, data FROM events WHERE data LIKE ?", (f'%"doc_id": {dup_id}%',)).fetchall():
+        data = json.loads(e["data"] or "{}")
+        if data.get("doc_id") != dup_id:
+            continue                          # doc 1234's pattern also matches doc 12345
+        twin = None
+        if (e["dedupe"] or "").startswith(f"doc:{dup_id}:"):      # doc:<id>:ob / doc:<id>:guidance
+            twin = conn.execute("SELECT id FROM events WHERE dedupe=?",
+                                (f"doc:{keep_id}:{e['dedupe'].split(':', 2)[2]}",)).fetchone()
+        if twin is not None:
+            mark_copy(conn, e["id"], twin["id"])
+        else:
+            data["doc_id"] = keep_id
+            conn.execute("UPDATE events SET data=? WHERE id=?", (json.dumps(data, default=str), e["id"]))
+    conn.execute("UPDATE results_reviews SET doc_id=? WHERE doc_id=?", (keep_id, dup_id))   # a re-read replaces it
+    conn.execute("UPDATE documents SET status='duplicate', dup_of=?, updated_at=? WHERE id=?",
+                 (keep_id, now_ist().isoformat(timespec="seconds"), dup_id))
+    if d["event_id"] and k["event_id"] and d["event_id"] != k["event_id"]:
+        mark_copy(conn, d["event_id"], k["event_id"])
+    return out
+
+
+def _make_root(conn: sqlite3.Connection, ev_id: int | None) -> None:
+    """Event `ev_id`, a copy, becomes its filing's root: shown with the old root's importance, the old root (and its
+    other copies) a copy of it, the old root's alert and filing-text order row moved over."""
+    from .feeds import mark_copy, root_event
+
+    old = root_event(conn, ev_id) if ev_id else None
+    if old is None or old == ev_id:
+        return
+    e = conn.execute("SELECT data FROM events WHERE id=?", (ev_id,)).fetchone()
+    o = conn.execute("SELECT severity, data FROM events WHERE id=?", (old,)).fetchone()
+    ed = json.loads(e["data"] or "{}") if e["data"] else {}
+    ed.pop("copy_of", None)
+    conn.execute("UPDATE events SET severity=?, data=? WHERE id=?", (o["severity"], json.dumps(ed, default=str), ev_id))
+    od = json.loads(o["data"] or "{}") if o["data"] else {}
+    od["copies"] = [x for x in od.get("copies") or [] if x.get("id") != ev_id]
+    conn.execute("UPDATE events SET data=? WHERE id=?", (json.dumps(od, default=str), old))
+    if not conn.execute("SELECT 1 FROM alerts WHERE event_id=?", (ev_id,)).fetchone():
+        conn.execute("UPDATE alerts SET event_id=? WHERE event_id=?", (ev_id, old))
+    conn.execute("UPDATE OR IGNORE orders SET event_id=? WHERE event_id=? AND method='filing_text'", (ev_id, old))
+    mark_copy(conn, old, ev_id)
+
+
+_MON = {m: i for i, m in enumerate(("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"), 1)}
+_MONTH = (r"(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|"
+          r"oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\b\.?")
+_STATED = re.compile(rf"\b(\d{{1,2}})\s*(?:st|nd|rd|th)?[\s,.-]*{_MONTH}[\s,.-]*(20\d\d)\b"
+                     rf"|\b{_MONTH}\s+(\d{{1,2}})\s*(?:st|nd|rd|th)?,?\s+(20\d\d)\b"
+                     r"|\b(\d{1,2})[./-](\d{1,2})[./-](20\d\d)\b", re.I)      # 31.10.2026 (Indian order: day first)
+
+
+def stated_date(sha: str | None) -> date | None:
+    """The first date the document prints (a cover letter's "Date: 31.10.2026", a call's), from its cached page text
+    only."""
+    for name in (f"{sha}.l2.json", f"{sha}.json") if sha else ():
+        f = TEXT_DIR / name
+        if not f.exists():
+            continue
+        try:
+            d = json.loads(f.read_text())
+        except ValueError:
+            continue
+        pages = d.get("pages", []) if isinstance(d, dict) else d
+        for m in _STATED.finditer(" ".join(pages[:2])):
+            try:
+                if m.group(1):
+                    return date(int(m.group(3)), _MON[m.group(2)[:3].lower()], int(m.group(1)))
+                if m.group(4):
+                    return date(int(m.group(6)), _MON[m.group(4)[:3].lower()], int(m.group(5)))
+                return date(int(m.group(9)), int(m.group(8)), int(m.group(7)))
+            except ValueError:
+                continue                  # 31.02.2026, 13/25/2026 …
+    return None
+
+
+def fold_twins(conn: sqlite3.Connection) -> dict:
+    """One company's documents that are the same file but were each read (a transcript saved under ppt/ and transcripts/,
+    or under two months' names, read before the twin check existed), and duplicates still holding their own read's rows:
+    one document, one read. Any read copy can be the one kept — also a duplicate an earlier rule set aside that still
+    holds its read: where the copies are dated differently, the one dated nearest the date the PDF prints (a re-saved
+    or misdated copy loses), then the earlier; then the presentation over a transcript-labelled copy of it; then the
+    read that stored most."""
+    from .metrics import KIND_RANK
+
+    out = {"groups": 0, "folded": 0, "moved": 0, "dropped": 0, "revived": 0}
+    groups = conn.execute("SELECT sid, sha256 FROM documents WHERE sha256 IS NOT NULL GROUP BY sid, sha256 "
+                          "HAVING COUNT(*) > 1").fetchall()
+    for g in groups:
+        docs = conn.execute("SELECT * FROM documents WHERE sid=? AND sha256=? ORDER BY id", (g["sid"], g["sha256"])).fetchall()
+        facts = {d["id"]: sum(conn.execute(f"SELECT COUNT(*) FROM {t} WHERE doc_id=?", (d["id"],)).fetchone()[0]
+                              for t in TWIN_FACTS) for d in docs}
+        loose = [d for d in docs if d["status"] != "duplicate" or facts[d["id"]]]
+        if len(loose) < 2:
+            continue
+        stated = stated_date(g["sha256"]) if len({(d["filed_at"] or "")[:10] for d in loose}) > 1 else None
+
+        def off(d) -> int:                # days between the copy's date and the PDF's own
+            if not stated or not d["filed_at"]:
+                return 0
+            return abs((date.fromisoformat(d["filed_at"][:10]) - stated).days)
+
+        def read(d) -> bool:
+            return d["status"] == "extracted" or (d["status"] == "duplicate" and facts[d["id"]] > 0)
+
+        keep = min(loose, key=lambda d: (not read(d), off(d), d["filed_at"] or "9", -KIND_RANK.get(d["kind"] or "other", 1),
+                                         -facts[d["id"]], d["id"]))
+        if keep["status"] == "duplicate":     # a read the earlier rule set aside is the copy to keep: it becomes the
+            # document (its own date kept — nothing new was read, so no valuation memo is due) and its event the root
+            conn.execute("UPDATE documents SET status='extracted', dup_of=NULL WHERE id=?", (keep["id"],))
+            _make_root(conn, keep["event_id"])
+            out["revived"] += 1
+        out["groups"] += 1
+        for d in loose:
+            if d["id"] == keep["id"]:
+                continue
+            r = fold_twin(conn, d["id"], keep["id"])
+            out["folded"] += 1
+            out["moved"] += r["moved"]
+            out["dropped"] += r["dropped"]
+        conn.execute("UPDATE documents SET dup_of=? WHERE sid=? AND sha256=? AND status='duplicate' AND id != ? "
+                     "AND dup_of IS NOT ?", (keep["id"], g["sid"], g["sha256"], keep["id"], keep["id"]))   # no chains
+    return out
+
+
 def prepare(conn: sqlite3.Connection, doc: sqlite3.Row) -> str:
     path = ROOT / doc["path"]
     if not path.exists():
@@ -316,10 +522,11 @@ def prepare(conn: sqlite3.Connection, doc: sqlite3.Row) -> str:
     sha = doc["sha256"]
     if not sha:
         sha = hashlib.sha256(path.read_bytes()).hexdigest()
-    # the same file under another link (NSE .com / .in, an NSE and a BSE copy): read once, whatever stage the other is at
-    twin = conn.execute("SELECT id, event_id, status FROM documents WHERE sha256=? AND id != ? AND status IN "
+    # the same file under another link (NSE .com / .in, an NSE and a BSE copy): read once, whatever stage the other is at.
+    # Only the same company's: two companies filing the same bytes (a joint scheme, a group press release) each read it
+    twin = conn.execute("SELECT id, event_id, status FROM documents WHERE sha256=? AND sid=? AND id != ? AND status IN "
                         "('extracted', 'prepared', 'brief', 'irrelevant', 'no_text') ORDER BY status='extracted' DESC, id LIMIT 1",
-                        (sha, doc["id"])).fetchone()
+                        (sha, doc["sid"], doc["id"])).fetchone()
     stamp = now_ist().isoformat(timespec="seconds")
     from .feeds import mark_copy, root_event
     if twin and doc["event_id"] and twin["event_id"] and root_event(conn, twin["event_id"]) == doc["event_id"]:

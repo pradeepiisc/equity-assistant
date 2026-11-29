@@ -2,7 +2,8 @@
 One-off back-fill of filing insights (2026-11-28): the filings since `since` get what new filings now get.
 
   1. copies     the NSE .com / .in, BSE and XBRL copies of one filing → one event (feeds.mark_copy); a document whose
-                file another document already has → duplicate, its event a copy
+                file another document of the same company already has → duplicate, its event a copy, its read's rows
+                not counted twice (documents.fold_twins)
   2. orders     order filings already read: the order this filing announces in the title and value (reads made
                 before the title rule), a 10× / 100× lakh-crore slip corrected from SEBI's annexure; XBRL twins'
                 value / counterparty / period
@@ -72,19 +73,9 @@ def copies(conn: sqlite3.Connection, since: str) -> dict:
     for e in conn.execute("SELECT id FROM events WHERE ts >= ? AND severity != 'info' AND data LIKE '%\"copy_of\"%'",
                           (since,)).fetchall():
         conn.execute("UPDATE events SET severity='info' WHERE id=?", (e["id"],))   # a copy never alerts
-    groups = conn.execute("SELECT sha256 FROM documents WHERE filed_at >= ? AND sha256 IS NOT NULL AND backfill=0 "
-                          "GROUP BY sha256 HAVING COUNT(*) > 1", (since,)).fetchall()
-    for (sha,) in groups:
-        docs = conn.execute("SELECT * FROM documents WHERE sha256=? ORDER BY status='extracted' DESC, id", (sha,)).fetchall()
-        keep = docs[0]
-        for d in docs[1:]:
-            if d["status"] == "duplicate":
-                continue
-            conn.execute("UPDATE documents SET status='duplicate', dup_of=?, updated_at=? WHERE id=?",
-                         (keep["id"], now_ist().isoformat(timespec="seconds"), d["id"]))
-            if d["event_id"] and keep["event_id"] and d["event_id"] != keep["event_id"]:
-                mark_copy(conn, d["event_id"], keep["event_id"])
-            out["doc_twins"] += 1
+    # one company's documents of the same file each read (or a duplicate still holding its own read): one read
+    from .documents import fold_twins
+    out["doc_twins"] += fold_twins(conn)["folded"]
     conn.commit()
     return out
 

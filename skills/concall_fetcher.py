@@ -94,7 +94,10 @@ def _tracker_read(path: Path) -> bool:
         return False
     try:
         con = sqlite3.connect(f"file:{db}?mode=ro", uri=True, timeout=5)
-        row = con.execute("SELECT status FROM documents WHERE path=?", (str(path.relative_to(PROJECT_ROOT)),)).fetchone()
+        row = con.execute(          # a duplicate of a document that was read counts as read (as transcripts.inventory)
+            "SELECT CASE WHEN d.status='duplicate' AND k.status='extracted' THEN 'extracted' ELSE d.status END "
+            "FROM documents d LEFT JOIN documents k ON k.id = d.dup_of WHERE d.path=?",
+            (str(path.relative_to(PROJECT_ROOT)),)).fetchone()
         con.close()
         return bool(row and row[0] == "extracted")
     except Exception:
