@@ -511,6 +511,11 @@ def _tick(push: bool, force: bool) -> list[str]:
             ran.append(f"zones:{res.get('stocks', 0)}" + (f", {res['situations']} to decide" if res.get("situations") else "")
                        + (f", {res['ai']} AI" if res.get("ai") else ""))
 
+    if settings.get("thesis", {}).get("enabled", True):      # thesis analyst, shadow mode: tables only, read by pm
+        res = thesis_job()
+        if res and res.get("evaluated"):
+            ran.append(f"thesis:{res['evaluated']} checked, {res.get('changed', 0)} changed")
+
     res = ledger_job()
     if res and (res.get("swing_new") or res.get("scored")):
         ran.append(f"ledger:{res.get('swing_new', 0)} new, {res.get('scored', 0)} scored")
@@ -597,6 +602,14 @@ def ledger_job(force: bool = False):
     from . import ledger
     return _run("ledger", lambda conn: ledger.run(conn, force=force),
                 record=lambda r: bool(r) and bool(r.get("swing_new") or r.get("scored")))
+
+
+def thesis_job(force: bool = False):
+    """The thesis analyst (thesis.py): every stock once a trading day, else only those with new records; open
+    challenges answered. Rules; gpt-4.1 only to phrase a state change."""
+    from . import thesis
+    return _run("thesis", lambda conn: thesis.run(conn, load_settings(), force=force),
+                record=lambda r: bool(r) and bool(r.get("changed") or r.get("answered")))
 
 
 def pm_job(force: bool = False):

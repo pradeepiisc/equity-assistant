@@ -356,6 +356,10 @@ def memo_extras(memo: dict, est: dict, close: float | None) -> dict:
 
 def stale(conn: sqlite3.Connection, sid: str, settings: dict) -> str | None:
     """Why the latest memo is out of date (None when it is current)."""
+    from .db import kv_get
+    req = kv_get(conn, f"valuation_stale:{sid}")          # a re-underwriting request (thesis.answer); write_memo clears it
+    if req:
+        return f"requested: {req.get('why') if isinstance(req, dict) else req}"
     r = conn.execute("SELECT created_at FROM valuations WHERE sid=? ORDER BY id DESC LIMIT 1", (sid,)).fetchone()
     if not r:
         return "no memo yet"

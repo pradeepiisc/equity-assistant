@@ -91,7 +91,7 @@ the movers' reasons, a PIB release's companies, a company profile; while an even
 llm_calls, results_reviews, financials_q, order_book_history, orders, guidance, doc_facts, company_notes,
 company_view, valuations, company_profiles, policy_releases, live_quotes (15-minute readings, 30 days), live_bars (the same readings kept for good, bars.py), zone_signals
 (each stock's zone, rule and AI verdict per day), proposals and outcomes (ledger.py), decisions, pm_days, pm_bands and
-pm_surveillance (pm.py), kv. Raw exchange files, PDFs, page-text and LLM caches
+pm_surveillance (pm.py), thesis_state, thesis_history and challenges (thesis.py), kv. Raw exchange files, PDFs, page-text and LLM caches
 sit beside it under `data/tracker/` and `data/companies/<folder>/filings/`.
 
 ## Cards that list many companies
@@ -127,3 +127,39 @@ decision re-words the reasons, and a sentence with a figure not in its rule text
 buys, adds, reductions and exits go to the ledger as agent `pm`; one the PM takes back before it is scored is withdrawn.
 Shadow mode (`pm.mode`): tables only, no events or alerts. `python -m tracker.pm today | day YYYY-MM-DD`; the tick runs
 it after the ledger (`pm_job`); tests: `python -m unittest tests.test_pm`.
+
+## Thesis analyst (thesis.py)
+
+One state per held or watched stock: `intact`, `weakening`, `broken` or `unknown`, by rules, from what the tracker
+already holds. Weakening flags, each with the row ids behind it:
+- F1: the latest results review is `behind`.
+- F2: the latest quarter's PAT is down 10%+ YoY.
+- F3: under 60% of 3+ checked commitments were kept.
+- F4: the order book is down 10%+ in a year, unless the last 90 days' order wins are 10%+ of the book.
+- F5: a company-view trigger was missed.
+- F6: bad news in 90 days: a resignation, a pledge, high-severity litigation, the exit of a 2%+ holder, promoters down
+  2+ pp, a promoter's bulk / block sale, or a credit downgrade.
+- F7: a story-test trigger fired (watch.py; its commitments kind is left to F3).
+- F8: 5 of the last 10 closes were under bear × 0.95.
+- F9: 10 of the last 20 closes were under the 200-DMA, with a 40-session return 10+ points under the median tracked
+  stock.
+
+F8 / F9 count once together. Once on, they hold until 10 of 20 closes are back over the 200-DMA and the 40-session
+return is at or above the median.
+
+A thesis is broken on any of: 3+ flags; the last two results behind with PAT down 25%+; a pledge and promoter selling
+within 90 days. It stays broken until a repair signal arrives after the break: the price recovered; results ahead or
+PAT +15%; order wins 10%+ of the book; guidance raised; or a view trigger done. It then goes to weakening, never
+straight to intact.
+
+Every stock is checked once a trading day, after watch.py saves the levels. In between, a stock with a new event,
+review, commitment check, order book, order, guidance or view is checked again. gpt-4.1 writes one or two sentences
+only when a state changes (`thesis.ai_per_day`), and these are number-checked against the rule lines.
+
+`challenges` is the channel between agents. `thesis.challenge(from_agent, sid, claim, proposal_id)` opens one; the
+analyst re-runs the check, then either confirms or re-underwrites. Re-underwriting writes kv `valuation_stale:<sid>`,
+which `valuation.stale()` honours. `thesis.for_zone()` gives zones a one-line read; it is not wired into the zone
+prompt yet.
+
+Shadow mode: tables only. pm.py reads `thesis_state`. `python -m tracker.thesis show [SID] | run | challenge | answer
+| close`; the tick runs `thesis_job` before the ledger. Tests: `python -m unittest tests.test_thesis`.
