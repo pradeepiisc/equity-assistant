@@ -90,7 +90,8 @@ the movers' reasons, a PIB release's companies, a company profile; while an even
 `data/tracker/tracker.db` (git-ignored): stocks, holdings, prices, technicals, feed_items, events, alerts, documents,
 llm_calls, results_reviews, financials_q, order_book_history, orders, guidance, doc_facts, company_notes,
 company_view, valuations, company_profiles, policy_releases, live_quotes (15-minute readings, 30 days), zone_signals
-(each stock's zone, rule and AI verdict per day), kv. Raw exchange files, PDFs, page-text and LLM caches
+(each stock's zone, rule and AI verdict per day), proposals and outcomes (ledger.py), decisions, pm_days, pm_bands and
+pm_surveillance (pm.py), kv. Raw exchange files, PDFs, page-text and LLM caches
 sit beside it under `data/tracker/` and `data/companies/<folder>/filings/`.
 
 ## Cards that list many companies
@@ -107,3 +108,22 @@ against the median of the tracked stocks; a swing GTT first has to fill (the low
 also carries the plan's own exit. A swing buy is `acted` only when it was recorded with `python -m swing.live bought` —
 until the orders are automated (Jan 2027) the plan alone buys nothing in the swing book, and a call only watched is
 still scored. No model. `python -m tracker.ledger scorecard | list | run`; the tick runs it (`ledger_job`).
+
+## Portfolio manager (pm.py)
+
+One decision per stock and book (`swing` — the ₹5 lakh book — or `long` — the long-term holdings and watchlist) for the
+session you act in: today while the market is open, else the next session. Inputs: the swing GTTs of the evening plan
+for that session and the plan's book (free slots, cash usable T+2, recorded positions), each stock's zone call at the
+last close and during the session (the later verdict wins; one the close takes back becomes `hold`), holdings, exits,
+events, prices and `thesis_state` when that table exists (missing or `unknown` = no opinion). Each call stands in its
+own book: a GTT is skipped only on bad news (a zone Exit, a broken thesis); a GTT that zones also says Add more / Buy
+to goes first for a slot; at most `free` GTTs within the usable cash. Long-term sizes: Add more a quarter of the shares
+held, Reduce a third, Book profits half, Exit all, a watched stock's Buy ₹50k. The risk officer blocks a buy or an add —
+never a sale — and names the rule: results due within 2 sessions, a pledge (30 days) or an auditor's resignation (90),
+ASM / GSM, a price band ≤ 5% or trade-to-trade, a circuit hit in 5 sessions, an SME in the swing book, a buy over 2% of
+the median turnover (or a median under ₹50 lakh), one stock over 5% of the portfolio, a broken thesis. The price bands
+(NSE `sec_list.csv`) and ASM / GSM lists are read once a day. Rules decide; one gpt-4.1 call per pass that changed a
+decision re-words the reasons, and a sentence with a figure not in its rule text keeps the rule text. Recommended
+buys, adds, reductions and exits go to the ledger as agent `pm`; one the PM takes back before it is scored is withdrawn.
+Shadow mode (`pm.mode`): tables only, no events or alerts. `python -m tracker.pm today | day YYYY-MM-DD`; the tick runs
+it after the ledger (`pm_job`); tests: `python -m unittest tests.test_pm`.

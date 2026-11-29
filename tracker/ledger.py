@@ -227,7 +227,7 @@ def _score_one(conn, px: _Prices, p: sqlite3.Row, done: set[int]) -> int:
     down = p["side"] in DOWN
     scored_on = now_ist().isoformat(timespec="seconds")
     filled, fill_price, trade = 1, p["ref_price"], (None, None)
-    if p["agent"] == "swing":
+    if p["setup"] == SWING_SETUP:                      # a swing GTT, or the PM's decision to place it: the fill decides
         if idx[b] != d:
             return 0                                       # plan_for isn't a bar (holiday): wait for the real session
         bar = df.iloc[b]
@@ -261,7 +261,7 @@ def _score_one(conn, px: _Prices, p: sqlite3.Row, done: set[int]) -> int:
                       round(100 * adv, 3), hit, None if mkt is None else round(100 * (ret - mkt), 3),
                       None if trade[0] is None else round(100 * trade[0], 3), trade[1]))
         wrote += 1
-    if filled and p["agent"] == "swing" and trade[0] is not None:       # the plan's exit is known: keep it on all rows
+    if filled and p["setup"] == SWING_SETUP and trade[0] is not None:       # the plan's exit is known: keep it on all rows
         conn.execute("UPDATE outcomes SET trade_ret_pct=?, trade_why=? WHERE proposal_id=?",
                      (round(100 * trade[0], 3), trade[1], p["id"]))
     got = {r[0] for r in conn.execute("SELECT horizon FROM outcomes WHERE proposal_id=?", (p["id"],))}
@@ -301,10 +301,10 @@ def scorecard(conn: sqlite3.Connection) -> list[dict]:
         "o.trade_ret_pct FROM proposals p JOIN outcomes o ON o.proposal_id = p.id").fetchall()
     groups: dict[tuple, list] = {}
     for r in rows:
-        groups.setdefault((r["agent"], r["setup"] if r["agent"] == "swing" else "all", r["side"], r["horizon"]), []).append(r)
-    total = {(r["agent"], r["setup"] if r["agent"] == "swing" else "all", r["side"]): 0 for r in rows}
-    for r in conn.execute("SELECT agent, setup, side, COUNT(*) n FROM proposals GROUP BY 1,2,3"):
-        total[(r["agent"], r["setup"] if r["agent"] == "swing" else "all", r["side"])] = r["n"]
+        groups.setdefault((r["agent"], r["setup"] if r["setup"] == SWING_SETUP else "all", r["side"], r["horizon"]), []).append(r)
+    total = {(r["agent"], r["setup"] if r["setup"] == SWING_SETUP else "all", r["side"]): 0 for r in rows}
+    for r in conn.execute("SELECT agent, setup, side, COUNT(*) n FROM proposals WHERE status != 'withdrawn' GROUP BY 1,2,3"):
+        total[(r["agent"], r["setup"] if r["setup"] == SWING_SETUP else "all", r["side"])] = r["n"]
     out = []
     for (agent, setup, side, h), rs in sorted(groups.items()):
         f = [r for r in rs if r["filled"]]

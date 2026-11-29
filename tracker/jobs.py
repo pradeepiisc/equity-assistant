@@ -515,6 +515,11 @@ def _tick(push: bool, force: bool) -> list[str]:
     if res and (res.get("swing_new") or res.get("scored")):
         ran.append(f"ledger:{res.get('swing_new', 0)} new, {res.get('scored', 0)} scored")
 
+    if settings.get("pm", {}).get("enabled", True):          # portfolio manager, shadow mode: tables only, no alerts
+        res = pm_job()
+        if res and res.get("new"):
+            ran.append(f"pm:{res['new']} new for {res.get('d')}")
+
     alerts_job(push=push)
 
     # BSE-only fallback and documents last, so neither delays the alerts above; their events alert right after
@@ -592,6 +597,14 @@ def ledger_job(force: bool = False):
     from . import ledger
     return _run("ledger", lambda conn: ledger.run(conn, force=force),
                 record=lambda r: bool(r) and bool(r.get("swing_new") or r.get("scored")))
+
+
+def pm_job(force: bool = False):
+    """The portfolio manager (pm.py): one decision per stock and book for the session you act in, from the ledger's
+    proposals, the swing book and the risk vetoes. Rules only, unless a decision changed (then one phrasing call)."""
+    from . import pm
+    return _run("pm", lambda conn: pm.run(conn, load_settings(), force=force),
+                record=lambda r: bool(r) and bool(r.get("new")))
 
 
 def policy_every(settings: dict) -> int:
