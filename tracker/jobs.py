@@ -740,6 +740,8 @@ def status():
               "| BSE", one("SELECT COUNT(*) FROM trading_days WHERE exch='BSE' AND rows>0"),
               "| latest", one("SELECT MAX(d) FROM trading_days WHERE rows>0"))
         print("Price rows   :", one("SELECT COUNT(*) FROM prices"))
+        from . import bars
+        print("Live bars    :", bars.summary(conn))
         print("Live since   :", kv_get(conn, "live_since"))
         for r in conn.execute("SELECT kind, COUNT(*) n, SUM(backfill=0) live FROM events GROUP BY kind"):
             print(f"Events       : {r['kind']:<13} {r['n']:>6}  (live {r['live']})")

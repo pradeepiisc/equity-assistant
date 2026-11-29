@@ -89,7 +89,7 @@ the movers' reasons, a PIB release's companies, a company profile; while an even
 
 `data/tracker/tracker.db` (git-ignored): stocks, holdings, prices, technicals, feed_items, events, alerts, documents,
 llm_calls, results_reviews, financials_q, order_book_history, orders, guidance, doc_facts, company_notes,
-company_view, valuations, company_profiles, policy_releases, live_quotes (15-minute readings, 30 days), zone_signals
+company_view, valuations, company_profiles, policy_releases, live_quotes (15-minute readings, 30 days), live_bars (the same readings kept for good, bars.py), zone_signals
 (each stock's zone, rule and AI verdict per day), proposals and outcomes (ledger.py), decisions, pm_days, pm_bands and
 pm_surveillance (pm.py), kv. Raw exchange files, PDFs, page-text and LLM caches
 sit beside it under `data/tracker/` and `data/companies/<folder>/filings/`.

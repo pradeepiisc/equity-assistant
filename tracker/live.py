@@ -11,7 +11,7 @@ Intraday prices every 15 minutes in market hours, for every held and watched sto
 Main-board stocks come without the day's high and low, so the tracker keeps the lowest and highest price it has
 seen today (its own 15-minute readings): their range is a little narrower than the exchange's. The evening
 bhavcopy (prices.py) stays the official record; nothing here touches the prices table. Readings older than 30 days
-are dropped.
+are dropped from live_quotes; bars.py has copied each one into live_bars, which is kept for good.
 """
 from __future__ import annotations
 
@@ -229,6 +229,8 @@ def fetch(conn: sqlite3.Connection, http: Http, settings: dict) -> dict:
     kv_set(conn, "live_market", market)
     if out["nse"] + out["sme"] + out["bse"]:
         kv_set(conn, "live_fetched_at", ts)
+    from . import bars          # the permanent copy, before the purge
+    bars.capture(conn, ts)
     conn.execute("DELETE FROM live_quotes WHERE d < ?", ((now - timedelta(days=30)).date().isoformat(),))
     out["market"] = {k: v for k, v in market.items() if k.endswith("_pct") or k in INDICES.values()}
     if not out["errors"]:
