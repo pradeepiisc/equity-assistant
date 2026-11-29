@@ -8,11 +8,15 @@ One financial model per company — the source behind the Companies table, the s
   • The company's own operating KPIs per quarter (beds, rooms, capacity, utilisation …) from the concall
     insights the research workflow extracted (data/companies/<folder>/insights/insights_values.json).
   • Estimates for the next two years, period by period: from the valuation memo when there is one
-    (valuation.py — the analyst prompt), else a transparent rule: revenue from guidance → order book →
-    trend, the guided or current margin, PAT at the trailing EBITDA→PAT conversion, EPS on the current
-    share count, spread over periods by the company's own seasonality.
-  • Bear / base / bull prices: next-fiscal-year EPS × a P/E from the stock's own P/E history and its
-    sector's current P/E (or the memo's justified multiple).
+    (valuation.py — the analyst prompt), else a transparent rule: revenue from guidance (discounted by how often
+    the company kept its word) → order book at the company's own billing pace (revenue in the year after each
+    order-book date ÷ that book — not the period it states) → trend, the guided or current margin, PAT at the
+    trailing EBITDA→PAT conversion, EPS on the current share count, spread over periods by the company's own
+    seasonality.
+  • Bear / base / bull prices: next-fiscal-year EPS × the P/E the scorecard (pe.py) gives the kind of business
+    and its growth, margins, ROCE, order inflow, delivery record and balance sheet. Without a trigger (orders
+    slowing, promises missed or margins falling, with the chart turning down) the base keeps today's P/E inside
+    the scorecard's bear–bull range.
 
 No LLM here: everything is recomputed from stored data on each request.
 """
@@ -414,6 +418,70 @@ def order_book_by_period(conn: sqlite3.Connection, sid: str, half: bool) -> dict
     return out
 
 
+def book_pace(conn: sqlite3.Connection, sid: str, h: dict) -> dict:
+    """How fast the company turns its order book into revenue, from its own history: revenue billed in the year after
+    each order-book date ÷ that book (the median of the latest four readings). BHEL bills ~18% of its book a year
+    whatever execution period it states. Also the book-to-bill over about a year (orders won ÷ revenue billed:
+    ≥ 1 means the book is being refilled) and the book's growth over two years (young orders bill more as they
+    mature, so a fast-grown book's pace may step up the next year)."""
+    from . import metrics
+
+    per = h["per_year"]
+    acts = [p for p in h["periods"] if p["sales"] is not None]
+    pts = [p for p in metrics.ob_points(conn, [sid]).get(sid, []) if p["value_cr"] and p["value_cr"] > 0]
+    out = {"n": 0, "obs": [], "rate": None, "step": 1.0, "b2b": None, "book": pts[-1]["value_cr"] if pts else None,
+           "as_of": str(pts[-1]["as_of"])[:10] if pts else None}
+    if not pts:
+        return out
+    obs = []
+    for p in pts:
+        as_of = str(p["as_of"])[:10]
+        nxt = [q for q in acts if str(q["end"])[:10] > as_of][:per]
+        if len(nxt) < per or (date.fromisoformat(str(nxt[0]["end"])[:10]) - date.fromisoformat(as_of)).days > (200 if h["half"] else 110):
+            continue                      # the year after the book date isn't fully reported (or starts after a gap)
+        billed = sum(q["sales"] for q in nxt)
+        if 0.03 <= billed / p["value_cr"] <= 2.0:
+            obs.append({"as_of": as_of, "book": round(p["value_cr"]), "billed": round(billed), "rate": round(billed / p["value_cr"], 3)})
+    out["n"], out["obs"] = len(obs), obs[-4:]
+    if len(obs) >= 2:
+        out["rate"] = round(statistics.median(o["rate"] for o in obs[-4:]), 3)
+    last = pts[-1]
+    d1 = date.fromisoformat(str(last["as_of"])[:10])
+    age = lambda p: (d1 - date.fromisoformat(str(p["as_of"])[:10])).days
+    prev = [p for p in pts[:-1] if 240 <= age(p) <= 490]
+    if prev:
+        p0 = prev[-1]
+        a0 = str(p0["as_of"])[:10]
+        billed = sum(q["sales"] for q in acts if a0 < str(q["end"])[:10] <= str(last["as_of"])[:10])
+        if billed > 0:
+            out["b2b"] = round((last["value_cr"] - p0["value_cr"] + billed) / billed, 2)
+            out["b2b_since"] = a0
+    old = [p for p in pts if 600 <= age(p) <= 900]
+    if old and out["rate"]:
+        g2 = last["value_cr"] / old[-1]["value_cr"] - 1
+        out["book_growth_2y_pct"] = round(g2 * 100)
+        out["step"] = 1.25 if g2 >= 0.5 else 1.10 if g2 >= 0.25 else 1.0
+    return out
+
+
+GOOD_CHECKS = {"delivered", "exceeded", "ahead", "on_track", "on track", "in_line"}
+
+
+def delivery_record(conn: sqlite3.Connection, sid: str) -> tuple[float | None, int]:
+    """Share of the concall commitments later checked that were kept (partly = half), and how many were checked."""
+    good = bad = 0.0
+    for r in conn.execute("SELECT status FROM commitment_checks WHERE sid=?", (sid,)):
+        st = (r["status"] or "").strip().lower()
+        if st in GOOD_CHECKS:
+            good += 1
+        elif st in ("missed", "behind"):
+            bad += 1
+        elif st == "partly":
+            good, bad = good + 0.5, bad + 0.5
+    n = good + bad
+    return (round(good / n, 2), int(n)) if n else (None, 0)
+
+
 # ── estimates ───────────────────────────────────────────────────────────────
 
 def _mid(g: dict | None) -> float | None:
@@ -500,37 +568,59 @@ def estimates(conn: sqlite3.Connection, s, h: dict, settings: dict) -> dict:
     fyg = fy_guidance(conn, s["sid"])
     notes: list[str] = []
     base_prev = fy_sales(fy_cur - 1) or ttm_sales
+    hit, hit_n = delivery_record(conn, s["sid"])
+
+    def kept(val, prior, why):
+        # a company that has kept fewer than 80% of its checked commitments gets that share of the growth it guides
+        if val is not None and prior and val > prior and hit is not None and hit_n >= 4 and hit < 0.8:
+            return prior + (val - prior) * hit, why + f", growth discounted to the {hit:.0%} of past commitments kept"
+        return val, why
 
     def guided_revenue(fy, prior):
         g = (fyg.get("revenue") or {}).get(fy)
         if g and (g.get("unit") in ("cr", None)) and _mid(g) and (not prior or 0.5 <= _mid(g) / prior <= 2.5):
-            return _mid(g), f"guided revenue ₹{_mid(g):,.0f} Cr for FY{fy % 100:02d}"
+            return kept(_mid(g), prior, f"guided revenue ₹{_mid(g):,.0f} Cr for FY{fy % 100:02d}")
         g = (fyg.get("revenue_growth") or {}).get(fy)
         if g and _mid(g) is not None and prior and -50 < _mid(g) < 300:
-            return prior * (1 + _mid(g) / 100), f"guided {_mid(g):g}% growth for FY{fy % 100:02d}"
+            return kept(prior * (1 + _mid(g) / 100), prior, f"guided {_mid(g):g}% growth for FY{fy % 100:02d}")
         return None, None
 
-    pts = metrics.ob_points(conn, [s["sid"]]).get(s["sid"], [])
-    book = pts[-1]["value_cr"] if pts else None
+    pace = book_pace(conn, s["sid"], h)
+    book = pace["book"]
     ex = conn.execute("SELECT value FROM doc_facts WHERE sid=? AND section='execution' AND verified >= 0.5 "
                       "ORDER BY id DESC LIMIT 1", (s["sid"],)).fetchone()
-    months = ex["value"] if ex and ex["value"] and 3 <= ex["value"] <= 120 else settings["score"]["default_execution_months"]
-    book_yearly = book / max(1.0, months / 12) if book else None
+    default_months = settings["score"]["default_execution_months"]
+    months = ex["value"] if ex and ex["value"] and 3 <= ex["value"] <= 120 else default_months
+    stated = bool(ex and ex["value"] == months)
+    if book and pace["rate"]:
+        book_yearly = book * pace["rate"]                  # what it actually bills from a book, a year
+        pace_note = f"billed at its own pace of {pace['rate']:.0%} of the book a year ({pace['n']} readings)"
+    else:
+        book_yearly = book / max(1.0, months / 12) if book else None
+        if book_yearly and ttm_sales and book_yearly > 2.5 * ttm_sales and months != default_months:
+            months, stated = default_months, False         # a stated period that would mean > 2.5× revenue a year
+            book_yearly = book / max(1.0, months / 12)
+        pace_note = f"over {months:g} months ({'stated' if stated else 'assumed'}; no billing history yet)"
     order_driven = bool(book and ttm_sales and book / ttm_sales >= 0.5)
 
     def trend_growth():
         return max(-20.0, min(50.0, trend if trend is not None else 10.0))
 
+    reported = sum(by[(fy_cur, i)]["sales"] for i in range(1, per + 1) if (fy_cur, i) in by)
+    left = per - sum(1 for i in range(1, per + 1) if (fy_cur, i) in by)
     cur, why = guided_revenue(fy_cur, base_prev)
+    if cur is not None and order_driven and pace["rate"] and left:
+        lim = (reported + book_yearly * left / per) * 1.3
+        if cur > lim:
+            cur, why = lim, why + f"; held to 1.3× what the order book bills at its own pace (₹{lim:,.0f} Cr)"
     if cur is None and order_driven:
-        reported = sum(by[(fy_cur, i)]["sales"] for i in range(1, per + 1) if (fy_cur, i) in by)
-        left = per - sum(1 for i in range(1, per + 1) if (fy_cur, i) in by)
         cur = reported + book_yearly * left / per
         cur = max(cur, base_prev * (1 + min(trend_growth(), 0) / 100))
-        stated = bool(ex and ex["value"] == months)
-        # an assumed execution period can't drive growth far beyond the company's own trend
-        cap = 1.7 if stated else 1 + max(0.15, min(0.40, (trend or 0) / 100 + 0.10))
-        why = f"order book ₹{book:,.0f} Cr over {months:g} months ({'stated' if stated else 'assumed'})"
+        # an assumed execution period can't drive growth far beyond the company's own trend; a measured pace may
+        # run up to 15 points above it
+        cap = (1 + max(0.15, min(0.60, (trend or 0) / 100 + 0.15))) if pace["rate"] else \
+            (1.7 if stated else 1 + max(0.15, min(0.40, (trend or 0) / 100 + 0.10)))
+        why = f"order book ₹{book:,.0f} Cr {pace_note}"
         if cur > base_prev * cap:
             cur = base_prev * cap
             why += f", capped at {cap - 1:+.0%} growth"
@@ -540,10 +630,26 @@ def estimates(conn: sqlite3.Connection, s, h: dict, settings: dict) -> dict:
     notes.append(f"FY{fy_cur % 100:02d}E revenue: {why}")
 
     nxt, why = guided_revenue(fy_cur + 1, cur)
+    nxt_book = None                               # next year's revenue at the book's own pace, before the growth cap
+    b2b_use = max(0.8, min(1.3, pace["b2b"] if pace["b2b"] is not None else 1.0))
+    if order_driven and pace["rate"]:
+        nxt_book = pace["rate"] * pace["step"] * (book + (b2b_use - 1) * cur)
+    if nxt is not None and nxt_book and nxt > nxt_book * 1.3:
+        nxt, why = nxt_book * 1.3, why + f"; held to 1.3× what the order book bills at its own pace (₹{nxt_book * 1.3:,.0f} Cr)"
     if nxt is None:
         g = (cur / base_prev - 1) * 100 if base_prev else trend_growth()
         g = max(-10.0, min(35.0, g * 0.75))
-        if order_driven and book_yearly and book_yearly > cur * (1 + g / 100):
+        if order_driven and pace["rate"]:
+            # next year's billing: the book refilled at its recent book-to-bill (0.8–1.3×), billed at the company's own
+            # pace (stepped up when a fast-grown book matures); growth no faster than this year's, 20–50%
+            b2b, rate_next = b2b_use, pace["rate"] * pace["step"]
+            g_book = (nxt_book / cur - 1) * 100
+            cap_g = max(20.0, min(50.0, (cur / base_prev - 1) * 100 if base_prev else 20.0))
+            g = max(-10.0, min(cap_g, g_book))
+            why = (f"order book billed at {rate_next:.0%} a year — its own {pace['rate']:.0%}"
+                   + (f" stepped up, the book having grown {pace.get('book_growth_2y_pct')}% in two years" if pace["step"] > 1 else "")
+                   + f" — refilled at {b2b:.1f}× revenue" + (f"; growth held at {cap_g:.0f}%" if g_book > cap_g else ""))
+        elif order_driven and book_yearly and book_yearly > cur * (1 + g / 100):
             stated_ex = bool(ex and ex["value"] == months)
             limit = 40.0 if stated_ex else max(15.0, min(30.0, (trend or 0) + 10))
             g = max(g, min(limit, (book_yearly / cur - 1) * 100))
@@ -564,6 +670,14 @@ def estimates(conn: sqlite3.Connection, s, h: dict, settings: dict) -> dict:
         if abs(opm_ttm - med) > 5:                # a one-off period (exceptional gain or charge) distorts the sum
             notes.append(f"Trailing margin {opm_ttm}% skewed by a one-off period; using the typical {med:.1f}%")
             opm_ttm = round(med, 1)
+    from . import pe as _pe
+    if opm_ttm is not None and _pe.type_of(conn, s, settings)["key"] in _pe.CYCLICAL:
+        hist = [a["opm"] for a in h["annual"][-5:] if a.get("opm") is not None]
+        if len(hist) >= 3 and abs(opm_ttm - statistics.median(hist)) >= 1:
+            mid = statistics.median(hist)
+            notes.append(f"EBITDA margin: a cyclical business — halfway between the trailing {opm_ttm}% and its five-year "
+                         f"median {mid:.1f}%")
+            opm_ttm = round((opm_ttm + mid) / 2, 1)
     # a margin target counts only for the year it names, stepped in from the trailing margin; a target far from
     # where the company is (or in the wrong unit) is left out
     targets = sorted((y, _mid(g)) for y, g in (fyg.get("ebitda_margin") or {}).items()
@@ -646,6 +760,15 @@ def estimates(conn: sqlite3.Connection, s, h: dict, settings: dict) -> dict:
             for p in periods:
                 if p["fy"] > fy_cur:
                     p.update(pnl(p["sales"] * (fy_tot[p["fy"]] / {fy_cur + 1: nxt, fy_cur + 2: yr3}[p["fy"]]), margin.get(p["fy"])))
+        elif nxt_book and new_cur > fy_tot[fy_cur] * 1.01 and base_prev:
+            cap2 = max(20.0, min(50.0, (new_cur / base_prev - 1) * 100))
+            target = min(nxt_book, new_cur * (1 + cap2 / 100))
+            if target > fy_tot[fy_cur + 1] * 1.005:
+                fy_tot[fy_cur + 1], fy_tot[fy_cur + 2] = target, target * (yr3 / nxt)
+                for p in periods:
+                    if p["fy"] > fy_cur:
+                        p.update(pnl(p["sales"] * (fy_tot[p["fy"]] / {fy_cur + 1: nxt, fy_cur + 2: yr3}[p["fy"]]), margin.get(p["fy"])))
+                notes[1] += f" — with this year running {(new_cur / base_prev - 1) * 100:+.0f}%, next year may grow up to {cap2:.0f}%"
         fy_tot[fy_cur] = new_cur
     for p in periods:             # YoY on the final figures (after any rescale)
         prev = by.get((p["fy"] - 1, p["idx"])) or next((q for q in periods if q["fy"] == p["fy"] - 1 and q["idx"] == p["idx"]), None)
@@ -661,7 +784,8 @@ def estimates(conn: sqlite3.Connection, s, h: dict, settings: dict) -> dict:
         prev_a = a
     return {"available": True, "source": "model", "periods": periods, "years": years, "notes": notes,
             "shares_cr": sh, "order_book_cr": book, "execution_months": months, "trend_pct": trend,
-            "opm_ttm": opm_ttm, "conversion": round(conv, 2) if conv is not None else None}
+            "opm_ttm": opm_ttm, "conversion": round(conv, 2) if conv is not None else None,
+            "order_driven": order_driven, "pace": pace, "delivery": {"kept": hit, "checked": hit_n}}
 
 
 # ── P/E and scenarios ───────────────────────────────────────────────────────
@@ -734,51 +858,79 @@ def current_pe(h: dict, close: float | None, shares: float | None = None) -> flo
     return round(pe, 1) if pe and 2 < pe < 300 else None
 
 
-def scenarios(conn: sqlite3.Connection, s, h: dict, est: dict, close: float | None) -> dict:
+def scenarios(conn: sqlite3.Connection, s, h: dict, est: dict, close: float | None, settings: dict | None = None,
+              memo: dict | None = None) -> dict:
+    """Bear / base / bull on the next fiscal year. Base: the estimate's EPS × the P/E from pe.py (today's valuation
+    drifting 30% toward the scorecard). Bear / bull: prices at the back-test's spread around the base; their EPS — that
+    year's growth halved / 1.5×, margin −3 / +2 pts (at most a fifth of the margin) — gives each its P/E."""
+    from . import pe
+    from .config import load_settings
+
     if not est.get("available") or len(est["years"]) < 2:
         return {"available": False}
-    yr = est["years"][1]                       # next fiscal year: 12–24 months out
-    own, sec = pe_band(conn, s, h), sector_pe(conn, s["sector"])
-    sh = est.get("shares_cr")
-    cur = current_pe(h, close, sh)
-    picks = [v for v in (cur, own.get("median"), sec.get("median")) if v]
-    base_pe = statistics.median(picks) if picks else 20.0
-    if cur:                                    # a re-rating within reason of where the market prices it today
-        base_pe = max(cur * 0.8, min(cur * 1.25, base_pe))
-    base_pe = max(6.0, min(80.0, base_pe))
-    bear_pe = max(base_pe * 0.6, min(base_pe * 0.85, own.get("p25") or base_pe * 0.8))
-    bull_pe = min(base_pe * 1.5, max(base_pe * 1.15, own.get("p75") or base_pe * 1.2))
-    if cur:
-        bull_pe = min(bull_pe, cur * 1.6)
+    settings = settings or load_settings()
+    yr0, yr = est["years"][0], est["years"][1]              # this fiscal year and the next (12–24 months out)
+    sh, conv = est.get("shares_cr"), est.get("conversion")
     t_eps = trailing_eps(h, sh)
-    conv = est.get("conversion")
-    named = [k for k, v in (("today's P/E", cur), ("own 3-year P/E", own.get("median")),
-                            (f"sector P/E ({sec.get('n')} peers)", sec.get("median"))) if v]
-    out = {"available": True, "fy": yr["label"], "pe_basis": {"own": own, "sector": sec, "current": cur,
-           "base": ("median of " + ", ".join(named) + (" (within 0.75–1.5× today's)" if cur else "")) if named else "default 20×"}}
-    out["trailing_eps"] = round(t_eps, 2) if t_eps else None
+    out = {"available": True, "fy": yr["label"], "source": "scorecard", "trailing_eps": round(t_eps, 2) if t_eps else None}
     if not yr.get("eps") or yr["eps"] <= 0 or (close and close / yr["eps"] > 150):
         out["available"] = False
         out["why"] = "earnings too small or negative for a P/E valuation"
         return out
-    for name, rev_f, m_d, pe in (("bear", 0.88, -1.5, bear_pe), ("base", 1.0, 0.0, base_pe), ("bull", 1.08, 1.0, bull_pe)):
-        sales = yr["sales"] * rev_f
-        m = (yr["opm"] + m_d) if yr["opm"] is not None else None
+    a = pe.assess(conn, s, h, est, close, settings, memo)
+    g = (yr["sales"] / yr0["sales"] - 1) if yr0.get("sales") and yr.get("sales") else None
+
+    def model_pat(sales, m):
         if m is not None and conv is not None:
-            pat = sales * m / 100 * conv
-        elif yr["pat"] is not None:
-            pat = yr["pat"] * rev_f
+            return sales * m / 100 * conv
+        return yr["pat"] * sales / yr["sales"] if yr.get("pat") is not None and yr.get("sales") else None
+
+    base_pat = model_pat(yr["sales"], yr["opm"])
+    base_eps = yr["eps"]
+    if t_eps and t_eps > 0 and base_eps > 3 * t_eps:
+        base_eps = 3 * t_eps                     # at most three times trailing EPS within two years
+        out.setdefault("notes", []).append("base: EPS capped at 3× trailing")
+    base_price = base_eps * a["base_pe"]
+    for name in ("bear", "base", "bull"):
+        if name == "base":
+            sales, m, eps, price = yr["sales"], yr["opm"], base_eps, base_price
+            d = None
         else:
-            pat = None
-        eps = pat / sh if pat is not None and sh else None
-        if eps is not None and t_eps and t_eps > 0 and eps > 3 * t_eps:
-            eps = 3 * t_eps                    # at most three times trailing EPS within two years
-            out.setdefault("notes", []).append(f"{name}: EPS capped at 3× trailing")
-        price = eps * pe if eps is not None and eps > 0 else None
-        out[name] = {"revenue": round(sales, 1), "margin": round(m, 1) if m is not None else None,
-                     "pat": round(pat, 1) if pat is not None else None, "eps": round(eps, 2) if eps is not None else None,
-                     "pe": round(pe, 1), "price": round(price, 1) if price else None,
-                     "upside_pct": round((price / close - 1) * 100, 1) if price and close else None}
+            if g is not None and g > 0:
+                gg = g / 2 if name == "bear" else g * 1.5
+            else:
+                gg = (g or 0) - 0.10 if name == "bear" else (g or 0) + 0.05
+            sales = yr0["sales"] * (1 + gg) if yr0.get("sales") else yr["sales"] * (0.9 if name == "bear" else 1.08)
+            d = None if yr["opm"] is None else min(3.0 if name == "bear" else 2.0, max(0.5, abs(yr["opm"]) / 5))
+            m = None if d is None else yr["opm"] + (d if name == "bull" else -d)
+            pat = model_pat(sales, m)
+            eps = base_eps * pat / base_pat if pat is not None and base_pat and base_pat > 0 else None
+            eps = eps if eps is not None and eps > 0 else None
+            # the price sits at the back-test's spread around the base; its P/E follows from the case's earnings. A bear
+            # is never above 0.85× today's price (in the back-test 38% of bears set above the price were still broken)
+            price = base_price * (a["bear_x"] if name == "bear" else a["bull_x"])
+            if name == "bear" and close:
+                price = min(price, close * 0.85)
+        mult = round(price / eps, 1) if price and eps else None
+        if name == "base":
+            why = f"{a['now']}: {a['rule']}" + (f" · watch: {'; '.join(a['triggers'])}" if a["triggers"] else "")
+        elif name == "bear":
+            why = (f"growth halves{f', margin −{d:g} pts' if d else ''}; price {a['bear_x']:.2f}× the base, at most 0.85× today's "
+                   f"— about 1 in 5 outcomes fell below this in the back-test" + (" (wider for a cyclical business)" if a["cyclical"] else ""))
+        else:
+            why = (f"growth 1.5×{f', margin +{d:g} pts' if d else ''}; price {a['bull_x']:.2f}× the base — about 1 in 4 "
+                   f"outcomes rose above this in the back-test")
+        out[name] = {"revenue": round(sales, 1) if sales else None, "margin": round(m, 1) if m is not None else None,
+                     "pat": round(eps * sh, 1) if eps is not None and sh else None,
+                     "eps": round(eps, 2) if eps is not None else None, "pe": mult,
+                     "price": round(price, 1) if price else None,
+                     "upside_pct": round((price / close - 1) * 100, 1) if price and close else None, "rationale": why}
+    out["pe_basis"] = {k: a[k] for k in ("type", "scorecard", "today", "hold", "now", "rule", "triggers", "trigger_kinds", "memo",
+                                          "drift", "bear_x", "bull_x", "premiums")} | {
+        "forward": round(close / yr["eps"], 1) if close else None,
+        "inputs": {k: a["inputs"].get(k) for k in ("g", "opm", "trend", "roce", "roce_fwd", "capital_light", "cover", "b2b",
+                                                    "capacity", "hit", "hit_n", "de", "cfo_ebitda", "debtor_days", "phase",
+                                                    "mcap")}}
     return out
 
 
@@ -794,11 +946,9 @@ def build(conn: sqlite3.Connection, s, settings: dict) -> dict:
     memo = valuation.latest(conn, s["sid"])
     if memo and est.get("available"):
         est = valuation.apply(memo, est, h)
-    rule = scenarios(conn, s, h, est, close)
-    sc = valuation.scenarios_from(memo, est, close, rule) if memo else None
-    sc = sc or rule
-    if sc is not rule and rule.get("available"):
-        sc["rule"] = {k: rule.get(k) for k in ("bear", "base", "bull", "pe_basis")}   # the rule-based cases, for comparison
+    sc = scenarios(conn, s, h, est, close, settings, memo)
+    if memo and sc.get("available"):
+        sc.update(valuation.memo_extras(memo, est, close))   # the memo's 3- and 5-year view and its "expensive above"
     return {"sid": s["sid"], "half": h["half"], "per_year": h["per_year"], "basis": h["basis"],
             "periods": h["periods"], "annual": h["annual"], "screener_as_of": h["screener_as_of"],
             "estimates": est, "scenarios": sc, "kpis": kpis(s), "order_book": order_book_by_period(conn, s["sid"], h["half"]),

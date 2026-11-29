@@ -106,5 +106,12 @@ score:                                # Add / Hold / Trim / Exit / Watch — rul
   #   pledge: 1.0
   #   valuation: 0.75
 
+# pe:                                 # the P/E behind bear / base / bull (tracker/pe.py) — defaults in tracker/config.py
+#   overrides:                        # SID: kind of business, when the gpt-4.1 tag is wrong
+#     SUDEEPPHRM: cdmo
+#   types:                            # band per kind: floor (de-rated) · mid (typical) · ceil (re-rated) + normal margin / ROCE
+#     epc: {floor: 8, mid: 14, ceil: 22, opm: 13, roce: 16, book: 3.0}
+#     capital_goods: {floor: 18, mid: 32, ceil: 55, opm: 15, roce: 20, book: 1.5}
+
 # dashboard:
 #   port: 7788

@@ -458,6 +458,12 @@ MIGRATIONS = [  # columns added after a table first shipped (ALTER is a no-op er
     "CREATE TABLE IF NOT EXISTS valuations (id INTEGER PRIMARY KEY AUTOINCREMENT, sid TEXT NOT NULL, created_at TEXT, "
     "model TEXT, inputs_hash TEXT, memo TEXT)",                           # valuation.py: the analyst-prompt memo
     "CREATE INDEX IF NOT EXISTS ix_valuations_sid ON valuations(sid, id)",
+    "CREATE TABLE IF NOT EXISTS pe_types (sid TEXT PRIMARY KEY, type TEXT, recurring_pct REAL, order_driven INTEGER, "
+    "tailwind TEXT, tailwind_why TEXT, reason TEXT, model TEXT, inputs_hash TEXT, created_at TEXT)",   # pe.py: kind of business
+    "ALTER TABLE pe_types ADD COLUMN segments TEXT",       # json: up to three segments and their profit share now / in ~3 years
+    "CREATE TABLE IF NOT EXISTS scenario_history (sid TEXT NOT NULL, d TEXT NOT NULL, close REAL, bear REAL, base REAL, "
+    "bull REAL, base_pe REAL, eps REAL, fy TEXT, anchor_d TEXT, rule TEXT, triggers TEXT, PRIMARY KEY (sid, d))",
+    # watch.py: one row a trading day; anchor_d = the day the current estimate (EPS) was set, whose levels alerts use
     "CREATE TABLE IF NOT EXISTS exits (sid TEXT NOT NULL, account TEXT NOT NULL, exited_on TEXT NOT NULL, "
     "quantity REAL, avg_price REAL, PRIMARY KEY (sid, account, exited_on))",   # a stock that left every account
     "ALTER TABLE stocks ADD COLUMN exited_on TEXT",        # latest exit (kept on the watchlist for a year)

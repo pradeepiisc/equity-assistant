@@ -72,7 +72,7 @@ def quarterly(conn: sqlite3.Connection, s) -> dict:
         srcs = sorted({p["source"].split(" (")[0] for p in ps[-h["per_year"]:] if p["source"]})
         return {"source": " + ".join(srcs), "labels": [p["label"] for p in ps], "sales": [p["sales"] for p in ps],
                 "eps": [p["eps"] for p in ps], "pat": [p["pat"] for p in ps], "opm": [p["opm"] for p in ps],
-                "n": h["per_year"], "latest": ps[-1]["label"]}
+                "n": h["per_year"], "latest": ps[-1]["label"], "pace": model.book_pace(conn, s["sid"], h)}
     for basis in ("consolidated", "standalone"):
         rows = conn.execute("SELECT * FROM financials_q WHERE sid=? AND basis=? AND months=3 ORDER BY period_end",
                             (s["sid"], basis)).fetchall()
@@ -186,9 +186,12 @@ def forward(conn: sqlite3.Connection, s, settings: dict, pts: list[dict], q: dic
         if book / max(1.0, months / 12) > 2.5 * rev_ttm and months != default:
             months, how = default, f" (assumed; the stated {ex['value']:g} months would mean >2.5× revenue a year)"
         yearly = book / max(1.0, months / 12)
+        note = f"₹{book:,.0f} Cr book over {months:g} months{how}"
+        rate = (q.get("pace") or {}).get("rate")
+        if rate:                       # what the company has actually billed from its book, a year
+            yearly, note = book * rate, f"₹{book:,.0f} Cr book billed at its own pace of {rate:.0%} a year"
         if book / rev_ttm >= 0.5:      # order-driven business: next 12 months ≈ what the book will execute
-            options.append({"basis": "order_book", "value": round(max(yearly, 0.0), 1), "fy": None,
-                            "note": f"₹{book:,.0f} Cr book over {months:g} months{how}"})
+            options.append({"basis": "order_book", "value": round(max(yearly, 0.0), 1), "fy": None, "note": note})
     sales = q.get("sales") or []
     n = q.get("n", 4)
     t0, t1 = _ttm(sales[:-n], n) if len(sales) >= 2 * n else None, _ttm(sales, n)

@@ -61,19 +61,38 @@ the stock's **Financials & estimates** tab) for the model:
   any gap. NSE's per-company results lists fill each held / watched company's last nine quarters once
   (integrated filings from 2025, the older format before; `financials.backfill_history`).
 - **Estimates**: from the valuation memo when there is one, else a rule — revenue from full-year
-  guidance (a quarter's or a half's target, or one beyond 2.5× last year, is not used), else the order
-  book over its execution period (an assumed period can't drive growth beyond the company's trend
-  + 10 pts), else the trend; the rest of the current year never below the year-to-date run-rate; a
+  guidance (a quarter's or a half's target, or one beyond 2.5× last year, is not used; a company that kept
+  fewer than 80% of its checked commitments gets that share of the growth it guides; for an order-book
+  company at most 1.3× what its book bills), else the order book at the company's **own billing pace** —
+  revenue in the year after each order-book date ÷ that book, the median of the last four readings
+  (BHEL ~18%), not the period it states; next year the book is refilled at its recent book-to-bill
+  (0.8–1.3×), a book that grew 50%+ in two years bills up to 25% faster as young orders mature, and growth
+  is no faster than this year's (20–50%); a memo's revenue ahead of that pace is ignored — else the trend; the rest of the current year never below the year-to-date run-rate; a
   margin target only for the year it names, stepped in from the typical recent margin (one-off
   periods excluded); PAT at the typical EBITDA→PAT conversion; EPS on the share count that agrees
   with the latest reported PAT ÷ EPS; split over periods by the company's seasonality. EBITDA
   excludes exceptional items; a filing keyed in the wrong unit is dropped.
-- **Bear / base / bull** on next-year EPS × P/E. The base multiple is the median of today's P/E (trailing
-  PAT ÷ shares), the stock's own three-year band and its sector's median among tracked companies,
-  kept within 0.8–1.25× today's; bull at most 1.6× today's; EPS at most 3× trailing within two years;
-  no price when earnings are too small or negative for P/E (banks get EPS but are best read on book
-  value). The memo's multiples are used when it has them (the base within 0.6–2× today's P/E), every
-  price recomputed as EPS × multiple with the EPS of the table.
+- **Bear / base / bull** (since 2026-11-29, calibrated on a back-test) on next-year EPS:
+  - **base P/E** = today's valuation — the multiple the market pays now for the next twelve months' EPS, applied when
+    the valued year is reported — drifting 30% of the way to the scorecard (`pe.drift`). The back-test
+    (`data/tracker/evals/pe-backtest-2026-11-29.md`: the tracker rebuilt as of Aug 2024 – Feb 2025 with only what it knew
+    then, scored on FY26 EPS and 30 Jun 2026 prices) found valuations sticky but pulled ~30% toward fundamentals; capping
+    at the scorecard or de-rating on triggers both did worse;
+  - the **scorecard** (`pe.py`): the kind of business sets the band (`pe.types`; gpt-4.1 tags each company, with up to
+    three segments and their profit share in ~3 years — Sudeep's battery materials, Acutaas's semiconductor chemicals —
+    blending their bands); premiums for growth the year after (worth more above 12% ROCE or on existing capacity),
+    margin vs the type's norm and direction, ROCE, order cover and **order inflow**, capacity being built, recurring
+    revenue, a tailwind confirmed by orders or growth, commitments kept, debt / cash conversion / receivables, size;
+  - **bear / bull** prices at the back-test's spread around the base (0.70× / 1.60×; 0.60× bear for cyclicals): about
+    1 in 5 outcomes fell below the bear and 1 in 4 rose above the bull; their P/E follows from their earnings (growth
+    halved / 1.5×, margin −3 / +2 pts, at most a fifth of the margin);
+  - **triggers** (orders below revenue, commitments missed, margin falling) are shown as "Watch" and alerted, not priced.
+  EPS at most 3× trailing within two years; no price when earnings are too small or negative. A memo written with the
+  scorecard may move its base by ±20%. Cyclical businesses' estimates use a mid-cycle margin (halfway to the 5-year
+  median).
+- **The daily story test** (`watch.py`, after the evening prices): every held / watched company's bear / base / bull is
+  saved in `scenario_history`; an event is raised when a trigger appears, the price closes below its bear (held: high,
+  pushed) or above its bull, or the base moves 15%+.
 - **The valuation memo** (`valuation.py`) runs your analyst prompt — the commitment & pipeline
   tracker, macro & regulatory transmission, the 3- and 5-year matrix, the risk dashboard (section 4,
   allocation, is left out) — over everything the tracker holds for the company, and returns the
@@ -233,7 +252,7 @@ now moves files to the Trash — skipping any the tracker hasn't read — instea
 - **Orders** — by company (orders as % of revenue over 3M / 6M / 1Y, expandable to each order:
   customer, type, value, duration, annual value) or as a chronological feed.
 - **Priorities** — expected revenue for the next twelve months (from guidance, else the order
-  book over its execution period, else the trailing trend), forward EPS and P/E, and a
+  book at the company's own billing pace, else the trailing trend), forward EPS and P/E, and a
   rule-based Add / Hold / Trim / Exit / Watch with its reasons. Weights live in `tracker.yaml`;
   a note with add / reduce / exit overrides the action. Decision support, not an order.
 

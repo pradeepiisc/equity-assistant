@@ -55,6 +55,19 @@ function Cases({ s, compact }) {
   })}</div>`;
 }
 
+// Why the P/E is what it is: the kind of business and its band, today's P/E, the scorecard, the base rule, premiums
+function PeBasis({ s }) {
+  const b = s.pe_basis || {}, ty = b.type || {};
+  const prem = Array.isArray(b.premiums) ? b.premiums : ((b.premiums || {}).base || []);
+  return html`<div class="tiny muted" style="margin:4px 0 10px">
+    <div><b>P/E on ${s.fy || ''} EPS</b> · ${ty.label || ''}${ty.band ? ` (band ${ty.band.join(' · ')})` : ''} · <span title=${ty.reason || ''}>${ty.source || ''}</span>${ty.tailwind_why ? ` · tailwind: ${ty.tailwind_why}` : ''}</div>
+    <div>Today ${b.today != null ? `${b.today}× trailing` : 'no meaningful trailing P/E'}${b.forward != null ? ` (${b.forward}× on ${s.fy} EPS)` : ''} · scorecard ${b.scorecard}× · ${b.rule || ''}${b.memo ? ` · ${b.memo}` : ''}</div>
+    ${b.triggers && b.triggers.length ? html`<div class="down">Watch: ${b.triggers.join(' · ')}</div>` : null}
+    ${prem.length ? html`<div>Scorecard premiums: ${prem.map((p, i) => html`${i ? ' · ' : ''}<span class=${p.pct >= 0 ? 'up' : 'down'}>${p.pct >= 0 ? '+' : ''}${p.pct}%</span> ${p.why}`)}</div>` : null}
+    ${s.expensive_above && s.expensive_above.price ? html`<div>Memo: expensive above ${fmt.price(s.expensive_above.price)}${s.expensive_above.pe ? ` (${s.expensive_above.pe}×)` : ''}</div>` : null}
+  </div>`;
+}
+
 function Signal({ r }) {
   if (r.held) {
     return html`<div><${Action} a=${r.action} small /><div class="tiny muted reason">${r.reasons[0] || ''}</div></div>`;
@@ -154,7 +167,7 @@ export function CompaniesPage({ params, version }) {
               <div class="est-l">${y1.label || ''} ${fmt.cr(y1.sales)} <${Up} v=${y1.sales_yoy} /></div>
               <div class="tiny muted">${y1.eps != null ? `EPS ${y1.eps.toFixed(1)}` : ''} · ${r.est_source === 'memo' ? 'memo' : 'rule'}</div>` : html`<span class="muted">—</span>`}</td>
             <td class="hide-narrow small">${r.ob && r.ob.latest ? html`<${MiniBars} vals=${r.ob.series} /><div>${fmt.cr(r.ob.latest)}${r.ob.book_to_rev ? html` <span class="muted">· ${r.ob.book_to_rev}× rev</span>` : ''}</div>` : html`<span class="muted">—</span>`}</td>
-            <td class="hide-narrow"><${Cases} s=${r.scenarios} />${r.scen_fy ? html`<div class="tiny muted">on ${r.scen_fy} EPS · ${r.scen_source === 'memo' ? 'memo' : 'rule'}</div>` : ''}</td>
+            <td class="hide-narrow"><${Cases} s=${r.scenarios} />${r.scen_fy ? html`<div class="tiny muted">on ${r.scen_fy} EPS · P/E scorecard</div>` : ''}</td>
             <td class="hide-narrow"><${Signal} r=${r} /></td>
             <td class="muted">${open === r.sid ? '▴' : '▾'}</td></tr>
           ${open === r.sid ? html`<tr class="expand"><td colspan="9"><${CompanyDetail} sid=${r.sid} version=${version} />
@@ -280,8 +293,7 @@ function DetailBody({ sid, version }) {
       ${s.three_year && s.three_year.price ? html`<div class="scard"><div class="tiny muted">3-year · ${s.three_year.fy || ''}</div><div class="sprice num">${fmt.price(Math.round(s.three_year.price))} <${Up} v=${s.three_year.upside_pct} /></div><div class="tiny">EPS ${s.three_year.eps} × ${s.three_year.pe}×${s.three_year.market_cap_cr ? ` · mcap ${fmt.cr(s.three_year.market_cap_cr)}` : ''}</div></div>` : null}
       ${s.five_year && s.five_year.price ? html`<div class="scard"><div class="tiny muted">5-year · ${s.five_year.fy || ''}</div><div class="sprice num">${fmt.price(Math.round(s.five_year.price))} <${Up} v=${s.five_year.upside_pct} /></div><div class="tiny">EPS ${s.five_year.eps} × ${s.five_year.pe}×${s.five_year.market_cap_cr ? ` · mcap ${fmt.cr(s.five_year.market_cap_cr)}` : ''}</div></div>` : null}
     </div>
-    <div class="tiny muted" style="margin:4px 0 10px">${s.source === 'memo' ? `Multiples from the memo: ${(s.pe_basis && s.pe_basis.base) || ''}` : `P/E: ${(s.pe_basis && s.pe_basis.base) || ''}${s.pe_basis && s.pe_basis.own && s.pe_basis.own.median ? ` (own ${s.pe_basis.own.p25}–${s.pe_basis.own.p75}, median ${s.pe_basis.own.median})` : ''}${s.pe_basis && s.pe_basis.sector && s.pe_basis.sector.median ? ` · sector median ${s.pe_basis.sector.median} (${s.pe_basis.sector.n} peers)` : ''}`}
-      ${s.expensive_above && s.expensive_above.price ? html` · expensive above ${fmt.price(s.expensive_above.price)}` : ''}</div>` : html`<p class="small muted">No price cases: ${data.per_year && !(e.available) ? 'not enough reported history yet' : 'no EBITDA / EPS line (banks and NBFCs are valued on book value)'}.</p>`}
+    <${PeBasis} s=${s} />` : html`<p class="small muted">No price cases: ${data.per_year && !(e.available) ? 'not enough reported history yet' : 'no EBITDA / EPS line (banks and NBFCs are valued on book value)'}.</p>`}
     <div class="qlabel">${data.half ? 'Half-years' : 'Quarters'} <span class="tiny muted">₹ Cr · shaded = estimate · hover a heading for its source</span></div>
     <${FinTable} cols=${cols} extra=${[...obRow, ...kpis]} label=${data.half ? 'Half-year' : 'Quarter'} />
     <div class="qlabel" style="margin-top:10px">Fiscal years</div>

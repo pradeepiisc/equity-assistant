@@ -81,7 +81,7 @@ const POS = new Set(['cross_dma40_up', 'cross_dma200_up', 'golden_cross', 'phase
   'capacity', 'investor_entry', 'investor_up', 'promoters_up', 'fiis_up', 'diis_up', 'note_target_hit']);
 const NEG = new Set(['cross_dma40_down', 'cross_dma200_down', 'death_cross', 'phase_bearish', 'low_52w', 'pledge_reg31',
   'pledge_reason', 'pledge', 'auditor_resignation', 'kmp_resignation', 'litigation', 'investor_exit', 'investor_down',
-  'promoters_down', 'fiis_down', 'diis_down', 'note_stop_hit']);
+  'promoters_down', 'fiis_down', 'diis_down', 'note_stop_hit', 'below_bear', 'story_trigger']);
 
 export function polarity(e) {
   const t = e.type || '';

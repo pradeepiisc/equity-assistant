@@ -60,6 +60,10 @@ def main(argv: list[str] | None = None) -> int:
     sv2.add_argument("--all", action="store_true", help="every held and watched company, not just stale ones")
     sv2.add_argument("--sid", action="append", help="only these companies (repeatable)")
     sv2.add_argument("--workers", type=int, default=4)
+    spt = sub.add_parser("pe-types", help="tag held / watched companies with their kind of business for the P/E scorecard")
+    spt.add_argument("--all", action="store_true", help="re-tag every held and watched company, not just untagged ones")
+    spt.add_argument("--sid", action="append", help="only these companies (repeatable)")
+    spt.add_argument("--workers", type=int, default=4)
     st2 = sub.add_parser("transcripts", help="old concall transcripts: what has been read, and moving them to the Trash")
     st2.add_argument("--trash", action="store_true", help="move the read ones to the Trash (asks first)")
     sib = sub.add_parser("insights-backfill", help="past filings get what new ones now get: one event per filing, "
@@ -179,6 +183,10 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "valuations":
         from . import valuation
         print(valuation.run_batch(all_=args.all, sids=args.sid, workers=args.workers))
+        return 0
+    if args.cmd == "pe-types":
+        from . import pe
+        print(pe.run_batch(all_=args.all, sids=args.sid, workers=args.workers))
         return 0
     if args.cmd == "transcripts":
         from . import transcripts

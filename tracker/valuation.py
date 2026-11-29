@@ -6,8 +6,10 @@ KPIs, macro / policy facts read from filings, the notes timeline and the investo
 The memo returns the prompt's sections — the commitment & pipeline tracker, macro & regulatory
 transmission, the 3- and 5-year forward matrix, the risk dashboard — plus structured projections for the
 next eight periods and three fiscal years and bear / base / bull multiples. model.py lays the projections
-over its own rule-based estimates (each figure checked for scale) and recomputes every price as EPS ×
-multiple, so the arithmetic on the page is never the model's.
+over its own rule-based estimates (each figure checked for scale, and for an order-book company against the
+book's billing pace) and recomputes every price as EPS × multiple, so the arithmetic on the page is never the
+model's. The multiples come from the P/E scorecard (pe.py), shown to the memo; a memo written with it may move
+the scorecard's base by at most ±20%.
 
 A memo is rewritten when a newer results filing, concall note, order-book figure, guidance or capex fact
 arrives for the company (or after `valuation.max_age_days`).
@@ -16,6 +18,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import sqlite3
 from datetime import datetime, timedelta
 
@@ -57,7 +60,10 @@ Work ONLY from the data below (it is what the investor's tracker holds; say when
 inventing it). The TRACKER BASELINE is mechanical (guidance, else order book, else trend, split by past seasonality):
 challenge it — check every projected period against the latest reported periods, the year-to-date run-rate, the order
 book's execution and stated timing of new capacity; when the run-rate already beats a guidance, say so and project
-from the run-rate. Bear, base and bull must differ in revenue, margin and EPS, not only in the multiple. Money in ₹ crore. Fiscal years end in March ({fy_curr} = Apr {fy_start}–Mar {fy_end}). Section 4 (portfolio
+from the run-rate. Bill an order book at the company's own pace (ORDER-BOOK BILLING PACE), not the execution period it
+states, unless the data shows execution speeding up. Bear, base and bull must differ in revenue, margin and EPS, not only
+in the multiple. For valuation.base.multiple start from the P/E SCORECARD's base and move it at most 20%, only for a fact
+in the data the scorecard misses — name that fact in multiple_rationale. Money in ₹ crore. Fiscal years end in March ({fy_curr} = Apr {fy_start}–Mar {fy_end}). Section 4 (portfolio
 allocation) is out of scope: give valuation levels, not position sizes.
 
 Return ONE JSON object with exactly these keys:
@@ -125,6 +131,26 @@ def context(conn: sqlite3.Connection, s, settings: dict) -> tuple[dict, str]:
                       "ORDER BY as_of DESC LIMIT 6", (s["sid"],)).fetchall()
     if ob:
         parts.append("ORDER BOOK (latest first)\n" + "\n".join(f"- {r['as_of'][:10]}: ₹{r['value_cr']:,.0f} Cr — “{(r['quote'] or '')[:160]}”" for r in ob))
+    pace = est.get("pace") or {}
+    if pace.get("obs"):
+        parts.append("ORDER-BOOK BILLING PACE (revenue billed in the year after each order-book date ÷ that book)\n"
+                     + "\n".join(f"- book ₹{o['book']:,.0f} Cr on {o['as_of']} → ₹{o['billed']:,.0f} Cr billed in the next year "
+                                  f"({o['rate']:.0%})" for o in pace["obs"])
+                     + (f"\nPace used: {pace['rate']:.0%} a year" + (f", stepping up ×{pace['step']:g} next year (book +"
+                        f"{pace.get('book_growth_2y_pct')}% in two years)" if pace.get("step", 1) > 1 else "") if pace.get("rate") else "")
+                     + (f"\nBook-to-bill since {pace.get('b2b_since')}: {pace['b2b']:.2f}× revenue" if pace.get("b2b") is not None else ""))
+    if est.get("available"):
+        from . import model as _model
+        sc = _model.scenarios(conn, s, h, est, s["close"] if "close" in s.keys() else None, settings)
+        b = sc.get("pe_basis") or {}
+        if b:
+            ty = b["type"]
+            parts.append(f"P/E SCORECARD (the tracker's rule; P/E on {sc.get('fy')} EPS)\n"
+                         f"- kind of business: {ty['label']} — band {ty['band'][0]} · {ty['band'][1]} · {ty['band'][2]} ({ty['source']})\n"
+                         f"- base {sc['base']['pe']}× (scorecard {b['scorecard']}×): "
+                         + "; ".join(f"{x['why']} {x['pct']:+d}%" for x in b["premiums"]["base"]) + "\n"
+                         f"- bear {sc['bear']['pe']}× · bull {sc['bull']['pe']}× · today's trailing P/E {b.get('today')}× · "
+                         f"{b.get('forward')}× on the tracker's {sc.get('fy')} EPS\n- rule: {b['rule']}")
     facts = conn.execute("SELECT section, metric, period, value, unit, text, quote FROM doc_facts WHERE sid=? AND verified >= 0.5 "
                          "AND section IN ('execution','order_inflow','capex','tailwind','headwind','policy','interest_rate') "
                          "ORDER BY id DESC LIMIT 30", (s["sid"],)).fetchall()
@@ -222,6 +248,8 @@ def write_memo(conn: sqlite3.Connection, s, settings: dict) -> dict | None:
                 raise
     if not isinstance(out, dict) or not out.get("projections"):
         return None
+    m = re.search(r"- base ([\d.]+)× \(scorecard [\d.]+×\)", prompt)      # the base the memo was shown
+    out["_pe_scorecard"] = float(m.group(1)) if m else None
     conn.execute("INSERT INTO valuations(sid, created_at, model, inputs_hash, memo) VALUES(?,?,?,?,?)",
                  (s["sid"], now_ist().isoformat(timespec="seconds"), client, key,
                   json.dumps(out, ensure_ascii=False)))
@@ -259,11 +287,14 @@ def apply(memo: dict, est: dict, h: dict) -> dict:
     sh, conv = est.get("shares_cr"), est.get("conversion")
     proj = memo.get("projections") or {}
     out = {**est, "source": "memo", "notes": list(est["notes"]), "memo_at": memo.get("_created_at")}
+    paced = bool(est.get("order_driven") and (est.get("pace") or {}).get("rate"))
 
     def lay(row: dict, m: dict) -> dict:
         rev, mg, pat = _num(m.get("revenue_cr")), _num(m.get("ebitda_margin_pct")), _num(m.get("pat_cr"))
         if rev is None or rev <= 0 or (row["sales"] and not (0.33 <= rev / row["sales"] <= 3.0)):
             return row | {"check": f"memo revenue {rev} ignored (out of scale)"} if rev is not None else row
+        if paced and row["sales"] and rev > row["sales"] * 1.25:
+            return row | {"check": f"memo revenue ₹{rev:,.0f} Cr ignored: ahead of the order book's billing pace"}
         mg = mg if mg is not None and -50 < mg < 90 else row.get("opm")
         ebitda = rev * mg / 100 if mg is not None else None
         if pat is not None and row.get("pat") and row["pat"] > 0 and row.get("sales") and \
@@ -293,7 +324,8 @@ def apply(memo: dict, est: dict, h: dict) -> dict:
         p["sales_yoy"] = _pct(p["sales"], (prev_p or {}).get("sales"))
         p["pat_yoy"] = _pct(p["pat"], (prev_p or {}).get("pat"))
     out["notes"].insert(0, "Estimates from the valuation memo of " + (memo.get("_created_at") or "")[:10]
-                        + "; rule-based figures kept where the memo is silent or out of scale")
+                        + "; rule-based figures kept where the memo is silent, out of scale"
+                        + (" or ahead of the order book's billing pace" if paced else ""))
     return out
 
 
@@ -301,39 +333,13 @@ def _pct(a, b):
     return round((a / b - 1) * 100, 1) if a is not None and b not in (None, 0) and b > 0 else None
 
 
-def scenarios_from(memo: dict, est: dict, close: float | None, model_cases: dict | None = None) -> dict | None:
+def memo_extras(memo: dict, est: dict, close: float | None) -> dict:
+    """What the memo adds to the scorecard's cases: its 3- and 5-year view, its "expensive above" level and its own
+    bear / base / bull multiples (shown for comparison)."""
     v = memo.get("valuation") or {}
-    if not all(isinstance(v.get(k), dict) for k in ("bear", "base", "bull")):
-        return None
-    if model_cases is not None and not model_cases.get("available"):
-        return None                            # earnings too small for P/E: the memo's multiples don't apply either
     sh = est.get("shares_cr")
-    out = {"available": True, "source": "memo", "metric": v.get("metric") or "P/E", "fy": (v["base"].get("fy") or ""),
-           "pe_basis": {"base": v.get("multiple_rationale"), "roe_pct": v.get("roe_pct")}}
-    same_eps = len({_num(v[k].get("eps")) for k in ("bear", "base", "bull")}) == 1
-    model_sc = model_cases or {}
-    # the table's EPS for that year anchors the cases (the memo's own valuation EPS can drift from its projections)
-    fy = str(v["base"].get("fy") or "").upper().rstrip("E")
-    yr = next((y for y in est.get("years") or [] if y["label"].rstrip("E") == fy), None)
-    m_base = _num(v["base"].get("eps"))
-    anchor = (yr["eps"] / m_base) if yr and yr.get("eps") and m_base and m_base > 0 else 1.0
-    for k in ("bear", "base", "bull"):
-        c = v[k]
-        eps, mult = _num(c.get("eps")), _num(c.get("multiple"))
-        if same_eps and (model_sc.get(k) or {}).get("eps") is not None and k != "base":
-            # the memo varied only the multiple: bear / bull EPS move revenue and margin as the model's cases do
-            eps = round(eps * model_sc[k]["eps"] / model_sc["base"]["eps"], 2) if eps and model_sc["base"].get("eps") else eps
-        eps = round(eps * anchor, 2) if eps is not None else None
-        t_eps = (model_cases or {}).get("trailing_eps")
-        if eps is not None and t_eps and t_eps > 0 and eps > 3 * t_eps:
-            eps = round(3 * t_eps, 2)          # the same bound as the rule: at most 3× trailing EPS in two years
-        cur = (model_cases or {}).get("pe_basis", {}).get("current")
-        if mult and cur and k == "base":
-            mult = max(cur * 0.6, min(cur * 2.0, mult))   # the memo's multiple, within reason of today's P/E
-        price = eps * mult if eps and mult and eps > 0 and (out["metric"] or "").upper().startswith("P") else _num(c.get("price"))
-        out[k] = {"eps": round(eps, 2) if eps is not None else None, "pe": mult, "price": round(price, 1) if price else None,
-                  "upside_pct": round((price / close - 1) * 100, 1) if price and close else None,
-                  "rationale": c.get("rationale"), "pat": round(eps * sh, 1) if eps is not None and sh else None}
+    out: dict = {"memo_cases": {k: {"pe": _num((v.get(k) or {}).get("multiple")), "rationale": (v.get(k) or {}).get("rationale")}
+                                for k in ("bear", "base", "bull") if isinstance(v.get(k), dict)}}
     for k in ("three_year", "five_year"):
         c = v.get(k) or {}
         eps, mult = _num(c.get("eps")), _num(c.get("multiple"))
@@ -377,7 +383,7 @@ def refresh(conn: sqlite3.Connection, settings: dict, deadline=lambda: True, lim
     """Rewrite stale memos for held and watched companies (held first)."""
     from . import extract
 
-    rows = conn.execute("SELECT s.*, t.close FROM stocks s LEFT JOIN technicals t USING(sid) "
+    rows = conn.execute("SELECT s.*, t.close, t.phase FROM stocks s LEFT JOIN technicals t USING(sid) "
                         "WHERE (s.in_portfolio=1 OR s.in_watchlist=1) ORDER BY s.in_portfolio DESC, s.sid").fetchall()
     out = {"written": 0, "failed": 0, "deferred_budget": False}
     for s in rows:
@@ -435,7 +441,7 @@ def run_batch(all_: bool = False, sids: list[str] | None = None, workers: int = 
                 with lock:
                     out["skipped_budget"] += 1
                 return
-            s = conn.execute("SELECT s.*, t.close FROM stocks s LEFT JOIN technicals t USING(sid) WHERE s.sid=?", (sid,)).fetchone()
+            s = conn.execute("SELECT s.*, t.close, t.phase FROM stocks s LEFT JOIN technicals t USING(sid) WHERE s.sid=?", (sid,)).fetchone()
             try:
                 ok = write_memo(conn, s, settings)
                 conn.commit()

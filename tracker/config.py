@@ -152,6 +152,58 @@ DEFAULTS: dict[str, Any] = {
         "min_components": 4,               # fewer components with data → Hold / Watch ("not enough data")
         "default_execution_months": 24,    # order-book execution period when the company doesn't state one
     },
+    # ── the P/E behind each company's bear / base / bull prices (pe.py) ──
+    "pe": {
+        # Indian small / mid caps, P/E on the next fiscal year's EPS as Screener shows it once that year is reported:
+        # floor (de-rated) · mid (typical) · ceil (re-rated), and what is normal for the type — EBITDA margin %,
+        # ROCE %, order book × revenue. Change any number in tracker.yaml (pe: types: epc: mid: 12).
+        "types": {   # calibrated to where the tracked universe traded by type in Nov 2026, with judgment
+            "commodity":          {"label": "Commodity / cyclical", "floor": 7, "mid": 13, "ceil": 20, "opm": 12, "roce": 15},
+            "epc":                {"label": "Govt EPC / contractor", "floor": 9, "mid": 16, "ceil": 25, "opm": 13, "roce": 16,
+                                   "book": 3.0},
+            "capital_goods":      {"label": "Order-book capital goods / T&D / rail", "floor": 18, "mid": 32, "ceil": 55,
+                                   "opm": 15, "roce": 20, "book": 1.5},
+            "defence_niche":      {"label": "Defence / niche technology", "floor": 30, "mid": 55, "ceil": 90, "opm": 28,
+                                   "roce": 22, "book": 2.5},
+            "ems":                {"label": "EMS / ODM", "floor": 25, "mid": 50, "ceil": 85, "opm": 9, "roce": 18, "book": 1.0},
+            "manufacturing":      {"label": "Industrial / auto / general manufacturing", "floor": 14, "mid": 26, "ceil": 42,
+                                   "opm": 14, "roce": 16},
+            "specialty_chem":     {"label": "Specialty chemicals / API", "floor": 20, "mid": 32, "ceil": 50, "opm": 22, "roce": 18},
+            "pharma":             {"label": "Pharma formulations", "floor": 20, "mid": 32, "ceil": 50, "opm": 20, "roce": 18},
+            "energy_materials":   {"label": "Battery / energy-transition materials", "floor": 30, "mid": 55, "ceil": 95,
+                                   "opm": 20, "roce": 18},
+            "electronic_chemicals": {"label": "Semiconductor / electronic chemicals", "floor": 35, "mid": 60, "ceil": 100,
+                                   "opm": 25, "roce": 18},
+            "cdmo":               {"label": "CDMO / multi-year contract supply", "floor": 35, "mid": 55, "ceil": 95, "opm": 30,
+                                   "roce": 20},
+            "consumer":           {"label": "Branded consumer / retail", "floor": 15, "mid": 28, "ceil": 50, "opm": 15, "roce": 20},
+            "distribution":       {"label": "Distribution / trading / e-commerce", "floor": 12, "mid": 25, "ceil": 45, "opm": 6,
+                                   "roce": 18},
+            "ip_platform":        {"label": "Software / IP / platform (annuity income)", "floor": 20, "mid": 32, "ceil": 55,
+                                   "opm": 30, "roce": 30},
+            "financial_platform": {"label": "Wealth / broking / AMC / exchange", "floor": 12, "mid": 22, "ceil": 38, "opm": 40,
+                                   "roce": 25},
+            "lender":             {"label": "Bank / NBFC / insurer (usually valued on book)", "floor": 6, "mid": 11, "ceil": 18},
+            "healthcare_svc":     {"label": "Healthcare services", "floor": 22, "mid": 38, "ceil": 60, "opm": 25, "roce": 15},
+            "services":           {"label": "B2B services / logistics / IT services", "floor": 12, "mid": 22, "ceil": 36,
+                                   "opm": 15, "roce": 20},
+            "hospitality_media":  {"label": "Hotels / entertainment / media", "floor": 12, "mid": 20, "ceil": 35, "opm": 25,
+                                   "roce": 12},
+            "real_estate":        {"label": "Real estate (usually valued on NAV)", "floor": 10, "mid": 20, "ceil": 35, "opm": 25,
+                                   "roce": 12},
+            "generic":            {"label": "Not classified", "floor": 12, "mid": 20, "ceil": 32, "opm": 15, "roce": 16},
+        },
+        # from the back-test (data/tracker/evals/pe-backtest-2026-11-29.md): the base keeps today's valuation and drifts
+        # this share of the way to the scorecard; bear / bull prices at this spread around the base
+        "drift": 0.30,
+        "bear_x": 0.70,
+        "bear_x_cyclical": 0.60,
+        "bull_x": 1.60,
+        "watch": True,                     # daily snapshot of bear / base / bull after the evening prices, with alerts
+        "overrides": {},                   # SID: type key — wins over the gpt-4.1 tag
+        "tag_client": None,                # the tagging model (default: llm.client)
+        "auto_tag": True,                  # tag newly tracked companies, 2 per tick
+    },
 }
 
 

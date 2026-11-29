@@ -522,6 +522,18 @@ def _tick(push: bool, force: bool) -> list[str]:
         res = valuations_job()
         if res and res.get("written"):
             ran.append(f"valuations:{res['written']}")
+    if settings["llm"].get("enabled", True) and settings.get("pe", {}).get("auto_tag", True):
+        res = pe_types_job()
+        if res and res.get("tagged"):
+            ran.append(f"pe_types:{res['tagged']}")
+    if settings.get("pe", {}).get("watch", True):
+        with session() as conn:
+            day = technicals.latest_trading_day(conn)
+            watched = kv_get(conn, "scenario_watch_day")
+        if day and watched != day.isoformat():
+            res = scenario_watch_job(day.isoformat())
+            if res:
+                ran.append(f"watch:{res.get('events', 0)} events")
     # without the model, whenever due: the PIB list every 3 hours in the feed window, the movers scan after prices
     with session() as conn:
         last_pib = kv_get(conn, "policy_polled_at")
@@ -614,6 +626,26 @@ def valuations_job(limit: int = 2):
     def _v(conn):
         return valuation.refresh(conn, load_settings(), limit=limit)
     return _run("valuations", _v, record=lambda r: bool(r.get("written") or r.get("failed")))
+
+
+def scenario_watch_job(day: str):
+    """Once a trading day, after the evening prices: save bear / base / bull and alert on new triggers and breaks (watch.py)."""
+    from . import watch
+
+    def _w(conn):
+        res = watch.run(conn, load_settings(), day)
+        kv_set(conn, "scenario_watch_day", day)
+        return res
+    return _run("scenario_watch", _w)
+
+
+def pe_types_job(limit: int = 2):
+    """Tag newly tracked companies with their kind of business, for the P/E scorecard (pe.py)."""
+    from . import pe
+
+    def _p(conn):
+        return pe.refresh(conn, load_settings(), limit=limit)
+    return _run("pe_types", _p, record=lambda r: bool(r.get("tagged") or r.get("failed")))
 
 
 def transcripts_ready_check():
