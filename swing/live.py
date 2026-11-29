@@ -422,7 +422,8 @@ def render(plan: dict) -> str:
           f"    {CMD} holding SYM     # a sale above that didn't happen",
           f"    {CMD} undo            # forget the last correction",
           "",
-          "Rule (back-tested Nov 2024–Nov 2026 on ₹1 lakh: +38%, worst drawdown −7%, 84% winners): RSI-2 < 10 and "
+          "Rule (back-tested Nov 2024–Nov 2026 on your 50: ₹1 lakh in 3 slots +38%, ₹5 lakh in 5 slots of ₹1 lakh "
+          "+24%; worst drawdown −7% / −6%; ~84% winners): RSI-2 < 10 and "
           "above the 200 DMA → buy 1 ATR below the close; sell at the lower of +4% and the 5-DMA level, never below "
           "+0.5%; day 5 → sell at market. Tick sizes: ₹0.01 below ₹250, ₹0.05 to ₹1,000, ₹0.10 to ₹5,000."]
     return "\n".join(L) + "\n"
