@@ -156,7 +156,11 @@ titled "Strong …", ▲ in the inbox; a fall is ▼. DMA40 crosses are pushed l
 
 **Order book between disclosures.** The order book is the last figure the company disclosed; the Order books page
 now adds the dated orders won since (each counted once) as a running estimate — "≈ ₹1,706 Cr incl. +₹131.6 Cr
-since" — and "Last updated" follows the latest of the two. An order filing counts as "filed again" only when its
+since" — and "Last updated" follows the latest of the two. A company with orders but no order book on record (never
+disclosed, or its figure not found in the PDF — E2E, Jyoti Structures) still gets a row (since 2026-11-29): "not
+disclosed · +₹136 Cr won in 1Y", the dated orders of the last year each counted once, linked to them on Orders. An
+order filing's NSE / BSE / XBRL copies are one order there too (one row per filing, the read one when there is a
+read). An order filing counts as "filed again" only when its
 orders' values match the earlier filing's; an order win's title carries its value and customer once read, and its
 importance follows its size (≥ 5% of TTM revenue or ≥ ₹100 Cr → high).
 
@@ -245,7 +249,8 @@ now moves files to the Trash — skipping any the tracker hasn't read — instea
 
 ## Order books, orders, priorities (phase 2)
 
-- **Order books** — every tracked stock with an order book on record: growth over 3M / 6M / 1Y
+- **Order books** — every tracked stock with an order book on record, and those with orders won in the last
+  year but no order book (their orders' total instead): growth over 3M / 6M / 1Y
   (latest figure vs one at least that far back — "—" when there is none), order book,
   revenue (TTM, source named), book/revenue, market cap, history sparkline. Click a sparkline
   for the quarterly history with the sentence each figure came from and a link to its PDF page.

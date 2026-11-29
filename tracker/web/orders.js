@@ -218,21 +218,24 @@ export function OrderBooksPage({ params, version }) {
             <td><a href="#/stock/${encodeURIComponent(r.sid)}" class="sym">${r.name}</a>
               <span class="cname">${codes(r)}${r.in_portfolio ? ' · held' : ''}</span></td>
             <td class="n"><${Growth} v=${r.g} /></td>
-            <td class="n">${fmt.cr(r.order_book_cr)}${r.verified < 1 ? html`<span class="muted" title="approximate match in the PDF"> ≈</span>` : ''}
-              ${r.orders_since_n ? html`<div class="small muted" title=${`last disclosed ${fmt.cr(r.order_book_cr)} + ${r.orders_since_n} order(s) won since ${fmt.date(r.as_of, true)} (before execution)`}>≈ ${fmt.cr(r.book_est_cr)} incl. +${fmt.cr(r.orders_since_cr)} since</div>` : null}</td>
+            <td class="n">${r.orders_only ? html`<span class="muted" title="no order book on record: not disclosed, or its figure was not found in the PDF">not disclosed</span>
+              <div class="small"><a href=${`#/orders?view=feed&win=12&q=${encodeURIComponent(r.name)}`}
+                title=${`${r.orders_since_n} dated order${r.orders_since_n > 1 ? 's' : ''} won since ${fmt.date(r.orders_from, true)}, each counted once`}>+${fmt.cr(r.orders_since_cr)} won in 1Y</a></div>`
+              : html`${fmt.cr(r.order_book_cr)}${r.verified < 1 ? html`<span class="muted" title="approximate match in the PDF"> ≈</span>` : ''}
+              ${r.orders_since_n ? html`<div class="small muted" title=${`last disclosed ${fmt.cr(r.order_book_cr)} + ${r.orders_since_n} order(s) won since ${fmt.date(r.as_of, true)} (before execution)`}>≈ ${fmt.cr(r.book_est_cr)} incl. +${fmt.cr(r.orders_since_cr)} since</div>` : null}`}</td>
             <td class="n" title=${r.revenue_label}>${fmt.cr(r.revenue_cr)}<div class="tiny muted">${r.revenue_label.split(' · ')[1] || ''}</div></td>
             <td class="n">${r.book_to_revenue != null ? r.book_to_revenue.toFixed(2) + '×' : '—'}</td>
             <td class="n">${fmt.cr(r.mcap_cr)}</td>
             <td class="nowrap">${fmt.date(r.as_of, true)}</td>
             <td class="nowrap muted">${fmt.date(r.updated, true)}</td>
-            <td><div class="row" style="gap:8px"><${Spark} hist=${r.history} onClick=${() => setOpen(r.sid)} />
-              <span class="small num">${fmt.cr(r.order_book_cr).replace(' Cr', '')}</span></div></td>
+            <td>${r.orders_only ? html`<span class="muted">—</span>` : html`<div class="row" style="gap:8px"><${Spark} hist=${r.history} onClick=${() => setOpen(r.sid)} />
+              <span class="small num">${fmt.cr(r.order_book_cr).replace(' Cr', '')}</span></div>`}</td>
           </tr>`)}</tbody>
         </table>
         ${!rows.length && !loading ? html`<${Empty}>${data && data.rows.length ? 'No company matches these filters.' : 'No order-book figures yet.'}<//>` : null}
       </div>
       <div class="pager row small">
-        <span class="muted">${data ? `${rows.length} of ${data.tracked} tracked stocks have an order book on record` : ''}${data && data.pending_docs ? ` · ${fmt.num(data.pending_docs)} documents still to read (within the daily LLM budget)` : ''}</span>
+        <span class="muted">${data ? `${rows.filter(r => !r.orders_only).length} of ${data.tracked} tracked stocks have an order book on record` : ''}${rows.some(r => r.orders_only) ? ` · ${rows.filter(r => r.orders_only).length} more have won orders in the last year without one` : ''}${data && data.pending_docs ? ` · ${fmt.num(data.pending_docs)} documents still to read (within the daily LLM budget)` : ''}</span>
         <span class="spacer"></span>
         ${pages > 1 ? html`<button class="btn" disabled=${page === 0} onClick=${() => setPage(page - 1)}>‹ Prev</button>
           <span class="num">${page + 1} / ${pages}</span>

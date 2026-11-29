@@ -43,17 +43,40 @@ def _point(p: dict) -> dict:
 PDF_METHODS = ("llm", "reg30")       # an order read from the filing's PDF (AI read, or SEBI's annexure table)
 
 
+def _roots(conn, ids) -> dict:
+    """Event id → the event it is a copy of (feeds.mark_copy): one order filing's NSE .com / .in, BSE and XBRL
+    copies are one filing, so their order rows are one order."""
+    ids = sorted({i for i in ids if i})
+    out: dict = {}
+    for k in range(0, len(ids), 500):
+        part = ids[k:k + 500]
+        for i, data in conn.execute(f"SELECT id, data FROM events WHERE id IN ({','.join('?' * len(part))}) "
+                                    "AND data LIKE '%\"copy_of\"%'", part):
+            try:
+                root = json.loads(data).get("copy_of")
+            except ValueError:
+                root = None
+            if root:
+                out[i] = root
+    return out
+
+
 def orders_since(conn, sid: str, as_of: str) -> dict:
     """Dated orders announced after the last disclosed order book, each counted once (an order's PDF and its XBRL
     copy, or a re-filing, carry the same customer and value) — the book's running estimate between disclosures."""
     seen, total, n, last = set(), 0.0, 0, None
-    pdf_valued = {r[0] for r in conn.execute(
+    pdf = [r[0] for r in conn.execute(
         f"SELECT DISTINCT event_id FROM orders WHERE sid=? AND event_id IS NOT NULL AND value_cr > 0 "
-        f"AND method IN {PDF_METHODS}", (sid,))}
-    for o in conn.execute("SELECT announced_on, customer, value_cr, method, event_id FROM orders WHERE sid=? AND dated=1 "
-                          "AND value_cr > 0 AND announced_on > ? ORDER BY method='filing_text', announced_on", (sid, as_of)):
+        f"AND method IN {PDF_METHODS}", (sid,))]
+    rows = conn.execute("SELECT announced_on, customer, value_cr, method, event_id FROM orders WHERE sid=? AND dated=1 "
+                        "AND value_cr > 0 AND announced_on > ? ORDER BY method='filing_text', announced_on",
+                        (sid, as_of)).fetchall()
+    roots = _roots(conn, pdf + [o["event_id"] for o in rows])
+    pdf_valued = {roots.get(e, e) for e in pdf}
+    for o in rows:
         key = round(o["value_cr"], 1)
-        if key in seen or (o["method"] in ("reg30_xbrl", "filing_text") and o["event_id"] in pdf_valued):
+        if key in seen or (o["method"] in ("reg30_xbrl", "filing_text")
+                           and roots.get(o["event_id"], o["event_id"]) in pdf_valued):
             continue
         if o["method"] == "reg30_xbrl" and conn.execute(
                 f"SELECT 1 FROM orders WHERE sid=? AND method IN {PDF_METHODS} AND value_cr > 0 AND customer IS NOT NULL "
@@ -67,6 +90,24 @@ def orders_since(conn, sid: str, as_of: str) -> dict:
     return {"value_cr": round(total, 2), "n": n, "last": last}
 
 
+ORDERS_ONLY_DAYS = 365      # a company with orders but no checked order book: the orders it won in the last year
+
+
+def _orders_only_row(conn, s, since: str, won: dict) -> dict:
+    """A row for a company whose order book is not on record (never disclosed, or its quote not found in the PDF):
+    the dated orders it won since `since`, each counted once — so an order win still shows on the Order books page."""
+    rev = metrics.revenue(conn, s)
+    return {
+        "sid": s["sid"], "name": s["name"], "nse": s["nse_symbol"], "bse": s["bse_code"], "sector": s["sector"],
+        "in_portfolio": bool(s["in_portfolio"]), "in_watchlist": bool(s["in_watchlist"]),
+        "order_book_cr": None, "as_of": None, "verified": None, "orders_only": True, "orders_from": since,
+        "orders_since_cr": won["value_cr"], "orders_since_n": won["n"], "book_est_cr": None, "updated": won["last"],
+        "revenue_cr": rev["value"], "revenue_label": rev["label"], "book_to_revenue": None,
+        "mcap_cr": metrics.market_cap(conn, s, s["close"]), "points": 0, "history": [],
+        "g3": None, "g6": None, "g12": None,
+    }
+
+
 @router.get("/orderbooks")
 def orderbooks(scope: str = "all"):
     conn = connect()
@@ -74,10 +115,17 @@ def orderbooks(scope: str = "all"):
         stocks = conn.execute(f"SELECT s.*, t.close, t.d AS price_d FROM stocks s LEFT JOIN technicals t USING(sid) "
                               f"WHERE {_scope(scope)}").fetchall()
         series = metrics.ob_points(conn, [s["sid"] for s in stocks])
+        year_ago = (now_ist().date() - timedelta(days=ORDERS_ONLY_DAYS)).isoformat()
+        with_orders = {r[0] for r in conn.execute("SELECT DISTINCT sid FROM orders WHERE dated=1 AND value_cr > 0 "
+                                                  "AND announced_on > ?", (year_ago,))}
         rows = []
         for s in stocks:
             pts = series.get(s["sid"])
             if not pts:
+                if s["sid"] in with_orders:
+                    won = orders_since(conn, s["sid"], year_ago)
+                    if won["n"]:
+                        rows.append(_orders_only_row(conn, s, year_ago, won))
                 continue
             last = pts[-1]
             rev = metrics.revenue(conn, s)
@@ -102,6 +150,7 @@ def orderbooks(scope: str = "all"):
         tracked = conn.execute(f"SELECT COUNT(*) FROM stocks s WHERE {_scope(scope)}").fetchone()[0]
         pending = conn.execute("SELECT COUNT(*) FROM documents WHERE status IN ('queued','prepared')").fetchone()[0]
         return {"rows": rows, "tracked": tracked, "pending_docs": pending,
+                "orders_only": sum(1 for r in rows if r.get("orders_only")),
                 "as_of": now_ist().isoformat(timespec="seconds")}
     finally:
         conn.close()
@@ -170,15 +219,26 @@ def _orders(conn, days: int, scope: str, sid: str | None = None, undated: bool =
         f"SELECT o.*, s.name, s.nse_symbol, s.bse_code, d.kind AS doc_kind, d.title AS doc_title, d.path AS doc_path "
         f"FROM orders o JOIN stocks s ON s.sid=o.sid LEFT JOIN documents d ON d.id=o.doc_id "
         f"WHERE {' AND '.join(where)} ORDER BY o.announced_on, o.id", args)]
-    read_events = {r["event_id"] for r in rows if r["method"] != "filing_text" and r["event_id"]}
-    pdf_events = {r["event_id"] for r in rows if r["method"] in PDF_METHODS and r["event_id"]}
-    pdf_valued = {r["event_id"] for r in rows if r["method"] in PDF_METHODS and r["value_cr"] and r["event_id"]}
+    roots = _roots(conn, [r["event_id"] for r in rows])
+    for r in rows:
+        r["root"] = roots.get(r["event_id"], r["event_id"])      # a copy's rows count as its filing's
+    read_events = {r["root"] for r in rows if r["method"] != "filing_text" and r["root"]}
+    pdf_events = {r["root"] for r in rows if r["method"] in PDF_METHODS and r["root"]}
+    pdf_valued = {r["root"] for r in rows if r["method"] in PDF_METHODS and r["value_cr"] and r["root"]}
+    text_row: dict = {}                       # one filing-text row per filing: the one with a value, else the first
+    for r in rows:
+        if r["method"] == "filing_text" and r["root"]:
+            b = text_row.get(r["root"])
+            if b is None or (r["value_cr"] and not b["value_cr"]):
+                text_row[r["root"]] = r
     kept: list[dict] = []
     for r in rows:
-        if r["method"] == "filing_text" and r["event_id"] in read_events:
+        if r["method"] == "filing_text" and r["root"] in read_events:
             continue                          # the annexure / XBRL / AI read of the same filing replaces the bare text row
-        if r["method"] == "reg30_xbrl" and r["event_id"] in pdf_events and \
-                (r["event_id"] in pdf_valued or not r["value_cr"]):
+        if r["method"] == "filing_text" and r["root"] and text_row[r["root"]] is not r:
+            continue                          # the same filing's text on its other copies (NSE .com / .in, BSE, XBRL)
+        if r["method"] == "reg30_xbrl" and r["root"] in pdf_events and \
+                (r["root"] in pdf_valued or not r["value_cr"]):
             continue                          # the PDF's own read of that order is shown (the XBRL only fills a gap)
         if r["method"] == "reg30_xbrl" and _same_order_read(r, rows):
             continue                          # the same order read from a sibling filing's PDF (an intimation + its letter)
