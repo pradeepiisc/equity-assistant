@@ -208,9 +208,21 @@ now moves files to the Trash — skipping any the tracker hasn't read — instea
   on it (no alert, no order row, no second read) — and a filing that only intimates carries the figures of the filing
   filed next to it ("… (figures from the filing at 18:27)"). An event created more than three days ago, or a filing
   dated more than three days back, never alerts, whatever re-reads it later.
+- **XBRL-only filings** (`xbrl_notes.py`, since 2026-11-29). Many disclosures reach NSE's feed only as XBRL — change in
+  directors / KMP / auditors, regulatory actions and fines, allotments and preferential issues, analyst meets and call
+  recordings, acquisitions / incorporations / mergers / sales, AGM / EGM / postal-ballot notices, buybacks,
+  agreements, trading-window closures, para-B events (approvals, guarantees, production start, capacity, ESOP
+  grants). Their fields give the line, no LLM: *"Suresh Narayan appointed Chief Financial Officer; RM Subramanian
+  ceases as Chief Financial Officer — Professional Opportunity"*, *"Fine of ₹28.9 lakh by BSE, National Stock Exchange
+  of India for Quarter ending 30.09.2026 — …"*, *"Allots 4,750 NCDs at INR 1,00,000 per NCD (at par) — ₹47.5 Cr"*.
+  The XBRL becomes the copy of its PDF when the PDF is of the kind's type or about its topic **and** names what the
+  XBRL names (the person, the share count, the target, the meeting date) within a day; a PDF that said nothing but
+  the exchange's line takes the XBRL's line; an XBRL that an earlier rule had made the copy of an unrelated PDF (a CFO
+  change on a results press release) stands on its own again. An XBRL waits 30 minutes for its PDF before it stands
+  as its own event, so a filing alerts once. Files are cached in `data/tracker/raw/xbrl`.
 - **Back-fill**: `python -m tracker insights-backfill --since 2026-10-01` (copies, order values, re-queue; the briefs
-  then go through the document queue after live filings) and `python -m tracker repair-financials` (derived quarters,
-  merge tidy-up).
+  then go through the document queue after live filings), `python -m tracker xbrl-notes --since 2026-10-01` (the
+  XBRL-only filings) and `python -m tracker repair-financials` (derived quarters, merge tidy-up).
 
 ## Order books, orders, priorities (phase 2)
 
@@ -312,6 +324,7 @@ python -m tracker valuations [--all] [--sid X] [--workers 4]   # valuation memos
 python -m tracker kite-daily [--force]   # save today's holdings for every Kite account (the 16:00 job)
 python -m tracker transcripts [--trash]  # old transcripts: read or not; move the read ones to the Trash
 python -m tracker insights-backfill [--since 2026-10-01]   # past filings: one event per filing, order values, briefs queued
+python -m tracker xbrl-notes [--since 2026-10-01]   # XBRL-only filings: a line from their fields (the tick does the last 3 days)
 python -m tracker repair-financials   # derived quarters (Q2 = H1 − Q1 …), tidy merged duplicate stocks
 python -m tracker status
 python -m tracker serve [--no-poll]   # dashboard (also mounts the old workflow launcher at /legacy)
@@ -325,6 +338,7 @@ python -m tracker serve [--no-poll]   # dashboard (also mounts the old workflow 
 | `universe.py` | holdings ∪ watchlist ∪ notes → resolved stocks (ISIN, NSE symbol, BSE code, research folder) |
 | `identity.py` | one company, one row: duplicate detection, merge into the canonical sid, aliases (old sid / ISIN) |
 | `reg30.py` | order facts from SEBI's Reg 30 annexure, the cover letter and NSE's REG30 XBRL; the one-line order summary |
+| `xbrl_notes.py` | XBRL-only filings (management change, regulatory action, allotment, meet, acquisition, notices …): one line from the fields; the XBRL joins its PDF |
 | `insights_backfill.py` | one-off: past filings get copies grouped, order values and briefs |
 | `prices.py`, `corpactions.py` | bhavcopy download/cache/load; split/bonus-adjusted series |
 | `technicals.py` | indicators, phase rule, crossover events |

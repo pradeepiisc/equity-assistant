@@ -749,11 +749,14 @@ def run(conn: sqlite3.Connection, http: Http, settings: dict, max_seconds: float
     llm_on = settings["llm"].get("enabled", True)
     if llm_on:
         out["extracted"] = extract.run_queue(conn, settings, deadline=lambda: left() > 0, which="live")
-    # one-line briefs (live ones first: run_briefs goes by priority), then the XBRL twins of order filings (no LLM)
+    # one-line briefs (live ones first: run_briefs goes by priority), then what XBRL filings state (no LLM)
     if llm_on and left() > 0:
         out["briefs"] = extract.run_briefs(conn, settings, deadline=lambda: left() > 0)
     if left() > 0:
         out["xbrl_orders"] = xbrl_order_facts(conn, http, settings, deadline=lambda: left() > 0)
+    if left() > 0:                    # XBRL-only filings (management change, allotment, acquisition …): a line each
+        from . import xbrl_notes
+        out["xbrl_notes"] = xbrl_notes.run(conn, http, settings, deadline=lambda: left() > 0)
     # older filings the insights back-fill re-queued: after every live read, on the back-fill budget
     if llm_on and left() > 0:
         out["extracted_old"] = extract.run_queue(conn, settings, deadline=lambda: left() > 0, which="old")

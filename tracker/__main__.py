@@ -66,6 +66,9 @@ def main(argv: list[str] | None = None) -> int:
                                                   "order values from the annexure / XBRL, one-line briefs (queued)")
     sib.add_argument("--since", default="2026-10-01")
     sib.add_argument("--no-xbrl", action="store_true", help="don't fetch the XBRL twins of order filings")
+    sxn = sub.add_parser("xbrl-notes", help="XBRL-only filings (management change, allotment, acquisition, analyst meet …) "
+                                            "get one line from their fields; the XBRL joins its PDF when they name the same")
+    sxn.add_argument("--since", default=None, help="from this date (default: the last 3 days)")
     sub.add_parser("repair-financials", help="once: tidy merged duplicate stocks, derive quarters filed only inside a "
                                              "half-year / year-to-date total, refresh their results events")
     sr = sub.add_parser("reread", help="read documents again with the current pipeline (OCR, tables as rows, number check)")
@@ -120,6 +123,18 @@ def main(argv: list[str] | None = None) -> int:
         with db.session() as conn:
             res = insights_backfill.run(conn, settings, args.since,
                                         http=None if args.no_xbrl else Http(USER_AGENT, min_interval=1.0))
+        print(_json.dumps(res, ensure_ascii=False, indent=1, default=str))
+        return 0
+    if args.cmd == "xbrl-notes":
+        import json as _json
+        from datetime import date as _date
+        from . import config, db, xbrl_notes
+        from .config import USER_AGENT
+        from .util import Http, now_ist as _now
+        settings = config.load_settings()
+        days = (_now().date() - _date.fromisoformat(args.since)).days + 1 if args.since else 3
+        with db.session() as conn:
+            res = xbrl_notes.run(conn, Http(USER_AGENT, min_interval=1.0), settings, limit=5000, since_days=days)
         print(_json.dumps(res, ensure_ascii=False, indent=1, default=str))
         return 0
     if args.cmd == "repair-financials":

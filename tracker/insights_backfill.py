@@ -10,6 +10,8 @@ One-off back-fill of filing insights (2026-11-28): the filings since `since` get
                 the one-line brief); BSE-only filings and the newly read kinds (fund raising, ratings, litigation,
                 management) → documents
   4. siblings   figure-less intimations next to the filing that states the figures
+  5. XBRL-only  filings NSE has only as XBRL (management change, allotment, acquisition, analyst meet …): one line
+                from the fields, the XBRL a copy of the PDF that names the same people / numbers (xbrl_notes)
 
 The deterministic steps run here (no LLM, a minute or two); the LLM reads and briefs go through the scheduler's
 document queue after the live filings (documents.run, the daily budget). Old events never alert (alerts.process).
@@ -178,8 +180,10 @@ def run(conn: sqlite3.Connection, settings: dict, since: str, http: Http | None 
     out["copies"] = copies(conn, since)
     out["orders"] = orders(conn, since, settings)
     if http is not None:
-        out["xbrl_orders"] = xbrl_order_facts(conn, http, settings, limit=200,
-                                              since_days=(now_ist().date() - date.fromisoformat(since[:10])).days + 1)
+        days = (now_ist().date() - date.fromisoformat(since[:10])).days + 1
+        out["xbrl_orders"] = xbrl_order_facts(conn, http, settings, limit=200, since_days=days)
+        from . import xbrl_notes
+        out["xbrl_notes"] = xbrl_notes.run(conn, http, settings, limit=2000, since_days=days)
     out["requeue"] = requeue(conn, since, settings)
     out["siblings"] = siblings(conn, since)
     out["queue"] = dict(conn.execute("SELECT status, COUNT(*) FROM documents WHERE filed_at >= ? GROUP BY status",
