@@ -477,6 +477,12 @@ MIGRATIONS = [  # columns added after a table first shipped (ALTER is a no-op er
     "CREATE TABLE IF NOT EXISTS eval_reads (doc_id INTEGER NOT NULL, model TEXT NOT NULL, summary TEXT, numcheck TEXT, "
     "secs REAL, created_at TEXT, PRIMARY KEY (doc_id, model))",   # llm_eval.py: each local model's read of a filing
     "CREATE TABLE IF NOT EXISTS eval_judgements (doc_id INTEGER PRIMARY KEY, day TEXT, data TEXT, created_at TEXT)",
+    "CREATE TABLE IF NOT EXISTS live_quotes (sid TEXT NOT NULL, ts TEXT NOT NULL, d TEXT NOT NULL, ltp REAL, open REAL, "
+    "high REAL, low REAL, prev_close REAL, volume REAL, source TEXT, PRIMARY KEY (sid, ts))",   # live.py: 15-minute readings
+    "CREATE INDEX IF NOT EXISTS ix_live_quotes_d ON live_quotes(d, sid)",
+    "CREATE TABLE IF NOT EXISTS zone_signals (sid TEXT NOT NULL, d TEXT NOT NULL, ts TEXT, price REAL, zone TEXT, "
+    "situation TEXT, verdict TEXT, data TEXT, rule TEXT, ai TEXT, ai_ts TEXT, sig TEXT, PRIMARY KEY (sid, d))",
+    # zones.py: each stock's zone, signals, the rule's and the AI's verdict, latest reading of the day
 ]
 
 

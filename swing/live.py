@@ -61,8 +61,9 @@ def load_book() -> dict:
 
 
 def new_book(start: str, capital: float = 100000, slots: int = 3, execution: str = "gtt") -> dict:
-    return {"capital": capital, "slots": slots, "start": start, "execution": execution, "corrections": [],
-            "created": now().isoformat(timespec="seconds")}
+    # confirm_fills: a buy exists only once you've recorded it with `bought` (until the orders are automated, Jan 2027)
+    return {"capital": capital, "slots": slots, "start": start, "execution": execution, "confirm_fills": True,
+            "corrections": [], "created": now().isoformat(timespec="seconds")}
 
 
 def save_book(book: dict) -> None:
@@ -226,7 +227,8 @@ def replay(book: dict) -> dict:
     ex = {e.name: e for e in E.EXITS}[EXIT]
     last = ind["close"].index[-1]
     res = E.simulate(ind, A, S[SETUP], ex, book["start"], last.strftime("%Y-%m-%d"), capital=book["capital"],
-                     slots=book["slots"], mode=book["execution"], overrides=overrides(book))
+                     slots=book["slots"], mode=book["execution"], overrides=overrides(book),
+                     real_only=bool(book.get("confirm_fills", True)))
     return {"ind": ind, "A": A, "S": S, "ex": ex, "res": res, "last": last, "reg": E.market_regime(p)}
 
 
@@ -298,6 +300,20 @@ def make_plan(book: dict, st: dict) -> dict:
                      "rsi2": round(float(ind["rsi2"].iat[t, col[x]]), 1), "below": round(z / c - 1, 4),
                      "target": up(z * (1 + ex.tp)), "first": rank < free})
 
+    # yesterday's GTTs that the day's prices say would have triggered — NOT positions until you record the buy
+    maybe = []
+    today_plan = PLANS / f"plan_{last_s}.json"
+    if book.get("confirm_fills", True) and today_plan.exists() and t >= 1:
+        recorded = {k[0] for k in overrides(book)["buy"] if k[1] == last_s}
+        zone_prev = s.zone.to_numpy(dtype=float)
+        for b in json.loads(today_plan.read_text()).get("buys", []):
+            j = col.get(b["sym"])
+            if j is None or b["sym"] in recorded or b["sym"] in {p["sym"] for p in res["open"]}:
+                continue
+            f = E.entry_fill(A, zone_prev, t - 1, j)
+            if f and f[0] == t:
+                maybe.append({"sym": b["sym"], "trigger": b["trigger"], "qty": b["qty"], "fill": round(float(f[1]), 2)})
+
     prev = _prev_plan(nxt) or {}
     prev_buys = {b["sym"]: b for b in prev.get("buys", [])}
     bought_today = {p["sym"] for p in res["open"] if p["buy"] == last_s}
@@ -324,6 +340,7 @@ def make_plan(book: dict, st: dict) -> dict:
                  "equity": round(equity), "cash_next": round(cash), "free": free,
                  "max_dd": round(float((eq["equity"] / eq["equity"].cummax() - 1).min()), 4) if len(eq) else 0.0},
         "sells": sells, "buys": buys, "delete_gtts": delete,
+        "maybe_filled": maybe, "confirm_fills": bool(book.get("confirm_fills", True)),
         "bought_today": [{**p, "entry": round(float(p["entry"]), 2), "cost": round(float(p["cost"]), 2)}
                          for p in res["open"] if p["buy"] == last_s],
         "sold_today": sold_today, "closed": closed,
@@ -357,6 +374,8 @@ def render(plan: dict) -> str:
          f"From the close of {_d(plan['data_day'])} · made {plan['made_at'][:16].replace('T', ' ')} · "
          f"book {inr(b['capital'])} in {b['slots']} slots since {_d(b['start'])} · "
          + ("a GTT on every candidate" if b["execution"] == "gtt" else "limit orders for the free slots"),
+         "",
+         "A buy counts only once you record it (`bought`) — until then the book holds nothing and every slot is free.",
          ""]
     L += ["## 1. Sell — place before 9:15 (CNC limit sell, good for the day)", ""]
     if plan["sells"]:
@@ -392,8 +411,11 @@ def render(plan: dict) -> str:
     news = []
     for p in plan["bought_today"]:
         news.append(f"- Bought **{p['sym']}** {p['qty']} @ {p['entry']:.2f}"
-                    + ("" if p["src"] == "real" else f" — if your GTT didn't fill: `{CMD} drop {p['sym']}`; "
-                       f"if it filled at another price: `{CMD} bought {p['sym']} QTY PRICE`"))
+                    + ("" if p["src"] == "real" else f" — if it filled at another price: "
+                       f"`{CMD} bought {p['sym']} QTY PRICE`"))
+    for m in plan.get("maybe_filled", []):
+        news.append(f"- **{m['sym']}**: the GTT ({m['qty']} @ {m['trigger']:g}) would have triggered, about "
+                    f"{m['fill']:g} — **not counted** until you run `{CMD} bought {m['sym']} {m['qty']} PRICE`")
     for x in plan["sold_today"]:
         news.append(f"- Sold **{x['sym']}** {x['qty']} @ {x['exit']:.2f} ({x['why']}): {inr(x['pnl'])} "
                     f"({x['ret']:+.1%})" + ("" if x["src"] == "real" else
@@ -416,9 +438,8 @@ def render(plan: dict) -> str:
           "", "---", "",
           "If your fills differ from the plan, record them — the next plan then follows your real positions:",
           "",
-          f"    {CMD} bought SYM QTY PRICE [--date YYYY-MM-DD]",
+          f"    {CMD} bought SYM QTY PRICE [--date YYYY-MM-DD]   # the only way a buy enters the book",
           f"    {CMD} sold SYM PRICE [--date YYYY-MM-DD]",
-          f"    {CMD} drop SYM        # a buy above that didn't happen",
           f"    {CMD} holding SYM     # a sale above that didn't happen",
           f"    {CMD} undo            # forget the last correction",
           "",
@@ -435,6 +456,8 @@ def notify(plan: dict) -> None:
     if plan["bought_today"] or plan["sold_today"]:
         parts.append("Filled: " + ", ".join([f"bought {p['sym']}" for p in plan["bought_today"]]
                                             + [f"sold {x['sym']}" for x in plan["sold_today"]]))
+    if plan.get("maybe_filled"):
+        parts.append("GTT may have filled (record it): " + ", ".join(m["sym"] for m in plan["maybe_filled"]))
     parts.append("Sell: " + (", ".join(f"{x['sym']} {x['limit']:g}" for x in plan["sells"]) or "none"))
     buys = plan["buys"] if b["free"] else []
     parts.append("Buy GTTs: " + (", ".join(f"{x['sym']} ≤{x['trigger']:g}" for x in buys) or "none"))
@@ -490,6 +513,8 @@ def correct(kind: str, sym: str, day: str | None = None, qty: int | None = None,
     if not book:
         sys.exit("no book yet — run: " + CMD + " evening")
     sym = sym.upper()
+    if kind == "drop" and book.get("confirm_fills", True):
+        sys.exit("nothing to drop: a buy enters the book only when you record it with `bought`")
     res = replay(book)["res"]
     tr = res["trades"]
     trades = [] if tr.empty else tr[tr["sym"] == sym].to_dict("records")
@@ -505,6 +530,8 @@ def correct(kind: str, sym: str, day: str | None = None, qty: int | None = None,
             sys.exit(f"no sale of {sym} in the book — nothing to undo")
         day = max(days)
     day = day or _default_day()
+    if kind == "bought" and day < book["start"]:
+        sys.exit(f"the book starts on {book['start']}; a buy dated {day} would be ignored")
     if kind == "sold" and not any(p["sym"] == sym for p in res["open"]):
         before = [r for r in trades if r["sell"].strftime("%Y-%m-%d") < day]
         if before:                              # the plan sold it earlier; you sold later — held until today

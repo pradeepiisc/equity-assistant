@@ -1,6 +1,5 @@
-# Environment & secrets
+# Environment & secrets (.env.example is the committed template: names only, no values)
 .env
-.env.example
 
 # Python
 __pycache__/

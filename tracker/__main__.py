@@ -91,7 +91,41 @@ def main(argv: list[str] | None = None) -> int:
     bt.add_argument("--controls", type=int, default=10, help="clean filings added to the errors subset")
     bt.add_argument("--no-repair", action="store_true", help="skip the verify-and-repair second pass")
     sub.add_parser("priority", help="tonight's priority list: held and watched stocks with new filings, add more → exit")
+    sz = sub.add_parser("zones", help="price zones now: read prices (market hours), each stock's zone and hold / add / exit")
+    sz.add_argument("--sid", nargs="*", help="only these stocks")
+    sz.add_argument("--no-ai", action="store_true", help="the back-test's rule only, no gpt-4.1 verdicts")
+    szr = sub.add_parser("zones-replay", help="what the zones would have said on a past day: at its low and at the closing call")
+    szr.add_argument("sid")
+    szr.add_argument("day", help="YYYY-MM-DD")
+    szr.add_argument("--ai", action="store_true", help="also ask gpt-4.1 (counts against the LLM budget)")
+    szr.add_argument("--held", choices=["yes", "no"], help="replay as held / not held (default: as the stock is today)")
+    szb = sub.add_parser("zones-backtest", help="back-test behind the zone verdicts → data/tracker/evals/zones-backtest-<date>.md")
+    szb.add_argument("--force", action="store_true", help="rebuild the price panel")
     args = p.parse_args(argv)
+
+    if args.cmd == "zones":
+        import json as _json
+        with jobs.tick_lock("zones") as got:            # never beside a tick: one reading, one set of AI calls
+            if not got:
+                print("a tick is running — try again in a minute")
+                return 1
+            res = jobs.zones_job(force=True, ai=False if args.no_ai else None, only=args.sid or None)
+        print(_json.dumps(res, ensure_ascii=False, indent=1, default=str))
+        return 0 if res is not False else 1
+    if args.cmd == "zones-replay":
+        import json as _json
+        from . import config, zones
+        from .db import connect
+        held = None if args.held is None else args.held == "yes"
+        print(_json.dumps(zones.replay(connect(), config.load_settings(), args.sid, args.day, ai=args.ai, held=held),
+                          ensure_ascii=False, indent=1, default=str))
+        return 0
+    if args.cmd == "zones-backtest":
+        import json as _json
+        from . import zones_backtest
+        from .db import connect
+        print(_json.dumps(zones_backtest.run(connect(), force=args.force), ensure_ascii=False, indent=1))
+        return 0
 
     if args.cmd == "priority":
         import json as _json

@@ -204,6 +204,20 @@ DEFAULTS: dict[str, Any] = {
         "tag_client": None,                # the tagging model (default: llm.client)
         "auto_tag": True,                  # tag newly tracked companies, 2 per tick
     },
+    # price zones (zones.py, live.py): intraday readings every 15 minutes in market hours; the price near its bear /
+    # base / bull case and the back-tested hold / add / exit verdict (data/tracker/evals/zones-backtest-2026-11-29.md)
+    "zones": {
+        "enabled": True,
+        "every_min": 15,                   # a reading of every held and watched stock this often in market hours
+        "market_from": "09:15",
+        "market_to": "15:35",              # one reading after 15:30 carries the closing prices
+        "closing_call": "15:10",           # from here a fall is judged on the close (before it: "wait for the close")
+        "band_pct": 5,                     # "near" a level = within ±5% of the bear, base or bull case
+        "llm": True,                       # gpt-4.1 (llm.client) weighs the rule against the company's own story
+        "llm_per_tick": 6,
+        "llm_per_day": 80,
+        "bse_range_max": 12,               # main-board stocks whose day high / low is read from BSE each reading
+    },
 }
 
 

@@ -505,6 +505,16 @@ def _tick(push: bool, force: bool) -> list[str]:
             if res and res.get("filings"):
                 ran.append(f"reconcile:{res['filings']}")
 
+    if settings.get("zones", {}).get("enabled", True):
+        res = zones_job()
+        if res and "skipped" not in res:
+            ran.append(f"zones:{res.get('stocks', 0)}" + (f", {res['situations']} to decide" if res.get("situations") else "")
+                       + (f", {res['ai']} AI" if res.get("ai") else ""))
+
+    res = ledger_job()
+    if res and (res.get("swing_new") or res.get("scored")):
+        ran.append(f"ledger:{res.get('swing_new', 0)} new, {res.get('scored', 0)} scored")
+
     alerts_job(push=push)
 
     # BSE-only fallback and documents last, so neither delays the alerts above; their events alert right after
@@ -552,6 +562,36 @@ def _tick(push: bool, force: bool) -> list[str]:
     transcripts_ready_check()
     alerts_job(push=push)       # cheap: picks up new events and filings the AI read just settled to medium/high
     return ran
+
+
+def zones_job(force: bool = False, ai: bool | None = None, only: list[str] | None = None):
+    """Every 15 minutes in market hours: a reading of every held and watched stock (live.py), then each one's price
+    zone and hold / add / exit verdict (zones.py). Between readings a tick only finishes AI verdicts still waiting.
+    `force` re-evaluates now (and reads prices when the market is open)."""
+    from . import live, zones
+
+    def _z(conn):
+        settings = load_settings()
+        now = now_ist()
+        is_due = live.due(conn, now, settings)
+        waiting = kv_get(conn, "zones_ai_waiting") or 0
+        if not (is_due or waiting or force):
+            return {"skipped": "not due"}
+        res = {}
+        if is_due or (force and live.market_open(now, settings)):
+            res["fetch"] = live.fetch(conn, _http(), settings)
+            conn.commit()
+        res.update(zones.run(conn, settings, now=now, ai=ai, only=only))
+        return res
+    return _run("zones", _z, record=lambda r: bool(r) and "skipped" not in r)
+
+
+def ledger_job(force: bool = False):
+    """Proposals and outcomes (ledger.py): the swing plans' GTTs are written down, and each call is scored once the
+    sessions after it are in. No model; cheap unless a new session's prices arrived."""
+    from . import ledger
+    return _run("ledger", lambda conn: ledger.run(conn, force=force),
+                record=lambda r: bool(r) and bool(r.get("swing_new") or r.get("scored")))
 
 
 def policy_every(settings: dict) -> int:

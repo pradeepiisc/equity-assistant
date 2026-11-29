@@ -1,0 +1,562 @@
+{
+ "period": [
+  "2024-01-01",
+  "2026-11-27"
+ ],
+ "universe": 2483,
+ "built": "2026-11-29",
+ "break_top": {
+  "n": 601,
+  "r1": {
+   "n": 601,
+   "med": 0.0459,
+   "up": 0.935,
+   "mean": 0.0579
+  },
+  "r20": {
+   "n": 583,
+   "med": 0.0343,
+   "up": 0.635,
+   "mean": 0.0514
+  },
+  "r60": {
+   "n": 521,
+   "med": 0.0357,
+   "up": 0.58,
+   "mean": 0.0793
+  },
+  "line": "Intraday breaks of the 200-day average that closed in the top quarter of the day's range (601 since 2024): the next close was above a sale at the break 94% of the time (median +4.6%)."
+ },
+ "break_low": {
+  "n": 3120,
+  "r1": {
+   "n": 3120,
+   "med": -0.0003,
+   "up": 0.493,
+   "mean": -0.0022
+  },
+  "r20": {
+   "n": 3012,
+   "med": -0.0195,
+   "up": 0.42,
+   "mean": -0.0069
+  },
+  "r60": {
+   "n": 2743,
+   "med": -0.0538,
+   "up": 0.373,
+   "mean": -0.025
+  },
+  "line": "Breaks that closed in the bottom quarter of the range (3,120): the next close was above a sale at the break 49% of the time (median 0.0%); 60 sessions on -5.4%."
+ },
+ "strong_close": {
+  "n": 1586,
+  "r1": {
+   "n": 1586,
+   "med": 0.0308,
+   "up": 0.865,
+   "mean": 0.0384
+  },
+  "r20": {
+   "n": 1536,
+   "med": 0.0151,
+   "up": 0.565,
+   "mean": 0.0291
+  },
+  "r60": {
+   "n": 1355,
+   "med": 0.0056,
+   "up": 0.512,
+   "mean": 0.0372
+  },
+  "x60": {
+   "n": 1355,
+   "med": 0.0054,
+   "up": 0.511,
+   "mean": 0.0252
+  },
+  "line": "Breaks of the 200-day average that closed in the upper half of the range (1,586): next close above the break price 86% of the time (median +3.1%); 60 sessions on +0.6%, level with the typical small cap (+0.5%)."
+ },
+ "weak_close": {
+  "n": 691,
+  "r1": {
+   "n": 691,
+   "med": -0.0243,
+   "up": 0.24,
+   "mean": -0.027
+  },
+  "r20": {
+   "n": 663,
+   "med": -0.0474,
+   "up": 0.339,
+   "mean": -0.0348
+  },
+  "r60": {
+   "n": 611,
+   "med": -0.0654,
+   "up": 0.334,
+   "mean": -0.0437
+  },
+  "line": "Breaks that closed in the bottom 30% of the range and 3%+ under the 200-day average (691): 60 sessions on, -6.5% from a sale at the break, 33% higher."
+ },
+ "weak_close_own": {
+  "n": 104,
+  "r1": {
+   "n": 104,
+   "med": -0.0245,
+   "up": 0.163,
+   "mean": -0.0279
+  },
+  "r20": {
+   "n": 97,
+   "med": -0.0491,
+   "up": 0.309,
+   "mean": -0.0409
+  },
+  "r60": {
+   "n": 84,
+   "med": -0.1115,
+   "up": 0.226,
+   "mean": -0.1111
+  },
+  "line": "The same on the stock's own fall (the market not down 1.5%) in a healthy market (104): 60 sessions on -11.2%, 23% higher."
+ },
+ "weak_close_policies": {
+  "v_panic": 0.9459,
+  "v_hold": 0.8512,
+  "v_close3": 0.9224,
+  "v_two_closes": 0.9128,
+  "v_bounce": 0.9161
+ },
+ "break_mkt_selloff": {
+  "n": 2558,
+  "r20": {
+   "n": 2548,
+   "med": -0.0004,
+   "up": 0.498,
+   "mean": 0.0115
+  },
+  "r60": {
+   "n": 2289,
+   "med": -0.0194,
+   "up": 0.453,
+   "mean": 0.012
+  },
+  "line": "Breaks on a day the whole small-cap market fell 1.5%+ (2,558): 60 sessions on -1.9% (45% higher) — less damage than the stock's own breaks."
+ },
+ "break_own": {
+  "n": 2735,
+  "r20": {
+   "n": 2580,
+   "med": -0.0139,
+   "up": 0.436,
+   "mean": -0.0015
+  },
+  "r60": {
+   "n": 2344,
+   "med": -0.0518,
+   "up": 0.38,
+   "mean": -0.0207
+  },
+  "line": "Breaks on an ordinary down day (2,735): 60 sessions on -5.2% (38% higher)."
+ },
+ "break_bull_mkt": {
+  "n": 515,
+  "r20": {
+   "n": 515,
+   "med": -0.0402,
+   "up": 0.301,
+   "mean": -0.029
+  },
+  "r60": {
+   "n": 515,
+   "med": -0.0666,
+   "up": 0.318,
+   "mean": -0.0438
+  },
+  "line": "A break while 60%+ of small caps sat above their 200-day average (515): 60 sessions on -6.7%, 32% higher — a laggard in a strong market."
+ },
+ "break_bear_mkt": {
+  "n": 1758,
+  "r20": {
+   "n": 1758,
+   "med": -0.0103,
+   "up": 0.46,
+   "mean": -0.0001
+  },
+  "r60": {
+   "n": 1742,
+   "med": 0.0217,
+   "up": 0.547,
+   "mean": 0.0571
+  },
+  "line": "A break while under 35% of small caps sat above their 200-day average (1,758): 60 sessions on +2.2%, 55% higher — noise in a weak market."
+ },
+ "panic_recovered": {
+  "n": 520,
+  "r1": {
+   "n": 520,
+   "med": 0.0623,
+   "up": 0.937,
+   "mean": 0.0746
+  },
+  "r20": {
+   "n": 497,
+   "med": 0.0615,
+   "up": 0.662,
+   "mean": 0.0775
+  },
+  "b60": {
+   "n": 459,
+   "med": -0.0144,
+   "up": 0.488,
+   "mean": 0.007
+  },
+  "x60": {
+   "n": 459,
+   "med": -0.0101,
+   "up": 0.471,
+   "mean": 0.0129
+  },
+  "line": "Panic-low days (7%+ under the previous close on 3x the usual volume) that recovered into the top quarter of the range (520): the next close was above a mid-panic sale 94% of the time (median +6.2%)."
+ },
+ "panic_half": {
+  "n": 923,
+  "r1": {
+   "n": 923,
+   "med": 0.0274,
+   "up": 0.757,
+   "mean": 0.0342
+  },
+  "r20": {
+   "n": 880,
+   "med": 0.0248,
+   "up": 0.59,
+   "mean": 0.0499
+  },
+  "b60": {
+   "n": 815,
+   "med": 0.0181,
+   "up": 0.531,
+   "mean": 0.0446
+  },
+  "line": "Panic-low days that closed in the upper half (923): next close above a mid-panic sale 76% of the time (median +2.7%)."
+ },
+ "panic_mid": {
+  "n": 1734,
+  "r1": {
+   "n": 1734,
+   "med": -0.0059,
+   "up": 0.435,
+   "mean": -0.0024
+  },
+  "r20": {
+   "n": 1674,
+   "med": -0.0076,
+   "up": 0.476,
+   "mean": 0.0228
+  },
+  "b60": {
+   "n": 1568,
+   "med": 0.0045,
+   "up": 0.51,
+   "mean": 0.0539
+  },
+  "line": "Panic-low days that closed in the lower-middle of the range (1,734): next close above a mid-panic sale 44% of the time (median -0.6%) — no edge either way."
+ },
+ "panic_at_low": {
+  "n": 3744,
+  "r1": {
+   "n": 3744,
+   "med": -0.0317,
+   "up": 0.201,
+   "mean": -0.0332
+  },
+  "r20": {
+   "n": 3600,
+   "med": -0.0365,
+   "up": 0.383,
+   "mean": -0.0152
+  },
+  "b60": {
+   "n": 3360,
+   "med": -0.0185,
+   "up": 0.463,
+   "mean": 0.0269
+  },
+  "line": "Panic-low days that closed at the low (3,744): the next close was above a mid-panic sale only 20% of the time (median -3.2%)."
+ },
+ "panic_mkt_selloff": {
+  "n": 2353,
+  "b20": {
+   "n": 2325,
+   "med": 0.0307,
+   "up": 0.581,
+   "mean": 0.0609
+  },
+  "b60": {
+   "n": 2164,
+   "med": 0.0575,
+   "up": 0.606,
+   "mean": 0.1001
+  },
+  "x60": {
+   "n": 2164,
+   "med": -0.0014,
+   "up": 0.499,
+   "mean": 0.0412
+  },
+  "line": "Panic-low days when the whole market fell 1.5%+ (2,353): buying at that close, 60 sessions on +5.8% (61% higher)."
+ },
+ "panic_results_down": {
+  "n": 56,
+  "r1": {
+   "n": 56,
+   "med": -0.0173,
+   "up": 0.357,
+   "mean": -0.0143
+  },
+  "r20": {
+   "n": 50,
+   "med": -0.0427,
+   "up": 0.4,
+   "mean": -0.0408
+  },
+  "b20": {
+   "n": 50,
+   "med": -0.0347,
+   "up": 0.4,
+   "mean": -0.0333
+  },
+  "line": "Panic-low days on results with profit down YoY (tracked companies, 56): 20 sessions on -3.5% from that close (40% higher)."
+ },
+ "blowoff": {
+  "n": 2363,
+  "r20": {
+   "n": 2334,
+   "med": -0.0233,
+   "up": 0.43,
+   "mean": 0.0074
+  },
+  "r60": {
+   "n": 2214,
+   "med": -0.0462,
+   "up": 0.427,
+   "mean": 0.0104
+  },
+  "r120": {
+   "n": 1952,
+   "med": -0.0842,
+   "up": 0.391,
+   "mean": -0.0027
+  },
+  "x60": {
+   "n": 2214,
+   "med": -0.0287,
+   "up": 0.445,
+   "mean": 0.0311
+  },
+  "line": "Blow-off days (+8% on 4x the usual volume after a run, 2,363): holding on, 60 sessions later -4.6% (43% higher), 120 sessions -8.4%. The typical fall within 60 sessions was -17%. Selling half and trailing the rest 15% under its peak: mean 1.00 vs 0.99 holding, median 0.96 vs 0.91.",
+  "dd60_med": -0.1717,
+  "top60": 0.087
+ },
+ "blowoff_policies": {
+  "v_hold": {
+   "mean": 0.988,
+   "med": 0.9108
+  },
+  "v_sell": {
+   "mean": 1.0,
+   "med": 1.0
+  },
+  "v_half_pct15": {
+   "mean": 1.0017,
+   "med": 0.9629
+  },
+  "v_half_dma20": {
+   "mean": 1.0011,
+   "med": 0.9762
+  },
+  "v_all_pct15": {
+   "mean": 1.0035,
+   "med": 0.9258
+  },
+  "v_reversal": {
+   "mean": 0.99,
+   "med": 0.9316
+  }
+ },
+ "blowoff_next_down": {
+  "n": 270,
+  "r20": {
+   "n": 267,
+   "med": -0.1032,
+   "up": 0.21,
+   "mean": -0.0856
+  },
+  "r60": {
+   "n": 251,
+   "med": -0.1506,
+   "up": 0.231,
+   "mean": -0.0961
+  },
+  "r120": {
+   "n": 224,
+   "med": -0.1885,
+   "up": 0.295,
+   "mean": -0.0837
+  },
+  "line": "Blow-offs followed by a 5%+ fall the next day (270): 60 sessions on -15.1% from the blow-off close, 23% higher."
+ },
+ "blowoff_next_up": {
+  "n": 1138,
+  "r20": {
+   "n": 1131,
+   "med": 0.0179,
+   "up": 0.551,
+   "mean": 0.0556
+  },
+  "r60": {
+   "n": 1079,
+   "med": -0.0001,
+   "up": 0.498,
+   "mean": 0.0589
+  },
+  "line": "Blow-offs followed by an up day (1,138): 60 sessions on 0.0% (50% higher)."
+ },
+ "blowoff_results": {
+  "n": 33,
+  "r20": {
+   "n": 32,
+   "med": 0.1198,
+   "up": 0.688,
+   "mean": 0.1129
+  },
+  "r60": {
+   "n": 29,
+   "med": 0.1324,
+   "up": 0.552,
+   "mean": 0.1432
+  },
+  "r120": {
+   "n": 23,
+   "med": 0.2088,
+   "up": 0.696,
+   "mean": 0.2409
+  },
+  "line": "Blow-offs on results (tracked companies, 33): 60 sessions on +13.2% (55% higher), 120 sessions +20.9% — the move carried on."
+ },
+ "blowoff_no_news": {
+  "n": 279,
+  "r20": {
+   "n": 272,
+   "med": -0.0162,
+   "up": 0.438,
+   "mean": -0.0039
+  },
+  "r60": {
+   "n": 245,
+   "med": -0.032,
+   "up": 0.465,
+   "mean": 0.0242
+  },
+  "r120": {
+   "n": 214,
+   "med": -0.0317,
+   "up": 0.43,
+   "mean": 0.0475
+  },
+  "line": "Blow-offs with no results that week (tracked companies, 279): 60 sessions on -3.2% (46% higher)."
+ },
+ "bear_touch": {
+  "n": 80,
+  "r20": {
+   "n": 80,
+   "med": 0.0333,
+   "up": 0.625,
+   "mean": 0.0877
+  },
+  "r60": {
+   "n": 80,
+   "med": 0.0382,
+   "up": 0.613,
+   "mean": 0.1141
+  },
+  "r120": {
+   "n": 80,
+   "med": 0.2062,
+   "up": 0.725,
+   "mean": 0.2465
+  },
+  "x120": {
+   "n": 80,
+   "med": 0.1935,
+   "up": 0.7,
+   "mean": 0.2345
+  },
+  "line": "Prices that reached within 5% of the bear case (80, estimates of Aug 2024 – Nov 2025): 120 sessions on, median +20.6% from the touch (72% higher), 70% beat the typical small cap. 50% reached the base within a year.",
+  "reached_base": 0.5
+ },
+ "base_touch": {
+  "n": 76,
+  "r20": {
+   "n": 76,
+   "med": -0.0282,
+   "up": 0.355,
+   "mean": -0.0091
+  },
+  "r60": {
+   "n": 76,
+   "med": 0.0149,
+   "up": 0.526,
+   "mean": 0.0315
+  },
+  "r120": {
+   "n": 76,
+   "med": 0.0372,
+   "up": 0.566,
+   "mean": 0.121
+  },
+  "x120": {
+   "n": 76,
+   "med": 0.0852,
+   "up": 0.592,
+   "mean": 0.1378
+  },
+  "line": "Prices that reached within 5% of the base case from below (76): 120 sessions on +3.7% from the touch (57% higher)."
+ },
+ "bull_touch": {
+  "n": 48,
+  "r20": {
+   "n": 48,
+   "med": -0.0278,
+   "up": 0.396,
+   "mean": -0.0236
+  },
+  "r60": {
+   "n": 48,
+   "med": -0.0351,
+   "up": 0.479,
+   "mean": -0.0092
+  },
+  "r120": {
+   "n": 48,
+   "med": -0.1202,
+   "up": 0.438,
+   "mean": -0.0042
+  },
+  "r250": {
+   "n": 42,
+   "med": -0.2163,
+   "up": 0.357,
+   "mean": -0.0435
+  },
+  "x120": {
+   "n": 48,
+   "med": -0.0402,
+   "up": 0.438,
+   "mean": 0.0638
+  },
+  "line": "Prices that reached within 5% of the bull case (48): 120 sessions on -12.0% (44% higher), 250 sessions -21.6%."
+ }
+}

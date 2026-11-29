@@ -318,7 +318,7 @@ class Book:
 
 def simulate(ind: dict, A: dict, setup: Setup, ex: Exit, start: str, end: str, capital: float = 100000.0,
              slots: int = 3, mode: str = "orders", seed: int = 0, monthly_fixed: float = 0.0,
-             overrides: dict | None = None) -> dict:
+             overrides: dict | None = None, real_only: bool = False) -> dict:
     """mode 'orders': each evening place limit (or 3:15 market) buys for the top-scored candidates, as many as
     free slots and usable cash allow — works with the free Kite Personal app.
     mode 'gtt'   : a GTT (trigger = zone) on every candidate, each for one slot's quantity at the zone price. When
@@ -332,6 +332,8 @@ def simulate(ind: dict, A: dict, setup: Setup, ex: Exit, start: str, end: str, c
          "buy":  {(sym, day): (qty, price)} your actual buy (replaces the paper fill that day, or adds one),
          "sell": {(sym, day): price}        your actual sale of the position open that day,
          "hold": {(sym, day)}               the rule's exit that day didn't happen; held until a recorded sale}
+    real_only    : the live book before automation — the rule's buys are only proposals; a position exists only
+                   once you've recorded the buy ("buy" overrides). Exits of recorded positions follow the rule.
     Besides the equity curve and closed trades it returns the book at `end`: open positions, the cash usable on
     the next trading day, and equity."""
     rng = np.random.default_rng(seed)
@@ -394,7 +396,7 @@ def simulate(ind: dict, A: dict, setup: Setup, ex: Exit, start: str, end: str, c
                           "atr": A["atr"][t_sig, j], "src": src})
 
         # 1. limit-zone entries for today, from yesterday's evening analysis
-        if zone is not None and i - 1 >= 0 and free > 0:
+        if zone is not None and i - 1 >= 0 and free > 0 and not real_only:
             t = i - 1
             cand = [j for j in np.nonzero(sig[t])[0] if j not in held_syms and not np.isnan(score[t, j])]
             if mode == "orders":
@@ -461,7 +463,7 @@ def simulate(ind: dict, A: dict, setup: Setup, ex: Exit, start: str, end: str, c
         b.pos = keep
         # 3. close entries (2:30 pm analysis, buy before 3:15) with cash usable today
         free = slots - len(b.pos)
-        if zone is None and free > 0:
+        if zone is None and free > 0 and not real_only:
             held_syms = {p["j"] for p in b.pos}
             cand = [j for j in np.nonzero(sig[i])[0] if j not in held_syms and not np.isnan(score[i, j])]
             if mode == "orders":

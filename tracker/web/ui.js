@@ -93,6 +93,7 @@ export function polarity(e) {
   if (t === 'results_review') return d.tone === 'strong' ? 'pos' : d.tone === 'weak' ? 'neg' : 'neu';
   if (t === 'policy') return d.impact === 'positive' ? 'pos' : d.impact === 'negative' ? 'neg' : 'neu';
   if (t === 'daily_movers' || t === 'daily_technicals' || t === 'policy_release') return 'neu';
+  if (t.startsWith('zone_')) return d.side === 'pos' ? 'pos' : d.side === 'neg' ? 'neg' : 'neu';   // price zones (zones.py)
   if (POS.has(t)) return 'pos';
   if (NEG.has(t)) return 'neg';
   return 'neu';
@@ -100,7 +101,7 @@ export function polarity(e) {
 
 export const KIND_LABEL = {
   technical: 'Technical', filing: 'Filing', deal: 'Deal', sast: 'SAST', pledge: 'Pledge', insider: 'Insider', policy: 'Policy',
-  movers: 'Movers',
+  movers: 'Movers', price: 'Price zone',
   shareholding: 'Holding', note: 'Note', system: 'System',
 };
 export const SEV_LABEL = { high: 'High', medium: 'Med', low: 'Low', info: 'Info' };

@@ -22,6 +22,9 @@ How the tracker turns exchange files into the dashboard, and where each model is
                                                          every figure against the statement table
                                                          (fixes it, or drops the line)
  NSE results XBRL      →  financials.py               →  financials_q (exact quarterly figures)
+ NSE / BSE live lists  →  live.py (every 15 min in   →  zones.py: bear / base / bull zone,      →  Zones page,
+ (market hours)           market hours)                  breaks, panic lows, blow-offs; the        verdict alerts
+                                                         back-tested rule + gpt-4.1 on the story
  NSE / BSE bhavcopy    →  prices.py, corpactions.py   →  technicals.py: DMAs, phases, crosses     →  one "Technicals"
                                                                                                       card a session
                                                          movers.py: unusual moves (own σ, volume) →  one "Movers" card
@@ -44,6 +47,7 @@ How the tracker turns exchange files into the dashboard, and where each model is
 | Reading filings (results, presentations, transcripts, orders): summary, figures, results review, quarter notes, company view, valuation memo | gpt-4.1 | Azure OpenAI through `llm/client.py` (config `llm.client`) | within `llm.daily_budget_inr` |
 | A second read of every live filing, 5–13 Nov 2026, weekday evenings 17:00–21:00 (`llm_eval.py` → `extract.shadow_read`): same pages and prompt plus one worked example, same number check; qwen3.8's is shown under gpt-4.1's on the event | qwen3.8:27b, gemma4:26b-a4b | local | free |
 | Grading those reads blind against the filing's pages (`llm_eval.judge`) → `data/tracker/evals/` | gpt-5.2 | Azure OpenAI (`llm_eval.judge_client`) | within `llm.daily_budget_inr` |
+| Price-zone verdicts in market hours: the back-tested rule weighed against the company's story (`zones.py`) | gpt-4.1 | Azure OpenAI (`llm.client`) | ≤ 80 a day, within `llm.daily_budget_inr` |
 | OCR of scanned pages | tesseract 5 (`eng`) | local binary | free |
 | Number check of every AI figure | none — `numcheck.py` (rules) | local | free |
 | Company profiles, policy matching, movers' triggers | qwen3.8:27b (27.8B, nvfp4, 18 GB) | ollama on this Mac, `localllm.py` | free |
@@ -85,10 +89,21 @@ the movers' reasons, a PIB release's companies, a company profile; while an even
 
 `data/tracker/tracker.db` (git-ignored): stocks, holdings, prices, technicals, feed_items, events, alerts, documents,
 llm_calls, results_reviews, financials_q, order_book_history, orders, guidance, doc_facts, company_notes,
-company_view, valuations, company_profiles, policy_releases, kv. Raw exchange files, PDFs, page-text and LLM caches
+company_view, valuations, company_profiles, policy_releases, live_quotes (15-minute readings, 30 days), zone_signals
+(each stock's zone, rule and AI verdict per day), kv. Raw exchange files, PDFs, page-text and LLM caches
 sit beside it under `data/tracker/` and `data/companies/<folder>/filings/`.
 
 ## Cards that list many companies
 
 Policy releases, the session's movers and the session's technical signals are one event each (`sid` empty, the rows
 in `data.table`), rendered as a table by `web/ui.js` (`EvTable`) and shown on each listed company's timeline too.
+
+## Ledger (ledger.py)
+
+Every strong price-zone verdict (zones.py) and every GTT in the evening swing plan (`data/swing/live/plans`) is written
+once to `proposals` — the first call of the day for a stock and side stands. After 1, 5 and 20 sessions `outcomes`
+holds the return from the call's price, the best and worst move on the way, whether the call was right and the return
+against the median of the tracked stocks; a swing GTT first has to fill (the low trades 0.1% through the trigger) and
+also carries the plan's own exit. A swing buy is `acted` only when it was recorded with `python -m swing.live bought` —
+until the orders are automated (Jan 2027) the plan alone buys nothing in the swing book, and a call only watched is
+still scored. No model. `python -m tracker.ledger scorecard | list | run`; the tick runs it (`ledger_job`).

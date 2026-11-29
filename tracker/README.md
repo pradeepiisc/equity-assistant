@@ -24,6 +24,7 @@ Documents folder — until that is allowed the agent's ticks hang (the Status pa
 | Area | Source | Cadence |
 |---|---|---|
 | Prices, DMA 20/40/50/100/200, 52-week range, volume | NSE + BSE bhavcopy (UDiFF), all boards incl. SME | daily, after 18:15 |
+| Intraday prices of held and watched stocks (price zones) | NSE stocks-traded list, SME board, index list; BSE quotes | every 15 min, 09:15–15:35 on trading days |
 | Split / bonus adjustment | NSE PR archive `Bc*.csv` ex-dates; BSE-only stocks inferred from gaps no circuit band allows | daily |
 | Trend phase | price vs DMA40 vs DMA100 — same rule as `workflows/shared_sections.classify_trend` | daily |
 | Crossovers | close × DMA40 / DMA200 (0.5% confirmation), golden / death cross (DMA50 × DMA200), entered Strong Bullish / Bearish, 52-week high/low, volume spikes | daily |
@@ -109,6 +110,57 @@ recorded as exited (`exits` table, on the next holdings save) and stays watched 
 **Alerts that say "look at this".** Strong results (revenue ≥ 15% and PAT ≥ 20% YoY, a profit
 turnaround, margin +200 bp on ≥ 10% growth, or ahead of commitments) are high importance — pushed,
 titled "Strong …", ▲ in the inbox; a fall is ▼. DMA40 crosses are pushed like DMA200 crosses.
+
+## Price zones: hold, add or exit — every 15 minutes (since 2026-11-29)
+
+The **Zones** page (and pushed alerts) answers the question a falling or flying stock raises during the session.
+`live.py` reads every held and watched stock every 15 minutes, 09:15–15:35 on trading days — NSE's "stocks traded" list
+(last price, volume) and SME board (with the day's open, high, low), NSE's index list (Smallcap 250, Microcap 250, SME
+Emerge, Nifty 50), and BSE's quote for BSE-priced stocks; main-board stocks get the day's high and low from BSE for the 12
+that matter most (the biggest movers, then those near a level), the rest keep the range of the tracker's own readings.
+One reading always lands just after 15:10 (the closing call) and one after 15:30 (the close). `zones.py` then gives each:
+
+- **the zone** — within ±5% of the bear, base or bull case (the levels set when the estimate was made, watch.py's anchor,
+  so they don't follow the price down), under the bear or over the bull; alerted on entry, not every day it stays there;
+- **the situation** — an intraday break of the 50 / 100 / 200-day average (after five closes above it), a panic-low day
+  (7%+ under the previous close on 3× the usual volume, the 50-session median), where the price sits in today's range,
+  a blow-off (+8% on 4× volume after a 25% run over the 50-day average or +30% in 20 sessions), the day after one, and the
+  market's own move (the median small cap / SME);
+- **the verdict** — the back-test's rule, then gpt-4.1 (`llm.client`) on the company's own story: the position, the last
+  quarters, order book and orders won, guidance, commitments kept, the company view, filings and deals since the last
+  close. Held: Add more · Hold · Wait for the close · Reduce · Exit · Book profits · Sell the rest · Let it run;
+  watchlist: Buy · Watch · Wait for the close · Avoid. Every figure the model writes must be one it was given (a line
+  with any other figure is dropped). The model is asked only when there is something to weigh — a strong verdict, news
+  since the close, or the closing call — and again only when the situation changes; at most 6 a pass, 80 a day.
+
+**The rules come from a back-test** (`python -m tracker zones-backtest` → `data/tracker/evals/zones-backtest-<date>.md`;
+the numbers the verdicts quote are in `tracker/zones_stats.json`): 2,483 NSE small, micro and SME stocks, Jan 2024 – Nov
+2026, plus the four point-in-time bear / base / bull rebuilds of the P/E back-test.
+
+1. **Before 15:10 a fall is not a decision** — "wait for the close", unless the company's own news explains it. Breaks of the
+   200-day average that recovered into the top quarter of the day's range closed above a sale at the break 94% of the time
+   the next day (median +4.6%); panic-low days that recovered, 94% (median +6.2%). Those that closed at the low didn't
+   bounce (49%; panic lows 20%). After the close, a break alone told nothing about the next 60 sessions against the typical
+   small cap.
+2. **From 15:10 the range decides.** Upper half → hold. Bottom 30% and 3%+ under the broken average, on the stock's own
+   fall (not a market-wide sell-off) → reduce, or sell into the bounce back to the average within ten sessions (60 sessions
+   on: −6.5%, 33% higher; in a healthy market −11%, 23% higher). A market-wide sell-off is not the stock's break.
+3. **The bear zone with the story intact is where adding paid** — 120 sessions after reaching within 5% of the bear:
+   +20.6% median, 72% higher, 70% beat the typical small cap; half reached the base within a year. In tranches, not on a day
+   that closes weak, not when results, inflow or commitments broke (`zones.thesis`).
+4. **The bull zone and blow-offs are where booking paid** — bull touches: −12% 120 sessions on (44% higher); blow-offs:
+   −4.6% after 60 sessions, a typical −17% fall within them; a 5%+ fall the next day: −15% (23% higher). Sell half into
+   strength, trail the rest 15% under its peak (the same mean as selling all, with the upside kept). Unless results drove
+   the move (+13% after 60 sessions): let it run.
+5. **The base case** is informational: the estimate's value a year out — reaching it early is a reason to look.
+
+Replays of the cases behind it (`python -m tracker zones-replay SID YYYY-MM-DD [--held yes] [--ai]`): Merritonix, 25 Nov
+2026 — at 11:30 (₹325, −10.8%, 5.6× volume, at its bear case): *wait for the close*; at 15:20 (₹351.7, back to 80% of the
+range): *add more* — it closed ₹399 the next day. Yasho — 31 Jul (results, +20%): *let it run*; 18 Aug (₹4,915, +12.7% on 9×
+volume, no news, 50% over its 50-day average): *book half*; 19 Aug (−9%): *sell the rest* (₹3,387 by 27 Nov).
+
+`python -m tracker zones [--sid X] [--no-ai]` runs a pass now. Settings under `zones:` (config.py defaults). Decision
+support, not an order.
 
 ## Local model, government policy, company profiles (since 2026-11-04)
 
@@ -364,6 +416,9 @@ python -m tracker transcripts [--trash]  # old transcripts: read or not; move th
 python -m tracker insights-backfill [--since 2026-10-01]   # past filings: one event per filing, order values, briefs queued
 python -m tracker xbrl-notes [--since 2026-10-01]   # XBRL-only filings: a line from their fields (the tick does the last 3 days)
 python -m tracker repair-financials   # derived quarters (Q2 = H1 − Q1 …), tidy merged duplicate stocks
+python -m tracker zones [--sid X] [--no-ai]   # price zones now: readings (market hours), zone, rule and AI verdict
+python -m tracker zones-replay SID DAY [--held yes] [--ai]   # what the zones would have said on a past day
+python -m tracker zones-backtest [--force]   # the back-test behind the zone rules → data/tracker/evals/
 python -m tracker status
 python -m tracker serve [--no-poll]   # dashboard (also mounts the old workflow launcher at /legacy)
 ```
@@ -392,6 +447,8 @@ python -m tracker serve [--no-poll]   # dashboard (also mounts the old workflow 
 | `layout.py`, `numcheck.py` | page text with tables as rows (local tesseract OCR for scanned pages); every AI figure checked and fixed against the statement |
 | `localllm.py`, `policy.py`, `profiles.py` | the local model (ollama); PIB policy → companies it can move; company profiles (what it does, end-markets) |
 | `movers.py` | the session's unusual moves among held and watched stocks, with the trigger (tracker events + news) |
+| `live.py`, `zones.py`, `api_zones.py` | 15-minute readings in market hours; price zones, the back-tested rule and the gpt-4.1 verdict; the Zones page API |
+| `zones_backtest.py` | the back-test behind the zone rules (panel with SME boards, breaks, panic lows, blow-offs, bear / bull touches) |
 | `results.py` | one results record and event per company per quarter (company numbers + NSE XBRL cross-check) |
 | `company_notes.py` | quarterly notes, commitment checks, the company view; back-fill from earlier reports |
 | `metrics.py`, `score.py` | order-book series and growth, revenue / market cap, forward estimates, Add/Reduce score |

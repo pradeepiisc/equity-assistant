@@ -8,6 +8,7 @@ import { OrderBooksPage, OrdersPage } from './orders.js';
 import { PrioritiesPage } from './priorities.js';
 import { CompanyNotesPage } from './notes.js';
 import { CompaniesPage } from './companies.js';
+import { ZonesPage } from './zones.js';
 
 // ── router ───────────────────────────────────────────────────────────────
 function parseHash() {
@@ -33,7 +34,7 @@ const setParams = (page, params) => {
 
 // ── shell ────────────────────────────────────────────────────────────────
 // Companies replaces Stocks, Priorities and the per-company notes list; Orders holds order books and orders.
-const NAV = [['today', 'Today'], ['companies', 'Companies'], ['orders', 'Orders'], ['events', 'Events'], ['deals', 'Deals'],
+const NAV = [['today', 'Today'], ['zones', 'Zones'], ['companies', 'Companies'], ['orders', 'Orders'], ['events', 'Events'], ['deals', 'Deals'],
              ['notes', 'Notes'], ['status', 'Status']];
 const NAV_OF = { stock: 'companies', stocks: 'companies', priorities: 'companies', orderbooks: 'orders' };
 
@@ -72,6 +73,7 @@ function App() {
   const page = {
     today: html`<${Today} summary=${summary} version=${v} />`,
     companies: html`<${CompaniesPage} params=${route.params} version=${v} />`,
+    zones: html`<${ZonesPage} params=${route.params} version=${v} />`,
     stocks: html`<${CompaniesPage} params=${{ scope: 'all', ...route.params }} version=${v} />`,
     stock: html`<${StockPage} sid=${route.arg} key=${route.arg} version=${v} tab=${route.params.tab} />`,
     priorities: html`<${CompaniesPage} params=${route.params} version=${v} />`,
