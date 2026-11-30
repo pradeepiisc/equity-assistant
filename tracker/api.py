@@ -108,6 +108,7 @@ def summary():
             "upcoming": upcoming_out,
             "jobs": jobs_last,
             "live_since": kv_get(conn, "live_since"),
+            "intraday": kv_get(conn, "intraday_card"),
         }
     finally:
         conn.close()
@@ -531,7 +532,7 @@ def search(q: str):
 def _safe(path: str) -> Path:
     p = (ROOT / path).resolve()
     allowed = [(ROOT / "data" / "companies").resolve(), (ROOT / "portfolio").resolve(), (ROOT / "notes").resolve(),
-               (ROOT / "data" / "tracker" / "filings").resolve()]
+               (ROOT / "data" / "tracker" / "filings").resolve(), (ROOT / "data" / "tracker" / "intraday").resolve()]
     if not any(str(p).startswith(str(a) + "/") for a in allowed) or not p.is_file():
         raise HTTPException(404, "not found")
     return p
@@ -547,6 +548,35 @@ def report(path: str):
 def file(path: str):
     p = _safe(path)
     return FileResponse(p)
+
+
+@router.get("/intraday")
+def intraday_reports():
+    """The intraday paper test's reports (intraday.py): the 15-day report, the checkpoints, then each day, newest first."""
+    base = ROOT / "data" / "tracker" / "intraday"
+    days = {}
+    conn = _db()
+    try:
+        if conn.execute("SELECT 1 FROM sqlite_master WHERE name='intraday_days'").fetchone():
+            days = {r[0]: r for r in conn.execute("SELECT d, n, trades, net, counted FROM intraday_days")}
+    finally:
+        conn.close()
+    out = []
+    files = sorted(base.glob("*.md")) if base.is_dir() else []
+    for p in files:
+        rel = str(p.relative_to(ROOT))
+        if p.stem == "final":
+            out.append({"key": "final", "title": "15-day report", "path": rel, "rank": 0})
+        elif p.stem.startswith("review-"):
+            out.append({"key": p.stem, "title": f"Checkpoint {p.stem[7:]}", "path": rel, "rank": 1})
+        elif p.stem.startswith("day-"):
+            d = p.stem[4:]
+            r = days.get(d)
+            note = (f"day {r[1]} · {r[2]} trades · ₹{(r[3] or 0):+,.0f}" if r and r[4] else
+                    ("trial" if d < "2026-12-01" else "not counted")) if r else ""
+            out.append({"key": d, "title": d, "path": rel, "note": note, "rank": 2, "d": d})
+    out.sort(key=lambda x: (x["rank"], "" if x["rank"] < 2 else "~" + "".join(chr(255 - ord(c)) for c in x["d"])))
+    return {"reports": out}
 
 
 def _scheduler_state(conn) -> dict:

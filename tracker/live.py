@@ -168,6 +168,11 @@ def fetch(conn: sqlite3.Connection, http: Http, settings: dict) -> dict:
     if len(sme_moves) > 30:
         market["sme_median_pct"] = round(statistics.median(sme_moves), 2)
         market["sme_adv_pct"] = round(100 * sum(m > 0 for m in sme_moves) / len(sme_moves))
+    try:                                       # the intraday paper test's readings: every NSE EQ stock (intraday.py)
+        from . import intraday
+        out["wide"] = intraday.capture_wide(conn, ts, traded)
+    except Exception as exc:
+        out["errors"].append(f"intraday: {exc.__class__.__name__}: {exc}")
     try:
         idx = _nse(http, "allIndices")
         for x in idx.get("data") or []:

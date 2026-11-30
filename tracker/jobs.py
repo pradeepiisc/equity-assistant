@@ -511,6 +511,12 @@ def _tick(push: bool, force: bool) -> list[str]:
             ran.append(f"zones:{res.get('stocks', 0)}" + (f", {res['situations']} to decide" if res.get("situations") else "")
                        + (f", {res['ai']} AI" if res.get("ai") else ""))
 
+    if settings.get("intraday", {}).get("enabled", True):    # intraday paper test (intraday.py): paper trades, no orders
+        res = intraday_job()
+        if res:
+            ran.append("intraday:" + (f"{res['trades']} trades at {res['at']}" if "at" in res else "")
+                       + (f" finished {','.join(str(x.get('d')) for x in res.get('finished', []))}" if res.get("finished") else ""))
+
     if settings.get("thesis", {}).get("enabled", True):      # thesis analyst, shadow mode: tables only, read by pm
         res = thesis_job()
         if res and res.get("evaluated"):
@@ -604,6 +610,13 @@ def zones_job(force: bool = False, ai: bool | None = None, only: list[str] | Non
         res.update(zones.run(conn, settings, now=now, ai=ai, only=only))
         return res
     return _run("zones", _z, record=lambda r: bool(r) and "skipped" not in r)
+
+
+def intraday_job():
+    """The intraday paper test (intraday.py) after each reading: today's paper trades, the Today line; after the close
+    the day's report, the checkpoints after counted days 5 and 10 and the 15-day report (a high event). No orders."""
+    from . import intraday
+    return _run("intraday", lambda conn: intraday.step(conn), record=lambda r: bool(r) and bool(r.get("finished")))
 
 
 def ledger_job(force: bool = False):

@@ -4,6 +4,7 @@ import { api, post, useApi, fmt, Phase, Delta, Tile, EventList, Empty, toast, go
          KIND_LABEL } from './ui.js';
 import { StockPage } from './stock.js';
 import { StatusPage } from './status.js';
+import { IntradayPage, IntradayCard } from './intraday.js';
 import { OrderBooksPage, OrdersPage } from './orders.js';
 import { PrioritiesPage } from './priorities.js';
 import { CompanyNotesPage } from './notes.js';
@@ -83,6 +84,7 @@ function App() {
     deals: html`<${Deals} version=${v} />`,
     notes: html`<${NotesPage} params=${route.params} version=${v} />`,
     status: html`<${StatusPage} version=${v} />`,
+    intraday: html`<${IntradayPage} arg=${route.arg} version=${v} />`,
     orderbooks: html`<${OrdersHub} page="orderbooks" params=${route.params} version=${v} />`,
     orders: html`<${OrdersHub} page="orders" params=${route.params} version=${v} />`,
   }[route.page] || html`<${Empty}>Unknown page.<//>`;
@@ -174,6 +176,7 @@ function Today({ summary, version }) {
         </div>
       </div>
       <div class="stack">
+        <${IntradayCard} card=${s.intraday} />
         <div class="card"><h2>Trend phases <span class="muted">price vs DMA40 vs DMA100</span></h2>
           ${['portfolio', 'watchlist', 'notes'].filter(k => Object.keys(s.phases[k] || {}).length).map(k => html`
             <div style="margin-bottom:10px"><div class="small ink2" style="text-transform:capitalize;font-weight:600">${k}</div>
