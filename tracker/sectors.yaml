@@ -1,106 +1,125 @@
 # Sectors page (#/sectors): which NSE index stands for each sector and strategy.
 #   index:  the name exactly as NSE's daily all-indices file spells it (ind_close_all_DDMMYYYY.csv)
+#   list:   its constituent file on niftyindices.com/IndexConstituent/ (read again after 30 days)
 #   basket: NSE symbols, equal-weighted and rebalanced daily from the bhavcopy — only where NSE has no index
+#   kind:   how the index is built (the text is in sectors.py METHOD); `method:` here overrides it
+#   parent: a sub-sector — its allocation also counts in the parent card
+#   role: broad — a theme that spans sectors (Consumption, PSE …): its allocation = held constituents, and no
+#         company is tagged to it
+# Each held company is tagged once to one non-broad sector card (smallest list it is in, else gpt-4.1); fix a tag
+# with: python -m tracker sectors --set SYMBOL "Label"
 # Edit freely; the page reads this file on every load.
 
-benchmark: Nifty 500
+benchmarks:
+  - {index: Nifty 500, list: ind_nifty500list.csv}
+  - {index: NIFTY Midcap 100, list: ind_niftymidcap100list.csv}
+  - {index: Nifty Smallcap 250, list: ind_niftysmallcap250list.csv}
+
+# extra lists read only for NSE's industry of each company (helps tagging small caps)
+industry_lists: [ind_niftytotalmarket_list.csv, ind_niftymicrocap250_list.csv]
 
 sectors:
   # health
-  - {label: Healthcare, index: Nifty Healthcare Index, theme: Health}
-  - {label: Pharma, index: Nifty Pharma, theme: Health}
-  - {label: Hospitals, index: Nifty Hospitals, theme: Health}
-  - {label: MidSmall healthcare, index: Nifty MidSmall Healthcare, theme: Health}
+  - {label: Healthcare, index: Nifty Healthcare Index, list: ind_niftyhealthcarelist.csv, kind: sector, theme: Health}
+  - {label: Pharma, index: Nifty Pharma, list: ind_niftypharmalist.csv, kind: sector, parent: Healthcare, theme: Health}
+  - {label: Hospitals, index: Nifty Hospitals, list: ind_niftyhospitals_list.csv, kind: sector, parent: Healthcare, theme: Health}
   - label: CDMO
     theme: Health
+    parent: Healthcare
     basket: [DIVISLAB, SYNGENE, LAURUSLABS, PPLPHARMA, SAILIFE, ANTHEM, NEULANDLAB, COHANCE, DCAL, JUBLPHARMA]
+  - {label: MidSmall healthcare, index: Nifty MidSmall Healthcare, list: ind_niftymidsmallhealthcare_list.csv, kind: thematic, role: broad, theme: Health}
   # consumer
-  - {label: FMCG, index: Nifty FMCG, theme: Consumer}
-  - {label: Consumer durables, index: Nifty Consumer Durables, theme: Consumer}
-  - {label: Consumption, index: Nifty India Consumption, theme: Consumer}
-  - {label: Retail, index: Nifty Retail, theme: Consumer}
-  - {label: Tourism, index: Nifty India Tourism, theme: Consumer}
-  - {label: Media, index: Nifty Media, theme: Consumer}
+  - {label: FMCG, index: Nifty FMCG, list: ind_niftyfmcglist.csv, kind: sector, theme: Consumer}
+  - {label: Consumer durables, index: Nifty Consumer Durables, list: ind_niftyconsumerdurableslist.csv, kind: sector, theme: Consumer}
+  - {label: Retail, index: Nifty Retail, list: ind_niftyretail_list.csv, kind: sector, theme: Consumer}
+  - {label: Tourism, index: Nifty India Tourism, list: ind_niftyindiatourism_list.csv, kind: thematic, theme: Consumer}
+  - {label: Media, index: Nifty Media, list: ind_niftymedialist.csv, kind: sector, theme: Consumer}
   - label: Fisheries & aquaculture
     theme: Consumer
     basket: [AVANTIFEED, APEX, WATERBASE, COASTCORP, MUKKA, ZEAL]
+  - label: Textiles & apparel
+    theme: Consumer
+    basket: [PAGEIND, KPRMILL, TRIDENT, WELSPUNLIV, ICIL, ARVIND, VTL, GOKEX, RAYMONDLSL, SANATHAN]
+  - {label: Consumption, index: Nifty India Consumption, list: ind_niftyconsumptionlist.csv, kind: thematic, role: broad, theme: Consumer}
   # technology
-  - {label: IT, index: Nifty IT, theme: Technology}
-  - {label: MidSmall IT & telecom, index: Nifty MidSmall IT & Telecom, theme: Technology}
-  - {label: Digital, index: Nifty India Digital, theme: Technology}
-  - {label: Internet, index: Nifty India Internet, theme: Technology}
-  - {label: Telecom, index: Nifty Telecommunications, theme: Technology}
+  - {label: IT, index: Nifty IT, list: ind_niftyitlist.csv, kind: sector, theme: Technology}
+  - {label: Telecom, index: Nifty Telecommunications, list: ind_niftytelecommunications_list.csv, kind: sector, theme: Technology}
+  - {label: Internet, index: Nifty India Internet, list: ind_niftyindiainternet_list.csv, kind: thematic, theme: Technology}
   - label: Electronics & semiconductors
     theme: Technology
     basket: [DIXON, KAYNES, AMBER, SYRMA, PGEL, AVALON, CYIENTDLM, CGPOWER, MOSCHIP, SAHASRA]
+  - {label: MidSmall IT & telecom, index: Nifty MidSmall IT & Telecom, list: ind_niftymidsmallitandtelecom_list.csv, kind: thematic, role: broad, theme: Technology}
+  - {label: Digital, index: Nifty India Digital, list: ind_niftyindiadigital_list.csv, kind: thematic, role: broad, theme: Technology}
   # industrials
-  - {label: Defence & aerospace, index: Nifty India Defence, theme: Industrials}
-  - {label: Capital goods (heavy engineering), index: Nifty Capital Goods, theme: Industrials}
-  - {label: Manufacturing, index: Nifty India Manufacturing, theme: Industrials}
-  - {label: Infrastructure, index: Nifty Infrastructure, theme: Industrials}
-  - {label: Construction, index: Nifty Construction, theme: Industrials}
-  - {label: Cement, index: Nifty Cement, theme: Industrials}
-  - {label: Transport & logistics, index: Nifty Transportation & Logistics, theme: Industrials}
-  - {label: Railways PSU, index: Nifty India Railways PSU, theme: Industrials}
-  - {label: Realty, index: Nifty Realty, theme: Industrials}
+  - {label: Defence & aerospace, index: Nifty India Defence, list: ind_niftyindiadefence_list.csv, kind: thematic, theme: Industrials}
+  - {label: Capital goods (heavy engineering), index: Nifty Capital Goods, list: ind_niftycapitalgoods_list.csv, kind: sector, theme: Industrials}
+  - {label: Construction, index: Nifty Construction, list: ind_niftyconstruction_list.csv, kind: sector, theme: Industrials}
+  - {label: Cement, index: Nifty Cement, list: ind_niftycement_list.csv, kind: sector, theme: Industrials}
+  - {label: Transport & logistics, index: Nifty Transportation & Logistics, list: ind_niftytransportationandlogistics_list.csv, kind: thematic, theme: Industrials}
+  - {label: Realty, index: Nifty Realty, list: ind_niftyrealtylist.csv, kind: sector, theme: Industrials}
+  - {label: Manufacturing, index: Nifty India Manufacturing, list: ind_niftyindiamanufacturing_list.csv, kind: thematic, role: broad, theme: Industrials}
+  - {label: Infrastructure, index: Nifty Infrastructure, list: ind_niftyinfralist.csv, kind: thematic, role: broad, theme: Industrials}
+  - {label: Railways PSU, index: Nifty India Railways PSU, list: ind_niftyindiarailwayspsu_list.csv, kind: state, role: broad, theme: Industrials}
   # auto & energy
-  - {label: Auto, index: Nifty Auto, theme: Auto & energy}
-  - {label: EV & new-age auto, index: Nifty EV & New Age Automotive, theme: Auto & energy}
+  - {label: Auto, index: Nifty Auto, list: ind_niftyautolist.csv, kind: sector, theme: Auto & energy}
   - label: Battery & storage
     theme: Auto & energy
     basket: [EXIDEIND, ARE&M, HBLENGINE, HSCL, NEOGEN, EVEREADY]
-  - {label: Power, index: Nifty Power, theme: Auto & energy}
-  - {label: Energy, index: Nifty Energy, theme: Auto & energy}
-  - {label: Oil & gas, index: Nifty Oil & Gas, theme: Auto & energy}
+  - {label: Power, index: Nifty Power, list: ind_niftypower_list.csv, kind: sector, theme: Auto & energy}
+  - {label: Oil & gas, index: Nifty Oil & Gas, list: ind_niftyoilgaslist.csv, kind: sector, theme: Auto & energy}
+  - {label: EV & new-age auto, index: Nifty EV & New Age Automotive, list: ind_niftyev_newageautomotive_list.csv, kind: thematic, role: broad, theme: Auto & energy}
+  - {label: Energy, index: Nifty Energy, list: ind_niftyenergylist.csv, kind: sector, role: broad, theme: Auto & energy}
   # materials
-  - {label: Metals, index: Nifty Metal, theme: Materials}
-  - {label: Chemicals, index: Nifty Chemicals, theme: Materials}
-  - {label: Commodities, index: Nifty Commodities, theme: Materials}
-  - {label: Sugar & ethanol, index: Nifty Sugar & Ethanol, theme: Materials}
+  - {label: Metals, index: Nifty Metal, list: ind_niftymetallist.csv, kind: sector, theme: Materials}
+  - {label: Chemicals, index: Nifty Chemicals, list: ind_niftychemicals_list.csv, kind: sector, theme: Materials}
+  - {label: Sugar & ethanol, index: Nifty Sugar & Ethanol, list: ind_niftysugarethanol_list.csv, kind: thematic, theme: Materials}
+  - {label: Commodities, index: Nifty Commodities, list: ind_niftycommoditieslist.csv, kind: thematic, role: broad, theme: Materials}
   # financials
-  - {label: Financial services, index: Nifty Financial Services, theme: Financials}
-  - {label: Private banks, index: Nifty Private Bank, theme: Financials}
-  - {label: PSU banks, index: Nifty PSU Bank, theme: Financials}
-  - {label: Insurance, index: Nifty Insurance, theme: Financials}
-  - {label: NBFC, index: Nifty NBFC, theme: Financials}
-  - {label: Capital markets, index: Nifty Capital Markets, theme: Financials}
-  - {label: Housing finance, index: Nifty Housing Finance, theme: Financials}
-  - {label: Small finance banks & MFIs, index: Nifty Small Finance Banks & Microfinance Institutions, theme: Financials}
-  - {label: MidSmall financials, index: Nifty MidSmall Financial Services, theme: Financials}
+  - {label: Financial services, index: Nifty Financial Services, list: ind_niftyfinancelist.csv, kind: sector, theme: Financials}
+  - {label: Private banks, index: Nifty Private Bank, list: ind_nifty_privatebanklist.csv, kind: sector, parent: Financial services, theme: Financials}
+  - {label: PSU banks, index: Nifty PSU Bank, list: ind_niftypsubanklist.csv, kind: state, parent: Financial services, theme: Financials}
+  - {label: Insurance, index: Nifty Insurance, list: ind_niftyinsurance_list.csv, kind: sector, parent: Financial services, theme: Financials}
+  - {label: NBFC, index: Nifty NBFC, list: ind_niftynbfc_list.csv, kind: sector, parent: Financial services, theme: Financials}
+  - {label: Capital markets, index: Nifty Capital Markets, list: ind_niftycapitalmarkets_list.csv, kind: thematic, parent: Financial services, theme: Financials}
+  - {label: Housing finance, index: Nifty Housing Finance, list: ind_niftyhousingfinance_list.csv, kind: sector, parent: Financial services, theme: Financials}
+  - {label: Small finance banks & MFIs, index: Nifty Small Finance Banks & Microfinance Institutions, kind: sector, parent: Financial services, theme: Financials}
+  - {label: MidSmall financials, index: Nifty MidSmall Financial Services, list: ind_niftymidsmallfinancailservice_list.csv, kind: thematic, role: broad, theme: Financials}
   # state-owned
-  - {label: PSE, index: Nifty PSE, theme: State-owned}
-  - {label: CPSE, index: Nifty CPSE, theme: State-owned}
+  - {label: PSE, index: Nifty PSE, list: ind_niftypselist.csv, kind: state, role: broad, theme: State-owned}
+  - {label: CPSE, index: Nifty CPSE, list: ind_niftycpselist.csv, kind: state, role: broad, theme: State-owned,
+     method: "Central public sector enterprises (government holding of at least 51%) that the government's CPSE ETF tracks; free-float market-cap weighted with a per-stock cap."}
 
 strategies:
   # size
-  - {label: Large cap (Nifty 50), index: Nifty 50, theme: Size}
-  - {label: Next 50, index: Nifty Next 50, theme: Size}
-  - {label: Midcap 150, index: Nifty Midcap 150, theme: Size}
-  - {label: Smallcap 250, index: Nifty Smallcap 250, theme: Size}
-  - {label: Microcap 250, index: Nifty Microcap 250, theme: Size}
-  - {label: SME Emerge, index: NIFTY SME EMERGE, theme: Size}
-  - {label: Total market, index: Nifty Total Market, theme: Size}
-  - {label: Nifty 500 equal weight, index: Nifty500 Equal Weight, theme: Size}
+  - {label: Large cap (Nifty 50), index: Nifty 50, list: ind_nifty50list.csv, kind: size, theme: Size}
+  - {label: Next 50, index: Nifty Next 50, list: ind_niftynext50list.csv, kind: size, theme: Size}
+  - {label: Midcap 100, index: NIFTY Midcap 100, list: ind_niftymidcap100list.csv, kind: size, theme: Size}
+  - {label: Midcap 150, index: Nifty Midcap 150, list: ind_niftymidcap150list.csv, kind: size, theme: Size}
+  - {label: Smallcap 250, index: Nifty Smallcap 250, list: ind_niftysmallcap250list.csv, kind: size, theme: Size}
+  - {label: Microcap 250, index: Nifty Microcap 250, list: ind_niftymicrocap250_list.csv, kind: size, theme: Size}
+  - {label: SME Emerge, index: NIFTY SME EMERGE, kind: sme, theme: Size}
+  - {label: Total market, index: Nifty Total Market, list: ind_niftytotalmarket_list.csv, kind: size, theme: Size}
+  - {label: Nifty 500 equal weight, index: Nifty500 Equal Weight, list: ind_nifty500equalweight_list.csv, kind: equal, theme: Size}
   # momentum
-  - {label: Momentum — Nifty200 Momentum 30, index: Nifty200 Momentum 30, theme: Momentum}
-  - {label: Momentum — Midcap150 Momentum 50, index: Nifty Midcap150 Momentum 50, theme: Momentum}
-  - {label: Momentum — Nifty500 Momentum 50, index: Nifty500 Momentum 50, theme: Momentum}
-  - {label: Momentum + quality — Smallcap250, index: Nifty Smallcap250 Momentum Quality 100, theme: Momentum}
-  - {label: Alpha 50, index: Nifty Alpha 50, theme: Momentum}
-  - {label: High beta 50, index: Nifty High Beta 50, theme: Momentum}
+  - {label: Momentum — Nifty200 Momentum 30, index: Nifty200 Momentum 30, list: ind_nifty200momentum30_list.csv, kind: momentum, theme: Momentum}
+  - {label: Momentum — Midcap150 Momentum 50, index: Nifty Midcap150 Momentum 50, list: ind_niftymidcap150momentum50_list.csv, kind: momentum, theme: Momentum}
+  - {label: Momentum — Nifty500 Momentum 50, index: Nifty500 Momentum 50, list: ind_nifty500momentum50_list.csv, kind: momentum, theme: Momentum}
+  - {label: Momentum + quality — Smallcap250, index: Nifty Smallcap250 Momentum Quality 100, list: ind_niftysmallcap250momentumquality100_list.csv, kind: momentum_quality, theme: Momentum}
+  - {label: Alpha 50, index: Nifty Alpha 50, list: ind_nifty_alpha_index.csv, kind: alpha, theme: Momentum}
+  - {label: High beta 50, index: Nifty High Beta 50, list: nifty_high_beta50_index.csv, kind: highbeta, theme: Momentum}
   # value
-  - {label: Value — Nifty50 Value 20, index: Nifty50 Value 20, theme: Value}
-  - {label: Value — Nifty200 Value 30, index: Nifty200 Value 30, theme: Value}
-  - {label: Value — Nifty500 Value 50, index: NIFTY500 Value 50, theme: Value}
-  - {label: High dividend yield 15, index: Nifty High Dividend Yield 15, theme: Value}
+  - {label: Value — Nifty50 Value 20, index: Nifty50 Value 20, list: ind_nifty50_value20.csv, kind: value, theme: Value}
+  - {label: Value — Nifty200 Value 30, index: Nifty200 Value 30, list: ind_nifty200value30_list.csv, kind: value, theme: Value}
+  - {label: Value — Nifty500 Value 50, index: NIFTY500 Value 50, list: ind_nifty500value50_list.csv, kind: value, theme: Value}
+  - {label: High dividend yield 15, index: Nifty High Dividend Yield 15, list: ind_niftyhighdividendyield15list.csv, kind: dividend, theme: Value}
   # growth & quality
-  - {label: Growth — Nifty500 Growth 50, index: Nifty500 Growth 50, theme: Growth & quality}
-  - {label: Growth sectors 15, index: Nifty Growth Sectors 15, theme: Growth & quality}
-  - {label: Quality — Nifty200 Quality 30, index: NIFTY200 Quality 30, theme: Growth & quality}
-  - {label: Quality — Midcap150 Quality 50, index: NIFTY Midcap150 Quality 50, theme: Growth & quality}
-  - {label: Quality — Smallcap250 Quality 50, index: Nifty Smallcap250 Quality 50, theme: Growth & quality}
+  - {label: Growth — Nifty500 Growth 50, index: Nifty500 Growth 50, list: ind_nifty500growth50list.csv, kind: growth, theme: Growth & quality}
+  - {label: Growth sectors 15, index: Nifty Growth Sectors 15, list: ind_niftygrowth_sectors15_index.csv, kind: growth, theme: Growth & quality}
+  - {label: Quality — Nifty200 Quality 30, index: NIFTY200 Quality 30, list: ind_nifty200quality30_list.csv, kind: quality, theme: Growth & quality}
+  - {label: Quality — Midcap150 Quality 50, index: NIFTY Midcap150 Quality 50, list: ind_niftymidcap150quality50list.csv, kind: quality, theme: Growth & quality}
+  - {label: Quality — Smallcap250 Quality 50, index: Nifty Smallcap250 Quality 50, list: ind_niftysmallcap250_quality50_list.csv, kind: quality, theme: Growth & quality}
   # defensive & other
-  - {label: Low volatility — Nifty100 Low Vol 30, index: Nifty100 Low Volatility 30, theme: Defensive & other}
-  - {label: Multifactor (MQVLv 50), index: Nifty500 Multifactor MQVLv 50, theme: Defensive & other}
-  - {label: IPO, index: Nifty IPO, theme: Defensive & other}
-  - {label: MNC, index: Nifty MNC, theme: Defensive & other}
+  - {label: Low volatility — Nifty100 Low Vol 30, index: Nifty100 Low Volatility 30, list: ind_nifty100lowvolatility30list.csv, kind: lowvol, theme: Defensive & other}
+  - {label: Multifactor (MQVLv 50), index: Nifty500 Multifactor MQVLv 50, list: ind_nifty500multifactormqvlv50_list.csv, kind: multifactor, theme: Defensive & other}
+  - {label: IPO, index: Nifty IPO, list: ind_niftyipo_list.csv, kind: ipo, theme: Defensive & other}
+  - {label: MNC, index: Nifty MNC, list: ind_niftymnclist.csv, kind: mnc, theme: Defensive & other}

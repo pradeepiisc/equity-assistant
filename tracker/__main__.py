@@ -103,11 +103,20 @@ def main(argv: list[str] | None = None) -> int:
     szb.add_argument("--force", action="store_true", help="rebuild the price panel")
     ssec = sub.add_parser("sectors", help="fetch NSE's daily all-indices files for the Sectors page (back-fill)")
     ssec.add_argument("--days", type=int, default=400, help="calendar days back")
+    ssec.add_argument("--tag", action="store_true", help="also tag held companies not tagged to a sector yet (gpt-4.1 "
+                      "for the ones in no sector list)")
+    ssec.add_argument("--set", nargs=2, metavar=("SYMBOL", "LABEL"), help="tag one held company by hand, then stop")
     args = p.parse_args(argv)
 
     if args.cmd == "sectors":
         from . import sectors
+        from .db import connect
+        if args.set:
+            print(sectors.set_tag(connect(), *args.set))
+            return 0
         print(sectors.sync(args.days))
+        if args.tag:
+            print(sectors.ensure_tags(connect()))
         return 0
 
     if args.cmd == "zones":

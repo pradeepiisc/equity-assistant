@@ -1,23 +1,34 @@
 """
-Sector and strategy trends (#/sectors): one chart per NSE index named in tracker/sectors.yaml, so a sector turning
-up shows next to the ones still falling.
+Sectors and strategies (#/sectors): one chart per NSE index named in tracker/sectors.yaml, what each index holds,
+and how much of the portfolio sits in each.
 
-  NSE  https://nsearchives.nseindia.com/content/indices/ind_close_all_DDMMYYYY.csv
+  closes   https://nsearchives.nseindia.com/content/indices/ind_close_all_DDMMYYYY.csv
+  members  https://niftyindices.com/IndexConstituent/<list file named in sectors.yaml>
 
-One file per trading day holds the close of every NSE index (sector, thematic, size and strategy indices, with
-P/E and P/B). Files are cached gzipped under data/tracker/raw/indices/<year>/; a day NSE has no file for (holiday)
-gets a `.none` marker so it is not asked for again. Where NSE has no index (CDMO, fisheries, batteries, electronics),
-the yaml lists a basket: an equal-weight average of its stocks' daily moves from the NSE bhavcopy cache
-(close / exchange previous close, so splits and bonuses do not show up as falls).
+One file per trading day holds the close of every NSE index (with P/E and P/B), cached gzipped under
+data/tracker/raw/indices/<year>/; a day NSE has no file for (holiday) gets a `.none` marker. Constituent lists are
+cached under data/tracker/raw/indices/lists/ and read again after 30 days. Where NSE has no index (CDMO, fisheries,
+batteries, electronics, textiles) the yaml lists a basket: an equal-weight average of its stocks' daily moves from the NSE
+bhavcopy cache (close / exchange previous close, so splits and bonuses do not show up as falls).
 
-Nothing here writes to the tracker database. `sync` runs from `python -m tracker sectors` (back-fill) and from the
-page itself for the last few days.
+Allocation: every held company is tagged once to one sector card (table sector_tags):
+  1. a constituent of one or more sector lists (index or basket) → the smallest of them (Hospitals before Healthcare,
+     CDMO before Pharma, Private banks before Financial services);
+  2. otherwise gpt-4.1 picks a card from the company's name, its Screener industry, NSE industry and profile —
+     or "Other" when none fits.
+A sector card's allocation = held value tagged to it, plus its sub-sectors' (`parent:` in the yaml); a broad card
+(`role: broad`: Consumption, PSE, Digital …) and every strategy card counts the held value of its constituents.
+Value = quantity × last price of the latest Kite holdings, all accounts together.
 """
 from __future__ import annotations
 
 import csv
 import gzip
+import hashlib
 import io
+import json
+import re
+import sqlite3
 import threading
 import time
 from datetime import date, datetime, timedelta
@@ -30,13 +41,71 @@ from .util import Http, now_ist, to_float
 
 CONF = Path(__file__).with_name("sectors.yaml")
 CACHE = RAW_DIR / "indices"
+LISTS = CACHE / "lists"
 BHAV = RAW_DIR / "bhavcopy" / "nse"
+LIST_URL = "https://niftyindices.com/IndexConstituent/"
+LIST_MAX_AGE_DAYS = 30
 SESSIONS = {"w1": 5, "m1": 21, "m3": 63, "m6": 126, "y1": 250}
+BENCHMARKS = ["Nifty 500", "NIFTY Midcap 100", "Nifty Smallcap 250"]
+OTHER = "Other"
 
 _lock = threading.Lock()
+_tag_lock = threading.Lock()
 _last_try: dict[str, float] = {}
 _memo: dict[str, object] = {}
 
+# How each kind of index is built (NSE's published rules, in short; the full document is on niftyindices.com).
+METHOD = {
+    "sector": "Free-float market-cap weighted. NSE picks the companies its industry classification puts in this sector "
+              "from a broad universe (the Nifty 500, or the Nifty Total Market for some newer indices), after liquidity "
+              "and listing-age filters. One stock's weight is capped (33% for a single stock and 62% for the top three "
+              "in most sector indices). Reviewed every six months.",
+    "thematic": "Free-float market-cap weighted. Companies NSE maps to the theme by their basic industry, taken from a "
+                "broad universe (Nifty 500 or Nifty Total Market), with a cap on any one stock's weight. Reviewed every "
+                "six months.",
+    "state": "Free-float market-cap weighted. Companies in which the central government (directly or through other "
+             "PSUs) holds at least 51%, with a cap on any one stock's weight. Reviewed every six months.",
+    "size": "Free-float market-cap weighted. Companies ranked by full market cap: Nifty 50 = the 50 largest liquid "
+            "stocks; Next 50 = ranks 51–100; Midcap 150 = ranks 101–250 (Midcap 100 = its top 100); Smallcap 250 = "
+            "ranks 251–500; Microcap 250 = ranks 501–750; Total Market = the 750 together. Reviewed every six months.",
+    "equal": "Equal weight: the same stocks as the parent index, each given the same weight at every rebalance "
+             "(quarterly), so small members count as much as the largest.",
+    "momentum": "Factor index. Stocks of the parent universe ranked by a momentum score — 6- and 12-month price "
+                "returns, each divided by the stock's volatility — and the top N kept. Weight = momentum score × "
+                "free-float market cap, with a per-stock cap. Rebalanced every six months.",
+    "momentum_quality": "Factor index. Stocks scored on momentum (risk-adjusted 6- and 12-month returns) and quality "
+                        "(return on equity, debt-to-equity, steadiness of earnings growth); the best combined scores "
+                        "are kept, weighted by score × free-float market cap with a per-stock cap.",
+    "quality": "Factor index. Stocks scored on quality — high return on equity, low debt-to-equity and steady earnings "
+               "growth over five years; the top N kept and weighted by quality score × free-float market cap, with a "
+               "per-stock cap. Rebalanced every six months.",
+    "value": "Factor index. Stocks with the cheapest valuations of the parent universe — earnings yield, book-to-price "
+             "and dividend yield (Nifty50 Value 20 also needs a good return on capital); weighted by value score × "
+             "free-float market cap, with a per-stock cap.",
+    "growth": "Factor / thematic index. Companies with the strongest growth (sales and earnings) or from the sectors "
+              "growing fastest, weighted by free-float market cap or by score, with a per-stock cap.",
+    "alpha": "Factor index. The stocks with the highest Jensen's alpha (return above what their beta explains) over "
+             "the past year; weighted by alpha. Rebalanced quarterly.",
+    "highbeta": "Factor index. The 50 stocks with the highest beta against the Nifty 50 over the past year; weighted "
+                "by beta. Rebalanced quarterly.",
+    "lowvol": "Factor index. The least volatile stocks of the parent universe over the past year; weighted by the "
+              "inverse of volatility (calmer stocks weigh more). Rebalanced quarterly.",
+    "dividend": "Factor index. The highest dividend yields among large liquid companies; weighted by dividend yield, "
+                "with a per-stock cap.",
+    "multifactor": "Factor index. Stocks scored together on momentum, quality, value and low volatility; the best "
+                   "combined scores are kept, weighted by score × free-float market cap, with a per-stock cap.",
+    "ipo": "Free-float market-cap weighted. Companies listed in the last few years (NSE's IPO window), each leaving "
+           "once it ages out of the window; per-stock cap.",
+    "mnc": "Free-float market-cap weighted. Companies whose foreign promoters hold more than half the shares, with a "
+           "per-stock cap.",
+    "sme": "Free-float market-cap weighted. Companies listed on NSE's SME platform (Emerge).",
+    "basket": "Not an NSE index — NSE has none for this sector. An equal-weight basket built here: each day the "
+              "average of the listed stocks' price moves (close ÷ the exchange's previous close, so splits and bonuses "
+              "are not falls), chained from 100. The stocks are the ones listed in tracker/sectors.yaml.",
+}
+
+
+# ── daily closes ─────────────────────────────────────────────────────────────
 
 def _url(d: date) -> str:
     return f"https://nsearchives.nseindia.com/content/indices/ind_close_all_{d.strftime('%d%m%Y')}.csv"
@@ -78,7 +147,7 @@ def _weekdays(days: int, until: date | None = None) -> list[date]:
 
 
 def sync(days: int = 400, log=print, http: Http | None = None) -> dict:
-    """Fetch every weekday file not yet cached in the last `days` calendar days."""
+    """Fetch every weekday file not yet cached in the last `days` calendar days, and stale constituent lists."""
     own = http is None
     http = http or Http(USER_AGENT, min_interval=0.6)
     counts: dict[str, int] = {}
@@ -94,6 +163,7 @@ def sync(days: int = 400, log=print, http: Http | None = None) -> dict:
             counts[st] = counts.get(st, 0) + 1
             if st == "loaded":
                 log(f"  {d}: loaded")
+        counts["lists"] = sync_lists(http, log)
     finally:
         if own:
             http.close()
@@ -104,9 +174,10 @@ def sync(days: int = 400, log=print, http: Http | None = None) -> dict:
 def refresh_recent(days: int = 10, every_s: int = 1800) -> None:
     """From the page: fill in the last few days, at most once per `every_s` while today's file is still pending."""
     todo = [d for d in _weekdays(days) if not _have(d)]
-    if not todo:
+    stale = [f for f in _list_files() if _list_stale(f)]
+    if not todo and not stale:
         return
-    key = ",".join(map(str, todo))
+    key = ",".join(map(str, todo)) + "|" + ",".join(stale)
     if time.monotonic() - _last_try.get(key, -1e9) < every_s:
         return
     if not _lock.acquire(blocking=False):
@@ -118,7 +189,102 @@ def refresh_recent(days: int = 10, every_s: int = 1800) -> None:
         _lock.release()
 
 
-# ── reading ────────────────────────────────────────────────────────────────
+# ── constituent lists ────────────────────────────────────────────────────────
+
+def conf() -> dict:
+    return yaml.safe_load(CONF.read_text())
+
+
+def _specs(c: dict | None = None) -> list[tuple[str, dict]]:
+    c = c or conf()
+    return [(g, s) for g in ("sectors", "strategies") for s in c.get(g) or []]
+
+
+def _list_files(c: dict | None = None) -> list[str]:
+    c = c or conf()
+    files = [s["list"] for _, s in _specs(c) if s.get("list")]
+    files += [b["list"] for b in c.get("benchmarks") or [] if b.get("list")]
+    return list(dict.fromkeys(files + [f for f in c.get("industry_lists") or []]))
+
+
+def _list_stale(f: str) -> bool:
+    p = LISTS / f
+    return not p.exists() or (time.time() - p.stat().st_mtime) > LIST_MAX_AGE_DAYS * 86400
+
+
+def sync_lists(http: Http, log=print) -> int:
+    n = 0
+    for f in _list_files():
+        if not _list_stale(f):
+            continue
+        try:
+            r = http.get(LIST_URL + f)
+        except Exception as exc:
+            log(f"  list {f}: {exc}")
+            continue
+        if r.status_code == 200 and r.text.lstrip().startswith("Company Name"):
+            LISTS.mkdir(parents=True, exist_ok=True)
+            (LISTS / f).write_text(r.text)
+            n += 1
+        else:
+            log(f"  list {f}: HTTP {r.status_code}")
+    return n
+
+
+def read_list(f: str | None) -> list[dict]:
+    """[{symbol, name, industry, isin}] from a cached constituent CSV."""
+    if not f or not (LISTS / f).exists():
+        return []
+    key = f"list:{f}:{(LISTS / f).stat().st_mtime}"
+    if key in _memo:
+        return _memo[key]  # type: ignore[return-value]
+    out = []
+    for r in csv.DictReader(io.StringIO((LISTS / f).read_text())):
+        r = {k.strip(): (v or "").strip() for k, v in r.items() if k}
+        if r.get("Symbol"):
+            out.append({"symbol": r["Symbol"], "name": r.get("Company Name", ""), "industry": r.get("Industry", ""),
+                        "isin": r.get("ISIN Code") or r.get("ISIN", "")})
+    _memo[key] = out
+    return out
+
+
+def _latest_bhav() -> dict[str, dict]:
+    """symbol → {isin, name} from the latest NSE bhavcopy (for basket members)."""
+    files = sorted(BHAV.glob("*/*.csv.gz"))
+    if not files:
+        return {}
+    key = f"bhavref:{files[-1].name}"
+    if key not in _memo:
+        ref = {}
+        for p in csv.reader(io.StringIO(gzip.decompress(files[-1].read_bytes()).decode("utf-8", errors="replace"))):
+            if len(p) >= 7:
+                ref[p[3]] = {"isin": p[4], "name": p[6]}
+        _memo[key] = ref
+    return _memo[key]  # type: ignore[return-value]
+
+
+def members(spec: dict) -> list[dict]:
+    if spec.get("basket"):
+        ref = _latest_bhav()
+        return [{"symbol": s, "name": ref.get(s, {}).get("name", ""), "industry": "", "isin": ref.get(s, {}).get("isin", "")}
+                for s in spec["basket"]]
+    return read_list(spec.get("list"))
+
+
+def nse_industry() -> dict[str, str]:
+    """ISIN → NSE industry, from every cached constituent list (broadest coverage: Total Market, Microcap, SME)."""
+    key = "ind:" + ",".join(f"{p.name}{p.stat().st_mtime}" for p in sorted(LISTS.glob("*.csv"))) if LISTS.exists() else "ind:"
+    if _memo.get("ind_key") != key:
+        out = {}
+        for p in sorted(LISTS.glob("*.csv")) if LISTS.exists() else []:
+            for m in read_list(p.name):
+                if m["isin"] and m["industry"]:
+                    out.setdefault(m["isin"], m["industry"])
+        _memo["ind_key"], _memo["ind"] = key, out
+    return _memo["ind"]  # type: ignore[return-value]
+
+
+# ── prices ───────────────────────────────────────────────────────────────────
 
 def _load_indices() -> dict[str, dict]:
     """{index name: {"d": [...], "c": [...], "pe": last P/E, "pb": last P/B}} from every cached file, oldest first."""
@@ -142,39 +308,63 @@ def _load_indices() -> dict[str, dict]:
     return out
 
 
-_moves: dict[str, dict[str, float]] = {}     # bhavcopy file name → {symbol: close / previous close − 1}, every stock
-
-
-def _day_moves(f: Path) -> dict[str, float]:
-    if f.name not in _moves:
-        out = {}
-        rows = csv.reader(io.StringIO(gzip.decompress(f.read_bytes()).decode("utf-8", errors="replace")))
-        next(rows, None)
-        for p in rows:
-            if len(p) >= 12 and p[5] in ("EQ", "BE", "BZ", "SM", "ST"):
-                c, pc = to_float(p[10]), to_float(p[11])
-                if c and pc:
-                    out[p[3]] = c / pc - 1
-        _moves[f.name] = out
-    return _moves[f.name]
-
-
-def _basket(symbols: list[str], since: str) -> dict:
-    """Equal-weight basket from the bhavcopy cache: each day the average of its members' close / previous close."""
-    want = set(symbols)
-    files = sorted(f for f in BHAV.glob("*/*.csv.gz") if f.name[:8] >= since.replace("-", ""))
-    ds, cs, level, seen = [], [], 100.0, set()
+def _moves(files: list[Path], want: set[str] | None) -> list[tuple[str, dict[str, float], dict[str, float]]]:
+    """Per bhavcopy file: (day, {symbol: move}, {isin: move}), move = close / exchange previous close − 1."""
+    out = []
     for f in files:
-        dm = _day_moves(f)
-        moves = [dm[s] for s in want if s in dm]
-        seen.update(s for s in want if s in dm)
-        if not moves:
-            continue
-        if ds:   # first day is the base (100)
-            level *= 1 + sum(moves) / len(moves)
-        ds.append(datetime.strptime(f.name[:8], "%Y%m%d").date().isoformat())
-        cs.append(round(level, 3))
-    return {"d": ds, "c": cs, "found": sorted(seen)}
+        by_sym, by_isin = {}, {}
+        for p in csv.reader(io.StringIO(gzip.decompress(f.read_bytes()).decode("utf-8", errors="replace"))):
+            if len(p) < 12 or p[5] not in ("EQ", "BE", "BZ", "SM", "ST") or (want is not None and p[3] not in want
+                                                                             and p[4] not in want):
+                continue
+            c, pc = to_float(p[10]), to_float(p[11])
+            if c and pc:
+                by_sym[p[3]] = by_isin[p[4]] = c / pc - 1
+        out.append((datetime.strptime(f.name[:8], "%Y%m%d").date().isoformat(), by_sym, by_isin))
+    return out
+
+
+def _baskets(specs: list[dict], since: str) -> dict[str, dict]:
+    """Every basket in one pass over the bhavcopy cache: label → {d, c, found}."""
+    files = sorted(f for f in BHAV.glob("*/*.csv.gz") if f.name[:8] >= since.replace("-", ""))
+    want = {s for sp in specs for s in sp["basket"]}
+    key = f"bk:{hashlib.md5(','.join(sorted(want)).encode()).hexdigest()}:{len(files)}:{files[-1].name if files else ''}"
+    if key in _memo:
+        return _memo[key]  # type: ignore[return-value]
+    days = _moves(files, want)
+    out = {}
+    for sp in specs:
+        ds, cs, level, seen = [], [], 100.0, set()
+        for d, by_sym, _ in days:
+            mv = [by_sym[s] for s in sp["basket"] if s in by_sym]
+            if not mv:
+                continue
+            seen.update(s for s in sp["basket"] if s in by_sym)
+            if ds:
+                level *= 1 + sum(mv) / len(mv)
+            ds.append(d)
+            cs.append(round(level, 3))
+        out[sp["label"]] = {"d": ds, "c": cs, "found": sorted(seen)}
+    _memo[key] = out
+    return out
+
+
+def stock_returns(isins: set[str]) -> dict[str, dict]:
+    """ISIN → {m1, m3} % from the last 64 NSE bhavcopy files (adjusted for splits by the exchange's previous close)."""
+    files = sorted(BHAV.glob("*/*.csv.gz"))[-64:]
+    days = _moves(files, isins)
+    out = {}
+    for isin in isins:
+        r = {}
+        for k, n in (("m1", 21), ("m3", 63)):
+            seq = [bi[isin] for _, _, bi in days[-n:] if isin in bi]
+            if len(seq) >= n * 0.8:
+                lvl = 1.0
+                for m in seq:
+                    lvl *= 1 + m
+                r[k] = round((lvl - 1) * 100, 2)
+        out[isin] = r
+    return out
 
 
 def _sma(c: list[float], n: int) -> list[float | None]:
@@ -191,57 +381,302 @@ def _ret(c: list[float], n: int) -> float | None:
     return round((c[-1] / c[-1 - n] - 1) * 100, 2) if len(c) > n and c[-1 - n] else None
 
 
-def trend(c: list[float], s20: list, s50: list) -> str:
-    """Uptrend: over a rising 50-day line with the 20-day above it. Turning up: back over the 50-day line before it
-    rises (or before the 20-day crosses). Turning down / Downtrend: the mirror image."""
-    if len(c) < 60 or s50[-1] is None or s50[-11] is None:
-        return "Too new"
-    over, rising, fast = c[-1] > s50[-1], s50[-1] > s50[-11], (s20[-1] or 0) > s50[-1]
-    if over:
-        return "Uptrend" if rising and fast else "Turning up"
-    return "Downtrend" if not rising and not fast else "Turning down"
+def _trim(s: dict, since: str) -> dict:
+    i0 = next((i for i, d in enumerate(s["d"]) if d >= since), len(s["d"]))
+    return {"d": s["d"][i0:], "c": s["c"][i0:]}
 
 
-def _item(spec: dict, s: dict | None, bench: dict | None, since: str) -> dict:
-    base = {"label": spec["label"], "theme": spec.get("theme", ""), "source": "basket" if spec.get("basket") else "index",
-            "index": spec.get("index"), "members": spec.get("basket")}
+# ── portfolio and tags ───────────────────────────────────────────────────────
+
+TAGS_DDL = ("CREATE TABLE IF NOT EXISTS sector_tags (isin TEXT PRIMARY KEY, sid TEXT, sector TEXT NOT NULL, "
+            "source TEXT, detail TEXT, tagged_at TEXT)")
+
+
+def portfolio(conn: sqlite3.Connection) -> dict:
+    """Latest Kite holdings, all accounts: {total, as_of, stocks: {isin: {sid, sym, name, value, accounts: [...]}}}."""
+    rows = conn.execute(
+        "SELECT h.account, h.isin, h.sid, h.quantity, h.last_price, h.avg_price, h.as_of, h.kite_symbol, s.name, "
+        "s.nse_symbol, s.sector FROM holdings h LEFT JOIN stocks s ON s.sid = h.sid WHERE h.quantity > 0").fetchall()
+    stocks: dict[str, dict] = {}
+    for r in rows:
+        v = (r["quantity"] or 0) * (r["last_price"] or 0)
+        s = stocks.setdefault(r["isin"], {"isin": r["isin"], "sid": r["sid"], "name": r["name"] or r["kite_symbol"],
+                                          "sym": r["nse_symbol"] or r["kite_symbol"] or r["sid"], "screener": r["sector"],
+                                          "value": 0.0, "accounts": []})
+        s["value"] += v
+        s["accounts"].append({"account": r["account"], "qty": r["quantity"], "avg": r["avg_price"],
+                              "ltp": r["last_price"], "value": round(v)})
+    total = sum(s["value"] for s in stocks.values())
+    as_of = max((r["as_of"] for r in rows if r["as_of"]), default=None)
+    return {"total": total, "as_of": as_of, "stocks": stocks}
+
+
+def tags(conn: sqlite3.Connection) -> dict[str, dict]:
+    conn.execute(TAGS_DDL)
+    return {r["isin"]: dict(r) for r in conn.execute("SELECT * FROM sector_tags")}
+
+
+def _primary(c: dict) -> list[dict]:
+    return [s for s in c.get("sectors") or [] if s.get("role") != "broad"]
+
+
+def tag_from_lists(c: dict, isin: str) -> tuple[str, str] | None:
+    """The smallest sector list (index or basket) the company is in → (label, detail)."""
+    parents = set(_children(c))
+    best = None
+    for s in _primary(c):
+        mem = members(s)
+        if not any(m["isin"] == isin for m in mem):
+            continue
+        rank = (len(mem), s["label"] in parents)            # a sub-sector wins a tie with its parent
+        if best is None or rank < best[3]:
+            best = (s["label"], s.get("index") or "basket", len(mem), rank)
+    return (best[0], f"member of {best[1]} ({best[2]} stocks)") if best else None
+
+
+TAG_PROMPT = """Put each Indian listed company in ONE of these sector cards (exact label), the one its revenue mostly
+comes from. When the industry columns are empty, go by what you know of the company (most are small caps and SME
+listings: the full name usually says enough). Use "Other" only when its business fits none of the cards (for example
+textiles, paper, agriculture, education) — not because information is thin.
+
+Sector cards:
+{cards}
+
+Companies (isin | name | Screener industry | NSE industry | what it does):
+{rows}
+
+Answer one JSON object: {{"tags": [{{"isin": "...", "sector": "<exact label or Other>", "why": "<six words>"}}]}}"""
+
+
+def ensure_tags(conn: sqlite3.Connection, settings: dict | None = None, ai: bool = True, log=print) -> dict:
+    """Tag every held company not tagged yet (a one-time job per company). Index/basket membership first; the rest
+    by gpt-4.1 in batches of 40. Manual tags (source='manual') are never touched."""
+    if not _tag_lock.acquire(blocking=False):
+        return {"busy": True}
+    try:
+        c = conf()
+        have = tags(conn)
+        pf = portfolio(conn)
+        todo = [s for isin, s in pf["stocks"].items() if isin not in have]
+        stamp = now_ist().isoformat(timespec="seconds")
+        done = {"lists": 0, "ai": 0, "left": 0}
+        rest = []
+        for s in todo:
+            hit = tag_from_lists(c, s["isin"])
+            if hit:
+                conn.execute("INSERT OR REPLACE INTO sector_tags VALUES(?,?,?,?,?,?)",
+                             (s["isin"], s["sid"], hit[0], "index", hit[1], stamp))
+                done["lists"] += 1
+            else:
+                rest.append(s)
+        conn.commit()
+        if rest and ai:
+            if settings is None:
+                from .config import load_settings
+                settings = load_settings()
+            from .extract import llm_json
+            labels = [s["label"] for s in _primary(c)]
+            cards = "\n".join(f"- {s['label']}" + (f" (part of {s['parent']})" if s.get("parent") else "") for s in _primary(c))
+            ind = nse_industry()
+            prof = {r["sid"]: r for r in conn.execute("SELECT sid, sector, description FROM company_profiles")}
+            for i in range(0, len(rest), 40):
+                batch = rest[i:i + 40]
+                lines = []
+                for s in batch:
+                    p = prof.get(s["sid"])
+                    what = re.sub(r"\s+", " ", ((p["sector"] or "") + " — " + (p["description"] or ""))[:220]) if p else ""
+                    lines.append(f"{s['isin']} | {s['name']} | {s['screener'] or '-'} | {ind.get(s['isin'], '-')} | {what or '-'}")
+                rows = "\n".join(lines)
+                h = hashlib.md5((cards + rows).encode()).hexdigest()[:12]
+                try:
+                    js = llm_json(conn, settings, TAG_PROMPT.format(cards=cards, rows=rows), purpose="sector_tag",
+                                  sid=None, cache_name=f"sector_tag_{h}", max_tokens=3000,
+                                  system="You classify Indian listed companies into sectors. Output strict JSON only.")
+                except Exception as exc:  # budget or network: the rest stay untagged and are tried next time
+                    log(f"  sector tags: {exc}")
+                    done["left"] += len(rest) - i
+                    break
+                got = {t.get("isin"): t for t in js.get("tags") or [] if isinstance(t, dict)}
+                for s in batch:
+                    t = got.get(s["isin"])
+                    if not t:
+                        done["left"] += 1
+                        continue
+                    sec = t.get("sector") if t.get("sector") in labels else OTHER
+                    conn.execute("INSERT OR REPLACE INTO sector_tags VALUES(?,?,?,?,?,?)",
+                                 (s["isin"], s["sid"], sec, "ai", (t.get("why") or "")[:120], stamp))
+                    done["ai"] += 1
+                conn.commit()
+        else:
+            done["left"] = len(rest)
+        return done
+    finally:
+        _tag_lock.release()
+
+
+def set_tag(conn: sqlite3.Connection, key: str, sector: str) -> str:
+    """Manual tag by ISIN, NSE symbol or sid; it wins over the automatic ones."""
+    conn.execute(TAGS_DDL)
+    r = conn.execute("SELECT h.isin, h.sid FROM holdings h LEFT JOIN stocks s ON s.sid=h.sid "
+                     "WHERE h.isin=? OR h.sid=? OR s.nse_symbol=? OR h.kite_symbol=? LIMIT 1", (key, key, key, key)).fetchone()
+    if not r:
+        raise SystemExit(f"{key}: not in the holdings")
+    labels = [s["label"] for s in _primary(conf())] + [OTHER]
+    if sector not in labels:
+        raise SystemExit(f"{sector!r} is not a sector card; one of: {', '.join(labels)}")
+    conn.execute("INSERT OR REPLACE INTO sector_tags VALUES(?,?,?,?,?,?)",
+                 (r["isin"], r["sid"], sector, "manual", "set by hand", now_ist().isoformat(timespec="seconds")))
+    conn.commit()
+    return f"{r['sid']} → {sector}"
+
+
+def _tag_in_background() -> None:
+    """New holdings since the last tagging: tag them without holding up the page."""
+    def run():
+        from .db import connect
+        conn = connect()
+        try:
+            ensure_tags(conn, log=lambda *_: None)
+        finally:
+            conn.close()
+    threading.Thread(target=run, daemon=True).start()
+
+
+def _children(c: dict) -> dict[str, list[str]]:
+    kids: dict[str, list[str]] = {}
+    for s in c.get("sectors") or []:
+        if s.get("parent"):
+            kids.setdefault(s["parent"], []).append(s["label"])
+    return kids
+
+
+def held_in(spec: dict, group: str, c: dict, pf: dict, tg: dict) -> list[dict]:
+    """The held companies a card counts: tagged to it (or a sub-sector) for a sector card; constituents otherwise."""
+    if group == "sectors" and spec.get("role") != "broad":
+        labels = {spec["label"], *_children(c).get(spec["label"], [])}
+        return [{**s, "tag": tg[i]} for i, s in pf["stocks"].items() if i in tg and tg[i]["sector"] in labels]
+    isins = {m["isin"] for m in members(spec)}
+    return [{**s, "tag": tg.get(i)} for i, s in pf["stocks"].items() if i in isins]
+
+
+def _countable(spec: dict) -> bool:
+    return bool(spec.get("basket") or spec.get("list"))
+
+
+# ── the page ─────────────────────────────────────────────────────────────────
+
+def _item(spec: dict, group: str, s: dict | None, since: str, c: dict, pf: dict, tg: dict) -> dict:
+    base = {"label": spec["label"], "slug": slug(spec["label"]), "theme": spec.get("theme", ""),
+            "source": "basket" if spec.get("basket") else "index", "index": spec.get("index"),
+            "role": spec.get("role", "sector" if group == "sectors" else "strategy"), "parent": spec.get("parent")}
+    if group == "sectors" and spec.get("role") != "broad" or _countable(spec):
+        held = held_in(spec, group, c, pf, tg)
+        v = sum(h["value"] for h in held)
+        base["alloc"] = {"value": round(v), "pct": round(v / pf["total"] * 100, 2) if pf["total"] else None,
+                         "n": len(held)}
     if not s or len(s["c"]) < 2:
         return {**base, "missing": True}
-    i0 = next((i for i, d in enumerate(s["d"]) if d >= since), len(s["d"]))
-    d, c = s["d"][i0:], s["c"][i0:]
-    if len(c) < 2:
+    t = _trim(s, since)
+    d, cl = t["d"], t["c"]
+    if len(cl) < 2:
         return {**base, "missing": True}
-    s20, s50 = _sma(c, 20), _sma(c, 50)
-    ret = {k: _ret(c, n) for k, n in SESSIONS.items()}
-    rs = {}
-    if bench:
-        bmap = dict(zip(bench["d"], bench["c"]))
-        for k in ("m1", "m3"):
-            n = SESSIONS[k]
-            if len(d) > n and d[-1] in bmap and d[-1 - n] in bmap and ret[k] is not None:
-                rs[k] = round(ret[k] - (bmap[d[-1]] / bmap[d[-1 - n]] - 1) * 100, 2)
-    hi = max(c[-250:])
-    return {**base, "d": d, "c": c, "sma20": s20, "sma50": s50, "ret": ret, "rs": rs,
-            "trend": trend(c, s20, s50), "from_high": round((c[-1] / hi - 1) * 100, 2), "first": d[0],
-            "pe": s.get("pe"), "pb": s.get("pb"), "found": s.get("found")}
+    hi = max(cl[-250:])
+    return {**base, "d": d, "c": cl, "sma50": _sma(cl, 50), "ret": {k: _ret(cl, n) for k, n in SESSIONS.items()},
+            "from_high": round((cl[-1] / hi - 1) * 100, 2), "first": d[0], "pe": s.get("pe"), "pb": s.get("pb"),
+            "n_members": len(members(spec)) or None}
 
 
-def build(days: int = 400) -> dict:
-    conf = yaml.safe_load(CONF.read_text())
+def slug(label: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")
+
+
+def _context(conn: sqlite3.Connection, days: int):
+    c = conf()
     since = (now_ist().date() - timedelta(days=days)).isoformat()
+    pf = portfolio(conn)
+    tg = tags(conn)
+    if any(i not in tg for i in pf["stocks"]):
+        _tag_in_background()
+    return c, since, pf, tg
+
+
+def build(conn: sqlite3.Connection, days: int = 400) -> dict:
+    c, since, pf, tg = _context(conn, days)
     idx = _load_indices()
-    bench = idx.get(conf.get("benchmark", "Nifty 500").lower())
+    bk = _baskets([s for _, s in _specs(c) if s.get("basket")], since)
     groups = []
     for key, title in (("sectors", "Sectors"), ("strategies", "Strategies")):
         items = []
-        for spec in conf.get(key) or []:
-            s = _basket(spec["basket"], since) if spec.get("basket") else idx.get(str(spec.get("index", "")).lower())
-            items.append(_item(spec, s, bench, since))
+        for spec in c.get(key) or []:
+            s = bk.get(spec["label"]) if spec.get("basket") else idx.get(str(spec.get("index", "")).lower())
+            items.append(_item(spec, key, s, since, c, pf, tg))
         groups.append({"key": key, "title": title, "items": items})
+    benches = {b: _trim(idx[b.lower()], since) for b in BENCHMARKS if b.lower() in idx}
+    tagged = [i for i in pf["stocks"] if i in tg]
+    other = sum(pf["stocks"][i]["value"] for i in tagged if tg[i]["sector"] == OTHER)
+    untagged = sum(s["value"] for i, s in pf["stocks"].items() if i not in tg)
     last = max((i["d"][-1] for g in groups for i in g["items"] if i.get("d")), default=None)
-    bser = None
-    if bench:
-        i0 = next((i for i, d in enumerate(bench["d"]) if d >= since), len(bench["d"]))
-        bser = {"d": bench["d"][i0:], "c": bench["c"][i0:]}
-    return {"asof": last, "benchmark": bench["name"] if bench else None, "bench": bser, "groups": groups,
-            "files": len(list(CACHE.glob("*/*.csv.gz")))}
+    return {"asof": last, "benches": benches, "groups": groups, "files": len(list(CACHE.glob("*/*.csv.gz"))),
+            "portfolio": {"total": round(pf["total"]), "as_of": pf["as_of"], "n": len(pf["stocks"]),
+                          "other_pct": round(other / pf["total"] * 100, 2) if pf["total"] else None,
+                          "untagged": sum(1 for i in pf["stocks"] if i not in tg),
+                          "untagged_pct": round(untagged / pf["total"] * 100, 2) if pf["total"] else None}}
+
+
+def detail(conn: sqlite3.Connection, key: str, days: int = 400) -> dict | None:
+    c, since, pf, tg = _context(conn, days)
+    total = pf["total"] or 1
+    if key == slug(OTHER):
+        held = [{**s, "tag": tg[i]} for i, s in pf["stocks"].items() if i in tg and tg[i]["sector"] == OTHER]
+        held += [{**s, "tag": None} for i, s in pf["stocks"].items() if i not in tg]
+        rets = stock_returns({h["isin"] for h in held})
+        v = sum(h["value"] for h in held)
+        return {"label": OTHER, "slug": key, "role": "other", "missing": True, "counts_by": "tag",
+                "method": "Held companies whose business fits none of the sector cards (or not tagged yet).",
+                "alloc": {"value": round(v), "pct": round(v / total * 100, 2), "n": len(held)}, "members": [],
+                "industries": [], "children": [], "labels": [x["label"] for x in _primary(c)] + [OTHER],
+                "held": _held_rows(held, rets, total), "portfolio_total": round(pf["total"]), "as_of": pf["as_of"]}
+    found = next(((g, s) for g, s in _specs(c) if slug(s["label"]) == key), None)
+    if not found:
+        return None
+    group, spec = found
+    idx = _load_indices()
+    s = (_baskets([spec], since).get(spec["label"]) if spec.get("basket")
+         else idx.get(str(spec.get("index", "")).lower()))
+    item = _item(spec, group, s, since, c, pf, tg)
+    mem = members(spec)
+    held = held_in(spec, group, c, pf, tg)
+    rets = stock_returns({m["isin"] for m in mem if m["isin"]} | {h["isin"] for h in held})
+    by_isin = {isin: st for isin, st in pf["stocks"].items()}
+    rows = []
+    for m in mem:
+        h = by_isin.get(m["isin"])
+        rows.append({**m, **rets.get(m["isin"], {}), "value": round(h["value"]) if h else 0,
+                     "pct": round(h["value"] / total * 100, 2) if h else 0,
+                     "tag": (tg.get(m["isin"]) or {}).get("sector") if h else None})
+    rows.sort(key=lambda r: (-r["value"], -(r.get("m3") if r.get("m3") is not None else -1e9)))
+    industries: dict[str, int] = {}
+    for m in mem:
+        if m["industry"]:
+            industries[m["industry"]] = industries.get(m["industry"], 0) + 1
+    kids = _children(c).get(spec["label"], [])
+    return {**item, "group": group, "kind": spec.get("kind") or ("basket" if spec.get("basket") else "sector"),
+            "method": spec.get("method") or METHOD.get(spec.get("kind") or ("basket" if spec.get("basket") else "sector"), ""),
+            "list_url": LIST_URL + spec["list"] if spec.get("list") else None,
+            "members": rows, "industries": sorted(industries.items(), key=lambda x: -x[1]),
+            "children": [{"label": k, "slug": slug(k)} for k in kids],
+            "labels": [x["label"] for x in _primary(c)] + [OTHER],
+            "held": _held_rows(held, rets, total), "counts_by": "tag" if group == "sectors" and spec.get("role") != "broad"
+            else "constituents", "portfolio_total": round(pf["total"]), "as_of": pf["as_of"],
+            "benches": {b: _trim(idx[b.lower()], since) for b in BENCHMARKS if b.lower() in idx}}
+
+
+def _held_rows(held: list[dict], rets: dict, total: float) -> list[dict]:
+    rows = []
+    for h in sorted(held, key=lambda x: -x["value"]):
+        t = h.get("tag") or {}
+        rows.append({"isin": h["isin"], "sid": h["sid"], "sym": h["sym"], "name": h["name"], "value": round(h["value"]),
+                     "pct": round(h["value"] / total * 100, 2), "accounts": h["accounts"],
+                     "sector": t.get("sector"), "source": t.get("source"), "why": t.get("detail"),
+                     **rets.get(h["isin"], {})})
+    return rows

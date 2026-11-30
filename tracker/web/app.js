@@ -78,7 +78,7 @@ function App() {
     companies: html`<${CompaniesPage} params=${route.params} version=${v} />`,
     zones: html`<${ZonesPage} params=${route.params} version=${v} />`,
     tomorrow: html`<${TomorrowPage} params=${route.params} version=${v} />`,
-    sectors: html`<${SectorsPage} params=${route.params} version=${v} />`,
+    sectors: html`<${SectorsPage} arg=${route.arg} key=${route.arg || ''} params=${route.params} version=${v} />`,
     stocks: html`<${CompaniesPage} params=${{ scope: 'all', ...route.params }} version=${v} />`,
     stock: html`<${StockPage} sid=${route.arg} key=${route.arg} version=${v} tab=${route.params.tab} />`,
     priorities: html`<${CompaniesPage} params=${route.params} version=${v} />`,
