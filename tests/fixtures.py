@@ -165,11 +165,16 @@ class SwingWorld:
         self.live = live
         self.tmp = tempfile.TemporaryDirectory()
         root = Path(self.tmp.name)
-        self.saved = {k: getattr(live, k) for k in ("LIVE", "BOOK", "PLANS", "MD", "HISTORY", "UNIVERSE", "holidays", "now")}
+        self.saved = {k: getattr(live, k) for k in ("LIVE", "BOOK", "PLANS", "MD", "HISTORY", "UNIVERSE", "holidays", "now",
+                                                   "LAST_RUN", "PAPER", "notify") if hasattr(live, k)}
         self.saved_build = live.data.build
         live.LIVE, live.PLANS = root / "live", root / "live" / "plans"
         live.BOOK, live.MD, live.HISTORY = root / "live" / "book.json", root / "plan.md", root / "history"
         live.UNIVERSE = root / "universe.json"
+        live.LAST_RUN = root / "live" / "last_run.json"
+        if hasattr(live, "PAPER"):
+            live.PAPER = root / "live" / "paper.json"
+        live.notify = lambda plan: None                 # never a macOS notification from a test
         live.PLANS.mkdir(parents=True)
         live.UNIVERSE.write_text(json.dumps(symbols))
         live.holidays = lambda year: set()

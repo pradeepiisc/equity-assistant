@@ -42,6 +42,7 @@ LIVE = ROOT / "data" / "swing" / "live"
 BOOK = LIVE / "book.json"
 PLANS = LIVE / "plans"
 LAST_RUN = LIVE / "last_run.json"
+PAPER = LIVE / "paper.json"        # the rule followed exactly (paper_book) — read by tracker/review.py, not in plan.md
 MD = ROOT / "portfolio" / "swing" / "plan.md"
 HISTORY = ROOT / "portfolio" / "swing" / "history"
 UNIVERSE = ROOT / "data" / "swing" / "universe50.json"
@@ -481,6 +482,46 @@ def write(plan: dict) -> None:
     (HISTORY / f"plan_{plan['plan_for']}.md").write_text(md)
 
 
+# ── the paper book: the rule followed exactly ───────────────────────────────
+
+def paper_book(book: dict, st: dict) -> dict:
+    """What the recommendations would have made since the book's start if every GTT had been placed: a GTT whose
+    trigger the day's low traded 0.1% through is bought at the trigger (or the open, if it opened below), best RSI-2
+    first while slots and usable cash allow; sold by the plan's rule; Zerodha delivery charges included, STCG not.
+    The same engine, prices and capital as your book — but your recorded buys and sales play no part."""
+    ind, A, S, ex, last, reg = (st[k] for k in ("ind", "A", "S", "ex", "last", "reg"))
+    end = last.strftime("%Y-%m-%d")
+    res = E.simulate(ind, A, S[SETUP], ex, book["start"], end, capital=book["capital"], slots=book["slots"],
+                     mode=book["execution"], overrides=None, real_only=False)
+    tr, eq = res["trades"], res["equity"]
+    trades = [] if tr.empty else [
+        {"sym": r["sym"], "buy": r["buy"].strftime("%Y-%m-%d"), "sell": r["sell"].strftime("%Y-%m-%d"),
+         "qty": int(r["qty"]), "entry": round(float(r["entry"]), 2), "exit": round(float(r["exit"]), 2),
+         "pnl": round(float(r["pnl"]), 2), "ret": round(float(r["ret"]), 5), "why": r["why"]}
+        for r in tr.to_dict("records")]
+    idx = reg["idx"]
+    i0 = idx.index.searchsorted(pd.Timestamp(book["start"]))
+    base = None
+    if 0 < i0 < len(idx):                            # the equal-weight small-cap index from the session before the start
+        base = round(float(idx.loc[:last].iloc[-1] / idx.iloc[i0 - 1] - 1), 5)
+    return {"start": book["start"], "data_day": end, "made_at": now().isoformat(timespec="minutes"),
+            "capital": book["capital"], "slots": book["slots"], "execution": book["execution"],
+            "equity": round(float(res["equity_end"]), 2), "cash_next": round(float(res["cash_next"]), 2),
+            "max_dd": round(float((eq["equity"] / eq["equity"].cummax() - 1).min()), 5) if len(eq) else 0.0,
+            "curve": [[d.strftime("%Y-%m-%d"), round(float(v), 2)] for d, v in eq["equity"].items()],
+            "trades": trades,
+            "open": [{"sym": p["sym"], "buy": p["buy"], "qty": int(p["qty"]), "entry": round(float(p["entry"]), 2),
+                      "cost": round(float(p["cost"]), 2)} for p in res["open"]],
+            "index_ret": base, "costs": "Zerodha delivery charges included; STCG not"}
+
+
+def write_paper(paper: dict) -> None:
+    LIVE.mkdir(parents=True, exist_ok=True)
+    tmp = PAPER.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(paper, indent=1, default=str))
+    tmp.replace(PAPER)
+
+
 # ── commands ────────────────────────────────────────────────────────────────
 
 def evening(force: bool = False, quiet: bool = False, log=print) -> dict | None:
@@ -494,8 +535,13 @@ def evening(force: bool = False, quiet: bool = False, log=print) -> dict | None:
     if not force and LAST_RUN.exists() and json.loads(LAST_RUN.read_text()) == stamp:
         log(f"up to date (prices to {stamp['data_day']}{'; today not out yet' if st_data['waiting'] else ''})")
         return None
-    plan = make_plan(book, replay(book))
+    st = replay(book)
+    plan = make_plan(book, st)
     write(plan)
+    try:                                       # shadow: a failure here must never stop the plan
+        write_paper(paper_book(book, st))
+    except Exception as exc:
+        log(f"paper book not written: {exc.__class__.__name__}: {exc}")
     if not quiet:
         notify(plan)
     LAST_RUN.write_text(json.dumps(stamp))

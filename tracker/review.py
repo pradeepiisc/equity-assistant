@@ -695,15 +695,105 @@ def judge(results: list[dict]) -> list[dict]:
     return results
 
 
+def _swing_dir() -> Path:
+    from . import ledger
+    return ledger.SWING_LIVE
+
+
+def _book_line(trades: list[dict], open_n: int, equity: float, capital: float, max_dd: float | None) -> dict:
+    pnl = [float(t.get("pnl") or 0) for t in trades]
+    return {"closed": len(trades), "won": sum(1 for x in pnl if x > 0), "pnl": round(sum(pnl), 2), "open": open_n,
+            "equity": round(float(equity), 2), "ret": float(equity) / float(capital) - 1 if capital else None,
+            "max_dd": max_dd}
+
+
+def swing_books(as_of: str, live_dir: Path | None = None) -> dict:
+    """The swing rule followed exactly (paper.json, written by swing/live.py paper_book each evening) beside your
+    recorded book (the book in the latest plan made from prices up to `as_of`), both since the book's start, net of
+    Zerodha charges, before STCG. Facts only — no statistics: the rule's verdict is H8's, once it has 20 trades."""
+    d = live_dir or _swing_dir()
+    out: dict = {"paper": None, "real": None, "weeks": [], "flags": []}
+    add = lambda kind, msg: out["flags"].append({"check": kind, "message": msg, "ids": []})
+    f = d / "paper.json"
+    paper = _j(f.read_text()) if f.exists() else None
+    plans = []
+    for p in sorted((d / "plans").glob("plan_*.json")) if (d / "plans").exists() else []:
+        js = _j(p.read_text())
+        if js and js.get("data_day") and js["data_day"] <= as_of:
+            plans.append(js)
+    real = plans[-1] if plans else None
+    if real:
+        b = real.get("book") or {}
+        start = b.get("start")
+        closed = [t for t in real.get("closed") or []]
+        out["real"] = {**_book_line(closed, len(real.get("sells") or []), b.get("equity") or 0, b.get("capital") or 0,
+                                    b.get("max_dd")), "start": start, "data_day": real["data_day"]}
+    if not paper:
+        add("paper_book_missing", "no paper book yet (data/swing/live/paper.json): the swing evening run writes it from "
+                                  "its next run")
+        return out
+    if paper.get("data_day", "") > as_of:
+        add("paper_book_later", f"the paper book is from {paper['data_day']}, after this review's {as_of}: shown as of its own day")
+    elif real and paper.get("data_day", "") < real["data_day"]:
+        add("paper_book_stale", f"the paper book is from {paper['data_day']}, your book from {real['data_day']}")
+    out["paper"] = {**_book_line(paper.get("trades") or [], len(paper.get("open") or []), paper["equity"], paper["capital"],
+                                 paper.get("max_dd")),
+                    "start": paper["start"], "data_day": paper["data_day"], "index_ret": paper.get("index_ret"),
+                    "slots": paper.get("slots"), "capital": paper["capital"]}
+    real_eq = {p["data_day"]: (p.get("book") or {}).get("equity") for p in plans}
+    last_of_week: dict[tuple, tuple] = {}
+    for day, eq in paper.get("curve") or []:
+        if day > as_of:
+            continue
+        last_of_week[date.fromisoformat(day).isocalendar()[:2]] = (day, eq)
+    for _, (day, eq) in sorted(last_of_week.items()):
+        out["weeks"].append({"week_to": day, "paper": eq, "real": real_eq.get(day)})
+    return out
+
+
+def _books_md(sb: dict) -> list[str]:
+    p, r = sb.get("paper"), sb.get("real")
+    if not p and not r:
+        return []
+    ref = p or r
+    rs = lambda x: "–" if x is None else f"₹{x:,.0f}"                         # noqa: E731
+    pc = lambda x: "–" if x is None else f"{100 * x:+.2f}%"                   # noqa: E731
+    L = ["", f"Swing books since {ref['start']} (Zerodha delivery charges included, STCG not):", "",
+         "| book | as of | closed trades | won | P&L on closed | open | equity | return | worst drawdown |",
+         "|---|---|---|---|---|---|---|---|---|"]
+    for name, b in (("the rule followed exactly (paper)", p), ("yours, as recorded", r)):
+        if b:
+            L.append(f"| {name} | {b['data_day']} | {b['closed']} | {b['won']} | {rs(b['pnl'])} | {b['open']} | "
+                     f"{rs(b['equity'])} | {pc(b['ret'])} | {pc(b['max_dd'])} |")
+    if p:
+        L += ["", f"Baseline: the equal-weight small-cap index over the same dates, {pc(p.get('index_ret'))}. Paper = every "
+                  "GTT in the evening plan placed, filled when the day's low traded 0.1% through its trigger, best RSI-2 first "
+                  f"while {p.get('slots')} slots and the usable cash allowed, sold by the plan's rule; your recorded buys play "
+                  "no part. The gap between the two rows is what manual entry, missed alerts and cash cost."]
+        if p["closed"] < 20:
+            L.append(f"n = {p['closed']} closed paper trades: too few to judge the rule (H8 waits for 20); these are facts, "
+                     "not a verdict.")
+    if len(sb.get("weeks") or []) > 1:
+        L += ["", "| week to | paper equity | your equity |", "|---|---|---|"]
+        L += [f"| {w['week_to']} | {rs(w['paper'])} | {rs(w['real'])} |" for w in sb["weeks"]]
+    return L
+
+
 def run_review(conn: sqlite3.Connection, as_of: str) -> dict:
     ctx = Ctx(conn, as_of, "live")
     prior_ctx = Ctx(conn, as_of, "backtest", px=ctx.px) if ctx.has_source else None
     results = judge([evaluate(h, ctx, prior_ctx) for h in H.HYPOTHESES])
     flags = data_checks(conn, ctx, prior_ctx)
+    try:
+        books = swing_books(as_of)
+    except Exception as exc:                                   # the swing files must never stop the review
+        books = {"paper": None, "real": None, "weeks": [], "flags": []}
+        flags.append({"check": "paper_book_error", "message": f"{exc.__class__.__name__}: {exc}", "ids": []})
+    flags += books["flags"]
     reg = regime(ctx)
     props = refute(results)
     return {"as_of": as_of, "ctx": ctx, "results": results, "flags": flags, "regime": reg, "proposals": props,
-            "sessions_live": sum(1 for d in ctx.sessions if d >= H.LIVE_START)}
+            "swing_books": books, "sessions_live": sum(1 for d in ctx.sessions if d >= H.LIVE_START)}
 
 
 def refute(results: list[dict]) -> list[dict]:
@@ -764,6 +854,7 @@ def markdown(out: dict) -> str:
     L += [f"- {r['agent']}: {r['n']} calls, {r['a']} → {r['b']}" for r in calls] or ["- none"]
     L += ["", "Outcomes scored so far (rows per horizon; filled = the call had a price to score from):", ""]
     L += [f"- {r['agent']} +{r['horizon']}: {r['n']} scored, {r['f'] or 0} filled" for r in scored] or ["- none yet"]
+    L += _books_md(out.get("swing_books") or {})
     L += ["", f"Market over the last {REGIME_SESSIONS} sessions ({reg.get('from', '?')} → {reg.get('to', '?')}): "
               f"median tracked stock {_f(reg.get('median_ret_pct'))}%, breadth {_f(100 * reg['breadth'] if reg.get('breadth') is not None else None, 0, False)}% "
               f"up (n = {reg.get('n', 0)} stocks; baseline 0% and 50%). Label: {reg.get('label')}."
