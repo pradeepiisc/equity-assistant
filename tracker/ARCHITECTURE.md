@@ -91,7 +91,7 @@ the movers' reasons, a PIB release's companies, a company profile; while an even
 llm_calls, results_reviews, financials_q, order_book_history, orders, guidance, doc_facts, company_notes,
 company_view, valuations, company_profiles, policy_releases, live_quotes (15-minute readings, 30 days), live_bars (the same readings kept for good, bars.py), zone_signals
 (each stock's zone, rule and AI verdict per day), proposals and outcomes (ledger.py), decisions, pm_days, pm_bands and
-pm_surveillance (pm.py), thesis_state, thesis_history and challenges (thesis.py), kv. Raw exchange files, PDFs, page-text and LLM caches
+pm_surveillance (pm.py), thesis_state, thesis_history and challenges (thesis.py), conviction_checks and conviction_targets (conviction.py), kv. Raw exchange files, PDFs, page-text and LLM caches
 sit beside it under `data/tracker/` and `data/companies/<folder>/filings/`.
 
 ## Cards that list many companies
@@ -163,3 +163,35 @@ prompt yet.
 
 Shadow mode: tables only. pm.py reads `thesis_state`. `python -m tracker.thesis show [SID] | run | challenge | answer
 | close`; the tick runs `thesis_job` before the ledger. Tests: `python -m unittest tests.test_thesis`.
+
+## Conviction adds (conviction.py)
+
+Held stocks with strong business evidence and a low weight, whatever the price did lately (zones only add in the bear
+zone). Seven checklist items, each evaluated as of the call's day, with every table cut at that date. An item with no
+data is n/a.
+- C1: the order book is up 10%+ in a year, or the last 90 days' dated order wins (deduped by day and value) are 10%+ of
+  the book. The `total` scope is used, else the largest scope.
+- C2: 70%+ of 3+ checked commitments were delivered.
+- C3: the latest quarter's revenue is +15% YoY and PAT is not down.
+- C4: a promoter-group name (latest SHP) net-buys in bulk / block deals within 60 days, or promoters are up within 120
+  days. PIT insider filings are listed but not scored, because the buyer and direction are unread.
+- C5: a medium-or-higher update, capacity, order-win or guidance filing within 30 days.
+- C6: the thesis is intact (weakening = off; broken = never proposed).
+- C7: the price is at or under the base case.
+
+A stock qualifies with 5+ items on, including C1 or C5. Weight = quantity × last price ÷ all holdings. Target = 1/N of
+the qualifying held names, capped at 5%, or your own (`target SID PCT`). Under-allocated = under 70% of the target.
+
+Every row states the chase risk: the distance from the base case, the rise from the 60-session low, the sessions since
+that low, and the room to the bull case. No rule acts on it.
+
+A stock goes to the ledger as agent `conviction`, side `add`, when it first qualifies and is under-allocated; again after
+20 sessions, or after it drops out and qualifies again. Lines are templates over row values, each with its row ids, and
+are checked with `zones.check_figures`. No model.
+
+Your own buys come from Kite tradebook CSVs (`manual FILE…`) as agent `manual`, acted 1, each with the checklist as of
+the trade day.
+
+Shadow mode (`conviction.mode`): tables and ledger rows only, no events or alerts. pm.py does not read these rows yet.
+`python -m tracker.conviction show [SID] [--as-of D] | run | target | manual`; the tick runs `conviction_job` after the
+thesis and before the ledger. Tests: `python -m unittest tests.test_conviction`.

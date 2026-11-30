@@ -516,6 +516,11 @@ def _tick(push: bool, force: bool) -> list[str]:
         if res and res.get("evaluated"):
             ran.append(f"thesis:{res['evaluated']} checked, {res.get('changed', 0)} changed")
 
+    if settings.get("conviction", {}).get("enabled", True):  # conviction adds, shadow mode: tables + ledger rows only
+        res = conviction_job()
+        if res and res.get("new"):
+            ran.append(f"conviction:{res['new']} new")
+
     res = ledger_job()
     if res and (res.get("swing_new") or res.get("scored")):
         ran.append(f"ledger:{res.get('swing_new', 0)} new, {res.get('scored', 0)} scored")
@@ -610,6 +615,14 @@ def thesis_job(force: bool = False):
     from . import thesis
     return _run("thesis", lambda conn: thesis.run(conn, load_settings(), force=force),
                 record=lambda r: bool(r) and bool(r.get("changed") or r.get("answered")))
+
+
+def conviction_job(force: bool = False):
+    """Conviction adds (conviction.py): held stocks with strong business evidence and a low weight, once a trading
+    day after the close, written to the ledger as agent 'conviction'. Rules only, no model."""
+    from . import conviction
+    return _run("conviction", lambda conn: conviction.run(conn, load_settings(), force=force),
+                record=lambda r: bool(r) and "skipped" not in r)
 
 
 def pm_job(force: bool = False):
