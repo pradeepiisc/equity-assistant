@@ -530,6 +530,11 @@ def _tick(push: bool, force: bool) -> list[str]:
         if res and res.get("new"):
             ran.append(f"pm:{res['new']} new for {res.get('d')}")
 
+    if settings.get("review", {}).get("enabled", True):      # self-review, shadow: md + tables + one low event, every 5th session
+        res = review_job()
+        if res:
+            ran.append(f"review:{res['as_of']}")
+
     alerts_job(push=push)
 
     # BSE-only fallback and documents last, so neither delays the alerts above; their events alert right after
@@ -631,6 +636,13 @@ def pm_job(force: bool = False):
     from . import pm
     return _run("pm", lambda conn: pm.run(conn, load_settings(), force=force),
                 record=lambda r: bool(r) and bool(r.get("new")))
+
+
+def review_job(force: bool = False):
+    """The self-review (review.py), shadow: every 5th trading day once that session is scored — the hypotheses tested,
+    data checked, review-<date>.md, tables and one low-severity event. It never changes a rule or a prompt."""
+    from . import review
+    return _run("review", lambda conn: review.scheduled(conn, force=force), record=lambda r: bool(r))
 
 
 def policy_every(settings: dict) -> int:

@@ -27,6 +27,9 @@ Output: data/tracker/reviews/review-<as-of>.md (what happened apart from what we
     python -m tracker.review                 # review as of the last session; writes the md, tables and event
     python -m tracker.review --dry-run       # read-only: prints the review, writes nothing
     python -m tracker.review --as-of 2027-01-15
+
+The tick runs it (jobs.review_job, after the ledger and pm) every 5th trading day once that session is scored; kv
+review_last holds the last scheduled review's day.
 """
 from __future__ import annotations
 
@@ -895,6 +898,38 @@ def run(conn: sqlite3.Connection, as_of: str | None = None, dry_run: bool = Fals
     out["review_id"] = persist(conn, out, md, path)
     out["md_path"] = path
     return out
+
+
+EVERY = 5                  # sessions between scheduled reviews
+
+
+def due(conn: sqlite3.Connection) -> str | None:
+    """The session to review, when one is due: its prices are in and the ledger has scored it (after the close), and
+    5+ sessions have passed since the last scheduled review (kv review_last)."""
+    from .db import kv_get
+    last = default_as_of(conn)
+    if kv_get(conn, "ledger_scored_for") != last:
+        return None
+    prev = kv_get(conn, "review_last")
+    if prev and conn.execute("SELECT COUNT(*) FROM trading_days WHERE exch='NSE' AND rows > 0 AND d > ? AND d <= ?",
+                             (prev, last)).fetchone()[0] < EVERY:
+        return None
+    return last
+
+
+def scheduled(conn: sqlite3.Connection, force: bool = False) -> dict:
+    """The tick's pass (jobs.review_job): a review when one is due, else nothing."""
+    from .db import kv_set
+    as_of = default_as_of(conn) if force else due(conn)
+    if not as_of:
+        return {}
+    out = run(conn, as_of)
+    kv_set(conn, "review_last", as_of)
+    by: dict[str, int] = {}
+    for r in out["results"]:
+        by[r["status"]] = by.get(r["status"], 0) + 1
+    return {"as_of": as_of, "statuses": by, "flags": len(out["flags"]), "proposals": len(out["proposals"]),
+            "md": out["md_path"].name}
 
 
 def main(argv: list[str] | None = None) -> None:

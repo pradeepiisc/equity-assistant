@@ -263,6 +263,22 @@ class Scratch(unittest.TestCase):
         self.assertIn("No change.", md1)
         self.assertTrue((rdir / "hypotheses.md").exists())
 
+    def test_schedule_every_5th_scored_session(self):
+        from unittest import mock
+        with mock.patch.object(review, "default_as_of", lambda conn: self.as_of):
+            self.assertIsNone(review.due(self.conn))                        # the ledger hasn't scored the session
+            db.kv_set(self.conn, "ledger_scored_for", self.as_of)
+            self.assertEqual(review.due(self.conn), self.as_of)             # first review
+            db.kv_set(self.conn, "review_last", self.days[-5])              # 4 sessions ago
+            self.assertIsNone(review.due(self.conn))
+            db.kv_set(self.conn, "review_last", self.days[-6])              # 5 sessions ago
+            self.assertEqual(review.due(self.conn), self.as_of)
+            with mock.patch.object(review, "run", lambda conn, as_of: {"results": [], "flags": [], "proposals": [],
+                                                                         "md_path": Path("review-x.md")}):
+                self.assertEqual(review.scheduled(self.conn)["as_of"], self.as_of)
+            self.assertEqual(db.kv_get(self.conn, "review_last"), self.as_of)
+            self.assertEqual(review.scheduled(self.conn), {})               # not due again until 5 more sessions
+
     def test_dry_run_writes_nothing(self):
         out = review.run(self.conn, self.as_of, dry_run=True, reviews_dir=Path(self.tmp.name) / "r")
         self.assertIn("# Tracker review", out["md"])
