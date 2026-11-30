@@ -29,6 +29,7 @@ from pathlib import Path
 
 import pandas as pd
 
+from . import versions as _versions
 from .db import kv_get, kv_set
 from .util import now_ist
 
@@ -63,6 +64,7 @@ def ensure(conn: sqlite3.Connection) -> None:
         return
     for q in DDL:
         conn.execute(q)
+    _versions.ensure_columns(conn, "proposals")       # rule / prompt version, code sha, model
     _READY.add(key)
 
 
@@ -81,6 +83,8 @@ def record(conn: sqlite3.Connection, *, sid: str, agent: str, side: str, d: str,
     cur = conn.execute(
         "INSERT OR IGNORE INTO proposals(created_at, d, sid, agent, setup, side, held, ref_price, entry, target, stop, "
         "horizon_days, evidence, expected) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)", row)
+    if cur.rowcount:
+        _versions.stamp(conn, "proposals", cur.lastrowid, agent, evidence)
     if cur.rowcount or not update:
         return bool(cur.rowcount)
     conn.execute("UPDATE proposals SET setup=?, ref_price=?, entry=?, target=?, stop=?, horizon_days=?, evidence=?, "

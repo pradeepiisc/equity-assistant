@@ -38,6 +38,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from . import ledger
+from . import versions as _versions
 from .db import kv_get, kv_set
 from .util import now_ist
 
@@ -90,6 +91,7 @@ def ensure(conn: sqlite3.Connection) -> None:
         return
     for q in DDL:
         conn.execute(q)
+    _versions.ensure_columns(conn, "decisions")       # rule / prompt version, code sha, model
     _READY.add(key)
 
 
@@ -610,6 +612,7 @@ def persist(conn: sqlite3.Connection, D: str, decs: list[dict], made_at: str) ->
                          (D, x["sid"], x["book"], x["action"], json.dumps(x["sources"]), x["reason_rule"], x["reason_rule"],
                           json.dumps(x["rules"], default=str), json.dumps(x["size"], default=str), x["rank"], x["status"],
                           ",".join(x["vetoed_by"]) or None, made_at))
+        _versions.stamp(conn, "decisions", c.lastrowid, "pm")
         new_ids.append(c.lastrowid)
     for k, old in cur.items():
         if k not in seen:
