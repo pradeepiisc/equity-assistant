@@ -101,7 +101,14 @@ def main(argv: list[str] | None = None) -> int:
     szr.add_argument("--held", choices=["yes", "no"], help="replay as held / not held (default: as the stock is today)")
     szb = sub.add_parser("zones-backtest", help="back-test behind the zone verdicts → data/tracker/evals/zones-backtest-<date>.md")
     szb.add_argument("--force", action="store_true", help="rebuild the price panel")
+    ssec = sub.add_parser("sectors", help="fetch NSE's daily all-indices files for the Sectors page (back-fill)")
+    ssec.add_argument("--days", type=int, default=400, help="calendar days back")
     args = p.parse_args(argv)
+
+    if args.cmd == "sectors":
+        from . import sectors
+        print(sectors.sync(args.days))
+        return 0
 
     if args.cmd == "zones":
         import json as _json

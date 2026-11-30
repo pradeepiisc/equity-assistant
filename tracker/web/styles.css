@@ -486,3 +486,27 @@ table.fin-t tr.kpi td { color: var(--ink-2); }
 .zv.hold { background: var(--surface-2); color: var(--ink-2); }
 .tm-t td.tm-whycell { width: 58%; min-width: 280px; }
 .tm-t td .cname { display: block; max-width: 220px; white-space: normal; }
+
+/* ── sectors & strategies ─────────────────────────────── */
+.sc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 14px; }
+.sc-card { padding: 12px 14px 10px; display: flex; flex-direction: column; gap: 4px; }
+.sc-head { display: flex; align-items: center; gap: 8px; justify-content: space-between; }
+.sc-title { font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sc-meta { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sc-big { display: flex; align-items: baseline; gap: 8px; }
+.sc-big .num { font-size: 18px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.sc-big .spacer { flex: 1; }
+.sc-chart { position: relative; touch-action: pan-y; }
+.sc-svg { display: block; cursor: crosshair; }
+.sc-line { fill: none; stroke: var(--s1); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.sc-sma { fill: none; stroke: var(--s2); stroke-width: 1.5; stroke-linejoin: round; }
+.sc-tip { min-width: 150px; }
+.sc-key { width: 12px; height: 2px; border-radius: 2px; display: inline-block; background: var(--s1); }
+.sc-key.sma { background: var(--s2); }
+.sc-rets { display: flex; flex-wrap: wrap; gap: 4px 12px; font-variant-numeric: tabular-nums; }
+.sc-rets .pos, .sc-big .pos { color: var(--good-text); }
+.sc-rets .neg, .sc-big .neg { color: var(--critical-text); }
+.sc-empty { padding: 30px 0; text-align: center; }
+.sc-theme { font-size: 13px; font-weight: 600; color: var(--ink-2); margin: 6px 0 8px; }
+@media (max-width: 1100px) { .sc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .sc-grid { grid-template-columns: minmax(0, 1fr); } }
