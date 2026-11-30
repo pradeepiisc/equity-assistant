@@ -579,11 +579,12 @@ def _col(row: dict, *names):
 
 
 def read_tradebook(path: Path) -> list[dict]:
-    """Kite Console tradebook CSV → [{d, sym, qty, price, account}] for buys."""
+    """A Kite tradebook CSV, or the holdings' open buy lots in the same columns → [{d, sym, qty, price, account}]
+    for buys. Lines starting with # are comments."""
     acct = next((p for p in path.parts if p in ("ZV3899", "WN5759")), path.stem)
     out = []
     with open(path, newline="") as f:
-        for row in csv.DictReader(f):
+        for row in csv.DictReader(line for line in f if not line.startswith("#")):
             side = (_col(row, "trade_type", "type", "transaction_type") or "").strip().lower()
             if side != "buy":
                 continue
@@ -595,7 +596,7 @@ def read_tradebook(path: Path) -> list[dict]:
             except (TypeError, ValueError):
                 continue
             out.append({"d": d, "sym": sym, "qty": qty, "price": price, "account": acct,
-                        "trade_id": _col(row, "trade_id")})
+                        "trade_id": _col(row, "trade_id"), "file": str(path)})
     return out
 
 
@@ -636,7 +637,7 @@ def manual(conn, files: list[str], symbols: list[str] | None = None, dry_run: bo
               "chase": r["chase"], "weight_before_pct": round(w, 2),
               "weight_note": "approximate: shares held before the buy (today's holdings less this and later buys) × "
                              "the fill price ÷ today's holdings total",
-              "source": "kite tradebook"}
+              "source": sorted({x["file"] for x in ls})}
         row = {"sid": sid, "d": d, "qty": qty, "price": px, "score": r["score"], "applicable": r["applicable"],
                "qualified": r["qualified"], "chase": r["chase"]["line"], "new": False}
         if not dry_run:
