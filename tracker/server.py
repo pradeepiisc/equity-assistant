@@ -20,6 +20,7 @@ from .api import router
 from .api_orders import router as orders_router
 from .api_companies import router as companies_router
 from .api_zones import router as zones_router
+from .api_tomorrow import router as tomorrow_router
 from .config import WEB_DIR, load_settings
 from .scheduler import poller
 
@@ -39,6 +40,7 @@ app.include_router(router, prefix="/api/t")
 app.include_router(orders_router, prefix="/api/t")
 app.include_router(companies_router, prefix="/api/t")
 app.include_router(zones_router, prefix="/api/t")
+app.include_router(tomorrow_router, prefix="/api/t")
 app.mount("/static", StaticFiles(directory=WEB_DIR), name="static")
 
 

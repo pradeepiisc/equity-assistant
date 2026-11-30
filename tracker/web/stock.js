@@ -116,7 +116,7 @@ function About({ p }) {
   </div>`;
 }
 
-function ChartBlock({ chart }) {
+export function ChartBlock({ chart }) {
   const [range, setRange] = useState(250);
   const [table, setTable] = useState(false);
   const bars = useMemo(() => (chart && chart.bars ? chart.bars.slice(-range) : []), [chart, range]);
