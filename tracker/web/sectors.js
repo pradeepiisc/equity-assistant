@@ -173,6 +173,34 @@ const benchOf = (benches, mode) => {
   return benches && benches[name] ? { ...benches[name], name } : null;
 };
 
+// Companies found since the first tagging (new holdings, new watchlist stocks): the suggested card waits for you.
+function Pending({ rows, labels, onDone }) {
+  const [busy, setBusy] = useState(null);
+  if (!rows || !rows.length) return null;
+  async function act(r, sector) {
+    setBusy(r.isin);
+    try {
+      if (sector && sector !== r.sector) { await post('/sectors/tag', { isin: r.isin, sector }); toast(`${r.sym} → ${sector}`); }
+      else { await post('/sectors/confirm', { isin: r.isin }); toast(`${r.sym}: kept in ${r.sector}`); }
+      onDone();
+    } catch (err) { toast(err.message); }
+    setBusy(null);
+  }
+  return html`<div class="card sc-pending" style="margin-bottom:14px;padding:0">
+    <div class="tm-bhead"><h2>New companies — confirm their sector card <span class="muted">${rows.length}</span></h2>
+      <div class="tiny muted">Found since the last check (new holdings or watchlist stocks). Keep the suggestion or pick another card;
+        either way it is asked only once.</div></div>
+    <div class="tablewrap"><table class="t"><tbody>${rows.map(r => html`<tr>
+      <td>${r.sid ? html`<a class="sym" href=${'#/stock/' + encodeURIComponent(r.sid)}>${r.sym}</a>` : r.sym}
+        <span class="badge">${r.held ? 'held' : 'watchlist'}</span><div class="tiny muted">${r.name}</div></td>
+      <td class="n num small">${r.held ? fmt.compact(r.value) : ''}</td>
+      <td><select class="input sc-sel" disabled=${busy === r.isin} value=${r.sector} onChange=${e => act(r, e.target.value)}>
+          ${labels.map(l => html`<option value=${l}>${l}</option>`)}</select>
+        <div class="tiny muted">${r.source === 'index' ? 'index member' : 'gpt-4.1'}${r.why ? ': ' + r.why : ''}</div></td>
+      <td><button class="btn" disabled=${busy === r.isin} onClick=${() => act(r, null)}>Keep ${r.sector}</button></td></tr>`)}</tbody></table></div>
+  </div>`;
+}
+
 export function SectorsPage({ arg, params, version }) {
   if (arg) return html`<${SectorDetail} key=${arg} slug=${arg} params=${params} version=${version} />`;
   return html`<${SectorGrid} params=${params} version=${version} />`;
@@ -183,7 +211,7 @@ function SectorGrid({ params, version }) {
   const [win, setWin] = useState(params.win || 'm3');
   const [sort, setSort] = useState(params.sort || 'theme');
   const [mode, setMode] = useState(params.mode || 'price');
-  const { data, loading, error } = useApi('/sectors', [version]);
+  const { data, loading, error, reload } = useApi('/sectors', [version]);
   useEffect(() => {
     const p = new URLSearchParams(Object.entries({ tab: tab === 'sectors' ? '' : tab, win: win === 'm3' ? '' : win,
       sort: sort === 'theme' ? '' : sort, mode: mode === 'price' ? '' : mode }).filter(([, v]) => v)).toString();
@@ -200,6 +228,7 @@ function SectorGrid({ params, version }) {
   return html`
     <div class="page-head"><h1>Sectors & strategies</h1>
       <span class="muted small">NSE index closes to ${fmt.date(data.asof, true)}${loading ? ' · refreshing…' : ''}</span></div>
+    <${Pending} rows=${data.pending} labels=${data.labels} onDone=${reload} />
     <${Controls} win=${win} setWin=${setWin} mode=${mode} setMode=${setMode} extra=${html`
       <div class="seg">${data.groups.map(g => html`<button class=${tab === g.key ? 'on' : ''} onClick=${() => setTab(g.key)}>
         ${g.title} <span class="muted">${g.items.length}</span></button>`)}</div>`} />
@@ -219,7 +248,7 @@ function SectorGrid({ params, version }) {
         mode=${rel ? 'rel' : 'price'} bench=${bench} />`)}</div>`)
       : html`<div class="card"><${Empty}>Nothing in this group.<//></div>`}
     <p class="tiny muted" style="margin-top:14px">Index values are NSE's own (one file a day, ${data.files} days cached); constituents
-      from niftyindices.com. Baskets (CDMO, fisheries, batteries, electronics, textiles) are equal-weight averages of the listed
+      from niftyindices.com. Baskets (CDMO, fisheries, batteries, electronics, textiles, jewellery, cables, railways …) are equal-weight averages of the listed
       stocks' daily moves, since NSE has no index for them. Allocated = the latest holdings' value (all accounts) in the card ÷ the
       whole portfolio: a sector card counts the companies tagged to it and to its sub-sectors (each company once); a theme or
       strategy card counts the held companies that are in the index. Open a card for its stocks. Mappings: tracker/sectors.yaml.</p>`;
@@ -313,6 +342,18 @@ function SectorDetail({ slug, params, version }) {
           <td><${TagCell} r=${r} labels=${data.labels} onMoved=${() => setTick(t => t + 1)} /></td></tr>`)}</tbody></table></div>`
         : html`<div style="padding:12px 16px"><${Empty}>Nothing held here.<//></div>`}
     </div>
+
+    ${data.watching && data.watching.length ? html`<div class="card" style="margin-bottom:14px;padding:0">
+      <div class="tm-bhead"><h2>On your watchlist here <span class="muted">${data.watching.length}</span></h2>
+        <div class="tiny muted">Watched or exited companies ${data.counts_by === 'tag' ? 'tagged to this card' : 'in this index'} — not counted in Allocated.</div></div>
+      <div class="tablewrap"><table class="t">
+        <thead><tr><th>Stock</th><th class="n">1M</th><th class="n">3M</th><th>Sector tag</th></tr></thead>
+        <tbody>${data.watching.map(r => html`<tr>
+          <td>${r.sid ? html`<a class="sym" href=${'#/stock/' + encodeURIComponent(r.sid)}>${r.sym}</a>` : r.sym}
+            <div class="tiny muted">${r.name}</div></td>
+          <td class=${'n num ' + pctCls(r.m1)}>${fmt.pct(r.m1)}</td>
+          <td class=${'n num ' + pctCls(r.m3)}>${fmt.pct(r.m3)}</td>
+          <td><${TagCell} r=${r} labels=${data.labels} onMoved=${() => setTick(t => t + 1)} /></td></tr>`)}</tbody></table></div></div>` : null}
 
     ${data.members.length ? html`<div class="card" style="padding:0">
       <div class="tm-bhead"><h2>Constituents <span class="muted">${data.members.length}</span></h2>

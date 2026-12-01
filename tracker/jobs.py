@@ -269,6 +269,14 @@ def universe_job():
     return _run("universe", lambda conn: _universe(conn, _http()))
 
 
+def sectors_job():
+    """A sector card for each held or watched company not tagged yet (sectors.py, once per company): the tag waits for
+    your confirmation on the Sectors page, with one inbox event. Nothing to do (the usual case) costs one query."""
+    from . import sectors
+    return _run("sectors", lambda conn: sectors.ensure_tags(conn, ask=True),
+                record=lambda r: bool(r and (r.get("lists") or r.get("ai"))))
+
+
 def refdata_job():
     """NSE's equity master (symbols, ISINs, series) once a day. ISINs change on splits and face-value changes and new
     listings arrive; a stale master makes the NSE and BSE rows of one company disagree (KMEW, Nov 2026). The universe
@@ -445,6 +453,9 @@ def _tick(push: bool, force: bool) -> list[str]:
         universe_job()
         signals_job()
         ran += ["universe", "signals"]
+        res = sectors_job()                 # new holdings / watchlist stocks: suggest a sector card, ask once
+        if res and (res.get("lists") or res.get("ai")):
+            ran.append(f"sectors:{res['lists'] + res['ai']} to confirm")
     if refdata_due and (_after(now, sch["feeds_from"]) or force):
         res = refdata_job()
         ran.append("refdata" + (f":merged {','.join(res['merged'])}" if res and res.get("merged") else ""))

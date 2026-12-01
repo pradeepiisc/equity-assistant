@@ -8,14 +8,17 @@ and how much of the portfolio sits in each.
 One file per trading day holds the close of every NSE index (with P/E and P/B), cached gzipped under
 data/tracker/raw/indices/<year>/; a day NSE has no file for (holiday) gets a `.none` marker. Constituent lists are
 cached under data/tracker/raw/indices/lists/ and read again after 30 days. Where NSE has no index (CDMO, fisheries,
-batteries, electronics, textiles) the yaml lists a basket: an equal-weight average of its stocks' daily moves from the NSE
+batteries, electronics, textiles, jewellery, cables, railways …) the yaml lists a basket: an equal-weight average of its stocks' daily moves from the NSE
 bhavcopy cache (close / exchange previous close, so splits and bonuses do not show up as falls).
 
-Allocation: every held company is tagged once to one sector card (table sector_tags):
+Allocation: every held (and watched) company is tagged once to one sector card (table sector_tags):
   1. a constituent of one or more sector lists (index or basket) → the smallest of them (Hospitals before Healthcare,
      CDMO before Pharma, Private banks before Financial services);
   2. otherwise gpt-4.1 picks a card from the company's name, its Screener industry, NSE industry and profile —
      or "Other" when none fits.
+A company found later (a new holding or watchlist stock — the tick looks right after the universe sync, the page on
+load) gets the same treatment, but its tag waits for your confirmation: one inbox event, and a "confirm" row at the
+top of the Sectors page. Tags are never redone on their own; a card you pick by hand always wins.
 A sector card's allocation = held value tagged to it, plus its sub-sectors' (`parent:` in the yaml); a broad card
 (`role: broad`: Consumption, PSE, Digital …) and every strategy card counts the held value of its constituents.
 Value = quantity × last price of the latest Kite holdings, all accounts together.
@@ -389,7 +392,16 @@ def _trim(s: dict, since: str) -> dict:
 # ── portfolio and tags ───────────────────────────────────────────────────────
 
 TAGS_DDL = ("CREATE TABLE IF NOT EXISTS sector_tags (isin TEXT PRIMARY KEY, sid TEXT, sector TEXT NOT NULL, "
-            "source TEXT, detail TEXT, tagged_at TEXT)")
+            "source TEXT, detail TEXT, tagged_at TEXT, confirmed INTEGER DEFAULT 1)")
+_COLS = "isin, sid, sector, source, detail, tagged_at, confirmed"
+
+
+def _ddl(conn: sqlite3.Connection) -> None:
+    conn.execute(TAGS_DDL)
+    try:                                   # tables made before the confirm step
+        conn.execute("ALTER TABLE sector_tags ADD COLUMN confirmed INTEGER DEFAULT 1")
+    except sqlite3.OperationalError:
+        pass
 
 
 def portfolio(conn: sqlite3.Connection) -> dict:
@@ -411,13 +423,29 @@ def portfolio(conn: sqlite3.Connection) -> dict:
     return {"total": total, "as_of": as_of, "stocks": stocks}
 
 
+def watchlist(conn: sqlite3.Connection, pf: dict | None = None) -> dict[str, dict]:
+    """Watched (and exited) companies not held now: {isin: {isin, sid, sym, name, screener}}."""
+    held = set((pf or portfolio(conn))["stocks"])
+    out = {}
+    for r in conn.execute("SELECT sid, isin, name, nse_symbol, bse_symbol, sector FROM stocks "
+                          "WHERE in_watchlist=1 AND isin IS NOT NULL AND isin != ''"):
+        if r["isin"] not in held:
+            out[r["isin"]] = {"isin": r["isin"], "sid": r["sid"], "name": r["name"] or r["sid"],
+                              "sym": r["nse_symbol"] or r["bse_symbol"] or r["sid"], "screener": r["sector"]}
+    return out
+
+
 def tags(conn: sqlite3.Connection) -> dict[str, dict]:
-    conn.execute(TAGS_DDL)
+    _ddl(conn)
     return {r["isin"]: dict(r) for r in conn.execute("SELECT * FROM sector_tags")}
 
 
 def _primary(c: dict) -> list[dict]:
     return [s for s in c.get("sectors") or [] if s.get("role") != "broad"]
+
+
+def labels(c: dict | None = None) -> list[str]:
+    return [s["label"] for s in _primary(c or conf())] + [OTHER]
 
 
 def tag_from_lists(c: dict, isin: str) -> tuple[str, str] | None:
@@ -437,7 +465,7 @@ def tag_from_lists(c: dict, isin: str) -> tuple[str, str] | None:
 TAG_PROMPT = """Put each Indian listed company in ONE of these sector cards (exact label), the one its revenue mostly
 comes from. When the industry columns are empty, go by what you know of the company (most are small caps and SME
 listings: the full name usually says enough). Use "Other" only when its business fits none of the cards (for example
-textiles, paper, agriculture, education) — not because information is thin.
+agriculture) — not because information is thin.
 
 Sector cards:
 {cards}
@@ -448,24 +476,54 @@ Companies (isin | name | Screener industry | NSE industry | what it does):
 Answer one JSON object: {{"tags": [{{"isin": "...", "sector": "<exact label or Other>", "why": "<six words>"}}]}}"""
 
 
-def ensure_tags(conn: sqlite3.Connection, settings: dict | None = None, ai: bool = True, log=print) -> dict:
-    """Tag every held company not tagged yet (a one-time job per company). Index/basket membership first; the rest
-    by gpt-4.1 in batches of 40. Manual tags (source='manual') are never touched."""
+def _put(conn, isin, sid, sector, source, detail, confirmed: int) -> None:
+    conn.execute(f"INSERT OR REPLACE INTO sector_tags({_COLS}) VALUES(?,?,?,?,?,?,?)",
+                 (isin, sid, sector, source, detail, now_ist().isoformat(timespec="seconds"), confirmed))
+
+
+def _ask(conn: sqlite3.Connection, s: dict, sector: str, held: bool) -> None:
+    """One inbox event per newly found company: the suggested card, to confirm or change on the Sectors page."""
+    now = now_ist()
+    conn.execute(
+        "INSERT OR IGNORE INTO events(sid, ts, d, kind, type, severity, title, detail, url, source, dedupe, created_at) "
+        "VALUES(?,?,?,?,?,?,?,?,?,?,?,?)",
+        (s["sid"], now.isoformat(timespec="seconds"), now.date().isoformat(), "note", "sector_tag", "medium",
+         f"New {'holding' if held else 'watchlist stock'} {s['sym']}: sector card \u201c{sector}\u201d — confirm or change",
+         f"{s['name']} was tagged {sector}. Confirm it, or pick another card, at the top of the Sectors page.",
+         "/#/sectors", "sectors", f"sector_tag:{s['isin']}", now.isoformat(timespec="seconds")))
+
+
+def ensure_tags(conn: sqlite3.Connection, settings: dict | None = None, ai: bool = True, ask: bool = True,
+                log=print) -> dict:
+    """Tag every held or watched company not tagged yet — once per company. Index/basket membership first; the rest by
+    gpt-4.1 in batches of 40. `ask`: the tag waits for your confirmation and an inbox event says so (False only for the
+    first bulk tagging). Existing tags — manual ones above all — are never touched."""
     if not _tag_lock.acquire(blocking=False):
         return {"busy": True}
     try:
+        _ddl(conn)
         c = conf()
         have = tags(conn)
         pf = portfolio(conn)
-        todo = [s for isin, s in pf["stocks"].items() if isin not in have]
-        stamp = now_ist().isoformat(timespec="seconds")
-        done = {"lists": 0, "ai": 0, "left": 0}
+        cand = {**{i: {**s, "held": True} for i, s in pf["stocks"].items()},
+                **{i: {**s, "held": False} for i, s in watchlist(conn, pf).items()}}
+        todo = [s for isin, s in cand.items() if isin not in have]
+        done = {"lists": 0, "ai": 0, "left": 0, "asked": 0}
+        if not todo:
+            return done
+        conf_flag = 0 if ask else 1
+
+        def put(s, sector, source, why):
+            _put(conn, s["isin"], s["sid"], sector, source, why, conf_flag)
+            if ask:
+                _ask(conn, s, sector, s["held"])
+                done["asked"] += 1
+
         rest = []
         for s in todo:
             hit = tag_from_lists(c, s["isin"])
             if hit:
-                conn.execute("INSERT OR REPLACE INTO sector_tags VALUES(?,?,?,?,?,?)",
-                             (s["isin"], s["sid"], hit[0], "index", hit[1], stamp))
+                put(s, hit[0], "index", hit[1])
                 done["lists"] += 1
             else:
                 rest.append(s)
@@ -475,7 +533,7 @@ def ensure_tags(conn: sqlite3.Connection, settings: dict | None = None, ai: bool
                 from .config import load_settings
                 settings = load_settings()
             from .extract import llm_json
-            labels = [s["label"] for s in _primary(c)]
+            labs = [s["label"] for s in _primary(c)]
             cards = "\n".join(f"- {s['label']}" + (f" (part of {s['parent']})" if s.get("parent") else "") for s in _primary(c))
             ind = nse_industry()
             prof = {r["sid"]: r for r in conn.execute("SELECT sid, sector, description FROM company_profiles")}
@@ -502,9 +560,7 @@ def ensure_tags(conn: sqlite3.Connection, settings: dict | None = None, ai: bool
                     if not t:
                         done["left"] += 1
                         continue
-                    sec = t.get("sector") if t.get("sector") in labels else OTHER
-                    conn.execute("INSERT OR REPLACE INTO sector_tags VALUES(?,?,?,?,?,?)",
-                                 (s["isin"], s["sid"], sec, "ai", (t.get("why") or "")[:120], stamp))
+                    put(s, t.get("sector") if t.get("sector") in labs else OTHER, "ai", (t.get("why") or "")[:120])
                     done["ai"] += 1
                 conn.commit()
         else:
@@ -514,24 +570,56 @@ def ensure_tags(conn: sqlite3.Connection, settings: dict | None = None, ai: bool
         _tag_lock.release()
 
 
-def set_tag(conn: sqlite3.Connection, key: str, sector: str) -> str:
-    """Manual tag by ISIN, NSE symbol or sid; it wins over the automatic ones."""
-    conn.execute(TAGS_DDL)
+def _find(conn: sqlite3.Connection, key: str):
+    """A held or watched company by ISIN, sid, NSE / BSE / Kite symbol → (isin, sid)."""
     r = conn.execute("SELECT h.isin, h.sid FROM holdings h LEFT JOIN stocks s ON s.sid=h.sid "
-                     "WHERE h.isin=? OR h.sid=? OR s.nse_symbol=? OR h.kite_symbol=? LIMIT 1", (key, key, key, key)).fetchone()
+                     "WHERE h.isin=? OR h.sid=? OR s.nse_symbol=? OR h.kite_symbol=? LIMIT 1", (key,) * 4).fetchone()
+    return r or conn.execute("SELECT isin, sid FROM stocks WHERE (isin=? OR sid=? OR nse_symbol=? OR bse_symbol=?) "
+                             "AND isin IS NOT NULL LIMIT 1", (key,) * 4).fetchone()
+
+
+def set_tag(conn: sqlite3.Connection, key: str, sector: str) -> str:
+    """Manual tag by ISIN or symbol; it wins over the automatic ones and counts as confirmed."""
+    _ddl(conn)
+    r = _find(conn, key)
     if not r:
-        raise SystemExit(f"{key}: not in the holdings")
-    labels = [s["label"] for s in _primary(conf())] + [OTHER]
-    if sector not in labels:
-        raise SystemExit(f"{sector!r} is not a sector card; one of: {', '.join(labels)}")
-    conn.execute("INSERT OR REPLACE INTO sector_tags VALUES(?,?,?,?,?,?)",
-                 (r["isin"], r["sid"], sector, "manual", "set by hand", now_ist().isoformat(timespec="seconds")))
+        raise SystemExit(f"{key}: not held or watched")
+    if sector not in labels():
+        raise SystemExit(f"{sector!r} is not a sector card; one of: {', '.join(labels())}")
+    _put(conn, r["isin"], r["sid"], sector, "manual", "set by hand", 1)
     conn.commit()
     return f"{r['sid']} → {sector}"
 
 
+def confirm_tag(conn: sqlite3.Connection, isin: str) -> str:
+    """Keep the suggested card for a newly found company."""
+    _ddl(conn)
+    n = conn.execute("UPDATE sector_tags SET confirmed=1 WHERE isin=?", (isin,)).rowcount
+    conn.commit()
+    if not n:
+        raise SystemExit(f"{isin}: no tag to confirm")
+    return isin
+
+
+def pending(conn: sqlite3.Connection, tg: dict | None = None, pf: dict | None = None) -> list[dict]:
+    """Tags waiting for your confirmation, held companies first."""
+    tg = tg if tg is not None else tags(conn)
+    pf = pf or portfolio(conn)
+    wl = watchlist(conn, pf)
+    out = []
+    for isin, t in tg.items():
+        if t.get("confirmed", 1):
+            continue
+        s = pf["stocks"].get(isin) or wl.get(isin)
+        if not s:
+            continue                       # sold and no longer watched
+        out.append({"isin": isin, "sid": s["sid"], "sym": s["sym"], "name": s["name"], "held": isin in pf["stocks"],
+                    "value": round(s.get("value", 0)), "sector": t["sector"], "source": t["source"], "why": t["detail"]})
+    return sorted(out, key=lambda x: (not x["held"], -x["value"]))
+
+
 def _tag_in_background() -> None:
-    """New holdings since the last tagging: tag them without holding up the page."""
+    """New holdings or watchlist stocks the tick has not tagged yet: tag them without holding up the page."""
     def run():
         from .db import connect
         conn = connect()
@@ -595,7 +683,7 @@ def _context(conn: sqlite3.Connection, days: int):
     since = (now_ist().date() - timedelta(days=days)).isoformat()
     pf = portfolio(conn)
     tg = tags(conn)
-    if any(i not in tg for i in pf["stocks"]):
+    if any(i not in tg for i in pf["stocks"]) or any(i not in tg for i in watchlist(conn, pf)):
         _tag_in_background()
     return c, since, pf, tg
 
@@ -617,6 +705,7 @@ def build(conn: sqlite3.Connection, days: int = 400) -> dict:
     untagged = sum(s["value"] for i, s in pf["stocks"].items() if i not in tg)
     last = max((i["d"][-1] for g in groups for i in g["items"] if i.get("d")), default=None)
     return {"asof": last, "benches": benches, "groups": groups, "files": len(list(CACHE.glob("*/*.csv.gz"))),
+            "pending": pending(conn, tg, pf), "labels": labels(c),
             "portfolio": {"total": round(pf["total"]), "as_of": pf["as_of"], "n": len(pf["stocks"]),
                           "other_pct": round(other / pf["total"] * 100, 2) if pf["total"] else None,
                           "untagged": sum(1 for i in pf["stocks"] if i not in tg),
@@ -629,12 +718,17 @@ def detail(conn: sqlite3.Connection, key: str, days: int = 400) -> dict | None:
     if key == slug(OTHER):
         held = [{**s, "tag": tg[i]} for i, s in pf["stocks"].items() if i in tg and tg[i]["sector"] == OTHER]
         held += [{**s, "tag": None} for i, s in pf["stocks"].items() if i not in tg]
-        rets = stock_returns({h["isin"] for h in held})
+        wl = watchlist(conn, pf)
+        watching = [{**w, "tag": tg[i]} for i, w in wl.items() if i in tg and tg[i]["sector"] == OTHER]
+        rets = stock_returns({h["isin"] for h in held} | {w["isin"] for w in watching})
         v = sum(h["value"] for h in held)
         return {"label": OTHER, "slug": key, "role": "other", "missing": True, "counts_by": "tag",
                 "method": "Held companies whose business fits none of the sector cards (or not tagged yet).",
                 "alloc": {"value": round(v), "pct": round(v / total * 100, 2), "n": len(held)}, "members": [],
                 "industries": [], "children": [], "labels": [x["label"] for x in _primary(c)] + [OTHER],
+                "watching": [{"isin": w["isin"], "sid": w["sid"], "sym": w["sym"], "name": w["name"], "sector": OTHER,
+                              "source": w["tag"]["source"], "why": w["tag"]["detail"], **rets.get(w["isin"], {})}
+                             for w in watching],
                 "held": _held_rows(held, rets, total), "portfolio_total": round(pf["total"]), "as_of": pf["as_of"]}
     found = next(((g, s) for g, s in _specs(c) if slug(s["label"]) == key), None)
     if not found:
@@ -646,7 +740,14 @@ def detail(conn: sqlite3.Connection, key: str, days: int = 400) -> dict | None:
     item = _item(spec, group, s, since, c, pf, tg)
     mem = members(spec)
     held = held_in(spec, group, c, pf, tg)
-    rets = stock_returns({m["isin"] for m in mem if m["isin"]} | {h["isin"] for h in held})
+    wl = watchlist(conn, pf)
+    if group == "sectors" and spec.get("role") != "broad":
+        labs = {spec["label"], *_children(c).get(spec["label"], [])}
+        watching = [{**w, "tag": tg[i]} for i, w in wl.items() if i in tg and tg[i]["sector"] in labs]
+    else:
+        mi = {m["isin"] for m in mem}
+        watching = [{**w, "tag": tg.get(i)} for i, w in wl.items() if i in mi]
+    rets = stock_returns({m["isin"] for m in mem if m["isin"]} | {h["isin"] for h in held} | {w["isin"] for w in watching})
     by_isin = {isin: st for isin, st in pf["stocks"].items()}
     rows = []
     for m in mem:
@@ -666,6 +767,10 @@ def detail(conn: sqlite3.Connection, key: str, days: int = 400) -> dict | None:
             "members": rows, "industries": sorted(industries.items(), key=lambda x: -x[1]),
             "children": [{"label": k, "slug": slug(k)} for k in kids],
             "labels": [x["label"] for x in _primary(c)] + [OTHER],
+            "watching": [{"isin": w["isin"], "sid": w["sid"], "sym": w["sym"], "name": w["name"],
+                          "sector": (w["tag"] or {}).get("sector"), "source": (w["tag"] or {}).get("source"),
+                          "why": (w["tag"] or {}).get("detail"), **rets.get(w["isin"], {})}
+                         for w in sorted(watching, key=lambda x: x["sym"])],
             "held": _held_rows(held, rets, total), "counts_by": "tag" if group == "sectors" and spec.get("role") != "broad"
             else "constituents", "portfolio_total": round(pf["total"]), "as_of": pf["as_of"],
             "benches": {b: _trim(idx[b.lower()], since) for b in BENCHMARKS if b.lower() in idx}}

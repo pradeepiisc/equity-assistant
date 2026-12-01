@@ -52,3 +52,19 @@ def sector_tag(t: Tag):
         raise HTTPException(400, str(exc))
     finally:
         conn.close()
+
+
+class Confirm(BaseModel):
+    isin: str
+
+
+@router.post("/sectors/confirm")
+def sector_confirm(c: Confirm):
+    """Keep the suggested card for a newly found company."""
+    conn = connect()
+    try:
+        return {"ok": sectors.confirm_tag(conn, c.isin)}
+    except SystemExit as exc:
+        raise HTTPException(400, str(exc))
+    finally:
+        conn.close()

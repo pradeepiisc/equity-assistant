@@ -2,6 +2,7 @@
 #   index:  the name exactly as NSE's daily all-indices file spells it (ind_close_all_DDMMYYYY.csv)
 #   list:   its constituent file on niftyindices.com/IndexConstituent/ (read again after 30 days)
 #   basket: NSE symbols, equal-weighted and rebalanced daily from the bhavcopy — only where NSE has no index
+#           (BSE-only names such as Robokidz, SCDL, Z-Tech can be tagged to a card but can't be in its basket)
 #   kind:   how the index is built (the text is in sectors.py METHOD); `method:` here overrides it
 #   parent: a sub-sector — its allocation also counts in the parent card
 #   role: broad — a theme that spans sectors (Consumption, PSE …): its allocation = held constituents, and no
@@ -40,6 +41,9 @@ sectors:
   - label: Textiles & apparel
     theme: Consumer
     basket: [PAGEIND, KPRMILL, TRIDENT, WELSPUNLIV, ICIL, ARVIND, VTL, GOKEX, RAYMONDLSL, SANATHAN]
+  - label: Jewellery
+    theme: Consumer
+    basket: [TITAN, KALYANKJIL, SENCO, PNGJL, SKYGOLD, THANGAMAYL, MOTISONS]
   - {label: Consumption, index: Nifty India Consumption, list: ind_niftyconsumptionlist.csv, kind: thematic, role: broad, theme: Consumer}
   # technology
   - {label: IT, index: Nifty IT, list: ind_niftyitlist.csv, kind: sector, theme: Technology}
@@ -57,6 +61,21 @@ sectors:
   - {label: Cement, index: Nifty Cement, list: ind_niftycement_list.csv, kind: sector, theme: Industrials}
   - {label: Transport & logistics, index: Nifty Transportation & Logistics, list: ind_niftytransportationandlogistics_list.csv, kind: thematic, theme: Industrials}
   - {label: Realty, index: Nifty Realty, list: ind_niftyrealtylist.csv, kind: sector, theme: Industrials}
+  - label: Cables & wires
+    theme: Industrials
+    basket: [POLYCAB, KEI, FINCABLES, RRKABEL, HFCL, STLTECH, UNIVCABLES]
+  - label: Electricals
+    theme: Industrials
+    basket: [HAVELLS, CROMPTON, VGUARD, BAJAJELEC, ORIENTELEC, HPL, SCHNEIDER]
+  - label: Power infra (T&D equipment)
+    theme: Industrials
+    basket: [POWERINDIA, GVT&D, TARIL, VOLTAMP, APARINDS, KEC, SKIPPER, TRANSRAILL, INDOTECH]
+  - label: Railways
+    theme: Industrials
+    basket: [TITAGARH, JWL, TEXRAIL, KERNEX, RVNL, IRCON, RAILTEL, RITES]
+  - label: Shipping & marine
+    theme: Industrials
+    basket: [COCHINSHIP, MAZDOCK, GRSE, SWANDEF, SCI, GESHIP, SEAMECLTD, KMEW]
   - {label: Manufacturing, index: Nifty India Manufacturing, list: ind_niftyindiamanufacturing_list.csv, kind: thematic, role: broad, theme: Industrials}
   - {label: Infrastructure, index: Nifty Infrastructure, list: ind_niftyinfralist.csv, kind: thematic, role: broad, theme: Industrials}
   - {label: Railways PSU, index: Nifty India Railways PSU, list: ind_niftyindiarailwayspsu_list.csv, kind: state, role: broad, theme: Industrials}
@@ -65,15 +84,35 @@ sectors:
   - label: Battery & storage
     theme: Auto & energy
     basket: [EXIDEIND, ARE&M, HBLENGINE, HSCL, NEOGEN, EVEREADY]
+  - label: Renewables
+    theme: Auto & energy
+    basket: [SUZLON, INOXWIND, WAAREEENER, PREMIERENE, ACMESOLAR, NTPCGREEN, ADANIGREEN, KPIGREEN, SAATVIKGL, EMMVEE]
   - {label: Power, index: Nifty Power, list: ind_niftypower_list.csv, kind: sector, theme: Auto & energy}
   - {label: Oil & gas, index: Nifty Oil & Gas, list: ind_niftyoilgaslist.csv, kind: sector, theme: Auto & energy}
+  - label: Oil & gas services (E&P)
+    theme: Auto & energy
+    parent: Oil & gas
+    basket: [ONGC, OIL, HINDOILEXP, JINDRILL, DEEPINDS, ASIANENE]
   - {label: EV & new-age auto, index: Nifty EV & New Age Automotive, list: ind_niftyev_newageautomotive_list.csv, kind: thematic, role: broad, theme: Auto & energy}
   - {label: Energy, index: Nifty Energy, list: ind_niftyenergylist.csv, kind: sector, role: broad, theme: Auto & energy}
   # materials
   - {label: Metals, index: Nifty Metal, list: ind_niftymetallist.csv, kind: sector, theme: Materials}
   - {label: Chemicals, index: Nifty Chemicals, list: ind_niftychemicals_list.csv, kind: sector, theme: Materials}
   - {label: Sugar & ethanol, index: Nifty Sugar & Ethanol, list: ind_niftysugarethanol_list.csv, kind: thematic, theme: Materials}
+  - label: Paper & recycling
+    theme: Materials
+    basket: [JKPAPER, WSTCSTPAPR, TNPL, SESHAPAPER, ANDHRAPAP, NRAIL]
   - {label: Commodities, index: Nifty Commodities, list: ind_niftycommoditieslist.csv, kind: thematic, role: broad, theme: Materials}
+  # services
+  - label: Commercial services
+    theme: Services
+    basket: [UDS, BLUSPRING, LEAPIND, CREDENT, QUESS, SIS]
+  - label: Waste management
+    theme: Services
+    basket: [EFFWA, AWHCL, NAMOEWASTE, ECORECO, URBAN]
+  - label: E-learning & education
+    theme: Services
+    basket: [ADDICTIVE, CLEDUCATE, VERANDA, NIITMTS, PWL, APTECHT]
   # financials
   - {label: Financial services, index: Nifty Financial Services, list: ind_niftyfinancelist.csv, kind: sector, theme: Financials}
   - {label: Private banks, index: Nifty Private Bank, list: ind_nifty_privatebanklist.csv, kind: sector, parent: Financial services, theme: Financials}
