@@ -1,0 +1,235 @@
+{
+ "asof": "2026-12-04",
+ "panel": "2025-01-20 \u2013 2026-12-03",
+ "eligible": 1283,
+ "books": 150,
+ "book_size": 150,
+ "rows": [
+  {
+   "params": {
+    "hold": true
+   },
+   "ret_med": -3.71,
+   "excess_med": 0.0,
+   "beat_pct": 0.0,
+   "dd_med": -27.5,
+   "trades_med": 0
+  },
+  {
+   "params": {
+    "bo_window": 250,
+    "bd_window": 250,
+    "bo_vol_max": 3.0,
+    "bd_vol_max": 1.2,
+    "step_pct": 1.0,
+    "cooldown": 5,
+    "reentry_frac": 0.3333333333333333,
+    "cap_pct": 5.0,
+    "floor_pct": 0.5
+   },
+   "ret_med": 0.2,
+   "excess_med": 4.42,
+   "beat_pct": 81.3,
+   "dd_med": -25.13,
+   "trades_med": 124
+  },
+  {
+   "params": {
+    "bo_window": 250,
+    "bd_window": 250,
+    "bo_vol_max": 3.0,
+    "bd_vol_max": 1.2,
+    "step_pct": 2.0,
+    "cooldown": 5,
+    "reentry_frac": 0.3333333333333333,
+    "cap_pct": 5.0,
+    "floor_pct": 0.5
+   },
+   "ret_med": 1.24,
+   "excess_med": 5.04,
+   "beat_pct": 80.7,
+   "dd_med": -25.48,
+   "trades_med": 105
+  },
+  {
+   "params": {
+    "bo_window": 250,
+    "bd_window": 250,
+    "bo_vol_max": 3.0,
+    "bd_vol_max": 1.2,
+    "step_pct": 0.5,
+    "cooldown": 5,
+    "reentry_frac": 0.3333333333333333,
+    "cap_pct": 5.0,
+    "floor_pct": 0.5
+   },
+   "ret_med": -1.74,
+   "excess_med": 2.77,
+   "beat_pct": 72.0,
+   "dd_med": -23.89,
+   "trades_med": 158
+  },
+  {
+   "params": {
+    "bo_window": 250,
+    "bd_window": 250,
+    "bo_vol_max": 3.0,
+    "bd_vol_max": 1.2,
+    "step_pct": 1.0,
+    "cooldown": 0,
+    "reentry_frac": 0.3333333333333333,
+    "cap_pct": 5.0,
+    "floor_pct": 0.5
+   },
+   "ret_med": 0.78,
+   "excess_med": 5.0,
+   "beat_pct": 79.3,
+   "dd_med": -25.56,
+   "trades_med": 126
+  },
+  {
+   "params": {
+    "bo_window": 250,
+    "bd_window": 250,
+    "bo_vol_max": 3.0,
+    "bd_vol_max": 1.2,
+    "step_pct": 1.0,
+    "cooldown": 20,
+    "reentry_frac": 0.3333333333333333,
+    "cap_pct": 5.0,
+    "floor_pct": 0.5
+   },
+   "ret_med": -0.81,
+   "excess_med": 3.95,
+   "beat_pct": 74.7,
+   "dd_med": -24.75,
+   "trades_med": 124
+  },
+  {
+   "params": {
+    "bo_window": 120,
+    "bd_window": 250,
+    "bo_vol_max": 3.0,
+    "bd_vol_max": 1.2,
+    "step_pct": 1.0,
+    "cooldown": 5,
+    "reentry_frac": 0.3333333333333333,
+    "cap_pct": 5.0,
+    "floor_pct": 0.5
+   },
+   "ret_med": -1.2,
+   "excess_med": 2.17,
+   "beat_pct": 68.0,
+   "dd_med": -26.28,
+   "trades_med": 132
+  },
+  {
+   "params": {
+    "bo_window": 250,
+    "bd_window": 120,
+    "bo_vol_max": 3.0,
+    "bd_vol_max": 1.2,
+    "step_pct": 1.0,
+    "cooldown": 5,
+    "reentry_frac": 0.3333333333333333,
+    "cap_pct": 5.0,
+    "floor_pct": 0.5
+   },
+   "ret_med": -2.06,
+   "excess_med": 2.22,
+   "beat_pct": 68.7,
+   "dd_med": -21.05,
+   "trades_med": 220
+  },
+  {
+   "params": {
+    "bo_window": 250,
+    "bd_window": 250,
+    "bo_vol_max": null,
+    "bd_vol_max": 1.2,
+    "step_pct": 1.0,
+    "cooldown": 5,
+    "reentry_frac": 0.3333333333333333,
+    "cap_pct": 5.0,
+    "floor_pct": 0.5
+   },
+   "ret_med": -0.38,
+   "excess_med": 2.89,
+   "beat_pct": 70.0,
+   "dd_med": -25.76,
+   "trades_med": 134
+  },
+  {
+   "params": {
+    "bo_window": 250,
+    "bd_window": 250,
+    "bo_vol_max": 3.0,
+    "bd_vol_max": null,
+    "step_pct": 1.0,
+    "cooldown": 5,
+    "reentry_frac": 0.3333333333333333,
+    "cap_pct": 5.0,
+    "floor_pct": 0.5
+   },
+   "ret_med": -0.38,
+   "excess_med": 4.14,
+   "beat_pct": 70.0,
+   "dd_med": -21.25,
+   "trades_med": 195
+  },
+  {
+   "params": {
+    "bo_window": 250,
+    "bd_window": 250,
+    "bo_vol_max": 3.0,
+    "bd_vol_max": 2.0,
+    "step_pct": 1.0,
+    "cooldown": 5,
+    "reentry_frac": 0.3333333333333333,
+    "cap_pct": 5.0,
+    "floor_pct": 0.5
+   },
+   "ret_med": 0.04,
+   "excess_med": 4.69,
+   "beat_pct": 70.7,
+   "dd_med": -22.51,
+   "trades_med": 175
+  },
+  {
+   "params": {
+    "bo_window": 250,
+    "bd_window": 250,
+    "bo_vol_max": 3.0,
+    "bd_vol_max": 1.2,
+    "step_pct": 1.0,
+    "cooldown": 5,
+    "reentry_frac": 0.3333333333333333,
+    "cap_pct": 2.0,
+    "floor_pct": 0.5
+   },
+   "ret_med": -2.44,
+   "excess_med": 1.84,
+   "beat_pct": 68.7,
+   "dd_med": -23.78,
+   "trades_med": 124
+  },
+  {
+   "params": {
+    "bo_window": 250,
+    "bd_window": 250,
+    "bo_vol_max": 3.0,
+    "bd_vol_max": 1.2,
+    "step_pct": 0.0,
+    "cooldown": 5,
+    "reentry_frac": 0.3333333333333333,
+    "cap_pct": 5.0,
+    "floor_pct": 0.5
+   },
+   "ret_med": -6.12,
+   "excess_med": -2.54,
+   "beat_pct": 14.7,
+   "dd_med": -22.06,
+   "trades_med": 81
+  }
+ ]
+}

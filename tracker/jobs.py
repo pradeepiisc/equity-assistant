@@ -538,6 +538,11 @@ def _tick(push: bool, force: bool) -> list[str]:
         if res and res.get("new"):
             ran.append(f"conviction:{res['new']} new")
 
+    if settings.get("allocation", {}).get("enabled", True):  # allocation agent, shadow: paper book + ledger rows only
+        res = alloc_job()
+        if res and "skipped" not in res:
+            ran.append(f"alloc:{res.get('calls', 0)} calls, session {res.get('session')}")
+
     res = ledger_job()
     if res and (res.get("swing_new") or res.get("scored")):
         ran.append(f"ledger:{res.get('swing_new', 0)} new, {res.get('scored', 0)} scored")
@@ -651,6 +656,15 @@ def conviction_job(force: bool = False):
     day after the close, written to the ledger as agent 'conviction'. Rules only, no model."""
     from . import conviction
     return _run("conviction", lambda conn: conviction.run(conn, load_settings(), force=force),
+                record=lambda r: bool(r) and "skipped" not in r)
+
+
+def alloc_job(force: bool = False):
+    """The allocation agent (allocation.py), shadow: once a session after the close — adds on 52-week highs up to 5%,
+    trims to 0.5% or exits on quiet 52-week lows by thesis state, re-entries; a paper book, the ledger (agent 'alloc')
+    and data/tracker/alloc/ reports; checkpoints after paper sessions 10 and 20, the final report after 30. No orders."""
+    from . import allocation
+    return _run("alloc", lambda conn: allocation.run(conn, load_settings(), force=force),
                 record=lambda r: bool(r) and "skipped" not in r)
 
 
