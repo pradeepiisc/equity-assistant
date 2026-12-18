@@ -247,6 +247,19 @@ def thesis(conn: sqlite3.Connection, sid: str, lv: dict | None, nw: dict) -> dic
     return {"intact": not flags, "flags": flags[:5], "positives": plus[:4]}
 
 
+def analyst_state(conn: sqlite3.Connection, sid: str) -> dict | None:
+    """The thesis analyst's state (thesis.py: intact | weakening | broken) with its line for the prompt; None when it
+    has no opinion."""
+    from . import thesis as ta
+    try:
+        st = ta.get(conn, sid)
+    except sqlite3.Error:
+        return None
+    if not st or st["state"] == "unknown":
+        return None
+    return {"state": st["state"], "line": ta.for_zone(conn, sid)}
+
+
 # ── signals and the rule ────────────────────────────────────────────────────
 
 def zone_of(price: float, lv: dict, band: float) -> dict:
@@ -304,6 +317,7 @@ def _R(side: str, situation: str, verdict: str, why: str, ev: list[str], act: st
 
 SITUATION = {"after_blowoff": "the day after a blow-off, falling 5%+", "after_bull": "falling 5%+ from its bull zone",
              "blowoff_results": "a blow-off on results", "blowoff": "a blow-off (+8% on 4× volume after a run)",
+             "blowoff_below_bull": "a blow-off below its bull case, story not broken",
              "bull_results": "at its bull case on results", "bull_zone": "at its bull case", "panic": "a panic-low day",
              "break200": "an intraday break of the 200-day average", "break100": "an intraday break of the 100-day average",
              "break50": "an intraday break of the 50-day average", "bear_zone": "at its bear case", "base_zone": "at its base case"}
@@ -329,8 +343,20 @@ def rule(s: dict, lv: dict | None, th: dict | None, nw: dict, held: bool, ph: st
             return _R("up", "blowoff_results", V("Let it run", "Watch"), "the jump came on results — such moves carried on",
                       ["blowoff_results"], V("hold; trail it 15% under its peak", "results-led: a pullback toward the 20-day "
                                              "average is the place to start, not today's spike"))
+        # below the bull case with the story not broken: momentum on a sound story is let run, the trail and the
+        # next-day 5% fall (after_blowoff) guard the give-back (back-test: blowoff_below_bull)
+        state = ((th or {}).get("analyst") or {}).get("state")
+        if lv and z not in ("bull", "above_bull") and not s.get("touched_bull") and state != "broken" and not nw["negative"]:
+            weak = "; the thesis is weakening — weigh its reasons" if state == "weakening" else ""
+            return _R("up", "blowoff_below_bull", V("Let it run", "Avoid"), "a blow-off still below the bull case with the "
+                      f"story not broken — momentum on a sound story is let run, not booked{weak}",
+                      ["blowoff_below_bull", "blowoff_next_down"],
+                      V(f"hold; trail it 15% under its peak; sell it all if tomorrow falls 5%+; book half at the bull case "
+                        f"{_rs(lv['bull'])}", "don't chase a blow-off"))
         ev = ["blowoff", "blowoff_next_down"] + (["bull_touch"] if z in ("bull", "above_bull") else [])
-        return _R("up", "blowoff", V("Book profits", "Avoid"), "a blow-off with no results behind it",
+        why = "a blow-off with no results behind it" + (" and the thesis broken" if state == "broken" else
+                                                        " and bad news in the last days" if nw["negative"] else "")
+        return _R("up", "blowoff", V("Book profits", "Avoid"), why,
                   ev, V("sell half into today's strength; trail the rest 15% under its peak; sell it if tomorrow falls 5%+",
                         "don't chase a blow-off"))
     if z in ("bull", "above_bull") or (s.get("touched_bull") and (s["day"] or 0) >= 0):
@@ -401,7 +427,10 @@ ROLE = """You are an experienced Indian small-cap and SME investor (15+ years) a
 market hours. You know thin order books, stop-loss sweeps just under obvious averages, operator-driven SME moves, and
 that the day's close — not the intraday low — tells a real break from a shake-out. You never panic-sell into a
 recovering day; you add only where the business story is intact and the price is near its bear-case value; you book
-profits into blow-offs unless results drove the move; a market-wide sell-off is not the stock's own break."""
+profits at or above the bull case, or into a blow-off when the story is broken or the news is bad — but a sharp rise
+below the bull case on a story that management is delivering (guidance, triggers on track, commitments kept, good
+results expected) is momentum, not a top: you let it run with a trailing stop; a market-wide sell-off is not the
+stock's own break."""
 
 PROMPT = """{role}
 
@@ -442,6 +471,12 @@ Rules:
 - Before 15:10 never advise selling a falling stock on price alone ("Wait for the close"); a fall explained by the
   company's own bad news (results miss, order loss, governance, pledge, auditor) may be "Reduce" or "Exit" with that
   reason. Booking profits at the bull case or after a blow-off is the rule's own and may happen any time.
+- On the upside, judge the story going forward, not only the move: the thesis analyst's state, the story triggers and
+  their status, guidance, commitments kept, the order book and the latest results above. Below the bull case, with
+  the story intact and the outlook given above supporting it, prefer "Let it run" (trail it) over "Book profits"; at
+  or above the bull case, or with the thesis broken, a trigger at risk or missed, or bad news, prefer booking. A
+  weakening thesis is a reason to weigh, not by itself a reason to sell. The size of the rise is not a reason either
+  way.
 - Use only figures given above — no other prices, levels, percentages, counts or dates. Do not compute new ones.
 - Advise ("consider"), don't order: this is decision support; the owner places every trade."""
 
@@ -519,6 +554,16 @@ def company_block(conn: sqlite3.Connection, s, lv: dict | None, th: dict | None,
         vw = json.loads(v["view"] or "{}") or {}
         if vw.get("one_line") or vw.get("story"):
             L.append(f"Company view: {vw.get('one_line') or vw.get('story')}")
+        trig = [t for t in vw.get("triggers") or [] if isinstance(t, dict) and t.get("trigger")]
+        if trig:
+            L.append("Story triggers (management's own, with status): " + "; ".join(
+                f"{t['trigger'][:90]}" + (f" by {t['expected_by']}" if t.get("expected_by") else "")
+                + f" — {(t.get('status') or 'unclear').replace('_', ' ')}" for t in trig[:5]))
+        if vw.get("delivery"):
+            L.append(f"Delivery record: {str(vw['delivery'])[:200]}")
+    an = (th or {}).get("analyst")
+    if an and an.get("line"):
+        L.append(an["line"])
     return "\n".join(f"- {x}" for x in L) or "- (no company data on record)"
 
 
@@ -612,7 +657,7 @@ def _signature(row: dict) -> str:
     return f"{r.get('situation')}|{r.get('verdict')}|{row['phase'] != 'intraday'}"
 
 
-PUSH_SITUATIONS = {"panic", "break200", "bear_zone", "blowoff", "blowoff_results", "bull_zone", "bull_results",
+PUSH_SITUATIONS = {"panic", "break200", "bear_zone", "blowoff", "blowoff_results", "blowoff_below_bull", "bull_zone", "bull_results",
                    "after_blowoff", "after_bull"}
 
 
@@ -647,6 +692,7 @@ def evaluate(conn: sqlite3.Connection, s, q: dict, f: dict | None, market: dict,
     th = None
     if rl and rl["side"] in ("down", "up"):
         th = thesis(conn, s["sid"], lv, nw)
+        th["analyst"] = analyst_state(conn, s["sid"])
         rl = rule(sig, lv, th, nw, held, ph)
     return {"signals": sig, "levels": lv, "rule": rl, "thesis": th, "news": nw, "phase": ph, "market": market, "breadth": br}
 

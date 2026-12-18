@@ -424,6 +424,23 @@ def _n(n: int) -> str:
     return f"{n:,}"
 
 
+def _below_bull(bo: pd.DataFrame, max_days: int = 300) -> pd.DataFrame:
+    """The blow-offs of stocks with a point-in-time estimate made within `max_days` before, whose close was under 95%
+    of that estimate's bull case."""
+    pits: dict[str, list] = {}
+    for p in sorted(PIT_DIR.glob("recal_*.json")):
+        T = p.stem.split("_")[1]
+        for r in json.loads(p.read_text()):
+            bull = (r.get("bull") or {}).get("price")
+            if r.get("available") and bull:
+                pits.setdefault(r["sid"], []).append((T, bull))
+    keep = []
+    for i, b in bo.iterrows():
+        c = [x for x in pits.get(b.sym, []) if x[0] <= b.day and (pd.Timestamp(b.day) - pd.Timestamp(x[0])).days <= max_days]
+        keep.append(bool(c) and b.close < c[-1][1] * 0.95)
+    return bo[pd.Series(keep, index=bo.index)] if len(bo) else bo
+
+
 def stats(fr: dict[str, pd.DataFrame], meta: dict) -> dict:
     """Each situation the verdicts use: its count, the median move and the share that rose, at the horizons that
     matter for it, and the one line a verdict quotes."""
@@ -505,6 +522,17 @@ def stats(fr: dict[str, pd.DataFrame], meta: dict) -> dict:
         "{r120_med} — the move carried on.")
     put("blowoff_no_news", bt[bt.results_day != True], ("r20", "r60", "r120"),  # noqa: E712
         "Blow-offs with no results that week (tracked companies, {n}): 60 sessions on {r60_med} ({r60_up} higher).")
+    bb = _below_bull(bo)
+    bb = bb[bb.results_day != True]  # noqa: E712
+    put("blowoff_below_bull", bb, ("r60", "r120"),
+        "Blow-offs with no results while still under the bull case of the estimate then current ({n}): 60 sessions on "
+        "{r60_med} ({r60_up} higher), 120 sessions {r120_med}.")
+    if len(bb):
+        out["blowoff_below_bull"]["line"] += (
+            f" Per Rs 1 after 120 sessions: letting it all run with a 15% trail {bb.v_all_pct15.mean():.2f} on average "
+            f"(median {bb.v_all_pct15.median():.2f}); selling half and trailing the rest {bb.v_half_pct15.mean():.2f} "
+            f"(median {bb.v_half_pct15.median():.2f}); holding with no stop {bb.v_hold.mean():.2f} (median "
+            f"{bb.v_hold.median():.2f}). On price alone it is about even; the story is what has to carry it.")
     g = t[t.genuine == True] if "genuine" in t else t  # noqa: E712
     for kind, cols, txt in (
         ("bear", ("r20", "r60", "r120", "x120"),

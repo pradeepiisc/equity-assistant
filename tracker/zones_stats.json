@@ -558,5 +558,21 @@
    "mean": 0.0638
   },
   "line": "Prices that reached within 5% of the bull case (48): 120 sessions on -12.0% (44% higher), 250 sessions -21.6%."
+ },
+ "blowoff_below_bull": {
+  "n": 54,
+  "r60": {
+   "n": 49,
+   "med": -0.0831,
+   "up": 0.449,
+   "mean": -0.0047
+  },
+  "r120": {
+   "n": 39,
+   "med": -0.0152,
+   "up": 0.462,
+   "mean": 0.1105
+  },
+  "line": "Blow-offs with no results while still under the bull case of the estimate then current (54): 60 sessions on -8.3% (45% higher), 120 sessions -1.5%. Per Rs 1 after 120 sessions: letting it all run with a 15% trail 1.01 on average (median 0.93); selling half and trailing the rest 1.00 (median 0.97); holding with no stop 1.06 (median 0.91). On price alone it is about even; the story is what has to carry it."
  }
 }
