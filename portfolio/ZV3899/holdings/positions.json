@@ -1,0 +1,528 @@
+{
+  "day": [
+    {
+      "symbol": "COSMICCRF",
+      "exchange": "BSE",
+      "quantity": -100,
+      "buy_price": 0,
+      "sell_price": 978,
+      "pnl": 1300,
+      "product": "CNC"
+    },
+    {
+      "symbol": "EXATO",
+      "exchange": "BSE",
+      "quantity": -250,
+      "buy_price": 0,
+      "sell_price": 519.5,
+      "pnl": -2875,
+      "product": "CNC"
+    },
+    {
+      "symbol": "ARMANFIN",
+      "exchange": "NSE",
+      "quantity": -33,
+      "buy_price": 0,
+      "sell_price": 1476.65,
+      "pnl": -146.9,
+      "product": "CNC"
+    },
+    {
+      "symbol": "AURIONPRO",
+      "exchange": "NSE",
+      "quantity": 50,
+      "buy_price": 573.13,
+      "sell_price": 0,
+      "pnl": -48.8,
+      "product": "CNC"
+    },
+    {
+      "symbol": "AWHCL",
+      "exchange": "NSE",
+      "quantity": 288,
+      "buy_price": 347.49,
+      "sell_price": 0,
+      "pnl": -1783.65,
+      "product": "CNC"
+    },
+    {
+      "symbol": "BALUFORGE",
+      "exchange": "NSE",
+      "quantity": 10,
+      "buy_price": 509,
+      "sell_price": 0,
+      "pnl": 1.5,
+      "product": "CNC"
+    },
+    {
+      "symbol": "BLS",
+      "exchange": "NSE",
+      "quantity": 500,
+      "buy_price": 281.14,
+      "sell_price": 0,
+      "pnl": 4527.75,
+      "product": "CNC"
+    },
+    {
+      "symbol": "C2C",
+      "exchange": "NSE",
+      "quantity": 150,
+      "buy_price": 201.5,
+      "sell_price": 0,
+      "pnl": 352.5,
+      "product": "CNC"
+    },
+    {
+      "symbol": "GANESHCP",
+      "exchange": "NSE",
+      "quantity": -5,
+      "buy_price": 0,
+      "sell_price": 158.74,
+      "pnl": 2.91,
+      "product": "CNC"
+    },
+    {
+      "symbol": "HFCL",
+      "exchange": "NSE",
+      "quantity": 100,
+      "buy_price": 178,
+      "sell_price": 0,
+      "pnl": 208,
+      "product": "CNC"
+    },
+    {
+      "symbol": "HONASA",
+      "exchange": "NSE",
+      "quantity": 65,
+      "buy_price": 573.87,
+      "sell_price": 0,
+      "pnl": -101.75,
+      "product": "CNC"
+    },
+    {
+      "symbol": "INTEGRIS",
+      "exchange": "NSE",
+      "quantity": 49,
+      "buy_price": 486.24,
+      "sell_price": 0,
+      "pnl": -18.95,
+      "product": "CNC"
+    },
+    {
+      "symbol": "IRMENERGY",
+      "exchange": "NSE",
+      "quantity": -635,
+      "buy_price": 0,
+      "sell_price": 228.43,
+      "pnl": -177.88,
+      "product": "CNC"
+    },
+    {
+      "symbol": "KMEW",
+      "exchange": "NSE",
+      "quantity": -40,
+      "buy_price": 0,
+      "sell_price": 711.65,
+      "pnl": 28,
+      "product": "CNC"
+    },
+    {
+      "symbol": "MARINE",
+      "exchange": "NSE",
+      "quantity": -140,
+      "buy_price": 0,
+      "sell_price": 422.36,
+      "pnl": -215,
+      "product": "CNC"
+    },
+    {
+      "symbol": "NRAIL",
+      "exchange": "NSE",
+      "quantity": 65,
+      "buy_price": 644.25,
+      "sell_price": 0,
+      "pnl": 796.1,
+      "product": "CNC"
+    },
+    {
+      "symbol": "PARAGMILK",
+      "exchange": "NSE",
+      "quantity": 75,
+      "buy_price": 394.0,
+      "sell_price": 0,
+      "pnl": -74.75,
+      "product": "CNC"
+    },
+    {
+      "symbol": "PARTYCRUS",
+      "exchange": "NSE",
+      "quantity": -1000,
+      "buy_price": 0,
+      "sell_price": 94.5,
+      "pnl": 3500,
+      "product": "CNC"
+    },
+    {
+      "symbol": "PRISMOYO",
+      "exchange": "NSE",
+      "quantity": 1000,
+      "buy_price": 15.4,
+      "sell_price": 0,
+      "pnl": -720,
+      "product": "CNC"
+    },
+    {
+      "symbol": "PROTEAN",
+      "exchange": "NSE",
+      "quantity": 100,
+      "buy_price": 735,
+      "sell_price": 0,
+      "pnl": 325,
+      "product": "CNC"
+    },
+    {
+      "symbol": "PVRINOX",
+      "exchange": "NSE",
+      "quantity": 9,
+      "buy_price": 1685.56,
+      "sell_price": 0,
+      "pnl": 244.3,
+      "product": "CNC"
+    },
+    {
+      "symbol": "SAMHI",
+      "exchange": "NSE",
+      "quantity": 22,
+      "buy_price": 157.03,
+      "sell_price": 0,
+      "pnl": -6.99,
+      "product": "CNC"
+    },
+    {
+      "symbol": "SKYWAYS",
+      "exchange": "NSE",
+      "quantity": 100,
+      "buy_price": 118.8,
+      "sell_price": 0,
+      "pnl": 14,
+      "product": "CNC"
+    },
+    {
+      "symbol": "SUPREMEENG",
+      "exchange": "NSE",
+      "quantity": 1300,
+      "buy_price": 7.73,
+      "sell_price": 0,
+      "pnl": 0,
+      "product": "CNC"
+    },
+    {
+      "symbol": "TANFACIND",
+      "exchange": "NSE",
+      "quantity": 5,
+      "buy_price": 3448.14,
+      "sell_price": 0,
+      "pnl": 233.8,
+      "product": "CNC"
+    },
+    {
+      "symbol": "TATACHEM",
+      "exchange": "NSE",
+      "quantity": 18,
+      "buy_price": 663.6,
+      "sell_price": 0,
+      "pnl": 150.3,
+      "product": "CNC"
+    },
+    {
+      "symbol": "TATVA",
+      "exchange": "NSE",
+      "quantity": -10,
+      "buy_price": 0,
+      "sell_price": 1706.5,
+      "pnl": -125,
+      "product": "CNC"
+    },
+    {
+      "symbol": "WEBELSOLAR",
+      "exchange": "NSE",
+      "quantity": 100,
+      "buy_price": 66.3,
+      "sell_price": 0,
+      "pnl": -115.0,
+      "product": "CNC"
+    },
+    {
+      "symbol": "APEX",
+      "exchange": "NSE",
+      "quantity": 0,
+      "buy_price": 368.84,
+      "sell_price": 366.74,
+      "pnl": -104.95,
+      "product": "CNC"
+    }
+  ],
+  "net": [
+    {
+      "symbol": "COSMICCRF",
+      "exchange": "BSE",
+      "quantity": -100,
+      "buy_price": 0,
+      "sell_price": 978,
+      "pnl": 1300,
+      "product": "CNC"
+    },
+    {
+      "symbol": "EXATO",
+      "exchange": "BSE",
+      "quantity": -250,
+      "buy_price": 0,
+      "sell_price": 519.5,
+      "pnl": -2875,
+      "product": "CNC"
+    },
+    {
+      "symbol": "ARMANFIN",
+      "exchange": "NSE",
+      "quantity": -33,
+      "buy_price": 0,
+      "sell_price": 1476.65,
+      "pnl": -146.9,
+      "product": "CNC"
+    },
+    {
+      "symbol": "AURIONPRO",
+      "exchange": "NSE",
+      "quantity": 50,
+      "buy_price": 573.13,
+      "sell_price": 0,
+      "pnl": -48.8,
+      "product": "CNC"
+    },
+    {
+      "symbol": "AWHCL",
+      "exchange": "NSE",
+      "quantity": 288,
+      "buy_price": 347.49,
+      "sell_price": 0,
+      "pnl": -1783.65,
+      "product": "CNC"
+    },
+    {
+      "symbol": "BALUFORGE",
+      "exchange": "NSE",
+      "quantity": 10,
+      "buy_price": 509,
+      "sell_price": 0,
+      "pnl": 1.5,
+      "product": "CNC"
+    },
+    {
+      "symbol": "BLS",
+      "exchange": "NSE",
+      "quantity": 500,
+      "buy_price": 281.14,
+      "sell_price": 0,
+      "pnl": 4527.75,
+      "product": "CNC"
+    },
+    {
+      "symbol": "C2C",
+      "exchange": "NSE",
+      "quantity": 150,
+      "buy_price": 201.5,
+      "sell_price": 0,
+      "pnl": 352.5,
+      "product": "CNC"
+    },
+    {
+      "symbol": "GANESHCP",
+      "exchange": "NSE",
+      "quantity": -5,
+      "buy_price": 0,
+      "sell_price": 158.74,
+      "pnl": 2.91,
+      "product": "CNC"
+    },
+    {
+      "symbol": "HFCL",
+      "exchange": "NSE",
+      "quantity": 100,
+      "buy_price": 178,
+      "sell_price": 0,
+      "pnl": 208,
+      "product": "CNC"
+    },
+    {
+      "symbol": "HONASA",
+      "exchange": "NSE",
+      "quantity": 65,
+      "buy_price": 573.87,
+      "sell_price": 0,
+      "pnl": -101.75,
+      "product": "CNC"
+    },
+    {
+      "symbol": "INTEGRIS",
+      "exchange": "NSE",
+      "quantity": 49,
+      "buy_price": 486.24,
+      "sell_price": 0,
+      "pnl": -18.95,
+      "product": "CNC"
+    },
+    {
+      "symbol": "IRMENERGY",
+      "exchange": "NSE",
+      "quantity": -635,
+      "buy_price": 0,
+      "sell_price": 228.43,
+      "pnl": -177.88,
+      "product": "CNC"
+    },
+    {
+      "symbol": "KMEW",
+      "exchange": "NSE",
+      "quantity": -40,
+      "buy_price": 0,
+      "sell_price": 711.65,
+      "pnl": 28,
+      "product": "CNC"
+    },
+    {
+      "symbol": "MARINE",
+      "exchange": "NSE",
+      "quantity": -140,
+      "buy_price": 0,
+      "sell_price": 422.36,
+      "pnl": -215,
+      "product": "CNC"
+    },
+    {
+      "symbol": "NRAIL",
+      "exchange": "NSE",
+      "quantity": 65,
+      "buy_price": 644.25,
+      "sell_price": 0,
+      "pnl": 796.1,
+      "product": "CNC"
+    },
+    {
+      "symbol": "PARAGMILK",
+      "exchange": "NSE",
+      "quantity": 75,
+      "buy_price": 394.0,
+      "sell_price": 0,
+      "pnl": -74.75,
+      "product": "CNC"
+    },
+    {
+      "symbol": "PARTYCRUS",
+      "exchange": "NSE",
+      "quantity": -1000,
+      "buy_price": 0,
+      "sell_price": 94.5,
+      "pnl": 3500,
+      "product": "CNC"
+    },
+    {
+      "symbol": "PRISMOYO",
+      "exchange": "NSE",
+      "quantity": 1000,
+      "buy_price": 15.4,
+      "sell_price": 0,
+      "pnl": -720,
+      "product": "CNC"
+    },
+    {
+      "symbol": "PROTEAN",
+      "exchange": "NSE",
+      "quantity": 100,
+      "buy_price": 735,
+      "sell_price": 0,
+      "pnl": 325,
+      "product": "CNC"
+    },
+    {
+      "symbol": "PVRINOX",
+      "exchange": "NSE",
+      "quantity": 9,
+      "buy_price": 1685.56,
+      "sell_price": 0,
+      "pnl": 244.3,
+      "product": "CNC"
+    },
+    {
+      "symbol": "SAMHI",
+      "exchange": "NSE",
+      "quantity": 22,
+      "buy_price": 157.03,
+      "sell_price": 0,
+      "pnl": -6.99,
+      "product": "CNC"
+    },
+    {
+      "symbol": "SKYWAYS",
+      "exchange": "NSE",
+      "quantity": 100,
+      "buy_price": 118.8,
+      "sell_price": 0,
+      "pnl": 14,
+      "product": "CNC"
+    },
+    {
+      "symbol": "SUPREMEENG",
+      "exchange": "NSE",
+      "quantity": 1300,
+      "buy_price": 7.73,
+      "sell_price": 0,
+      "pnl": 0,
+      "product": "CNC"
+    },
+    {
+      "symbol": "TANFACIND",
+      "exchange": "NSE",
+      "quantity": 5,
+      "buy_price": 3448.14,
+      "sell_price": 0,
+      "pnl": 233.8,
+      "product": "CNC"
+    },
+    {
+      "symbol": "TATACHEM",
+      "exchange": "NSE",
+      "quantity": 18,
+      "buy_price": 663.6,
+      "sell_price": 0,
+      "pnl": 150.3,
+      "product": "CNC"
+    },
+    {
+      "symbol": "TATVA",
+      "exchange": "NSE",
+      "quantity": -10,
+      "buy_price": 0,
+      "sell_price": 1706.5,
+      "pnl": -125,
+      "product": "CNC"
+    },
+    {
+      "symbol": "WEBELSOLAR",
+      "exchange": "NSE",
+      "quantity": 100,
+      "buy_price": 66.3,
+      "sell_price": 0,
+      "pnl": -115.0,
+      "product": "CNC"
+    },
+    {
+      "symbol": "APEX",
+      "exchange": "NSE",
+      "quantity": 0,
+      "buy_price": 368.84,
+      "sell_price": 366.74,
+      "pnl": -104.95,
+      "product": "CNC"
+    }
+  ]
+}

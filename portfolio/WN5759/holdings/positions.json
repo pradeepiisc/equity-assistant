@@ -1,0 +1,150 @@
+{
+  "day": [
+    {
+      "symbol": "AWHCL",
+      "exchange": "NSE",
+      "quantity": 15,
+      "buy_price": 350.44,
+      "sell_price": 0,
+      "pnl": -137.15,
+      "product": "CNC"
+    },
+    {
+      "symbol": "BLS",
+      "exchange": "NSE",
+      "quantity": 100,
+      "buy_price": 286.38,
+      "sell_price": 0,
+      "pnl": 382,
+      "product": "CNC"
+    },
+    {
+      "symbol": "GANESHCP",
+      "exchange": "NSE",
+      "quantity": -14,
+      "buy_price": 0,
+      "sell_price": 157.98,
+      "pnl": -2.52,
+      "product": "CNC"
+    },
+    {
+      "symbol": "HPL",
+      "exchange": "NSE",
+      "quantity": 31,
+      "buy_price": 302.25,
+      "sell_price": 0,
+      "pnl": 78.43,
+      "product": "CNC"
+    },
+    {
+      "symbol": "MARINE",
+      "exchange": "NSE",
+      "quantity": -100,
+      "buy_price": 0,
+      "sell_price": 418.57,
+      "pnl": -532.9,
+      "product": "CNC"
+    },
+    {
+      "symbol": "RAYMONDLSL",
+      "exchange": "NSE",
+      "quantity": 24,
+      "buy_price": 626.5,
+      "sell_price": 0,
+      "pnl": 86.4,
+      "product": "CNC"
+    },
+    {
+      "symbol": "SHALBY",
+      "exchange": "NSE",
+      "quantity": -96,
+      "buy_price": 0,
+      "sell_price": 133.32,
+      "pnl": 119.19,
+      "product": "CNC"
+    },
+    {
+      "symbol": "UNICHEMLAB",
+      "exchange": "NSE",
+      "quantity": 100,
+      "buy_price": 578.85,
+      "sell_price": 0,
+      "pnl": -255.0,
+      "product": "CNC"
+    }
+  ],
+  "net": [
+    {
+      "symbol": "AWHCL",
+      "exchange": "NSE",
+      "quantity": 15,
+      "buy_price": 350.44,
+      "sell_price": 0,
+      "pnl": -137.15,
+      "product": "CNC"
+    },
+    {
+      "symbol": "BLS",
+      "exchange": "NSE",
+      "quantity": 100,
+      "buy_price": 286.38,
+      "sell_price": 0,
+      "pnl": 382,
+      "product": "CNC"
+    },
+    {
+      "symbol": "GANESHCP",
+      "exchange": "NSE",
+      "quantity": -14,
+      "buy_price": 0,
+      "sell_price": 157.98,
+      "pnl": -2.52,
+      "product": "CNC"
+    },
+    {
+      "symbol": "HPL",
+      "exchange": "NSE",
+      "quantity": 31,
+      "buy_price": 302.25,
+      "sell_price": 0,
+      "pnl": 78.43,
+      "product": "CNC"
+    },
+    {
+      "symbol": "MARINE",
+      "exchange": "NSE",
+      "quantity": -100,
+      "buy_price": 0,
+      "sell_price": 418.57,
+      "pnl": -532.9,
+      "product": "CNC"
+    },
+    {
+      "symbol": "RAYMONDLSL",
+      "exchange": "NSE",
+      "quantity": 24,
+      "buy_price": 626.5,
+      "sell_price": 0,
+      "pnl": 86.4,
+      "product": "CNC"
+    },
+    {
+      "symbol": "SHALBY",
+      "exchange": "NSE",
+      "quantity": -96,
+      "buy_price": 0,
+      "sell_price": 133.32,
+      "pnl": 119.19,
+      "product": "CNC"
+    },
+    {
+      "symbol": "UNICHEMLAB",
+      "exchange": "NSE",
+      "quantity": 100,
+      "buy_price": 578.85,
+      "sell_price": 0,
+      "pnl": -255.0,
+      "product": "CNC"
+    }
+  ]
+}

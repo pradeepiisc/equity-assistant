@@ -1,154 +1,157 @@
-*Updated: 2026-11-26*
+*Updated: 2026-12-18*
 ## 📈 DMA Deployment Analysis
 *DMA40 + DMA100 trend for all holdings — grouped by trend, sorted by allocation*
 
-- 🟢 **Strong Bullish**: 33 stocks, 29.1% of portfolio
-- 🔵 **Bullish Pullback**: 10 stocks, 7.3% of portfolio
-- 🟡 **Neutral**: 27 stocks, 23.3% of portfolio
-- 🟠 **Bearish Rally**: 10 stocks, 6.8% of portfolio
-- 🔴 **Bearish**: 39 stocks, 24.8% of portfolio
+- 🟢 **Strong Bullish**: 44 stocks, 44.0% of portfolio
+- 🔵 **Bullish Pullback**: 8 stocks, 3.4% of portfolio
+- 🟡 **Neutral**: 21 stocks, 18.5% of portfolio
+- 🟠 **Bearish Rally**: 4 stocks, 2.2% of portfolio
+- 🔴 **Bearish**: 42 stocks, 22.5% of portfolio
 
 | # | Stock | LTP | DMA40 | DMA100 | Trend | Alloc% | P&L% | SME | Sector |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | YATHARTH | ₹1079.5 | ₹1017 | ₹955 | 🟢 Strong Bullish | 3.2% | +70.4% |  | Healthcare - Hospitals |
-| 2 | ARIS | ₹185.9 | ₹146 | ₹135 | 🟢 Strong Bullish | 2.4% | +26.2% |  | — |
-| 3 | GREAVESCOT | ₹325.8 | ₹220 | ₹216 | 🟢 Strong Bullish | 2.3% | +25.1% |  | Engines & Generators - EV |
-| 4 | TANFACIND | ₹3500.0 | ₹3365 | ₹3177 | 🟢 Strong Bullish | 2.2% | +38.2% |  | Specialty Chemicals - Fluorine |
-| 5 | EIMCOELECO | ₹2547.6 | ₹2346 | ₹2154 | 🟢 Strong Bullish | 1.5% | +18.6% |  | Industrial Equipment - Mining |
-| 6 | DENTALKART | ₹468.9 | ₹452 | ₹422 | 🟢 Strong Bullish | 1.5% | -10.4% | 🏷️ | — |
-| 7 | SUDEEPPHRM | ₹1302.6 | ₹1126 | ₹1072 | 🟢 Strong Bullish | 1.3% | +71.1% |  | Pharmaceuticals - API |
-| 8 | CNCRD | ₹2628.0 | ₹2515 | ₹2473 | 🟢 Strong Bullish | 1.2% | +10.0% | 🏷️ | — |
-| 9 | KMEW | ₹693.8 | ₹656 | ₹582 | 🟢 Strong Bullish | 1.2% | +73.6% |  | Marine Services - Dredging & I |
-| 10 | BPLPHARMA | ₹2240.0 | ₹1946 | ₹1656 | 🟢 Strong Bullish | 1.1% | +30.1% |  | Pharmaceuticals |
-| 11 | PVRINOX | ₹1638.2 | ₹1472 | ₹1282 | 🟢 Strong Bullish | 1.0% | +38.4% |  | Entertainment - Multiplex |
-| 12 | INFINIUM | ₹309.9 | ₹293 | ₹257 | 🟢 Strong Bullish | 1.0% | +44.2% | 🏷️ | — |
-| 13 | CUB | ₹238.2 | ₹226 | ₹224 | 🟢 Strong Bullish | 0.8% | -0.5% |  | — |
-| 14 | RATNAVEER | ₹405.0 | ₹354 | ₹286 | 🟢 Strong Bullish | 0.8% | +10.7% |  | — |
-| 15 | SAGILITY | ₹46.6 | ₹44 | ₹44 | 🟢 Strong Bullish | 0.7% | +3.3% |  | — |
-| 16 | SHALPAINTS | ₹108.1 | ₹85 | ₹78 | 🟢 Strong Bullish | 0.7% | +3.0% |  | — |
-| 17 | AFFORDABLE | ₹226.2 | ₹180 | ₹177 | 🟢 Strong Bullish | 0.7% | +4.5% |  | Automation & Robotics |
-| 18 | ICIL | ₹590.0 | ₹481 | ₹447 | 🟢 Strong Bullish | 0.7% | +22.3% |  | Textiles - Home Textiles |
-| 19 | KTKBANK | ₹339.7 | ₹328 | ₹315 | 🟢 Strong Bullish | 0.5% | -5.8% |  | — |
-| 20 | DCBBANK | ₹227.2 | ₹210 | ₹204 | 🟢 Strong Bullish | 0.5% | -2.2% |  | — |
-| 21 | FREDUN | ₹1741.1 | ₹1487 | ₹1325 | 🟢 Strong Bullish | 0.4% | +4.8% |  | — |
-| 22 | APOLLO | ₹428.8 | ₹419 | ₹404 | 🟢 Strong Bullish | 0.4% | +3.8% |  | — |
-| 23 | PARAGMILK | ₹315.4 | ₹293 | ₹259 | 🟢 Strong Bullish | 0.3% | +7.8% |  | — |
-| 24 | ACUTAAS | ₹4079.9 | ₹3567 | ₹3422 | 🟢 Strong Bullish | 0.3% | +7.7% |  | Specialty Chemicals |
-| 25 | RKFORGE | ₹787.9 | ₹705 | ₹687 | 🟢 Strong Bullish | 0.3% | +7.2% |  | — |
-| 26 | ALIVUS | ₹1417.7 | ₹1388 | ₹1329 | 🟢 Strong Bullish | 0.3% | -6.9% |  | — |
-| 27 | UDS | ₹210.6 | ₹210 | ₹208 | 🟢 Strong Bullish | 0.3% | -4.1% |  | — |
-| 28 | PARTYCRUS | ₹96.0 | ₹93 | ₹90 | 🟢 Strong Bullish | 0.3% | -3.9% | 🏷️ | — |
-| 29 | AMANTA | ₹215.2 | ₹192 | ₹184 | 🟢 Strong Bullish | 0.3% | +6.6% |  | — |
-| 30 | NEPHROCARE | ₹86.8 | ₹85 | ₹82 | 🟢 Strong Bullish | 0.2% | -5.1% |  | — |
-| 31 | SEJALLTD | ₹889.2 | ₹819 | ₹749 | 🟢 Strong Bullish | 0.2% | -4.2% |  | — |
-| 32 | AARTIPHARM | ₹1022.1 | ₹926 | ₹841 | 🟢 Strong Bullish | 0.2% | +1.2% |  | — |
-| 33 | HMAAGRO | ₹46.1 | ₹27 | ₹24 | 🟢 Strong Bullish | 0.1% | +16.4% |  | — |
-| 34 | ASMTEC | ₹5775.0 | ₹6326 | ₹5576 | 🔵 Bullish Pullback | 2.4% | +67.5% |  | Engineering Services - Technol |
-| 35 | SUPREMEPWR | ₹237.9 | ₹254 | ₹231 | 🔵 Bullish Pullback | 1.1% | -4.9% | 🏷️ | — |
-| 36 | SCDL | ₹72.3 | ₹72 | ₹70 | 🔵 Bullish Pullback | 0.7% | -12.9% | 🏷️ | — |
-| 37 | LOTUSDEV | ₹220.0 | ₹234 | ₹202 | 🔵 Bullish Pullback | 0.7% | +47.0% |  | Real Estate |
-| 38 | QLL | ₹500.0 | ₹531 | ₹498 | 🔵 Bullish Pullback | 0.6% | +53.9% | 🏷️ | Pharma - Contract Labs |
-| 39 | SIMPLEXCAS | ₹126.1 | ₹130 | ₹117 | 🔵 Bullish Pullback | 0.4% | -7.2% |  | — |
-| 40 | BHEL | ₹418.9 | ₹422 | ₹418 | 🔵 Bullish Pullback | 0.3% | -5.7% |  | — |
-| 41 | KILITCH | ₹214.5 | ₹220 | ₹198 | 🔵 Bullish Pullback | 0.3% | -5.6% |  | Pharmaceuticals |
-| 42 | MARINE | ₹419.1 | ₹428 | ₹375 | 🔵 Bullish Pullback | 0.3% | +2.7% |  | — |
-| 43 | MACPOWER | ₹2023.9 | ₹2067 | ₹1839 | 🔵 Bullish Pullback | 0.3% | -1.9% |  | — |
-| 44 | AEROFLEX | ₹482.4 | ₹511 | ₹488 | 🟡 Neutral | 4.1% | +112.0% |  | Specialty Industrials - Flexib |
-| 45 | SHAILY | ₹3379.6 | ₹3071 | ₹3106 | 🟡 Neutral | 2.8% | +17.5% |  | Industrial Plastics & Engineer |
-| 46 | SYRMA | ₹1483.9 | ₹1575 | ₹1513 | 🟡 Neutral | 2.1% | +84.7% |  | Electronics Manufacturing Serv |
-| 47 | FAZE3Q | ₹550.9 | ₹477 | ₹502 | 🟡 Neutral | 1.9% | -3.8% | 🏷️ | — |
-| 48 | GANESHCP | ₹173.0 | ₹167 | ₹170 | 🟡 Neutral | 1.6% | -0.2% |  | Consumer Products - Personal C |
-| 49 | BALUFORGE | ₹528.9 | ₹492 | ₹497 | 🟡 Neutral | 1.1% | -3.8% |  | Forgings - Auto & Industrial |
-| 50 | NRAIL | ₹574.7 | ₹672 | ₹578 | 🟡 Neutral | 0.9% | +24.2% |  | Paper Recycling - Packaging |
-| 51 | RECODE | ₹322.0 | ₹406 | ₹329 | 🟡 Neutral | 0.8% | +35.3% | 🏷️ | — |
-| 52 | DEEPAKFERT | ₹1441.0 | ₹1291 | ₹1405 | 🟡 Neutral | 0.8% | +6.7% |  | Fertilisers & Chemicals |
-| 53 | IIFL | ₹594.0 | ₹597 | ₹601 | 🟡 Neutral | 0.7% | -9.4% |  | — |
-| 54 | NUVAMA | ₹1860.0 | ₹1779 | ₹1784 | 🟡 Neutral | 0.7% | +3.8% |  | Financial Services - Wealth Ma |
-| 55 | EMKAY | ₹251.7 | ₹266 | ₹256 | 🟡 Neutral | 0.6% | -7.6% |  | Financial Services - Broking |
-| 56 | UNIFIED | ₹406.0 | ₹459 | ₹412 | 🟡 Neutral | 0.5% | -15.9% |  | — |
-| 57 | INOXINDIA | ₹2165.0 | ₹2001 | ₹2006 | 🟡 Neutral | 0.5% | +2.4% |  | — |
-| 58 | DUGLOBAL | ₹28.6 | ₹22 | ₹24 | 🟡 Neutral | 0.5% | -12.0% | 🏷️ | Visa Processing - Government O |
-| 59 | AYMSYNTEX | ₹264.1 | ₹266 | ₹264 | 🟡 Neutral | 0.5% | +10.4% |  | Textiles - Synthetic Yarn |
-| 60 | MBEL | ₹274.3 | ₹272 | ₹280 | 🟡 Neutral | 0.4% | -5.8% |  | Engineering - Industrial Equip |
-| 61 | SHREEOSFM | ₹55.2 | ₹52 | ₹56 | 🟡 Neutral | 0.3% | -16.6% | 🏷️ | — |
-| 62 | J&KBANK ★ | ₹162.8 | ₹135 | ₹149 | 🟡 Neutral | 0.3% | +8.8% |  | Banking - Regional |
-| 63 | FRACTAL | ₹800.6 | ₹763 | ₹795 | 🟡 Neutral | 0.3% | -2.6% |  | — |
-| 64 | THOMASCOTT | ₹325.2 | ₹281 | ₹286 | 🟡 Neutral | 0.3% | +7.9% |  | Textiles - Apparel |
-| 65 | THEJO | ₹1990.2 | ₹2008 | ₹2033 | 🟡 Neutral | 0.3% | -2.9% |  | Industrial Equipment - Conveyo |
-| 66 | UNIECOM | ₹82.5 | ₹83 | ₹85 | 🟡 Neutral | 0.3% | -4.8% |  | E-commerce SaaS |
-| 67 | MOBIKWIK | ₹209.5 | ₹222 | ₹211 | 🟡 Neutral | 0.3% | -9.3% |  | — |
-| 68 | ONWARDTEC | ₹309.6 | ₹357 | ₹314 | 🟡 Neutral | 0.3% | -29.2% |  | — |
-| 69 | SAFARI | ₹1563.7 | ₹1323 | ₹1454 | 🟡 Neutral | 0.3% | +20.0% |  | — |
-| 70 | XPROINDIA | ₹1184.8 | ₹1095 | ₹1199 | 🟡 Neutral | 0.2% | -4.6% |  | Specialty Films & Packaging |
-| 71 | SAMHI | ₹154.3 | ₹154 | ₹161 | 🟠 Bearish Rally | 1.1% | +0.7% |  | Hospitality - Hotels |
-| 72 | EXIDEIND | ₹387.1 | ₹377 | ₹415 | 🟠 Bearish Rally | 1.0% | -2.9% |  | — |
-| 73 | ADVAIT | ₹1825.0 | ₹1817 | ₹2012 | 🟠 Bearish Rally | 0.9% | +8.8% |  | Power Infrastructure |
-| 74 | JKIL | ₹437.1 | ₹436 | ₹469 | 🟠 Bearish Rally | 0.7% | +4.6% |  | — |
-| 75 | ARMANFIN | ₹1658.6 | ₹1584 | ₹1802 | 🟠 Bearish Rally | 0.7% | +8.1% |  | — |
-| 76 | IVALUE | ₹228.5 | ₹219 | ₹248 | 🟠 Bearish Rally | 0.7% | -2.8% |  | — |
-| 77 | AGARIND | ₹391.6 | ₹376 | ₹438 | 🟠 Bearish Rally | 0.6% | -1.0% |  | — |
-| 78 | UGROCAP | ₹77.5 | ₹76 | ₹85 | 🟠 Bearish Rally | 0.5% | -5.1% |  | — |
-| 79 | LAOPALA | ₹159.4 | ₹152 | ₹168 | 🟠 Bearish Rally | 0.3% | -0.7% |  | — |
-| 80 | SURYODAY | ₹145.7 | ₹146 | ₹156 | 🟠 Bearish Rally | 0.3% | -2.4% |  | Banking - Small Finance |
-| 81 | YASHO | ₹3410.4 | ₹3670 | ₹3747 | 🔴 Bearish | 2.1% | +95.2% |  | Specialty Chemicals |
-| 82 | AVALON | ₹1814.7 | ₹2059 | ₹2032 | 🔴 Bearish | 1.6% | +95.7% |  | Electronics Manufacturing Serv |
-| 83 | HFCL | ₹164.3 | ₹228 | ₹223 | 🔴 Bearish | 1.6% | +83.8% |  | Telecom Infrastructure |
-| 84 | TARIL | ₹291.6 | ₹304 | ₹303 | 🔴 Bearish | 1.4% | -9.3% |  | — |
-| 85 | APEX | ₹279.8 | ₹317 | ₹356 | 🔴 Bearish | 1.3% | -14.1% |  | Food Processing - Seafood |
-| 86 | VMARCIND | ₹279.3 | ₹309 | ₹316 | 🔴 Bearish | 1.3% | +185.0% | 🏷️ | — |
-| 87 | QUADFUTURE | ₹393.1 | ₹447 | ₹428 | 🔴 Bearish | 1.2% | +7.5% |  | Railways - Electronic Safety S |
-| 88 | DEEPINDS | ₹619.8 | ₹693 | ₹655 | 🔴 Bearish | 0.9% | +28.0% |  | Oil & Gas Services |
-| 89 | ASIANENE | ₹347.1 | ₹419 | ₹425 | 🔴 Bearish | 0.9% | +3.1% |  | — |
-| 90 | EXATO | ₹553.3 | ₹621 | ₹630 | 🔴 Bearish | 0.9% | -16.6% | 🏷️ | — |
-| 91 | SANJIVIN | ₹166.1 | ₹170 | ₹172 | 🔴 Bearish | 0.8% | -2.6% |  | Pharma - Parenterals |
-| 92 | IRMENERGY | ₹245.9 | ₹250 | ₹265 | 🔴 Bearish | 0.8% | -10.5% |  | — |
-| 93 | EFFWA | ₹302.0 | ₹333 | ₹351 | 🔴 Bearish | 0.8% | +33.8% | 🏷️ | — |
-| 94 | AURIONPRO | ₹568.0 | ₹584 | ₹680 | 🔴 Bearish | 0.7% | -9.4% |  | IT - Banking Technology |
-| 95 | TATVA | ₹1584.4 | ₹1723 | ₹1663 | 🔴 Bearish | 0.7% | +1.2% |  | Specialty Chemicals - Green Ch |
-| 96 | KRN | ₹972.4 | ₹1154 | ₹1286 | 🔴 Bearish | 0.7% | +7.0% |  | Industrial Equipment - Heat Ex |
-| 97 | BETA | ₹1696.6 | ₹1845 | ₹2094 | 🔴 Bearish | 0.6% | -18.4% |  | Pharmaceuticals - Oncology |
-| 98 | AFCOM | ₹1380.8 | ₹1412 | ₹1448 | 🔴 Bearish | 0.5% | -15.8% | 🏷️ | — |
-| 99 | TRUECOLORS | ₹133.0 | ₹143 | ₹150 | 🔴 Bearish | 0.5% | -12.8% |  | — |
-| 100 | HARIOMPIPE | ₹323.8 | ₹336 | ₹358 | 🔴 Bearish | 0.4% | -13.2% |  | — |
-| 101 | VINYAS | ₹1376.0 | ₹1499 | ₹1453 | 🔴 Bearish | 0.4% | -16.4% | 🏷️ | — |
-| 102 | SGFIN | ₹622.1 | ₹685 | ₹673 | 🔴 Bearish | 0.4% | -12.5% |  | Financial Services - NBFC |
-| 103 | GUJAPOLLO | ₹317.2 | ₹341 | ₹346 | 🔴 Bearish | 0.4% | -26.3% |  | Industrial Machinery - Road Co |
-| 104 | ZTECH | ₹360.5 | ₹416 | ₹473 | 🔴 Bearish | 0.3% | -39.4% | 🏷️ | — |
-| 105 | AEROENTER | ₹122.1 | ₹126 | ₹128 | 🔴 Bearish | 0.3% | -0.3% |  | — |
-| 106 | ZAGGLE | ₹162.5 | ₹164 | ₹182 | 🔴 Bearish | 0.3% | -4.9% |  | Fintech - Prepaid Cards |
-| 107 | COSMICCRF | ₹954.0 | ₹1043 | ₹1204 | 🔴 Bearish | 0.3% | +5.1% | 🏷️ | Specialty Chemicals |
-| 108 | MANINDS | ₹701.4 | ₹820 | ₹728 | 🔴 Bearish | 0.3% | -15.7% |  | Steel Tubes & Pipes |
-| 109 | WENDT | ₹6927.0 | ₹7428 | ₹7858 | 🔴 Bearish | 0.3% | -13.7% |  | Specialty Industrials - Supera |
-| 110 | RBZJEWEL | ₹156.5 | ₹181 | ₹165 | 🔴 Bearish | 0.3% | -19.4% |  | — |
-| 111 | INDOSMC | ₹318.0 | ₹415 | ₹445 | 🔴 Bearish | 0.2% | -37.3% | 🏷️ | Unknown |
-| 112 | TEGA | ₹1512.8 | ₹1798 | ₹1726 | 🔴 Bearish | 0.2% | -23.5% |  | — |
-| 113 | MEGATHERM | ₹190.1 | ₹234 | ₹226 | 🔴 Bearish | 0.2% | -19.7% | 🏷️ | — |
-| 114 | ACLD | ₹109.0 | ₹127 | ₹140 | 🔴 Bearish | 0.2% | -30.8% |  | Unknown |
-| 115 | RADIOWALLA | ₹19.9 | ₹24 | ₹26 | 🔴 Bearish | 0.2% | -25.6% | 🏷️ | — |
-| 116 | SWIGGY | ₹182.7 | ₹206 | ₹248 | 🔴 Bearish | 0.2% | +1.6% |  | — |
-| 117 | NAMAN | ₹33.5 | ₹44 | ₹43 | 🔴 Bearish | 0.2% | -19.4% | 🏷️ | — |
-| 118 | WEBELSOLAR | ₹63.3 | ₹67 | ₹79 | 🔴 Bearish | 0.1% | -3.6% |  | — |
-| 119 | NEWJAISA | ₹15.5 | ₹17 | ₹17 | 🔴 Bearish | 0.1% | -13.4% | 🏷️ | — |
-| 120 | DANISH | ₹937.5 | — | — | ⚪ No data | 0.9% | -3.1% |  | — |
-| 121 | SAHASRA | ₹312.4 | — | — | ⚪ No data | 0.8% | -8.1% | 🏷️ | — |
-| 122 | E2ERAIL | ₹243.4 | — | — | ⚪ No data | 0.6% | -32.4% | 🏷️ | — |
-| 123 | MPIMANIPAL | ₹309.7 | ₹335 | — | ⚪ No data | 0.6% | -9.8% |  | — |
-| 124 | ANAWIL | ₹393.9 | — | — | ⚪ No data | 0.5% | -9.2% | 🏷️ | — |
-| 125 | SHELLZ | ₹179.6 | — | — | ⚪ No data | 0.5% | +13.7% |  | — |
-| 126 | ICELCO | ₹117.0 | — | — | ⚪ No data | 0.4% | -7.8% | 🏷️ | — |
-| 127 | CREDENT | ₹456.4 | — | — | ⚪ No data | 0.4% | +4.9% |  | — |
-| 128 | NEOCHEM | ₹101.4 | — | — | ⚪ No data | 0.4% | -8.2% | 🏷️ | — |
-| 129 | EIMS | ₹76.0 | — | — | ⚪ No data | 0.4% | -31.5% |  | — |
-| 130 | BRANDMAN | ₹148.0 | — | — | ⚪ No data | 0.4% | -14.4% | 🏷️ | — |
-| 131 | ARDEE | ₹37.6 | ₹45 | — | ⚪ No data | 0.4% | -33.0% |  | — |
-| 132 | SMT | ₹553.3 | — | — | ⚪ No data | 0.3% | +43.5% |  | — |
-| 133 | SUBAHOTELS | ₹86.9 | — | — | ⚪ No data | 0.3% | -8.4% | 🏷️ | — |
-| 134 | FINBUD | ₹101.8 | — | — | ⚪ No data | 0.3% | -21.5% | 🏷️ | — |
-| 135 | ACMERAIL | ₹153.8 | — | — | ⚪ No data | 0.3% | -32.5% |  | — |
-| 136 | DEEPA | ₹182.0 | ₹216 | — | ⚪ No data | 0.3% | -11.2% |  | — |
-| 137 | FUSIONCX | ₹272.2 | — | — | ⚪ No data | 0.3% | -2.0% |  | — |
-| 138 | C2C | ₹129.8 | — | — | ⚪ No data | 0.2% | -60.4% | 🏷️ | — |
-| 139 | TECHERA | ₹96.5 | — | — | ⚪ No data | 0.2% | -42.5% | 🏷️ | — |
-| 140 | MVELECTRO | ₹764.9 | ₹816 | — | ⚪ No data | 0.2% | -10.0% |  | — |
+| 1 | YATHARTH | ₹1131.2 | ₹1052 | ₹997 | 🟢 Strong Bullish | 3.3% | +74.9% |  | Healthcare - Hospitals |
+| 2 | SHAILY | ₹3799.5 | ₹3234 | ₹3214 | 🟢 Strong Bullish | 3.1% | +30.8% |  | Industrial Plastics & Engineer |
+| 3 | ARIS | ₹212.3 | ₹171 | ₹150 | 🟢 Strong Bullish | 2.8% | +41.9% |  | — |
+| 4 | GREAVESCOT | ₹379.4 | ₹275 | ₹233 | 🟢 Strong Bullish | 2.8% | +45.7% |  | Engines & Generators - EV |
+| 5 | ASMTEC | ₹6983.1 | ₹6345 | ₹5984 | 🟢 Strong Bullish | 2.7% | +102.6% |  | Engineering Services - Technol |
+| 6 | SYRMA | ₹1708.5 | ₹1553 | ₹1552 | 🟢 Strong Bullish | 2.3% | +112.7% |  | Electronics Manufacturing Serv |
+| 7 | FAZE3Q | ₹686.4 | ₹546 | ₹505 | 🟢 Strong Bullish | 2.1% | +18.2% | 🏷️ | — |
+| 8 | TANFACIND | ₹3510.6 | ₹3475 | ₹3347 | 🟢 Strong Bullish | 2.1% | +38.6% |  | Specialty Chemicals - Fluorine |
+| 9 | SUDEEPPHRM | ₹1555.2 | ₹1278 | ₹1173 | 🟢 Strong Bullish | 1.7% | +104.2% |  | Pharmaceuticals - API |
+| 10 | RATNAVEER | ₹513.2 | ₹409 | ₹333 | 🟢 Strong Bullish | 1.7% | +35.9% |  | — |
+| 11 | EIMCOELECO | ₹2736.9 | ₹2557 | ₹2312 | 🟢 Strong Bullish | 1.6% | +26.5% |  | Industrial Equipment - Mining |
+| 12 | SHALPAINTS | ₹150.6 | ₹105 | ₹90 | 🟢 Strong Bullish | 1.3% | +42.5% |  | — |
+| 13 | BPLPHARMA | ₹2507.7 | ₹2183 | ₹1821 | 🟢 Strong Bullish | 1.2% | +41.0% |  | Pharmaceuticals |
+| 14 | KMEW | ₹710.9 | ₹687 | ₹620 | 🟢 Strong Bullish | 1.1% | +77.8% |  | Marine Services - Dredging & I |
+| 15 | PVRINOX | ₹1712.7 | ₹1617 | ₹1390 | 🟢 Strong Bullish | 1.0% | +44.7% |  | Entertainment - Multiplex |
+| 16 | NRAIL | ₹656.5 | ₹639 | ₹605 | 🟢 Strong Bullish | 1.0% | +41.8% |  | Paper Recycling - Packaging |
+| 17 | THOMASCOTT | ₹350.4 | ₹312 | ₹292 | 🟢 Strong Bullish | 0.9% | +4.0% |  | Textiles - Apparel |
+| 18 | INFINIUM | ₹300.9 | ₹299 | ₹275 | 🟢 Strong Bullish | 0.8% | +39.8% | 🏷️ | — |
+| 19 | ICIL | ₹707.9 | ₹574 | ₹490 | 🟢 Strong Bullish | 0.8% | +46.7% |  | Textiles - Home Textiles |
+| 20 | RKFORGE | ₹924.7 | ₹763 | ₹730 | 🟢 Strong Bullish | 0.8% | +19.2% |  | — |
+| 21 | INOXINDIA | ₹2675.4 | ₹2120 | ₹2071 | 🟢 Strong Bullish | 0.6% | +25.7% |  | — |
+| 22 | AFFORDABLE | ₹210.6 | ₹201 | ₹183 | 🟢 Strong Bullish | 0.6% | -2.7% |  | Automation & Robotics |
+| 23 | NOVUS | ₹207.0 | ₹189 | ₹185 | 🟢 Strong Bullish | 0.6% | +0.5% | 🏷️ | — |
+| 24 | PARAGMILK | ₹393.0 | ₹322 | ₹280 | 🟢 Strong Bullish | 0.6% | +26.1% |  | — |
+| 25 | VINYAS | ₹1521.7 | ₹1481 | ₹1469 | 🟢 Strong Bullish | 0.5% | -7.5% | 🏷️ | — |
+| 26 | MACPOWER | ₹2525.0 | ₹2260 | ₹2020 | 🟢 Strong Bullish | 0.5% | +15.5% |  | — |
+| 27 | MBEL | ₹290.7 | ₹280 | ₹275 | 🟢 Strong Bullish | 0.5% | -0.1% |  | Engineering - Industrial Equip |
+| 28 | DUGLOBAL | ₹29.1 | ₹25 | ₹24 | 🟢 Strong Bullish | 0.4% | -10.5% | 🏷️ | Visa Processing - Government O |
+| 29 | FREDUN | ₹1777.4 | ₹1606 | ₹1459 | 🟢 Strong Bullish | 0.4% | +7.0% |  | — |
+| 30 | CYIENT | ₹1471.3 | ₹1228 | ₹1104 | 🟢 Strong Bullish | 0.4% | +10.0% |  | — |
+| 31 | ANGELONE | ₹402.7 | ₹349 | ₹316 | 🟢 Strong Bullish | 0.4% | +3.5% |  | — |
+| 32 | BHEL | ₹454.8 | ₹424 | ₹424 | 🟢 Strong Bullish | 0.3% | +2.3% |  | — |
+| 33 | ACUTAAS | ₹4251.0 | ₹3982 | ₹3533 | 🟢 Strong Bullish | 0.3% | +12.2% |  | Specialty Chemicals |
+| 34 | UDS | ₹227.5 | ₹214 | ₹212 | 🟢 Strong Bullish | 0.3% | +3.6% |  | — |
+| 35 | AMANTA | ₹202.6 | ₹201 | ₹190 | 🟢 Strong Bullish | 0.3% | +0.1% |  | — |
+| 36 | FRACTAL | ₹859.5 | ₹805 | ₹792 | 🟢 Strong Bullish | 0.3% | +4.6% |  | — |
+| 37 | ALIVUS | ₹1454.9 | ₹1417 | ₹1372 | 🟢 Strong Bullish | 0.3% | -4.5% |  | — |
+| 38 | AARTIPHARM | ₹1240.0 | ₹1014 | ₹909 | 🟢 Strong Bullish | 0.3% | +18.0% |  | — |
+| 39 | MOBIKWIK | ₹220.3 | ₹218 | ₹211 | 🟢 Strong Bullish | 0.3% | -4.7% |  | — |
+| 40 | BAJAJHCARE | ₹477.0 | ₹343 | ₹335 | 🟢 Strong Bullish | 0.3% | +10.9% |  | — |
+| 41 | HONASA | ₹572.3 | ₹506 | ₹483 | 🟢 Strong Bullish | 0.2% | +2.9% |  | — |
+| 42 | HMAAGRO | ₹38.6 | ₹33 | ₹27 | 🟢 Strong Bullish | 0.2% | -2.5% |  | — |
+| 43 | NEWJAISA | ₹19.2 | ₹17 | ₹17 | 🟢 Strong Bullish | 0.2% | +7.3% | 🏷️ | — |
+| 44 | QUICKHEAL | ₹301.6 | ₹172 | ₹157 | 🟢 Strong Bullish | 0.1% | +28.0% |  | — |
+| 45 | SUPREMEPWR | ₹246.4 | ₹252 | ₹234 | 🔵 Bullish Pullback | 0.7% | +2.1% | 🏷️ | — |
+| 46 | LOTUSDEV | ₹229.5 | ₹232 | ₹215 | 🔵 Bullish Pullback | 0.7% | +53.3% |  | Real Estate |
+| 47 | NUVAMA | ₹1783.8 | ₹1800 | ₹1766 | 🔵 Bullish Pullback | 0.6% | -0.5% |  | Financial Services - Wealth Ma |
+| 48 | MARINE | ₹423.9 | ₹427 | ₹405 | 🔵 Bullish Pullback | 0.4% | -4.5% |  | — |
+| 49 | ONWARDTEC | ₹334.4 | ₹365 | ₹326 | 🔵 Bullish Pullback | 0.3% | -23.5% |  | — |
+| 50 | AJMERA | ₹135.6 | ₹140 | ₹128 | 🔵 Bullish Pullback | 0.3% | -12.3% |  | — |
+| 51 | DCBBANK | ₹213.6 | ₹214 | ₹209 | 🔵 Bullish Pullback | 0.2% | -6.7% |  | — |
+| 52 | SEJALLTD | ₹828.0 | ₹873 | ₹771 | 🔵 Bullish Pullback | 0.2% | -10.8% |  | — |
+| 53 | AEROFLEX | ₹501.1 | ₹491 | ₹499 | 🟡 Neutral | 4.0% | +120.3% |  | Specialty Industrials - Flexib |
+| 54 | AVALON | ₹2230.3 | ₹1993 | ₹2088 | 🟡 Neutral | 1.9% | +140.5% |  | Electronics Manufacturing Serv |
+| 55 | APEX | ₹364.9 | ₹314 | ₹345 | 🟡 Neutral | 1.9% | +12.0% |  | Food Processing - Seafood |
+| 56 | IVALUE | ₹290.6 | ₹236 | ₹244 | 🟡 Neutral | 1.4% | +13.0% |  | — |
+| 57 | QUADFUTURE | ₹440.4 | ₹416 | ₹429 | 🟡 Neutral | 1.4% | +18.9% |  | Railways - Electronic Safety S |
+| 58 | BALUFORGE | ₹509.1 | ₹504 | ₹508 | 🟡 Neutral | 1.2% | -6.5% |  | Forgings - Auto & Industrial |
+| 59 | CNCRD | ₹2432.0 | ₹2574 | ₹2449 | 🟡 Neutral | 1.1% | +1.8% | 🏷️ | — |
+| 60 | DEEPAKFERT | ₹1420.7 | ₹1342 | ₹1389 | 🟡 Neutral | 0.8% | +4.0% |  | Fertilisers & Chemicals |
+| 61 | J&KBANK | ₹140.7 | ₹138 | ₹144 | 🟡 Neutral | 0.8% | -5.8% |  | Banking - Regional |
+| 62 | TATVA | ₹1719.0 | ₹1652 | ₹1702 | 🟡 Neutral | 0.7% | +9.8% |  | Specialty Chemicals - Green Ch |
+| 63 | SAMHI | ₹156.7 | ₹157 | ₹158 | 🟡 Neutral | 0.6% | +0.1% |  | Hospitality - Hotels |
+| 64 | SAFARI | ₹1742.0 | ₹1419 | ₹1448 | 🟡 Neutral | 0.4% | +27.4% |  | — |
+| 65 | AEROENTER | ₹135.0 | ₹127 | ₹129 | 🟡 Neutral | 0.3% | +10.2% |  | — |
+| 66 | SHREEOSFM | ₹55.0 | ₹53 | ₹55 | 🟡 Neutral | 0.3% | -17.0% | 🏷️ | — |
+| 67 | HPL | ₹304.8 | ₹256 | ₹281 | 🟡 Neutral | 0.3% | -3.7% |  | Electricals - Metering |
+| 68 | MEGATHERM | ₹265.9 | ₹214 | ₹223 | 🟡 Neutral | 0.3% | +12.3% | 🏷️ | — |
+| 69 | TATACHEM | ₹672.0 | ₹644 | ₹647 | 🟡 Neutral | 0.2% | -5.1% |  | — |
+| 70 | UGROCAP | ₹81.0 | ₹75 | ₹82 | 🟡 Neutral | 0.2% | -2.2% |  | — |
+| 71 | KILITCH | ₹202.7 | ₹211 | ₹203 | 🟡 Neutral | 0.2% | -11.3% |  | Pharmaceuticals |
+| 72 | XPROINDIA | ₹1354.9 | ₹1142 | ₹1164 | 🟡 Neutral | 0.2% | +9.1% |  | Specialty Films & Packaging |
+| 73 | NEPHROCARE | ₹86.2 | ₹84 | ₹85 | 🟡 Neutral | 0.1% | -6.3% |  | — |
+| 74 | KRN | ₹1122.1 | ₹1029 | ₹1252 | 🟠 Bearish Rally | 0.7% | +23.5% |  | Industrial Equipment - Heat Ex |
+| 75 | SWIGGY | ₹213.2 | ₹189 | ₹236 | 🟠 Bearish Rally | 0.7% | +9.9% |  | — |
+| 76 | BETA | ₹1801.8 | ₹1774 | ₹2006 | 🟠 Bearish Rally | 0.6% | -13.3% |  | Pharmaceuticals - Oncology |
+| 77 | AGARIND | ₹402.6 | ₹380 | ₹418 | 🟠 Bearish Rally | 0.2% | -0.6% |  | — |
+| 78 | YASHO | ₹3432.1 | ₹3510 | ₹3832 | 🔴 Bearish | 2.0% | +96.4% |  | Specialty Chemicals |
+| 79 | HFCL | ₹180.1 | ₹199 | ₹217 | 🔴 Bearish | 1.6% | +101.5% |  | Telecom Infrastructure |
+| 80 | DENTALKART | ₹411.4 | ₹450 | ₹431 | 🔴 Bearish | 1.2% | -21.4% | 🏷️ | — |
+| 81 | TARIL | ₹282.9 | ₹301 | ₹298 | 🔴 Bearish | 1.1% | -10.1% |  | — |
+| 82 | VMARCIND | ₹222.1 | ₹280 | ₹311 | 🔴 Bearish | 1.0% | +126.6% | 🏷️ | — |
+| 83 | ADVAIT | ₹1743.0 | ₹1805 | ₹1958 | 🔴 Bearish | 1.0% | +2.9% |  | Power Infrastructure |
+| 84 | AURIONPRO | ₹572.1 | ₹581 | ₹642 | 🔴 Bearish | 0.9% | -9.8% |  | IT - Banking Technology |
+| 85 | ASIANENE | ₹289.4 | ₹364 | ₹422 | 🔴 Bearish | 0.9% | -14.0% |  | — |
+| 86 | DEEPINDS | ₹621.9 | ₹640 | ₹680 | 🔴 Bearish | 0.9% | +28.4% |  | Oil & Gas Services |
+| 87 | ZAGGLE | ₹157.6 | ₹161 | ₹175 | 🔴 Bearish | 0.7% | -6.5% |  | Fintech - Prepaid Cards |
+| 88 | EFFWA | ₹292.1 | ₹307 | ₹337 | 🔴 Bearish | 0.7% | +29.4% | 🏷️ | — |
+| 89 | RECODE | ₹277.1 | ₹348 | ₹344 | 🔴 Bearish | 0.7% | +16.4% | 🏷️ | — |
+| 90 | SAGILITY | ₹43.0 | ₹45 | ₹44 | 🔴 Bearish | 0.6% | -4.6% |  | — |
+| 91 | IIFL | ₹523.1 | ₹576 | ₹600 | 🔴 Bearish | 0.6% | -20.2% |  | — |
+| 92 | JKIL | ₹428.5 | ₹429 | ₹459 | 🔴 Bearish | 0.6% | -2.7% |  | — |
+| 93 | GANESHCP | ₹158.2 | ₹172 | ₹167 | 🔴 Bearish | 0.5% | -12.4% |  | Consumer Products - Personal C |
+| 94 | SANJIVIN | ₹153.7 | ₹167 | ₹175 | 🔴 Bearish | 0.5% | -12.7% |  | Pharma - Parenterals |
+| 95 | AFCOM | ₹1371.0 | ₹1375 | ₹1448 | 🔴 Bearish | 0.5% | -16.4% | 🏷️ | — |
+| 96 | UNIFIED | ₹370.0 | ₹420 | ₹414 | 🔴 Bearish | 0.4% | -23.4% |  | — |
+| 97 | ARMANFIN | ₹1481.1 | ₹1542 | ₹1752 | 🔴 Bearish | 0.4% | -3.5% |  | — |
+| 98 | EXATO | ₹531.0 | ₹569 | ₹635 | 🔴 Bearish | 0.4% | -19.9% | 🏷️ | — |
+| 99 | AYMSYNTEX | ₹247.7 | ₹258 | ₹267 | 🔴 Bearish | 0.4% | +3.6% |  | Textiles - Synthetic Yarn |
+| 100 | SIMPLEXCAS | ₹114.0 | ₹124 | ₹119 | 🔴 Bearish | 0.3% | -16.1% |  | — |
+| 101 | GUJAPOLLO | ₹317.2 | ₹332 | ₹340 | 🔴 Bearish | 0.3% | -26.3% |  | Industrial Machinery - Road Co |
+| 102 | HARIOMPIPE | ₹317.1 | ₹332 | ₹347 | 🔴 Bearish | 0.3% | -15.2% |  | — |
+| 103 | SCDL | ₹66.0 | ₹70 | ₹69 | 🔴 Bearish | 0.3% | -13.2% | 🏷️ | — |
+| 104 | ZTECH | ₹351.6 | ₹379 | ₹438 | 🔴 Bearish | 0.3% | -40.9% | 🏷️ | — |
+| 105 | THEJO | ₹1960.6 | ₹1973 | ₹2045 | 🔴 Bearish | 0.3% | -4.3% |  | Industrial Equipment - Conveyo |
+| 106 | WENDT | ₹6634.5 | ₹6967 | ₹7701 | 🔴 Bearish | 0.3% | -17.3% |  | Specialty Industrials - Supera |
+| 107 | MANINDS | ₹648.2 | ₹737 | ₹750 | 🔴 Bearish | 0.3% | -22.1% |  | Steel Tubes & Pipes |
+| 108 | IRMENERGY | ₹228.7 | ₹243 | ₹261 | 🔴 Bearish | 0.2% | -16.8% |  | — |
+| 109 | INDOSMC | ₹321.4 | ₹352 | ₹433 | 🔴 Bearish | 0.2% | -36.6% | 🏷️ | Unknown |
+| 110 | RBZJEWEL | ₹149.5 | ₹167 | ₹167 | 🔴 Bearish | 0.2% | -23.0% |  | — |
+| 111 | WEBELSOLAR | ₹65.2 | ₹68 | ₹74 | 🔴 Bearish | 0.2% | -1.1% |  | — |
+| 112 | TEGA | ₹1506.8 | ₹1632 | ₹1716 | 🔴 Bearish | 0.2% | -23.8% |  | — |
+| 113 | TRUECOLORS | ₹113.0 | ₹135 | ₹145 | 🔴 Bearish | 0.2% | -27.1% |  | — |
+| 114 | KTKBANK | ₹305.6 | ₹324 | ₹322 | 🔴 Bearish | 0.2% | -9.1% |  | — |
+| 115 | RADIOWALLA | ₹19.6 | ₹22 | ₹25 | 🔴 Bearish | 0.2% | -26.8% | 🏷️ | — |
+| 116 | CUB | ₹209.0 | ₹222 | ₹223 | 🔴 Bearish | 0.2% | -12.9% |  | — |
+| 117 | ACLD | ₹98.1 | ₹109 | ₹131 | 🔴 Bearish | 0.2% | -37.8% |  | Unknown |
+| 118 | NAMAN | ₹31.2 | ₹38 | ₹41 | 🔴 Bearish | 0.1% | -24.9% | 🏷️ | — |
+| 119 | UNIECOM | ₹79.9 | ₹83 | ₹84 | 🔴 Bearish | 0.1% | -8.2% |  | E-commerce SaaS |
+| 120 | DANISH | ₹911.0 | — | — | ⚪ No data | 0.8% | -5.9% |  | — |
+| 121 | SAHASRA | ₹319.8 | — | — | ⚪ No data | 0.8% | -6.0% | 🏷️ | — |
+| 122 | E2ERAIL | ₹232.7 | — | — | ⚪ No data | 0.6% | -35.4% | 🏷️ | — |
+| 123 | MPIMANIPAL | ₹299.4 | ₹311 | — | ⚪ No data | 0.5% | -12.8% |  | — |
+| 124 | SKYWAYS | ₹119.0 | ₹112 | — | ⚪ No data | 0.5% | +2.3% |  | — |
+| 125 | SHELLZ | ₹201.0 | — | — | ⚪ No data | 0.5% | +27.2% |  | — |
+| 126 | C2C | ₹203.8 | — | — | ⚪ No data | 0.5% | -11.8% | 🏷️ | — |
+| 127 | ANAWIL | ₹376.6 | — | — | ⚪ No data | 0.5% | -13.2% | 🏷️ | — |
+| 128 | ICELCO | ₹124.8 | — | — | ⚪ No data | 0.5% | -1.6% | 🏷️ | — |
+| 129 | PERNIASPOP | ₹553.5 | ₹505 | — | ⚪ No data | 0.4% | +5.0% |  | — |
+| 130 | CREDENT | ₹437.0 | — | — | ⚪ No data | 0.4% | +0.5% |  | — |
+| 131 | ARDEE | ₹37.7 | ₹41 | — | ⚪ No data | 0.3% | -32.9% |  | — |
+| 132 | EIMS | ₹70.0 | ₹79 | — | ⚪ No data | 0.3% | -36.9% |  | — |
+| 133 | BRANDMAN | ₹136.6 | — | — | ⚪ No data | 0.3% | -21.1% | 🏷️ | — |
+| 134 | NEOCHEM | ₹90.4 | — | — | ⚪ No data | 0.3% | -18.2% | 🏷️ | — |
+| 135 | SMT | ₹530.8 | — | — | ⚪ No data | 0.3% | +37.6% |  | — |
+| 136 | FINBUD | ₹92.8 | — | — | ⚪ No data | 0.3% | -28.4% | 🏷️ | — |
+| 137 | TECHERA | ₹113.5 | — | — | ⚪ No data | 0.3% | -32.5% | 🏷️ | — |
+| 138 | SUBAHOTELS | ₹73.0 | — | — | ⚪ No data | 0.3% | -23.1% | 🏷️ | — |
+| 139 | DEEPA | ₹174.8 | ₹197 | — | ⚪ No data | 0.2% | -14.3% |  | — |
+| 140 | ACMERAIL | ₹138.9 | ₹161 | — | ⚪ No data | 0.2% | -39.1% |  | — |
+| 141 | FUSIONCX | ₹273.2 | ₹279 | — | ⚪ No data | 0.2% | -1.6% |  | — |
+| 142 | LEAPIND | ₹152.6 | ₹132 | — | ⚪ No data | 0.2% | +5.4% |  | — |
+| 143 | MVELECTRO | ₹674.5 | ₹754 | — | ⚪ No data | 0.1% | -20.6% |  | — |
 
 *★ = watchlist stock*

@@ -1,4 +1,4 @@
-*Updated: 2026-11-26*
+*Updated: 2026-12-18*
 ## 👀 Watchlist — Not Yet Held
 *DMA status for watchlist stocks you don't own yet*
 
@@ -8,23 +8,23 @@
 | 544213 | — | — | — | ⚪ No data | Unknown |
 | 544354 | — | — | — | ⚪ No data |  |
 | 544531 | — | — | — | ⚪ No data |  |
-| ADVENTHTL | — | ₹120 | ₹132 | 🔴 Bearish |  |
-| CARYSIL | — | ₹982 | ₹1085 | 🔴 Bearish |  |
+| ADVENTHTL | — | ₹118 | ₹127 | 🔴 Bearish |  |
+| CARYSIL | — | ₹922 | ₹1039 | 🔴 Bearish |  |
 | CONNPLEX | — | — | — | ⚪ No data |  |
-| DBREALTY | — | ₹85 | ₹99 | 🔴 Bearish |  |
-| EVERESTIND | — | ₹454 | ₹456 | 🔴 Bearish |  |
-| IEX | — | ₹108 | ₹116 | 🔴 Bearish |  |
-| IFBIND | — | ₹1124 | ₹1246 | 🔴 Bearish |  |
-| KIRLFER | — | ₹431 | ₹448 | 🔴 Bearish | Iron & Steel - Castings |
-| MHRIL | — | ₹193 | ₹208 | 🔴 Bearish |  |
-| PANACEABIO | — | ₹345 | ₹397 | 🔴 Bearish |  |
-| RAYMONDLSL | — | ₹560 | ₹650 | 🔴 Bearish |  |
-| RELTD | — | ₹139 | ₹154 | 🔴 Bearish |  |
-| REPRO | — | ₹305 | ₹326 | 🔴 Bearish |  |
-| SARDAEN | — | ₹466 | ₹491 | 🔴 Bearish |  |
+| DBREALTY | — | ₹82 | ₹93 | 🔴 Bearish |  |
+| EVERESTIND | — | ₹413 | ₹436 | 🔴 Bearish |  |
+| IEX | — | ₹110 | ₹114 | 🔴 Bearish |  |
+| IFBIND | — | ₹1118 | ₹1220 | 🔴 Bearish |  |
+| KIRLFER | — | ₹398 | ₹435 | 🔴 Bearish | Iron & Steel - Castings |
+| MHRIL | — | ₹191 | ₹201 | 🔴 Bearish |  |
+| PANACEABIO | — | ₹344 | ₹370 | 🔴 Bearish |  |
+| RAYMONDLSL | — | ₹542 | ₹622 | 🔴 Bearish |  |
+| RELTD | — | ₹136 | ₹148 | 🔴 Bearish |  |
+| REPRO | — | ₹301 | ₹314 | 🔴 Bearish |  |
+| SARDAEN | — | ₹454 | ₹484 | 🔴 Bearish |  |
 | SHEEL | — | — | — | ⚪ No data |  |
-| SIYSIL | — | ₹510 | ₹562 | 🔴 Bearish |  |
-| TAC | — | ₹376 | ₹427 | 🔴 Bearish |  |
+| SIYSIL | — | ₹506 | ₹545 | 🔴 Bearish |  |
+| TAC | — | ₹331 | ₹401 | 🔴 Bearish |  |
 | TECHD | — | — | — | ⚪ No data |  |
 | VIVIDEL | — | — | — | ⚪ No data | Electric Vehicle Charging Infr |
 | YAAP | — | — | — | ⚪ No data |  |
