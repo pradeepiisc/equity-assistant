@@ -1,0 +1,15 @@
+---
+title: "FF · Shree Refrigeration — SME naval HVAC and data-centre chillers"
+source: https://youtu.be/4_mWYoTiNoA
+channel: Financially Free (FF)
+date: 2026-06-15
+---
+$544458 hold — FF (15 Jun 2026): small position only, taken days before the video; FF never sizes an SME big and says it should not be carried through a bad market. Revenue went from ~Rs 10 cr to ~Rs 154 cr in four years, profit from nil to ~Rs 22 cr; market cap ~Rs 1,000 cr at P/E ~50.
+$544458 business: makes marine air-conditioning plants (up to 300 ton) and walk-in refrigeration (up to 35 ton) for Indian Navy ships and submarines, plus chillers; income from equipment, spares, installation and annual maintenance contracts. Roughly 85% of sales are HVAC systems; the order book is HVAC 59%, AC plants 23%, refrigeration 7%, turnkey 5%, spares 4%, chillers 2%.
+$544458 moat and margins: FF credits an in-house motion and rugged testing lab (rivals now use it) and low-noise magnetic-bearing plants (compressors are bought in). Margins are highest in magnetic-bearing plants and spares/service, lowest in small commercial chillers that compete with Blue Star-type players.
+$544458 company promises: growth of 40-50% a year for 3-5 years (concall 50%, investor presentation 40%), margins 20-24%, revenue Rs 1,000 cr by FY30 (FF thinks even Rs 500-600 cr would be strong). Data-centre chiller line through a new subsidiary with a Canadian partner: first installation this year, minimal FY27 revenue, meaningful from FY28, possibly 15-20% of sales with no guarantee.
+$544458 order book: Rs 270 cr, to be executed within 2 years; recent wins Rs 100 cr Hindustan Shipyard, Rs 49 cr Mazagon Dock, Rs 4-5 cr Cochin Shipyard. FF says it must grow to Rs 400-500 cr and calls this the key monitorable. Company claims ~60-65% share among four Navy HVAC suppliers and a 100% repeat-order rate.
+$544458 capacity: Karad plant 37,000 sq ft today (20,000 own, 17,000 leased); new plant phase 1 is live at about Rs 15 cr after a 45-50% state subsidy. Company says no more capex for 2-3 years; capacity supports ~Rs 400 cr now and ~Rs 600 cr after phase 2, against ~Rs 150 cr sales; utilisation 85-90%.
+$544458 FF estimate: base case 40% growth for 3 years, 22% margin, P/E 40, giving a CAGR of ~52%; bull case 50% growth, P/E 50, CAGR ~66%; bear case slower growth, P/E 30, CAGR ~22%. FF calls these rough indications of what is priced in, not signals; SME multiples can fall to P/E 15-20 in a crash.
+$544458 risks: working capital is the biggest issue (receivable and inventory days very high, improving in FY26 per management); tender-driven lumpiness, fixed-price contracts against raw-material inflation, a GST mismatch issue, inspection and approval failure, SME liquidity and volatility. FF rates business quality on the weaker side for these reasons.
+$544458 monitor next: order book growth towards Rs 400-500 cr, receivable and inventory days in the next half-year result, first data-centre installation and FY28 revenue from it, phase 2 capacity timing.
