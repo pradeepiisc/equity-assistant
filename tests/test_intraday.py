@@ -38,7 +38,7 @@ def conn():
     return c
 
 
-P = dict(I.V1)
+P = {**I.V1, "entry": "zone"}          # most tests pin the zone entry; the turn has its own
 
 
 class Charges(unittest.TestCase):
@@ -127,6 +127,7 @@ class Checkpoints(unittest.TestCase):
         I.OUT_DIR = Path(self.tmp.name)
         I._llm_filters = lambda *a, **k: ([], "")
         self.c = conn()
+        self.c.execute("UPDATE intraday_rules SET params=? WHERE version=1", (json.dumps(P),))   # these were written for the zone entry
 
     def tearDown(self):
         I.OUT_DIR, I.load_day, I.START, I._llm_filters, I.MIN_READINGS = self.saved
@@ -172,3 +173,250 @@ class Checkpoints(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+# ── 1 Dec 2026: 5-minute / 1-minute readings, trend states, the momentum shadow book ─────────────────────────
+
+import gzip  # noqa: E402
+from datetime import datetime  # noqa: E402
+from zoneinfo import ZoneInfo  # noqa: E402
+
+from tracker import intraday_reader as R  # noqa: E402
+
+
+class GridAndFine(unittest.TestCase):
+    def _day(self):
+        dy = day("2026-12-02", {"A": [99, 99, 94, 95, 93, 96, 97, 97, 97, 97.5, 98]}, {"A": feat()})
+        dy.kinds = {hh: "grid" for hh in TIMES}
+        dy.kinds["09:41"] = "fine"            # the fall to 94 is seen only on a 1-minute reading
+        return dy
+
+    def test_entries_only_on_grid(self):
+        t, = I.simulate(self._day(), P)["trades"]
+        self.assertEqual(t["entry_hhmm"], "09:55")      # 95 → line 95 reached on the next grid reading
+
+    def test_exits_use_fine_readings_only_when_played(self):
+        dy = day("2026-12-02", {"A": [99, 94, 85, 95, 95, 96, 97, 97, 97, 97.5, 98]}, {"A": feat()})
+        dy.kinds = {hh: "grid" for hh in TIMES}
+        dy.kinds["09:41"] = "fine"
+        played = I.simulate(dy, P)["trades"][0]
+        compared = I.simulate(dy, P, fine=False)["trades"][0]
+        self.assertEqual(played["exit_why"], "stop")    # 85 on the 1-minute reading
+        self.assertEqual(compared["exit_why"], "time")  # variants never see it
+
+    def test_tick_readings_are_entries_only_without_grid(self):
+        dy = day("2026-12-02", {"A": [99, 94]}, {"A": feat()})
+        dy.kinds = {"09:15": "tick", "09:28": "tick"}
+        self.assertEqual(len(I.simulate(dy, P)["trades"]), 1)
+
+
+class Capture(unittest.TestCase):
+    def setUp(self):
+        self.c = conn()
+        self.c.execute("CREATE TABLE stocks (sid TEXT, nse_symbol TEXT, in_portfolio INT, in_watchlist INT)")
+        self.c.execute("INSERT INTO stocks VALUES ('B','BAS',1,0)")
+
+    def _traded(self, moves):
+        return [{"symbol": s, "series": "EQ", "lastPrice": str(100 * (1 + m)), "previousClose": "100",
+                 "totalTradedVolumecsv": "1000", "totalTradedValuecsv": "5"} for s, m in moves.items()]
+
+    def test_first_reading_then_movers_and_basket(self):
+        quiet = {f"Q{i}": 0.001 for i in range(60)}
+        I.capture_wide(self.c, "2026-12-02T09:15:02+05:30", self._traded({**quiet, "BAS": 0.0, "MOV": 0.0}), "grid")
+        I.capture_wide(self.c, "2026-12-02T09:20:02+05:30", self._traded({**quiet, "BAS": 0.0, "MOV": -0.03}), "grid")
+        I.capture_wide(self.c, "2026-12-02T09:25:02+05:30", self._traded({**quiet, "BAS": 0.0, "MOV": -0.01}), "grid")
+        n = dict(self.c.execute("SELECT sym, COUNT(*) FROM intraday_wide GROUP BY sym").fetchall())
+        self.assertEqual(n["Q0"], 1)              # quiet: the first reading only
+        self.assertEqual(n["BAS"], 3)             # the basket: always
+        self.assertEqual(n["MOV"], 3)             # moved 3% at 09:20: kept from then on, at -1% too
+        self.assertEqual(self.c.execute("SELECT COUNT(*) FROM intraday_market").fetchone()[0], 3)
+
+    def test_tick_reading_skipped_when_the_reader_ran(self):
+        quiet = {f"Q{i}": 0.0 for i in range(60)}
+        I.capture_wide(self.c, "2026-12-02T09:15:02+05:30", self._traded(quiet), "grid")
+        self.assertEqual(I.capture_wide(self.c, "2026-12-02T09:28:11+05:30", self._traded(quiet), "tick"), 0)
+
+
+class TrendState(unittest.TestCase):
+    def test_states(self):
+        self.assertEqual(I.trend_state({"vs50": 0.1, "vs200": 0.5, "d50_up": True, "lower_highs": False}), "momentum")
+        self.assertEqual(I.trend_state({"vs50": 0.05, "vs200": 0.3, "d50_up": True, "lower_highs": True}),
+                         "above both, lower highs")
+        self.assertEqual(I.trend_state({"vs50": -0.07, "vs200": 0.1}), "below DMA50, above DMA200")
+        self.assertEqual(I.trend_state({"vs50": -0.15, "vs200": -0.3}), "below both")
+        self.assertEqual(I.trend_state({"vs50": None, "vs200": 0.1}), "other")
+
+
+class Momentum(unittest.TestCase):
+    def _feat(self, **kw):
+        f = feat(**{k: v for k, v in kw.items() if k in ("grp", "turn")})
+        f.update(vol_med=1e4, state=kw.get("state", "momentum"), vs50=0.1, vs200=0.3, d50_up=True, lower_highs=False)
+        return f
+
+    def test_calls_scores_and_first3(self):
+        # M rises 4% by 10:30 on heavy volume, reaches +2% more, fades into the close; L has light volume
+        paths = {"M": [100, 101, 102, 103, 104, 106.5, 105, 104, 103, 102, 102], "L": [100, 101, 102, 103, 104, 104]}
+        dy = day("2026-12-02", paths, {"M": self._feat(), "L": self._feat()})
+        for hh in dy.readings:                                     # L: far under its usual pace all day
+            if "L" in dy.readings[hh]:
+                dy.readings[hh]["L"] = (dy.readings[hh]["L"][0], 100.0, 10.0)
+        c, = I.simulate_mom(dy)
+        self.assertEqual((c["sym"], c["entry_hhmm"], c["state"], c["first3"]), ("M", "09:55", "momentum", 1))
+        self.assertGreater(c["target_net"], 0)                    # 106.5 ≥ entry × 1.02
+        self.assertLess(c["close_net"], 0)                        # 102 at 15:12
+        self.assertGreater(c["trail_net"], c["close_net"])        # out at 105 after the 106.5 high
+        self.assertIn("momentum", c["reason"])
+
+    def test_results_day_jump_is_not_a_call(self):
+        dy = day("2026-12-02", {"M": [100, 104, 104]}, {"M": self._feat()}, results={"M": ["2026-12-01T18:00:00+05:30"]})
+        self.assertEqual(I.simulate_mom(dy), [])
+
+    def test_next_open_filled_with_delivery_charges(self):
+        c = conn()
+        dy = day("2026-12-02", {"M": [100, 101, 102, 103, 104, 104, 104, 104, 104, 104, 104]}, {"M": self._feat()})
+        I._persist_mom(c, "2026-12-02", I.simulate_mom(dy))
+        nxt = day("2026-12-03", {"M": [106, 106]}, {"M": self._feat()})
+        self.assertEqual(I._fill_next_open(c, nxt), 1)
+        px, net = c.execute("SELECT next_open, next_open_net FROM intraday_mom WHERE kind='jump'").fetchone()
+        self.assertAlmostEqual(px, 106 * 0.999, places=2)
+        self.assertGreater(I.charges_delivery(104, 106, 960)["total"], I.charges(104, 106, 960)["total"])
+
+
+class Features(unittest.TestCase):
+    def test_split_is_back_adjusted(self):
+        tmp = tempfile.TemporaryDirectory()
+        saved = (I.BHAV_DIR, I.OUT_DIR)
+        I.BHAV_DIR, I.OUT_DIR = Path(tmp.name) / "bhav", Path(tmp.name) / "out"
+        try:
+            (I.BHAV_DIR / "2026").mkdir(parents=True)
+            import datetime as dt
+            d0 = dt.date(2026, 6, 1)
+            px = 200.0
+            for i in range(80):                      # 80 sessions rising 0.5% a day, a 1:2 split on session 60
+                day_ = d0 + dt.timedelta(days=i)
+                prev = px
+                px *= 1.005
+                if i == 60:
+                    prev, px = prev / 2, px / 2
+                row = f"{day_},NSE,S,S,INE1,EQ,S LTD,{px},{px * 1.01},{px * 0.99},{px},{prev},1000,{px * 1000 * 300}\n"
+                (I.BHAV_DIR / "2026" / f"{day_:%Y%m%d}.csv.gz").write_bytes(gzip.compress(
+                    ("d,exch,code,symbol,isin,series,name,open,high,low,close,prev_close,volume,turnover\n" + row).encode()))
+            c = conn()
+            c.execute("CREATE TABLE stocks (sid TEXT, nse_symbol TEXT, in_portfolio INT, in_watchlist INT, exited_on TEXT, is_sme INT)")
+            f = I.features(c, "2026-12-01")["S"]
+            self.assertGreater(f["vs50"], 0)                    # without the adjustment the split reads as a crash
+            self.assertLess(f["vs50"], 0.2)
+            self.assertTrue(f["d50_up"])
+            self.assertEqual(f["state"], "other")               # no 200 sessions yet
+        finally:
+            I.BHAV_DIR, I.OUT_DIR = saved
+            tmp.cleanup()
+
+
+class ReaderTiming(unittest.TestCase):
+    IST = ZoneInfo("Asia/Kolkata")
+
+    def test_next_due(self):
+        t = datetime(2026, 12, 2, 10, 2, 30, tzinfo=self.IST)
+        self.assertEqual(R.next_due(t, False).strftime("%H:%M"), "10:05")
+        self.assertEqual(R.next_due(t, True).strftime("%H:%M"), "10:03")
+        self.assertEqual(R.next_due(datetime(2026, 12, 2, 9, 10, tzinfo=self.IST), False).strftime("%H:%M"), "09:15")
+
+    def test_kind(self):
+        self.assertEqual(R.kind_of(datetime(2026, 12, 2, 10, 5, 3, tzinfo=self.IST)), "grid")
+        self.assertEqual(R.kind_of(datetime(2026, 12, 2, 10, 6, 3, tzinfo=self.IST)), "fine")
+
+
+# ── 1 Dec 2026 evening: overbought, quiet-then-jump, dips in recent jumpers, a 1% stop ─────────────────────────
+
+class Overbought(unittest.TestCase):
+    def test_overbought_dip_is_skipped_and_logged(self):
+        f = feat()
+        f.update(overbought=True, rsi14=76.0, dma20=0.18)
+        r = I.simulate(day("2026-12-02", {"A": [99, 94, 95]}, {"A": f}), P)
+        self.assertEqual(r["trades"], [])
+        self.assertTrue(r["cands"][0]["status"].startswith("overbought"))
+        self.assertEqual(len(I.simulate(day("2026-12-02", {"A": [99, 94, 95]}, {"A": f}), {**P, "skip_overbought": False})["trades"]), 1)
+
+    def test_grid_has_the_opposite(self):
+        self.assertTrue(any(not v["skip_overbought"] for v in I.variants(P)))
+        self.assertEqual(len(I.variants(P)), 144)
+
+    def test_rsi(self):
+        self.assertEqual(I._rsi([100 + i for i in range(40)]), 100.0)
+        self.assertLess(I._rsi([100 - i * 0.5 for i in range(40)]), 5)
+        self.assertIsNone(I._rsi([100] * 10))
+
+
+class ShadowKinds(unittest.TestCase):
+    def _f(self, **kw):
+        f = feat(**{k: v for k, v in kw.items() if k in ("grp",)})
+        f.update(vol_med=1e4, state="momentum", vs50=0.1, vs200=0.3, d50_up=True, lower_highs=False, rsi14=60,
+                 overbought=False, recent_jump=kw.get("recent_jump", False), days_since_jump=kw.get("dsj"),
+                 jump_quiet=kw.get("jq", False))
+        return f
+
+    def test_dip_in_recent_jumper(self):
+        dy = day("2026-12-02", {"J": [100, 99.5, 98.8, 98.5, 99, 100, 101, 101, 101, 101.5, 101.5],
+                                "N": [100, 99.5, 98.8, 98.5]},
+                 {"J": self._f(recent_jump=True, dsj=2), "N": self._f()})
+        c, = I.simulate_mom(dy)
+        self.assertEqual((c["sym"], c["kind"], c["entry_hhmm"]), ("J", "dip", "09:41"))
+        self.assertGreater(c["close_net"], 0)
+        self.assertIn("after a jump day", c["reason"])
+
+    def test_stop1_and_quiet_flag(self):
+        dy = day("2026-12-02", {"Q": [100, 101, 102, 103.5, 102.3, 104, 106, 106, 106, 106, 106]},
+                 {"Q": self._f(jq=True)})
+        c, = I.simulate_mom(dy)
+        self.assertEqual(c["factors"]["jump_quiet"], 1)
+        self.assertLess(c["stop1_net"], 0)               # 102.3 ≤ entry × 0.99 at 10:30
+        self.assertGreater(c["close_net"], 0)            # the close at 106 would have paid
+        self.assertIn("quiet", c["reason"])
+
+    def test_report_groups(self):
+        c = conn()
+        dy = day("2026-12-02", {"Q": [100, 101, 102, 103.5, 104, 104, 104, 104, 104, 104, 104]}, {"Q": self._f(jq=True)})
+        I._persist_mom(c, "2026-12-02", I.simulate_mom(dy))
+        txt = "\n".join(I.mom_rows(c))
+        self.assertIn("after quiet sessions", txt)
+        self.assertIn("1% stop", txt)
+
+
+class FeaturesJumps(unittest.TestCase):
+    def test_jump_then_quiet(self):
+        tmp = tempfile.TemporaryDirectory()
+        saved = (I.BHAV_DIR, I.OUT_DIR)
+        I.BHAV_DIR, I.OUT_DIR = Path(tmp.name) / "bhav", Path(tmp.name) / "out"
+        try:
+            (I.BHAV_DIR / "2026").mkdir(parents=True)
+            import datetime as dt
+            px, d0 = 100.0, dt.date(2026, 9, 1)
+            for i in range(60):                     # flat, then a +8% jump on 5x volume, then two quiet sessions
+                prev = px
+                vol = 1000
+                if i == 57:
+                    px, vol = px * 1.08, 5000
+                elif i > 57:
+                    px, vol = px * 1.002, 900
+                day_ = d0 + dt.timedelta(days=i)
+                row = f"{day_},NSE,S,S,INE1,EQ,S LTD,{px},{px * 1.01},{px * 0.99},{px},{prev},{vol},{px * vol * 300}\n"
+                (I.BHAV_DIR / "2026" / f"{day_:%Y%m%d}.csv.gz").write_bytes(gzip.compress(
+                    ("d,exch,code,symbol,isin,series,name,open,high,low,close,prev_close,volume,turnover\n" + row).encode()))
+            c = conn()
+            c.execute("CREATE TABLE stocks (sid TEXT, nse_symbol TEXT, in_portfolio INT, in_watchlist INT, exited_on TEXT, is_sme INT)")
+            f = I.features(c, "2026-12-01")["S"]
+            self.assertEqual(f["days_since_jump"], 3)
+            self.assertTrue(f["recent_jump"])
+            self.assertTrue(f["jump_quiet"])
+            self.assertIsNotNone(f["rsi14"])
+        finally:
+            I.BHAV_DIR, I.OUT_DIR = saved
+            tmp.cleanup()
+
+
+class ReaderGuard(unittest.TestCase):
+    def test_after_hours_is_not_stored(self):
+        r = R.read_once(None, datetime(2026, 12, 2, 17, 56, tzinfo=ZoneInfo("Asia/Kolkata")))
+        self.assertEqual(r["stored"], 0)
+        self.assertIn("skipped", r)
