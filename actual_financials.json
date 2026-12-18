@@ -1,0 +1,230 @@
+{
+  "AEROFLEX": {
+    "fy26_rev": 442.0,
+    "fy26_ebitda_margin": 0.23,
+    "fy26_pat": 56.0,
+    "fy26_eps": 4.2
+  },
+  "SYRMA": {
+    "fy26_rev": 4819.0,
+    "fy26_ebitda_margin": 0.11,
+    "fy26_pat": 346.0,
+    "fy26_eps": 16.48
+  },
+  "YATHARTH": {
+    "fy26_rev": 1207.0,
+    "fy26_ebitda_margin": 0.24,
+    "fy26_pat": 170.0,
+    "fy26_eps": 18.2
+  },
+  "SHREEREF": {
+    "fy26_rev": 154.0,
+    "fy26_ebitda_margin": 0.21,
+    "fy26_pat": 22.0,
+    "fy26_eps": 6.04
+  },
+  "YASHO": {
+    "fy26_rev": 830.0,
+    "fy26_ebitda_margin": 0.17,
+    "fy26_pat": 25.0,
+    "fy26_eps": 20.95
+  },
+  "APEX": {
+    "fy26_rev": 931.0,
+    "fy26_ebitda_margin": 0.06,
+    "fy26_pat": 39.0,
+    "fy26_eps": 12.43
+  },
+  "XPROINDIA": {
+    "fy26_rev": 505.0,
+    "fy26_ebitda_margin": 0.06,
+    "fy26_pat": 20.0,
+    "fy26_eps": 8.19
+  },
+  "BETA": {
+    "fy26_rev": 385.0,
+    "fy26_ebitda_margin": 0.2,
+    "fy26_pat": 41.0,
+    "fy26_eps": 40.92
+  },
+  "NUVAMA": {
+    "fy26_rev": 4631.0,
+    "fy26_ebitda_margin": 0.53,
+    "fy26_pat": 1040.0,
+    "fy26_eps": 57.19
+  },
+  "HFCL": {
+    "fy26_rev": 4949.0,
+    "fy26_ebitda_margin": 0.15,
+    "fy26_pat": 329.0,
+    "fy26_eps": 2.04
+  },
+  "ADVAIT": {
+    "fy26_rev": 715.0,
+    "fy26_ebitda_margin": 0.12,
+    "fy26_pat": 55.0,
+    "fy26_eps": 47.26
+  },
+  "ICIL": {
+    "fy26_rev": 4141.0,
+    "fy26_ebitda_margin": 0.09,
+    "fy26_pat": 127.0,
+    "fy26_eps": 6.4
+  },
+  "WPIL": {
+    "fy26_rev": 1855.0,
+    "fy26_ebitda_margin": 0.17,
+    "fy26_pat": 200.0,
+    "fy26_eps": 16.19
+  },
+  "GREAVESCOT": {
+    "fy26_rev": 3437.0,
+    "fy26_ebitda_margin": 0.07,
+    "fy26_pat": 35.0,
+    "fy26_eps": 4.6
+  },
+  "MANINDS": {
+    "fy26_rev": 3564.0,
+    "fy26_ebitda_margin": 0.12,
+    "fy26_pat": 170.0,
+    "fy26_eps": 22.73
+  },
+  "INDOSMC": {
+    "fy26_rev": 310.0,
+    "fy26_ebitda_margin": 0.15,
+    "fy26_pat": 32.0,
+    "fy26_eps": 14.17
+  },
+  "TANFACIND": {
+    "fy26_rev": 711.0,
+    "fy26_ebitda_margin": 0.16,
+    "fy26_pat": 70.0,
+    "fy26_eps": 35.16
+  },
+  "DEEPAKFERT": {
+    "fy26_rev": 11506.0,
+    "fy26_ebitda_margin": 0.15,
+    "fy26_pat": 739.0,
+    "fy26_eps": 58.4
+  },
+  "STARHEALTH": {
+    "fy26_rev": 17825.0,
+    "fy26_ebitda_margin": 0.04,
+    "fy26_pat": 557.0,
+    "fy26_eps": 9.47
+  },
+  "MBEL": {
+    "fy26_rev": 1260.0,
+    "fy26_ebitda_margin": 0.11,
+    "fy26_pat": 93.0,
+    "fy26_eps": 16.21
+  },
+  "BPLPHARMA": {
+    "fy26_rev": 345.0,
+    "fy26_ebitda_margin": 0.05,
+    "fy26_pat": -27.0,
+    "fy26_eps": -11.88
+  },
+  "VAIBHAVGBL": {
+    "fy26_rev": 3692.0,
+    "fy26_ebitda_margin": 0.1,
+    "fy26_pat": 266.0,
+    "fy26_eps": 15.93
+  },
+  "VIKRAN": {
+    "fy26_rev": 1249.0,
+    "fy26_ebitda_margin": 0.14,
+    "fy26_pat": 92.0,
+    "fy26_eps": 3.56
+  },
+  "FCL": {
+    "fy26_rev": 772.0,
+    "fy26_ebitda_margin": 0.17,
+    "fy26_pat": 125.0,
+    "fy26_eps": 0.93
+  },
+  "COSMICCRF": {
+    "fy26_rev": 717.0,
+    "fy26_ebitda_margin": 0.11,
+    "fy26_pat": 51.0,
+    "fy26_eps": 54.92
+  },
+  "SHAILY": {
+    "fy26_rev": 991.0,
+    "fy26_ebitda_margin": 0.28,
+    "fy26_pat": 170.0,
+    "fy26_eps": 36.97
+  },
+  "SUDEEPPHRM": {
+    "fy26_rev": 642.0,
+    "fy26_ebitda_margin": 0.35,
+    "fy26_pat": 174.0,
+    "fy26_eps": 15.31
+  },
+  "HSCL": {
+    "fy26_rev": 4661.0,
+    "fy26_ebitda_margin": 0.21,
+    "fy26_pat": 755.0,
+    "fy26_eps": 14.89
+  },
+  "DEEPINDS": {
+    "fy26_rev": 891.0,
+    "fy26_ebitda_margin": 0.4,
+    "fy26_pat": 197.0,
+    "fy26_eps": 28.12
+  },
+  "DHABRIYA": {
+    "fy26_rev": 264.0,
+    "fy26_ebitda_margin": 0.21,
+    "fy26_pat": 30.0,
+    "fy26_eps": 27.85
+  },
+  "KRN": {
+    "fy26_rev": 600.0,
+    "fy26_ebitda_margin": 0.19,
+    "fy26_pat": 76.0,
+    "fy26_eps": 12.3
+  },
+  "GAUDIUMIVF": {
+    "fy26_rev": 104.0,
+    "fy26_ebitda_margin": 0.36,
+    "fy26_pat": 24.0,
+    "fy26_eps": 3.36
+  },
+  "CARYSIL": {
+    "fy26_rev": 924.0,
+    "fy26_ebitda_margin": 0.19,
+    "fy26_pat": 99.0,
+    "fy26_eps": 34.52
+  },
+  "STOVEKRAFT": {
+    "fy26_rev": 1607.0,
+    "fy26_ebitda_margin": 0.1,
+    "fy26_pat": 42.0,
+    "fy26_eps": 12.68
+  },
+  "HCC": {
+    "fy26_rev": 3970.0,
+    "fy26_ebitda_margin": 0.14,
+    "fy26_pat": 166.0,
+    "fy26_eps": 0.63
+  },
+  "CAPACITE": {
+    "fy26_rev": 2623.0,
+    "fy26_ebitda_margin": 0.16,
+    "fy26_pat": 193.0,
+    "fy26_eps": 22.64
+  },
+  "SGFIN": {
+    "fy26_rev": null,
+    "fy26_ebitda_margin": null,
+    "fy26_pat": 128.0,
+    "fy26_eps": 19.56
+  },
+  "GANESHCP": {
+    "fy26_rev": 871.0,
+    "fy26_ebitda_margin": 0.1,
+    "fy26_pat": 42.0,
+    "fy26_eps": 10.49
+  }
+}

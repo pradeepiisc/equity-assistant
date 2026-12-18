@@ -1,0 +1,448 @@
+[
+  {
+    "symbol": "APEX",
+    "current_price": 397.35,
+    "fy26_rev": 931.0,
+    "fy26_ebitda_margin": 0.15,
+    "fy26_pat_margin": 0.09,
+    "growth_guidance_fy27": 0.14,
+    "growth_guidance_long": 0.12000000000000001,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance.",
+      "Export market penetration contributing to top-line."
+    ]
+  },
+  {
+    "symbol": "XPROINDIA",
+    "current_price": 1446.5,
+    "fy26_rev": 134.37,
+    "fy26_ebitda_margin": 0.05,
+    "fy26_pat_margin": 0.03,
+    "growth_guidance_fy27": 0.05,
+    "growth_guidance_long": 0.1,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance.",
+      "Export market penetration contributing to top-line."
+    ]
+  },
+  {
+    "symbol": "BETA",
+    "current_price": 2153.4,
+    "fy26_rev": 368.0,
+    "fy26_ebitda_margin": 0.21100000000000002,
+    "fy26_pat_margin": 0.12660000000000002,
+    "growth_guidance_fy27": 0.2,
+    "growth_guidance_long": 0.18000000000000002,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance.",
+      "Export market penetration contributing to top-line."
+    ]
+  },
+  {
+    "symbol": "NUVAMA",
+    "current_price": 1869.4,
+    "fy26_rev": 150.0,
+    "fy26_ebitda_margin": 0.15,
+    "fy26_pat_margin": 0.09,
+    "growth_guidance_fy27": 0.2,
+    "growth_guidance_long": 0.18000000000000002,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance."
+    ]
+  },
+  {
+    "symbol": "HFCL",
+    "current_price": 224.95,
+    "fy26_rev": 400.0,
+    "fy26_ebitda_margin": 0.2,
+    "fy26_pat_margin": 0.12,
+    "growth_guidance_fy27": 0.2,
+    "growth_guidance_long": 0.18000000000000002,
+    "margin_expansion": 0.01,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance.",
+      "Export market penetration contributing to top-line."
+    ]
+  },
+  {
+    "symbol": "ADVAIT",
+    "current_price": 2179.7,
+    "fy26_rev": 228.0,
+    "fy26_ebitda_margin": 0.1261,
+    "fy26_pat_margin": 0.0836,
+    "growth_guidance_fy27": 0.4,
+    "growth_guidance_long": 0.38,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance."
+    ]
+  },
+  {
+    "symbol": "ICIL",
+    "current_price": 431.7,
+    "fy26_rev": 792.0,
+    "fy26_ebitda_margin": 0.15,
+    "fy26_pat_margin": 0.09,
+    "growth_guidance_fy27": 0.2,
+    "growth_guidance_long": 0.18000000000000002,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance."
+    ]
+  },
+  {
+    "symbol": "WPIL",
+    "current_price": 483,
+    "fy26_rev": 511.0,
+    "fy26_ebitda_margin": 0.1716,
+    "fy26_pat_margin": 0.0911,
+    "growth_guidance_fy27": 0.15,
+    "growth_guidance_long": 0.13,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance."
+    ]
+  },
+  {
+    "symbol": "GREAVESCOT",
+    "current_price": 224.16,
+    "fy26_rev": 500.0,
+    "fy26_ebitda_margin": 0.15,
+    "fy26_pat_margin": 0.09,
+    "growth_guidance_fy27": 0.18,
+    "growth_guidance_long": 0.16,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance.",
+      "Export market penetration contributing to top-line."
+    ]
+  },
+  {
+    "symbol": "MANINDS",
+    "current_price": 571.85,
+    "fy26_rev": 500.0,
+    "fy26_ebitda_margin": 0.25,
+    "fy26_pat_margin": 0.15,
+    "growth_guidance_fy27": 0.15,
+    "growth_guidance_long": 0.13,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance."
+    ]
+  },
+  {
+    "symbol": "INDOSMC",
+    "current_price": 425.9,
+    "fy26_rev": 450.0,
+    "fy26_ebitda_margin": 0.11,
+    "fy26_pat_margin": 0.066,
+    "growth_guidance_fy27": 0.15,
+    "growth_guidance_long": 0.13,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance.",
+      "Ongoing capacity expansion (capex) to support volume growth."
+    ]
+  },
+  {
+    "symbol": "TANFACIND",
+    "current_price": 2357.75,
+    "fy26_rev": 148.0,
+    "fy26_ebitda_margin": 0.15,
+    "fy26_pat_margin": 0.09,
+    "growth_guidance_fy27": 0.05,
+    "growth_guidance_long": 0.1,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance."
+    ]
+  },
+  {
+    "symbol": "DEEPAKFERT",
+    "current_price": 1611,
+    "fy26_rev": 354.0,
+    "fy26_ebitda_margin": 0.18,
+    "fy26_pat_margin": 0.108,
+    "growth_guidance_fy27": 0.12,
+    "growth_guidance_long": 0.1,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance.",
+      "Ongoing capacity expansion (capex) to support volume growth."
+    ]
+  },
+  {
+    "symbol": "STARHEALTH",
+    "current_price": 581.35,
+    "fy26_rev": 500.0,
+    "fy26_ebitda_margin": 0.15,
+    "fy26_pat_margin": 0.09,
+    "growth_guidance_fy27": 0.15,
+    "growth_guidance_long": 0.13,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance."
+    ]
+  },
+  {
+    "symbol": "MBEL",
+    "current_price": 332,
+    "fy26_rev": 363.7,
+    "fy26_ebitda_margin": 0.15,
+    "fy26_pat_margin": 0.09,
+    "growth_guidance_fy27": 0.27,
+    "growth_guidance_long": 0.25,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance.",
+      "Ongoing capacity expansion (capex) to support volume growth.",
+      "Export market penetration contributing to top-line."
+    ]
+  },
+  {
+    "symbol": "BPLPHARMA",
+    "current_price": 1399.8,
+    "fy26_rev": 345.4,
+    "fy26_ebitda_margin": 0.068,
+    "fy26_pat_margin": 0.0408,
+    "growth_guidance_fy27": 0.2,
+    "growth_guidance_long": 0.18000000000000002,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance.",
+      "Ongoing capacity expansion (capex) to support volume growth."
+    ]
+  },
+  {
+    "symbol": "VAIBHAVGBL",
+    "current_price": 234.47,
+    "fy26_rev": 935.0,
+    "fy26_ebitda_margin": 0.10800000000000001,
+    "fy26_pat_margin": 0.06480000000000001,
+    "growth_guidance_fy27": 0.09,
+    "growth_guidance_long": 0.1,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance."
+    ]
+  },
+  {
+    "symbol": "VIKRAN",
+    "current_price": 76.43,
+    "fy26_rev": 500.0,
+    "fy26_ebitda_margin": 0.15,
+    "fy26_pat_margin": 0.09,
+    "growth_guidance_fy27": 0.2,
+    "growth_guidance_long": 0.18000000000000002,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance."
+    ]
+  },
+  {
+    "symbol": "FCL",
+    "current_price": 37.41,
+    "fy26_rev": 314.0,
+    "fy26_ebitda_margin": 0.18,
+    "fy26_pat_margin": 0.108,
+    "growth_guidance_fy27": 0.15,
+    "growth_guidance_long": 0.13,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance.",
+      "Export market penetration contributing to top-line."
+    ]
+  },
+  {
+    "symbol": "COSMICCRF",
+    "current_price": 1179,
+    "fy26_rev": 500.0,
+    "fy26_ebitda_margin": 0.15,
+    "fy26_pat_margin": 0.09,
+    "growth_guidance_fy27": 0.15,
+    "growth_guidance_long": 0.13,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance.",
+      "Ongoing capacity expansion (capex) to support volume growth."
+    ]
+  },
+  {
+    "symbol": "SHAILY",
+    "current_price": 2860.95,
+    "fy26_rev": 393.0,
+    "fy26_ebitda_margin": 0.293,
+    "fy26_pat_margin": 0.17,
+    "growth_guidance_fy27": 0.15,
+    "growth_guidance_long": 0.13,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance.",
+      "Export market penetration contributing to top-line."
+    ]
+  },
+  {
+    "symbol": "SUDEEPPHRM",
+    "current_price": 820.95,
+    "fy26_rev": 172.0,
+    "fy26_ebitda_margin": 0.34,
+    "fy26_pat_margin": 0.20400000000000001,
+    "growth_guidance_fy27": 0.1,
+    "growth_guidance_long": 0.1,
+    "margin_expansion": 0.01,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance."
+    ]
+  },
+  {
+    "symbol": "HSCL",
+    "current_price": 685.1,
+    "fy26_rev": 500.0,
+    "fy26_ebitda_margin": 0.15,
+    "fy26_pat_margin": 0.09,
+    "growth_guidance_fy27": 0.15,
+    "growth_guidance_long": 0.13,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance."
+    ]
+  },
+  {
+    "symbol": "DEEPINDS",
+    "current_price": 456.4,
+    "fy26_rev": 270.0,
+    "fy26_ebitda_margin": 0.15,
+    "fy26_pat_margin": 0.09,
+    "growth_guidance_fy27": 0.2,
+    "growth_guidance_long": 0.18000000000000002,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance."
+    ]
+  },
+  {
+    "symbol": "DHABRIYA",
+    "current_price": 400,
+    "fy26_rev": 264.0,
+    "fy26_ebitda_margin": 0.16,
+    "fy26_pat_margin": 0.077,
+    "growth_guidance_fy27": 0.13,
+    "growth_guidance_long": 0.11,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance.",
+      "Ongoing capacity expansion (capex) to support volume growth."
+    ]
+  },
+  {
+    "symbol": "KRN",
+    "current_price": 1230.5,
+    "fy26_rev": 609.81,
+    "fy26_ebitda_margin": 0.5,
+    "fy26_pat_margin": 0.3,
+    "growth_guidance_fy27": 0.2,
+    "growth_guidance_long": 0.18000000000000002,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance."
+    ]
+  },
+  {
+    "symbol": "GAUDIUMIVF",
+    "current_price": 122.85,
+    "fy26_rev": 30.35,
+    "fy26_ebitda_margin": 0.401,
+    "fy26_pat_margin": 0.2754,
+    "growth_guidance_fy27": 0.1274,
+    "growth_guidance_long": 0.10740000000000001,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance.",
+      "Ongoing capacity expansion (capex) to support volume growth."
+    ]
+  },
+  {
+    "symbol": "CARYSIL",
+    "current_price": 1146.8,
+    "fy26_rev": 500.0,
+    "fy26_ebitda_margin": 0.14,
+    "fy26_pat_margin": 0.14,
+    "growth_guidance_fy27": 0.14,
+    "growth_guidance_long": 0.12000000000000001,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance."
+    ]
+  },
+  {
+    "symbol": "STOVEKRAFT",
+    "current_price": 778.7,
+    "fy26_rev": 414.5,
+    "fy26_ebitda_margin": 0.095,
+    "fy26_pat_margin": 0.056999999999999995,
+    "growth_guidance_fy27": 0.2,
+    "growth_guidance_long": 0.18000000000000002,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance.",
+      "Export market penetration contributing to top-line."
+    ]
+  },
+  {
+    "symbol": "HCC",
+    "current_price": 24.6,
+    "fy26_rev": 500.0,
+    "fy26_ebitda_margin": 0.182,
+    "fy26_pat_margin": 0.10919999999999999,
+    "growth_guidance_fy27": 0.1721,
+    "growth_guidance_long": 0.1521,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance.",
+      "Ongoing capacity expansion (capex) to support volume growth."
+    ]
+  },
+  {
+    "symbol": "CAPACITE",
+    "current_price": 250.1,
+    "fy26_rev": 712.0,
+    "fy26_ebitda_margin": 0.153,
+    "fy26_pat_margin": 0.062,
+    "growth_guidance_fy27": 0.15,
+    "growth_guidance_long": 0.13,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance."
+    ]
+  },
+  {
+    "symbol": "SGFIN",
+    "current_price": 676.75,
+    "fy26_rev": 334.0,
+    "fy26_ebitda_margin": 0.15,
+    "fy26_pat_margin": 0.09,
+    "growth_guidance_fy27": 0.15,
+    "growth_guidance_long": 0.13,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance."
+    ]
+  },
+  {
+    "symbol": "GANESHCP",
+    "current_price": 195.66,
+    "fy26_rev": 500.0,
+    "fy26_ebitda_margin": 0.15,
+    "fy26_pat_margin": 0.09,
+    "growth_guidance_fy27": 0.15,
+    "growth_guidance_long": 0.13,
+    "margin_expansion": 0.005,
+    "key_drivers": [
+      "Consistent revenue scaling based on guidance."
+    ]
+  }
+]
