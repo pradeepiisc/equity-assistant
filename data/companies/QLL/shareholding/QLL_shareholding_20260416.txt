@@ -1,0 +1,56 @@
+# Shareholding Pattern — Qualitek Labs Ltd (QLL)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2024, Sep 2024, Mar 2025, Sep 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2024 | Sep 2024 | Mar 2025 | Sep 2025 |
+|---|---|---|---|---|
+| Promoters+ | 73.35% | 73.35% | 54.19% | 54.19% |
+| FIIs+ | 0.00% | 0.00% | 1.77% | 1.77% |
+| DIIs+ | 0.00% | 0.02% | 0.26% | 0.15% |
+| Public+ | 26.65% | 26.62% | 43.79% | 43.90% |
+| No. of Shareholders | 646 | 632 | 750 | 873 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Sep 2025*
+
+- **Promoters+**: 54.19%
+- **FIIs+**: 1.77%
+- **DIIs+**: 0.15%
+- **Public+**: 43.90%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Mar 2025 | Sep 2025 | Trend |
+|---|---|---|---|
+| Ark Global Emerging Companies, Lp | 1.31% | 1.31% | → |
+
+### Public Anchor Investors
+| Investor | Mar 2025 | Sep 2025 | Trend |
+|---|---|---|---|
+| Madhulika Agarwal | —% | 5.07% | — |
+| Ashish Kacholia | 5.07% | 5.07% | → |
+| Sgi Developers Llp | 3.55% | 3.55% | → |
+| Brick Eagle Group Private Limited | 2.75% | 2.75% | → |
+| Mukesh Sharma | —% | 1.63% | — |
+| Padmawati Realcon Private Limited | 1.39% | 1.18% | ⬇ |
+| Xtended Business Reporting | —% | 1.03% | — |
+| Capri Global Holdings Private Limited | 1.01% | 1.01% | → |
+
+### Promoters (Individual)
+| Investor | Mar 2025 | Sep 2025 | Trend |
+|---|---|---|---|
+| Tic Services Private Limited | 54.19% | 54.19% | → |
+| Anju Agarwal | 0.00% | 0.00% | → |
+| Alok Kumar Agarwal | 0.00% | 0.00% | → |
+| Antaryami Nayak | 0.00% | 0.00% | → |
+| Kamal Grover | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Ashish Kacholia** — latest: 5.07%  prev: 5.07%  trend: STABLE

@@ -1,0 +1,26 @@
+{
+  "quarters": [
+    "Q3 FY26"
+  ],
+  "metrics": {
+    "Average Daily Rate (ADR/ARR) INR": {
+      "Q3 FY26": "INR 3,276"
+    },
+    "Average Occupancy Rate %": {
+      "Q3 FY26": "73%"
+    },
+    "Owned Keys Count": {
+      "Q3 FY26": null
+    },
+    "Number of Operational Hotels Count": {
+      "Q3 FY26": "97 hotels"
+    },
+    "Number of Operational Keys Count": {
+      "Q3 FY26": "4,517 keys"
+    },
+    "Pre-opening Pipeline Keys Count": {
+      "Q3 FY26": "901 keys"
+    }
+  },
+  "extraction_notes": "Only Q3 FY26 transcript provided. Metrics are portfolio-level figures explicitly stated by management. Owned keys count was not disclosed separately. ARR was stated as approximately INR 3,276 and treated as ADR/ARR."
+}

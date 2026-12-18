@@ -1,0 +1,36 @@
+{
+  "quarters": [
+    "Q2 FY26"
+  ],
+  "metrics": {
+    "Employee Count (Permanent)": {
+      "Q2 FY26": null
+    },
+    "Percentage of Repeat Customers": {
+      "Q2 FY26": null
+    },
+    "xx.xx": {
+      "Q2 FY26": null
+    },
+    "Number of Unique Customers": {
+      "Q2 FY26": "100+ customers"
+    },
+    "Working Capital Days": {
+      "Q2 FY26": null
+    },
+    "Strategic Revenue Target FY2030": {
+      "Q2 FY26": "Rs. 250 crore"
+    }
+  },
+  "sources": {
+    "Number of Unique Customers|Q2 FY26": {
+      "file": "CHEMTECH_PPT_Nov2025Transcript.pdf",
+      "excerpt": "Chemtech: Mission-Critical Valve Solutions for Over Two Decades\nCustomers Products Industries\n01 100+ 27 6"
+    },
+    "Strategic Revenue Target FY2030|Q2 FY26": {
+      "file": "CHEMTECH_PPT_Nov2025Transcript.pdf",
+      "excerpt": "To achieve Rs. 250 crore in revenue by FY 2030 by building stronger engineering capabilities, developing advanced valve solutions, and securing a larger role in mission-critical industrial projects"
+    }
+  },
+  "extraction_notes": "Only one document (Q2 & H1 FY26 investor presentation) was provided. Several requested metrics—including employee count, repeat customer percentage, working capital days, and the placeholder metric 'xx.xx'—were not explicitly disclosed in the presentation and are therefore reported as null. Customer count is inferred from a summary slide listing '100+' customers."
+}

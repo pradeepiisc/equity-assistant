@@ -1,0 +1,139 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25",
+    "Q2 FY25",
+    "Q1 FY25",
+    "Q4 FY24",
+    "Q3 FY24"
+  ],
+  "metrics": {
+    "Assets Under Management (AUM) INR Cr": {
+      "Q3 FY26": "INR 15,000+ Cr",
+      "Q2 FY26": "INR 12,226 Cr",
+      "Q1 FY26": "INR 12,081 Cr",
+      "Q4 FY25": "INR 12,003 Cr",
+      "Q3 FY25": "INR 11,067 Cr",
+      "Q2 FY25": "INR 10,157 Cr",
+      "Q1 FY25": "null",
+      "Q4 FY24": "INR 9,050 Cr",
+      "Q3 FY24": "INR 8,364 Cr"
+    },
+    "Gross NPA (%)": {
+      "Q3 FY26": "null",
+      "Q2 FY26": "2.4%",
+      "Q1 FY26": "2.5%",
+      "Q4 FY25": "2.3%",
+      "Q3 FY25": "2.1%",
+      "Q2 FY25": "2.1%",
+      "Q1 FY25": "null",
+      "Q4 FY24": "2.0%",
+      "Q3 FY24": "2.0%"
+    },
+    "Number of Branches": {
+      "Q3 FY26": "300+ branches",
+      "Q2 FY26": "303 branches",
+      "Q1 FY26": "286 branches",
+      "Q4 FY25": "235 branches",
+      "Q3 FY25": "224 branches",
+      "Q2 FY25": "210 branches",
+      "Q1 FY25": "null",
+      "Q4 FY24": "127 branches",
+      "Q3 FY24": "null"
+    },
+    "Net Loan Origination / Disbursements INR Cr": {
+      "Q3 FY26": "null",
+      "Q2 FY26": "INR 1,789 Cr",
+      "Q1 FY26": "INR 1,599 Cr",
+      "Q4 FY25": "INR 2,436 Cr",
+      "Q3 FY25": "INR 2,098 Cr",
+      "Q2 FY25": "INR 1,971 Cr",
+      "Q1 FY25": "INR 1,146 Cr",
+      "Q4 FY24": "INR 1,554 Cr",
+      "Q3 FY24": "INR 1,552 Cr"
+    },
+    "Cost of Borrowings (%)": {
+      "Q3 FY26": "null",
+      "Q2 FY26": "10.37%",
+      "Q1 FY26": "null",
+      "Q4 FY25": "10.61%",
+      "Q3 FY25": "10.68%",
+      "Q2 FY25": "10.75%",
+      "Q1 FY25": "null",
+      "Q4 FY24": "null",
+      "Q3 FY24": "null"
+    },
+    "Portfolio Yield (%)": {
+      "Q3 FY26": "null",
+      "Q2 FY26": "17.6%",
+      "Q1 FY26": "null",
+      "Q4 FY25": "17.3%",
+      "Q3 FY25": "16.7%",
+      "Q2 FY25": "16.7%",
+      "Q1 FY25": "null",
+      "Q4 FY24": "null",
+      "Q3 FY24": "null"
+    },
+    "x.xx": {
+      "Q3 FY26": "null",
+      "Q2 FY26": "null",
+      "Q1 FY26": "null",
+      "Q4 FY25": "null",
+      "Q3 FY25": "null",
+      "Q2 FY25": "null",
+      "Q1 FY25": "null",
+      "Q4 FY24": "null",
+      "Q3 FY24": "null"
+    }
+  },
+  "sources": {
+    "Assets Under Management (AUM) INR Cr|Q2 FY26": {
+      "file": "UGROCAP_Transcript_Nov2025AISummary.pdf",
+      "excerpt": "As of September 30, 2025, our asset under management stood at INR12,226 crores, up 20% year-on-year."
+    },
+    "Assets Under Management (AUM) INR Cr|Q1 FY26": {
+      "file": "UGROCAP_Transcript_Aug2025AISummary.pdf",
+      "excerpt": "Now on business update, our AUM closed at Rs. 12,081 crores, up 31% year-on-year."
+    },
+    "Assets Under Management (AUM) INR Cr|Q4 FY25": {
+      "file": "UGROCAP_Transcript_May2025AISummary.pdf",
+      "excerpt": "As of March 2025, our total Asset under Management stood at INR 12,003 Crores, up 33% year-on-year."
+    },
+    "Assets Under Management (AUM) INR Cr|Q3 FY25": {
+      "file": "UGROCAP_Transcript_Jan2025AISummary.pdf",
+      "excerpt": "We are proud to share that UGRO Capital's Asset under management reached a record INR 11,067 Crores."
+    },
+    "Assets Under Management (AUM) INR Cr|Q2 FY25": {
+      "file": "UGROCAP_PPT_Oct2024Transcript.pdf",
+      "excerpt": "AUM increased to INR 10,157 Cr as on Sep’24 compared to INR 9,218 Cr as of Jun’24."
+    },
+    "Gross NPA (%)|Q2 FY26": {
+      "file": "UGROCAP_Transcript_Nov2025AISummary.pdf",
+      "excerpt": "Asset quality remained stable with GNPA at 2.4% and NNPA at 1.5%."
+    },
+    "Gross NPA (%)|Q4 FY25": {
+      "file": "UGROCAP_Transcript_May2025AISummary.pdf",
+      "excerpt": "Despite rapid growth, we maintained stable asset quality, GNPA at 2.3%, NNPA at 1.6%."
+    },
+    "Number of Branches|Q2 FY26": {
+      "file": "UGROCAP_Transcript_Nov2025AISummary.pdf",
+      "excerpt": "We added 90 branches in first half of FY26 and now have 303 branches across 13 states."
+    },
+    "Net Loan Origination / Disbursements INR Cr|Q2 FY26": {
+      "file": "UGROCAP_Transcript_Nov2025AISummary.pdf",
+      "excerpt": "Our calibrated disbursals ... recorded at INR1,789 crores in Q2."
+    },
+    "Cost of Borrowings (%)|Q2 FY26": {
+      "file": "UGROCAP_Transcript_Nov2025AISummary.pdf",
+      "excerpt": "The cost of borrowing has improved to 10.37%, down 38 bps year-on-year."
+    },
+    "Portfolio Yield (%)|Q2 FY26": {
+      "file": "UGROCAP_PPT_Nov2025Transcript.pdf",
+      "excerpt": "Portfolio yield As of Sep’25: 17.6%."
+    }
+  },
+  "extraction_notes": "Some quarters (Q1 FY25, older FY24 quarters) did not explicitly disclose all requested metrics in the provided transcripts. The metric 'x.xx' was not defined in any document and is therefore null across all periods."
+}

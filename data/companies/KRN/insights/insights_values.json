@@ -1,0 +1,77 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25",
+    "Q2 FY25"
+  ],
+  "metrics": {
+    "Total Annual Installed Production Capacity Units": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "6 million units annually (post-expansion target mentioned in FY25 investor presentation)",
+      "Q3 FY25": null,
+      "Q2 FY25": "over 1 billion units annually"
+    },
+    "Number of Customers Served Number": {
+      "Q3 FY26": "40+ new customers added from new facility",
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Number of Export Countries Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Capacity Utilization - Evaporator & Condenser Coils %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Capacity Utilization - Sheet Metal Parts %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Number of Domestic States Presence Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Capacity Utilization - Headers/ Copper Parts %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Top 10 Customers Revenue Concentration %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    }
+  },
+  "extraction_notes": "Most operational metrics such as detailed capacity utilization by product, export country count, domestic state presence, and customer concentration were not explicitly disclosed in the transcripts. Production capacity was stated only in Q2 FY25 (over 1 billion units annually) and as a future/post-expansion target in FY25 presentations (6 million units annually). Customer count was only mentioned in Q3 FY26 as incremental new customers."
+}

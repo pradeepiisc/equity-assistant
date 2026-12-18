@@ -1,0 +1,57 @@
+# Shareholding Pattern — Bharat Parenterals Ltd (BPLPHARMA)
+*Fetched: 03 Dec 2026 | Source: Screener.in*
+
+## Quarters Covered
+Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026, Jun 2026, Sep 2026
+
+## Full Shareholding Table
+
+| Category | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Jun 2026 | Sep 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 73.84% | 73.27% | 73.27% | 65.35% | 67.20% | 67.20% | 67.19% | 67.19% | 67.19% | 67.17% | 67.20% | 67.20% |
+| FIIs+ | 0.00% | 0.00% | 0.00% | 0.08% | 0.11% | 0.11% | 0.11% | 0.11% | 0.11% | 0.11% | 0.11% | 0.11% |
+| DIIs+ | 0.01% | 0.01% | 0.01% | 0.57% | 0.54% | 0.54% | 0.54% | 0.54% | 0.54% | 1.07% | 1.38% | 1.29% |
+| Public+ | 26.15% | 26.72% | 26.72% | 33.98% | 32.16% | 32.15% | 32.16% | 32.16% | 32.17% | 31.65% | 31.31% | 31.40% |
+| No. of Shareholders | 2,397 | 2,497 | 2,708 | 2,748 | 3,116 | 3,177 | 3,231 | 3,205 | 3,172 | 3,095 | 3,059 | 3,709 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Sep 2026*
+
+- **Promoters+**: 67.20%
+- **FIIs+**: 0.11%
+- **DIIs+**: 1.29%
+- **Public+**: 31.40%
+
+## Individual Holder Detail
+
+### Public Anchor Investors
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Asoj Soft Caps Pvt Ltd (Anchor) | 4.94% | 4.94% | → |
+| Madhulika Agarwal | 1.87% | 1.87% | → |
+| Ashish Kacholia | 1.87% | 1.87% | → |
+| Sohini Girish Patel | 1.41% | 1.41% | → |
+| Manohar Devabhaktuni | 1.37% | 1.37% | → |
+| Neo Apex Share Broking Services Llp | —% | —% | — |
+| Rajasthan Global Securities Private Limi | 1.08% | —% | — |
+| Setu Securities Private Limited | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Desai Shares And Stock Private Limited | 39.67% | 39.67% | → |
+| Himaben Bharatbhai Desai | 13.97% | 13.97% | → |
+| Bharatkumar Rameshchandra Desai | 10.76% | 10.76% | → |
+| Bhahim Bharatkumar Desai | 1.29% | 1.30% | → |
+| Nikita Bhahim Desai | 1.22% | 1.22% | → |
+| Varenyam Healthcare Private Limited | 0.24% | 0.24% | → |
+| Shailesh Govindlal Desai | 0.04% | 0.04% | → |
+| Lataben Shaileshkumar Parikh | 0.01% | 0.01% | → |
+| Pooja P Shah | 0.01% | 0.01% | → |
+| Bharat Rameshbhai Desai | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- → **Ashish Kacholia** — latest: 1.87  prev: 1.87  trend: STABLE
+- ? **Setu Securities Private Limited** — latest:   prev:   trend: UNKNOWN

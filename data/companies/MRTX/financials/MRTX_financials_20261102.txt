@@ -1,0 +1,87 @@
+## Key Ratios (Current)
+
+Market Cap  ₹ 675 Cr.  675
+Current Price  ₹ 386  386
+High / Low  ₹ 506 / 283  506  283
+Stock P/E  41.9  41.9
+Book Value  ₹  
+Dividend Yield  0.00 %  0.00
+ROCE  41.1 %  41.1
+ROE  46.0 %  46.0
+Face Value  ₹ 10.0  10.0
+
+---
+
+## Annual Profit & Loss
+
+ | Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025 | Mar 2026
+Sales + | 16 | 53 | 86 | 114 | 156
+Expenses + | 15 | 51 | 79 | 98 | 129
+Operating Profit | 2 | 2 | 7 | 15 | 27
+OPM % | 9% | 3.6% | 8% | 13% | 17%
+Other Income + | 0 | 0 | 0 | 0 | 0
+Interest | 1 | 1 | 2 | 3 | 4
+Depreciation | 0 | 0 | 0 | 0 | 0
+Profit before tax | 0 | 0 | 4 | 12 | 23
+Tax % | 5% | 39% | 29% | 30% | 30%
+Net Profit + | 0 | 0 | 3 | 9 | 16
+EPS in Rs | 0.18 | 0.27 | 2.70 | 7.94 | 12.59
+Dividend Payout % | 0% | 0% | 0% | 0% | 0%
+
+---
+
+## Quarterly Results
+
+ | Sep 2025
+Sales + | 56
+Expenses + | 48
+Operating Profit | 8
+OPM % | 15%
+Other Income + | 0
+Interest | 2
+Depreciation | 0
+Profit before tax | 5
+Tax % | 30%
+Net Profit + | 4
+EPS in Rs | 3.24
+Raw PDF | 
+
+---
+
+## Balance Sheet
+
+ | Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025 | Mar 2026
+Equity Capital | 1 | 1 | 1 | 1 | 13
+Reserves | 4 | 4 | 7 | 15 | 40
+Borrowings + | 9 | 14 | 16 | 19 | 43
+Other Liabilities + | 11 | 24 | 44 | 39 | 58
+Total Liabilities | 25 | 44 | 68 | 74 | 154
+Fixed Assets + | 2 | 5 | 4 | 4 | 6
+CWIP | 0 | 0 | 0 | 0 | 0
+Investments | 0 | 0 | 0 | 0 | 0
+Other Assets + | 23 | 39 | 64 | 70 | 148
+Total Assets | 25 | 44 | 68 | 74 | 154
+
+---
+
+## Cash Flow Statement
+
+ | Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025 | Mar 2026
+Cash from Operating Activity + |  | -1 | 5 | -7 | -23
+Cash from Investing Activity + |  | -3 | -2 | 4 | -3
+Cash from Financing Activity + |  | 4 | 0 | 1 | 41
+Net Cash Flow |  | 0 | 3 | -1 | 15
+Free Cash Flow |  | -4 | 2 | -7 | -26
+CFO/EBITDA Share of operating profit converting into cash: CFO (before tax) / Operating Profit |  | -39% | 74% | -36% | -72%
+
+---
+
+## Historical Key Ratios
+
+ | Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025 | Mar 2026
+Debtor Days | 233 | 161 | 48 | 65 | 86
+Inventory Days | 304 | 76 | 163 | 156 | 213
+Days Payable | 295 | 159 | 192 | 58 | 73
+Cash Conversion Cycle | 242 | 78 | 19 | 164 | 226
+Working Capital Days | 154 | 51 | 9 | 51 | 64
+ROCE % |  | 10% | 30% | 51% | 41%

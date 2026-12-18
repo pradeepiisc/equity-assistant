@@ -1,0 +1,75 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26"
+  ],
+  "metrics": {
+    "Installed Capacity - Specialty Cables MTPA": {
+      "Q3 FY26": "1,900 MT per annum",
+      "Q2 FY26": "1,900 MT per annum",
+      "Q1 FY26": null
+    },
+    "Actual Production Volume - Specialty Cables MT": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    },
+    "Capacity Utilization - Specialty Cables %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    },
+    "Tenders Awarded - Specialty Cable Division Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    },
+    "x,xxx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    },
+    "xxx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    },
+    "xx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    },
+    "Estimated Annual Capacity - Locomotive TCAS units Units": {
+      "Q3 FY26": "~2,200 locomotives per annum",
+      "Q2 FY26": "~2,200 locomotives per annum",
+      "Q1 FY26": null
+    },
+    "Estimated Annual Capacity - Station TCAS units Units": {
+      "Q3 FY26": "~4,500 station units per annum",
+      "Q2 FY26": "~4,500 station units per annum",
+      "Q1 FY26": null
+    },
+    "R&D Team Size Engineers": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    },
+    "Order Book - Train Control and Signaling (KAVACH) INR Mn": {
+      "Q3 FY26": "~₹9,190 Mn",
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    },
+    "Order Book - Specialty Cables INR Mn": {
+      "Q3 FY26": "₹1,097 Mn",
+      "Q2 FY26": "₹1,097 Mn",
+      "Q1 FY26": null
+    },
+    "Total Order Book INR Mn": {
+      "Q3 FY26": "~₹9,190 Mn",
+      "Q2 FY26": "₹11,564 Mn",
+      "Q1 FY26": null
+    }
+  },
+  "extraction_notes": "Installed capacity and TCAS annual capacity figures are taken from manufacturing excellence slides repeated in Q2 and Q3 FY26 presentations. Order book figures differ by quarter and have been mapped to the closest stated period; no explicit capacity utilization, production volumes, tender counts, or R&D team size were disclosed in the provided transcripts."
+}

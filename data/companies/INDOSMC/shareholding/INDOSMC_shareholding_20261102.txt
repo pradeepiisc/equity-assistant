@@ -1,0 +1,59 @@
+# Shareholding Pattern — Indo SMC Ltd (INDOSMC)
+*Fetched: 02 Nov 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2026, Jun 2026, Sep 2026
+
+## Full Shareholding Table
+
+| Category | Mar 2026 | Jun 2026 | Sep 2026 |
+|---|---|---|---|
+| Promoters+ | 60.25% | 60.25% | 60.25% |
+| FIIs+ | 0.82% | 0.13% | 0.04% |
+| DIIs+ | 6.79% | 2.65% | 1.91% |
+| Public+ | 32.14% | 36.97% | 37.81% |
+| No. of Shareholders | 944 | 1,334 | 1,471 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Sep 2026*
+
+- **Promoters+**: 60.25%
+- **FIIs+**: 0.04%
+- **DIIs+**: 1.91%
+- **Public+**: 37.81%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Venturex Fund I | 1.08% | 1.08% | → |
+| Nexus Equity Growth Fund - Nexus Equity Growth Fun | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Ashish Kacholia | 3.03% | 3.25% | ⬆ |
+| Manish Kumar | 1.33% | 1.33% | → |
+| Bengal Finance And Investment Pvt Ltd | 1.33% | 1.33% | → |
+| Utsav Pramodkumar Shrivastav | 1.09% | 1.09% | → |
+| Ankush Kedia | —% | 1.09% | — |
+| L7 Hitech Private Limited | 1.01% | 1.01% | → |
+| Niraj Rajnikant Shah | 1.05% | —% | — |
+
+### Promoters (Individual)
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Nitin Jasvantbhai Patel | 12.03% | 12.03% | → |
+| Rachit  Jain | 12.01% | 12.01% | → |
+| Neel Niteshbhai Shah | 11.94% | 11.94% | → |
+| Riktabahen Sonawala | 11.94% | 11.94% | → |
+| Chaitanya Patel | 11.94% | 11.94% | → |
+| Reema  Gupta | 0.32% | 0.32% | → |
+| Bhaveshkumar Kiritbhai Patel | 0.05% | 0.05% | → |
+
+## Tracked Investor Alerts
+
+- ⬆ **Ashish Kacholia** — latest: 3.25  prev: 3.03  trend: INCREASING
+- → **Bengal Finance And Investment Pvt Ltd** — latest: 1.33  prev: 1.33  trend: STABLE

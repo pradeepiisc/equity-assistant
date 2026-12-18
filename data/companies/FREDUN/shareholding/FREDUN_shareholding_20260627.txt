@@ -1,0 +1,55 @@
+# Shareholding Pattern — Fredun Pharmaceuticals Ltd (FREDUN)
+*Fetched: 27 Jun 2026 | Source: Screener.in*
+
+## Quarters Covered
+Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026, Apr 2026
+
+## Full Shareholding Table
+
+| Category | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Apr 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 49.31% | 49.16% | 49.17% | 49.17% | 48.93% | 48.93% | 48.93% | 48.93% | 48.93% | 43.06% | 44.17% | 44.57% |
+| FIIs+ | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.01% | 0.46% | 1.06% | 1.06% |
+| DIIs+ | 1.60% | 1.60% | 1.60% | 1.60% | 1.59% | 1.59% | 1.59% | 1.59% | 1.61% | 3.48% | 2.83% | 2.81% |
+| Public+ | 49.08% | 49.24% | 49.24% | 49.23% | 49.47% | 49.47% | 49.47% | 49.49% | 49.46% | 53.00% | 51.94% | 51.56% |
+| No. of Shareholders | 6,313 | 6,837 | 7,507 | 7,511 | 8,018 | 8,121 | 7,976 | 7,906 | 8,120 | 8,765 | 8,338 | 8,308 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Apr 2026*
+
+- **Promoters+**: 44.57%
+- **FIIs+**: 1.06%
+- **DIIs+**: 2.81%
+- **Public+**: 51.56%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Mar 2026 | Apr 2026 | Trend |
+|---|---|---|---|
+| Nav Capital Vcc - Nav Capital Emerging Star Fund | 1.02% | 1.02% | → |
+
+### DIIs (Individual)
+| Investor | Mar 2026 | Apr 2026 | Trend |
+|---|---|---|---|
+| Bank Of India | 1.37% | 1.36% | → |
+| NAV Capital VCC-NAV Capital Emerging Star Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Mar 2026 | Apr 2026 | Trend |
+|---|---|---|---|
+| Nikhil Kishorchandra Vora | 5.50% | 5.46% | ⬇ |
+| Capri Global Holdings Private Limited | 1.46% | 1.45% | → |
+| Arun Kumar Mukherjee | 1.05% | 1.05% | → |
+| Harsha Venkatesh | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Mar 2026 | Apr 2026 | Trend |
+|---|---|---|---|
+| Daulat Nariman Medhora | 25.78% | 26.32% | ⬆ |
+| Fredun Nariman Medhora | 5.23% | 5.19% | ⬇ |
+
+## Tracked Investor Alerts
+
+*No tracked investors from your watchlist found in this shareholding data.*

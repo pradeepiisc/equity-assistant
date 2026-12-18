@@ -1,0 +1,16 @@
+# Insights Values — Avalon Technologies Ltd (AVALON)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Metrics were extracted from management commentary and investor presentation highlights for each quarter. Manufacturing unit count is taken from 'At a Glance' slides and assumed unchanged within the stated quarter. The metric 'xxx.xx' was not referenced in any transcript or presentation and is therefore null across all quarters._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 |
+|--------||---------||---------||---------||---------|
+| Order Book INR Cr | INR 2,016 Cr | INR 1,863 Cr | INR 1,790 Cr | INR 1,761 Cr |
+| xxx.xx | — | — | — | — |
+| Number of Manufacturing Units Number | 15 units | 15 units | 15 units | 14 units |
+| Asset Turnover x | 9.5x | 8.7x | 8.0x | 7.5x |
+| Box-build Revenue Contribution % | 53% | 53% | 56% | 49% |
+| Revenue from India Market Customers % | 38% | 39% | 40% | 43% |
+| Revenue from US Market Customers % | 62% | 61% | 60% | 57% |
+| Net Working Capital Days Days | 118 days | 131 days | 142 days | 124 days |

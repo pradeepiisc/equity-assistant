@@ -1,0 +1,41 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Joint Liability Group (JLG) share in portfolio %": {
+      "Q3 FY26": "33%",
+      "Q2 FY26": "39%",
+      "Q1 FY26": null,
+      "Q4 FY25": "47%"
+    },
+    "Number of Banking Outlets Units": {
+      "Q3 FY26": "1,105 units",
+      "Q2 FY26": "1,104 units",
+      "Q1 FY26": null,
+      "Q4 FY25": "1,092 units"
+    },
+    "Number of Employees Units": {
+      "Q3 FY26": "18,827 units",
+      "Q2 FY26": "19,474 units",
+      "Q1 FY26": null,
+      "Q4 FY25": "19,779 units"
+    },
+    "Total Customers Million": {
+      "Q3 FY26": "5.14 million",
+      "Q2 FY26": "5.13 million",
+      "Q1 FY26": "5.07 million",
+      "Q4 FY25": "4.99 million"
+    },
+    "Secured Loans in Gross Loan Portfolio %": {
+      "Q3 FY26": "50%",
+      "Q2 FY26": "47%",
+      "Q1 FY26": "45%",
+      "Q4 FY25": "43%"
+    }
+  },
+  "extraction_notes": "Metrics are primarily sourced from management commentary and investor presentations. Where both excluding-BC and including-BC JLG shares were disclosed, the core (excluding BC) figure was used for consistency. Some metrics (e.g., banking outlets and employees in Q1 FY26) were not explicitly stated and are left null."
+}

@@ -1,0 +1,86 @@
+# Shareholding Pattern — Aptus Value Housing Finance Ltd (APTUS)
+*Fetched: 11 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 62.21% | 62.13% | 62.10% | 61.10% | 54.09% | 53.90% | 52.99% | 52.99% | 40.37% | 23.87% | 23.86% | 23.86% |
+| FIIs+ | 14.15% | 14.83% | 15.42% | 19.58% | 22.81% | 22.45% | 21.86% | 27.74% | 30.41% | 35.36% | 33.19% | 30.34% |
+| DIIs+ | 2.96% | 2.78% | 5.21% | 5.11% | 9.14% | 9.48% | 9.68% | 9.88% | 16.04% | 25.87% | 27.29% | 29.43% |
+| Public+ | 20.68% | 20.27% | 17.28% | 14.22% | 13.96% | 14.16% | 15.47% | 9.40% | 13.19% | 14.89% | 15.65% | 16.35% |
+| No. of Shareholders | 1,38,492 | 1,36,988 | 1,42,117 | 1,29,415 | 1,30,289 | 1,53,109 | 1,64,387 | 1,55,270 | 1,64,752 | 1,60,741 | 1,66,729 | 1,66,229 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 23.86%
+- **FIIs+**: 30.34%
+- **DIIs+**: 29.43%
+- **Public+**: 16.35%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Malabar India Fund Limited | 4.02% | 4.14% | ⬆ |
+| Smallcap World Fund, Inc | 5.48% | 3.45% | ⬇ |
+| Government Pension Fund Global | 2.07% | 2.91% | ⬆ |
+| Wf Asian Smaller Companies Fund Limited | 3.85% | 2.80% | ⬇ |
+| Malabar Select Fund | 1.47% | 1.35% | ⬇ |
+| Border To Coast Emerging Markets Equity Fund, A Su | —% | 1.27% | — |
+| Vanguard Total International Stock Index Fund | 1.08% | 1.10% | ⬆ |
+| Vanguard Emerging Markets Stock Index Fund, A Seri | —% | 1.05% | — |
+| Steadview  Capital Mauritius Limited | —% | —% | — |
+| Custody Bank Of Japan, Ltd. Re: Rb Amundi India Sm | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Sbi Long Term Advantage Fund-Series Iv | —% | 9.39% | — |
+| Kotak Small Cap Fund | 4.17% | 4.39% | ⬆ |
+| Aditya Birla Sun Life Trustee Private Limited A/C | 2.40% | 2.66% | ⬆ |
+| Icici Prudential S&P Bse 500 Etf | —% | 1.86% | — |
+| Bandhan Value Fund | —% | 1.66% | — |
+| Axis Mutual Fund Trustee Limited A/C Axis Mutual Fund | —% | 1.12% | — |
+| Tata Aig General Insurance Company Limited | 1.23% | 1.11% | ⬇ |
+| Sbi Multicap Fund | —% | —% | — |
+| Sbi Conservative Hybrid Fund | 9.39% | —% | — |
+| Icici Prudential Banking And Financial Services Fund | 1.03% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Akash Bhanshali | —% | 1.37% | — |
+| A R Chadha And Co India Private Limited | 1.21% | 1.21% | → |
+| Malabar India Fund Limited | —% | —% | — |
+| Steadview Capital Opportunities Pcc Cell 0221 011 | —% | —% | — |
+| Malabar Select Fund | —% | —% | — |
+| Sci Investments Vi | —% | —% | — |
+| M.A.Alagappan | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Munuswamy Anandan | 19.20% | 19.20% | → |
+| Padma  Anandan | 2.70% | 2.69% | ⬇ |
+| Anu Anand Ravilla | 1.03% | 1.03% | → |
+| Ravilla Deepthi Anand | 0.93% | 0.93% | → |
+| Westbridge Crossover Fund, Llc | —% | —% | — |
+| R Anu Anand | —% | —% | — |
+| Jih Ii, Llc | —% | —% | — |
+| Sandeep Singhal On Behalf Of Konark Trust | —% | —% | — |
+| Mountain Managers Private Limited On Behalf Of Mmpl Trust | —% | —% | — |
+| Rajinikanth Pattabiraman | 0.00% | 0.00% | → |
+| Suman Bollina | 0.00% | 0.00% | → |
+| ANUDEEP TRUSTEESHIP PRIVATE LIMITED - Trust I | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- ⬆ **Malabar India Fund Limited** — latest: 4.14  prev: 4.02  trend: INCREASING
+- ? **Malabar India Fund Limited** — latest:   prev:   trend: UNKNOWN

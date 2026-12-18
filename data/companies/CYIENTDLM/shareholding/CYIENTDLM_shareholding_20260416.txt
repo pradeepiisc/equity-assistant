@@ -1,0 +1,65 @@
+# Shareholding Pattern — Cyient DLM Ltd (CYIENTDLM)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 66.66% | 66.66% | 66.66% | 66.66% | 66.66% | 52.16% | 52.16% | 52.16% | 52.12% | 52.12% | 52.12% |
+| FIIs+ | 7.17% | 6.23% | 6.32% | 7.04% | 5.14% | 7.76% | 3.64% | 2.38% | 2.48% | 2.19% | 0.47% |
+| DIIs+ | 12.18% | 12.28% | 11.22% | 12.56% | 17.44% | 27.77% | 29.41% | 28.64% | 28.16% | 28.74% | 28.81% |
+| Public+ | 13.99% | 14.82% | 15.80% | 13.73% | 10.75% | 12.31% | 14.78% | 16.81% | 17.23% | 16.94% | 18.59% |
+| No. of Shareholders | 44,791 | 47,883 | 59,711 | 57,978 | 77,906 | 93,934 | 1,05,489 | 1,08,911 | 1,10,618 | 1,06,970 | 1,03,765 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 52.12%
+- **FIIs+**: 0.47%
+- **DIIs+**: 28.81%
+- **Public+**: 18.59%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Amansa Holdings Private Limited | —% | —% | — |
+| Morgan Stanley Asia (Singapore) Pte. | —% | —% | — |
+| Bnp Paribas Arbitrage | —% | —% | — |
+| Bnp Paribas Financial Markets - Odi | —% | —% | — |
+| Citigroup Global Markets Mauritius Private Limited | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Hdfc Mutual Fund | —% | 9.72% | — |
+| Nippon Life India Trustee Ltd | —% | 7.27% | — |
+| ADITYA BIRLA SUN LIFE TRUSTEE PRIVATE LIMITED A/c | 4.54% | 4.54% | → |
+| Icici Prudential Multi-Asset Fund | 1.75% | 1.78% | ⬆ |
+| Franklin India Multi Cap Fund | —% | 1.22% | — |
+| Dsp India T.I.G.E.R Fund | 1.17% | 1.17% | → |
+| Nippon Life India Trustee Ltd-A/C Nippon India Mul | 8.01% | —% | — |
+| Hdfc Mutual Fund - Hdfc Defence Fund | 9.72% | —% | — |
+| Nippon Life India Trustee Ltd-A/C Nippon Power & I | —% | —% | — |
+| Icici Prudential Innovation Fund | —% | —% | — |
+| Icici Prudential Technology Fund | —% | —% | — |
+| Dsp Multicap Fund | —% | —% | — |
+| Nippon Life India Trustee Ltd-A/C Nippon India Small Cap | —% | —% | — |
+| Aditya Birla Sun Life Trustee Private Limited A/C | —% | —% | — |
+| Motilal Oswal Nifty Microcap 250 Index Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Amansa Investments Ltd | —% | —% | — |
+| Catamaran Ventures Llp | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Cyient Limited | 52.12% | 52.12% | → |

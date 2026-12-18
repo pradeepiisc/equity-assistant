@@ -1,0 +1,80 @@
+# Shareholding Pattern — Prakash Pipes Ltd (PPL)
+*Fetched: 31 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 44.27% | 44.27% | 44.27% | 44.27% | 44.27% | 44.41% | 44.41% | 44.41% | 44.41% | 44.41% | 44.41% | 44.50% |
+| FIIs+ | 0.31% | 0.27% | 0.26% | 0.37% | 0.93% | 2.00% | 1.67% | 1.29% | 1.00% | 0.54% | 0.46% | 0.43% |
+| DIIs+ | 0.02% | 0.02% | 0.02% | 0.02% | 0.01% | 0.01% | 0.01% | 0.01% | 0.01% | 0.01% | 0.01% | 0.01% |
+| Public+ | 55.39% | 55.43% | 55.45% | 55.32% | 54.80% | 53.58% | 53.91% | 54.29% | 54.59% | 55.04% | 55.14% | 55.06% |
+| No. of Shareholders | 73,970 | 77,493 | 80,014 | 81,854 | 79,849 | 81,132 | 86,610 | 87,151 | 87,284 | 82,997 | 82,050 | 84,720 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 44.50%
+- **FIIs+**: 0.43%
+- **DIIs+**: 0.01%
+- **Public+**: 55.06%
+
+## Individual Holder Detail
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Mukul Mahavir Agrawal | 2.36% | 2.36% | → |
+| Nilkanth Fincon Private Limited | 1.25% | 1.25% | → |
+| Amarjoti Vanijya Llp | —% | —% | — |
+| Dolly Khanna | —% | —% | — |
+| Makrana Tradecom Llp | —% | —% | — |
+| Concatenate Advest Advisory Pvt Ltd | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ved Prakash Agarwal | 19.02% | 19.11% | ⬆ |
+| Gmk Builders Pvt. Ltd. | 4.27% | 4.27% | → |
+| Welter Securities Ltd. | 2.62% | 2.62% | → |
+| Prime Mercantile Pvt. Ltd. | 1.93% | 1.93% | → |
+| Shree Labh Lakshmi Capital Services Pvt. Ltd. | 1.21% | 1.21% | → |
+| Ambrosia Commerce Pvt. Ltd. | 1.01% | 1.01% | → |
+| Evershine Mercantile Llp | 1.00% | 1.00% | → |
+| Dhruv Commerce Llp | 0.93% | 0.93% | → |
+| Samyak Securities Llp | 0.78% | 0.78% | → |
+| Focus Securities & Credits Pvt. Ltd. | 0.76% | 0.76% | → |
+| Rourkela Steel Llp | 0.75% | 0.75% | → |
+| Hissar Tubes Llp | 0.71% | 0.71% | → |
+| Premier Fincap Llp | 0.65% | 0.65% | → |
+| Sunvin Trading & Investment Llp | 0.65% | 0.65% | → |
+| Style Tradex Pvt. Ltd. | 0.58% | 0.58% | → |
+| Mohini Agarwal | 0.53% | 0.53% | → |
+| Prakash Industrial Finance Ltd. | 0.47% | 0.47% | → |
+| Tools India Pvt. Ltd. | 0.47% | 0.47% | → |
+| Essential Electronics Llp | 0.47% | 0.47% | → |
+| Aircon Tradex Pvt. Ltd. | 0.32% | 0.32% | → |
+| Goel Containers Pvt. Ltd. | 0.30% | 0.30% | → |
+| Techdrive Software Llp | 0.29% | 0.29% | → |
+| Four Wings Marketing Llp | 0.21% | 0.21% | → |
+| Vikram Agarwal | 0.21% | 0.21% | → |
+| Ocean Ispat Pvt. Ltd. | 0.16% | 0.16% | → |
+| Chaibasa Steel Llp | 0.13% | 0.13% | → |
+| Unity Mercantile Llp | 0.13% | 0.13% | → |
+| Kanha Agarwal | 0.06% | 0.06% | → |
+| Suvarna Marketing Llp | 0.05% | 0.05% | → |
+| Excel Fincap Llp | 0.05% | 0.05% | → |
+| Shikha Mercantile Llp | 0.04% | 0.04% | → |
+| Primenet Global Ltd. | 0.00% | 0.00% | → |
+| Pareek Overseas Pvt. Ltd. | 0.00% | 0.00% | → |
+| Spring Mercantile Llp | 0.00% | 0.00% | → |
+| Vanshi Farms Pvt. Ltd. | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- ? **Dolly Khanna** — latest:   prev:   trend: UNKNOWN
+- → **Mukul Mahavir Agrawal** — latest: 2.36  prev: 2.36  trend: STABLE

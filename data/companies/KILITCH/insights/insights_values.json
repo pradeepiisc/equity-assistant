@@ -1,0 +1,57 @@
+{
+  "quarters": [
+    "Q4 FY24",
+    "Q4 FY23"
+  ],
+  "metrics": {
+    "Export Registration Expenditure INR Lakhs": {
+      "Q4 FY24": null,
+      "Q4 FY23": null
+    },
+    "Khopoli Planned Capacity: Liquid Injectable Ampoules Million Units per year": {
+      "Q4 FY24": "47 million units per year",
+      "Q4 FY23": null
+    },
+    "Khopoli Planned Capacity: Liquid Injectable Vials Million Units per year": {
+      "Q4 FY24": "31 million units per year",
+      "Q4 FY23": null
+    },
+    "Khopoli Planned Capacity: Ophthalmic/Nasal Drops Million Units per year": {
+      "Q4 FY24": "21.4 million units per year",
+      "Q4 FY23": null
+    },
+    "Khopoli Planned Capacity: Oral Tablets Million Units per year": {
+      "Q4 FY24": "260 million units per year",
+      "Q4 FY23": null
+    },
+    "xxx.xx": {
+      "Q4 FY24": null,
+      "Q4 FY23": null
+    },
+    "Ethiopia Cephalosporin Capacity Utilization %": {
+      "Q4 FY24": null,
+      "Q4 FY23": null
+    },
+    "Number of Product Registrations (Global) Count": {
+      "Q4 FY24": null,
+      "Q4 FY23": "over 600 products"
+    },
+    "Number of Countries Exported To Count": {
+      "Q4 FY24": null,
+      "Q4 FY23": "26 countries (African countries)"
+    },
+    "Products Under Registration Count": {
+      "Q4 FY24": null,
+      "Q4 FY23": "450+ products"
+    },
+    "Employee Strength (Plants and Offices) Count": {
+      "Q4 FY24": null,
+      "Q4 FY23": null
+    },
+    "Order Book (Ethiopia Government Tender) USD Million": {
+      "Q4 FY24": "USD 9.13 million",
+      "Q4 FY23": null
+    }
+  },
+  "extraction_notes": "Only Q4 FY24 and Q4 FY23 transcripts were provided. Khopoli planned capacities and Ethiopia government tender value were disclosed in Q4 FY24. Global product registrations, products under registration, and African country presence were disclosed in Q4 FY23. Several requested metrics, including export registration expenditure, employee strength, and Ethiopia capacity utilization percentage, were not explicitly mentioned in the transcripts."
+}

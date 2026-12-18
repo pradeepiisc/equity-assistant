@@ -1,0 +1,77 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "R&D Spend (Ex-Syngene) % of Revenue": {
+      "Q3 FY26": "8%",
+      "Q2 FY26": "7%",
+      "Q1 FY26": "7%",
+      "Q4 FY25": "7%"
+    },
+    "R&D Expenditure (Percentage of Turnover) %": {
+      "Q3 FY26": "8%",
+      "Q2 FY26": "7%",
+      "Q1 FY26": "7%",
+      "Q4 FY25": "7%"
+    },
+    "x.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Regulatory Approvals Received (Annual) Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Global Presence (Countries) Countries": {
+      "Q3 FY26": "120+ countries",
+      "Q2 FY26": "120+ countries",
+      "Q1 FY26": "120+ countries",
+      "Q4 FY25": "120 countries"
+    },
+    "API Manufacturing Capacity Metric Tons": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Market Share - Ogivri (bTrastuzumab) US %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "26%"
+    },
+    "Oral Solid Dosage (OSD) Capacity Million Units": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Total Product Launches (Annual) Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Patient Reach Million": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Market Share - Fulphila (bPegfilgrastim) US %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "30%"
+    }
+  },
+  "extraction_notes": "R&D % of revenue (excluding Syngene) is consistently disclosed each quarter and used for both R&D metrics due to identical wording. Several operational metrics (API capacity, OSD capacity, patient reach, annual approvals count, total launches) are referenced qualitatively but not quantified in the provided transcripts or presentations, hence marked null. Market share data for Ogivri and Fulphila in the US is explicitly disclosed only in Q4 FY25."
+}

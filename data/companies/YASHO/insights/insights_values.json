@@ -1,0 +1,47 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Number of Employees Count": {
+      "Q3 FY26": "830+ employees",
+      "Q2 FY26": "830+ employees",
+      "Q1 FY26": "820+ employees",
+      "Q4 FY25": "820+ employees"
+    },
+    "Total Installed Capacity MTPA": {
+      "Q3 FY26": "32,500 MTPA",
+      "Q2 FY26": "32,500 MTPA",
+      "Q1 FY26": "32,500 MTPA",
+      "Q4 FY25": "32,500 MTPA"
+    },
+    "Number of Products Count": {
+      "Q3 FY26": "148 products",
+      "Q2 FY26": "148 products",
+      "Q1 FY26": "148 products",
+      "Q4 FY25": "148 products"
+    },
+    "Volume Growth (Year-on-Year) %": {
+      "Q3 FY26": "33.0%",
+      "Q2 FY26": "26.5%",
+      "Q1 FY26": "33%",
+      "Q4 FY25": "20%"
+    },
+    "Pakhajan Facility Capacity Utilization %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": "over 50%",
+      "Q4 FY25": "approximately 50%"
+    },
+    "Export Contribution to Revenue %": {
+      "Q3 FY26": "around 65%",
+      "Q2 FY26": "around 65%",
+      "Q1 FY26": "around 65%",
+      "Q4 FY25": "67%"
+    }
+  },
+  "extraction_notes": "Employee count varies slightly across presentations (820+ vs 830+) reflecting workforce expansion. Installed capacity, product count, and export mix are company-level disclosures repeated across quarters, not quarter-specific changes. Pakhajan utilization percentages were not numerically specified for Q2 and Q3 FY26 beyond qualitative statements ('below optimal')."
+}

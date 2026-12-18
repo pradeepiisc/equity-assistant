@@ -1,0 +1,60 @@
+# Shareholding Pattern — ASM Technologies Ltd (ASMTEC)
+*Fetched: 02 Nov 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026, Jun 2026, Sep 2026, Oct 2026
+
+## Full Shareholding Table
+
+| Category | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Jun 2026 | Sep 2026 | Oct 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 61.54% | 61.54% | 57.09% | 57.09% | 57.09% | 56.83% | 57.41% | 57.96% | 57.96% | 57.65% | 57.44% | 53.49% |
+| FIIs+ | 0.66% | 0.25% | 0.21% | 0.23% | 0.23% | 0.67% | 0.53% | 0.50% | 0.23% | 0.49% | 1.44% | 1.38% |
+| DIIs+ | 0.00% | 0.00% | 0.02% | 0.00% | 0.00% | 0.02% | 0.08% | 0.36% | 0.43% | 0.72% | 0.99% | 6.88% |
+| Public+ | 37.81% | 38.21% | 42.67% | 42.68% | 42.67% | 42.47% | 41.99% | 41.18% | 41.39% | 41.13% | 40.13% | 38.25% |
+| No. of Shareholders | 17,460 | 18,746 | 22,297 | 23,517 | 22,680 | 21,747 | 26,400 | 28,238 | 28,455 | 28,766 | 29,566 | 29,418 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Oct 2026*
+
+- **Promoters+**: 53.49%
+- **FIIs+**: 1.38%
+- **DIIs+**: 6.88%
+- **Public+**: 38.25%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2026 | Oct 2026 | Trend |
+|---|---|---|---|
+| Panvira India Innovation Fund | 1.01% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2026 | Oct 2026 | Trend |
+|---|---|---|---|
+| SBI Mutual Fund | —% | 5.25% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2026 | Oct 2026 | Trend |
+|---|---|---|---|
+| Mukul Mahavir Agrawal | 10.28% | 9.57% | ⬇ |
+| Sundar Kannan | 3.82% | 3.55% | ⬇ |
+| Investor Education And Protection Fund Authority | 1.53% | 1.42% | ⬇ |
+| Iepf | —% | —% | — |
+| Riddhi Harshit Kalariya | —% | —% | — |
+| Anantharamakrishna P | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2026 | Oct 2026 | Trend |
+|---|---|---|---|
+| Rabindra Srikantan | 44.29% | 41.24% | ⬇ |
+| R Preeti | 6.51% | 6.06% | ⬇ |
+| Ids Systems Llp | 2.52% | 2.35% | ⬇ |
+| Nikhil R | 2.06% | 1.92% | ⬇ |
+| Akhil Rabindra | 2.06% | 1.92% | ⬇ |
+| S Rabindra | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- ⬇ **Mukul Mahavir Agrawal** — latest: 9.57  prev: 10.28  trend: DECREASING

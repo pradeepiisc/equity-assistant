@@ -1,0 +1,50 @@
+# Shareholding Pattern — Apex Frozen Foods Ltd (APEX)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 72.62% | 72.62% | 72.62% | 72.62% | 72.62% | 72.62% | 72.62% | 72.62% | 72.62% | 72.62% | 72.62% | 72.62% |
+| FIIs+ | 0.02% | 0.02% | 0.03% | 0.00% | 1.27% | 2.43% | 3.37% | 3.29% | 4.18% | 4.84% | 4.74% | 6.00% |
+| DIIs+ | 4.51% | 0.08% | 0.00% | 0.05% | 0.22% | 0.76% | 0.37% | 0.44% | 0.55% | 0.55% | 0.55% | 0.66% |
+| Public+ | 22.85% | 27.27% | 27.35% | 27.32% | 25.86% | 24.18% | 23.64% | 23.65% | 22.64% | 21.97% | 22.08% | 20.73% |
+| No. of Shareholders | 38,288 | 40,285 | 38,947 | 42,155 | 39,856 | 42,451 | 41,027 | 40,895 | 39,170 | 39,445 | 37,595 | 39,165 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 72.62%
+- **FIIs+**: 6.00%
+- **DIIs+**: 0.66%
+- **Public+**: 20.73%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Massachusetts Institute Of Technology | 4.17% | 4.17% | → |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Nippon Life India Trustee Ltd-A/C Nippon India Small Cap Fund | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Karuturi Subrahmanya Chowdary | 30.86% | 30.86% | → |
+| Satyanarayana Murthy Karuturi | 28.54% | 28.54% | → |
+| Padmavathi Karuturi | 12.98% | 12.98% | → |
+| Vallepalli Hanumantha Rao | 0.09% | 0.09% | → |
+| Karuturi Neelima Devi | 0.08% | 0.08% | → |
+| Anitha Devi Sankuratri | 0.08% | 0.08% | → |
+
+## Tracked Investor Alerts
+
+- → **Massachusetts Institute Of Technology** — latest: 4.17  prev: 4.17  trend: STABLE

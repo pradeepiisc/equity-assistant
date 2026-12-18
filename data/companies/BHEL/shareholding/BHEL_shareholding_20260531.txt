@@ -1,0 +1,55 @@
+# Shareholding Pattern — Bharat Heavy Electricals Ltd (BHEL)
+*Fetched: 31 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 63.17% | 63.17% | 63.17% | 63.17% | 63.17% | 63.17% | 63.17% | 63.17% | 63.17% | 63.17% | 63.17% | 58.17% |
+| FIIs+ | 7.77% | 7.23% | 7.04% | 8.76% | 9.10% | 9.48% | 7.98% | 7.19% | 6.36% | 6.23% | 6.28% | 7.23% |
+| DIIs+ | 16.36% | 15.99% | 17.58% | 15.95% | 15.03% | 14.69% | 15.49% | 16.34% | 18.45% | 18.62% | 19.70% | 23.93% |
+| Government+ | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.06% |
+| Public+ | 12.71% | 13.62% | 12.23% | 12.14% | 12.71% | 12.66% | 13.36% | 13.29% | 12.02% | 11.98% | 10.85% | 10.63% |
+| No. of Shareholders | 10,12,617 | 12,27,658 | 12,65,436 | 14,99,202 | 18,80,851 | 19,95,266 | 20,83,026 | 21,20,567 | 19,83,215 | 19,61,664 | 17,91,831 | 17,55,262 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 58.17%
+- **FIIs+**: 7.23%
+- **DIIs+**: 23.93%
+- **Public+**: 10.63%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Government Of Singapore | —% | —% | — |
+| Fidelity Advisor Series Viii : Fidelity Advisor Focused Emerging Markets Fund | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Life Insurance Corporation Of India | 6.21% | 6.21% | → |
+| Nippon Life India Trustee Ltd | 2.48% | 2.75% | ⬆ |
+| Sbi Psu Fund | —% | 2.17% | — |
+| Nps Trust | 1.78% | 1.55% | ⬇ |
+| Isif Equity Fund | —% | 1.15% | — |
+| Axis Mutual Fund Trustee Ltd. | —% | 1.06% | — |
+| Mirae Asset Etf | —% | 1.03% | — |
+| Sbi Midcap Fund | 1.32% | —% | — |
+| Quant Mutual Fund-Quant Mid Cap Fund | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| President Of India | 63.17% | 58.17% | ⬇ |
+
+## Tracked Investor Alerts
+
+*No tracked investors from your watchlist found in this shareholding data.*

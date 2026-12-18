@@ -1,0 +1,71 @@
+# Shareholding Pattern — DU Digital Global Ltd (DUGLOBAL)
+*Fetched: 12 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Sep 2021, Mar 2022, Sep 2022, Mar 2023, Jun 2023, Sep 2023, Oct 2023, Mar 2024, Sep 2024, Mar 2025, Sep 2025
+
+## Full Shareholding Table
+
+| Category | Sep 2021 | Mar 2022 | Sep 2022 | Mar 2023 | Jun 2023 | Sep 2023 | Oct 2023 | Mar 2024 | Sep 2024 | Mar 2025 | Sep 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 73.46% | 73.46% | 65.86% | 65.93% | 65.92% | 65.93% | 55.50% | 55.50% | 55.50% | 55.47% | 53.87% |
+| FIIs+ | 0.00% | 0.00% | 16.34% | 16.10% | 16.09% | 15.97% | 14.45% | 14.16% | 10.74% | 10.34% | 10.17% |
+| DIIs+ | 9.69% | 16.46% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% |
+| Public+ | 16.85% | 10.08% | 17.79% | 17.97% | 17.98% | 18.10% | 30.04% | 30.34% | 33.76% | 34.20% | 35.95% |
+| No. of Shareholders | 165 | 85 | 100 | 138 | 190 | 257 | 397 | 560 | 689 | 636 | 675 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Sep 2025*
+
+- **Promoters+**: 53.87%
+- **FIIs+**: 10.17%
+- **DIIs+**: 0.00%
+- **Public+**: 35.95%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Mar 2025 | Sep 2025 | Trend |
+|---|---|---|---|
+| Unico Global Opportunities Fund Limited | 4.66% | 4.53% | ⬇ |
+| Legends Global Opportunities (Singapore) Pte. Ltd. | 4.42% | 4.43% | → |
+| Aviator Global Investment Fund | —% | —% | — |
+| Vespera Fund Limited | —% | —% | — |
+| Elara India Opportunities Fund Limited | —% | —% | — |
+| Connecor Investment Enterprise Ltd | —% | —% | — |
+| Forbes Emf | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Mar 2025 | Sep 2025 | Trend |
+|---|---|---|---|
+| Aviator Global Investment Fund | —% | —% | — |
+| Elara India Opportunities Fund Limited | —% | —% | — |
+| Vespera Fund Limited | —% | —% | — |
+| Connecor Investment Enterprise Ltd | —% | —% | — |
+| Lgof Global Opportunities Limited | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Mar 2025 | Sep 2025 | Trend |
+|---|---|---|---|
+| Hansa Shah | 9.14% | 8.88% | ⬇ |
+| Ashish Kacholia | 8.99% | 8.53% | ⬇ |
+| Ind Swiftlaboratories Limited | 3.60% | 3.50% | ⬇ |
+| Dr Ashok Kumar Joneja | —% | 2.67% | — |
+| Wilson Holdings Private Limited | —% | —% | — |
+| Ankur Modi | 1.14% | —% | — |
+| Huf | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Mar 2025 | Sep 2025 | Trend |
+|---|---|---|---|
+| Rajinder Rai | 19.40% | 18.84% | ⬇ |
+| Shivaz Rai | 17.37% | 16.87% | ⬇ |
+| Madhurima Rai | 16.87% | 16.38% | ⬇ |
+| Bharat Siddheshwar Rai | 0.81% | 0.79% | ⬇ |
+| Mandira Rai | 0.54% | 0.53% | → |
+| Shristi Jindal | 0.48% | 0.47% | → |
+
+## Tracked Investor Alerts
+
+- ⬇ **Ashish Kacholia** — latest: 8.53%  prev: 8.99%  trend: DOWN

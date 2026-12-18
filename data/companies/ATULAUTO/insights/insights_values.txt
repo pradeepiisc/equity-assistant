@@ -1,0 +1,16 @@
+# Insights Values — Atul Auto Ltd (ATULAUTO)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Several requested metrics (capacity utilization, dealer counts, EV sales units) were discussed qualitatively but without explicit numeric disclosure in the transcripts. Installed capacity of 60,000 units p.a. is mentioned in investor presentations, but not tied explicitly to a specific quarter in transcripts, hence left null to avoid assumption. Market share figures are segment-specific as stated by management._
+
+| Metric | Q2 FY18 | Q1 FY18 | Q4 FY17 | Q3 FY17 |
+|--------||---------||---------||---------||---------|
+| Capacity Utilization % | — | — | — | — |
+| xx.xx | — | — | — | — |
+| xx,xxx | — | — | — | — |
+| Domestic Primary Dealers Number | — | — | — | — |
+| Domestic Market Share % | — | 17% (cargo segment) | 17% (cargo segment); 5% (passenger segment) | 18% (cargo segment); 6% (passenger segment) |
+| Total Vehicle Sales Volume Units | 12,224 units | 8,974 units | 38,795 units (FY17 full year) | 11,043 units |
+| Electric Vehicle Sales (AGPL) Units | — | — | — | — |
+| Installed Production Capacity Units per annum | — | — | — | — |

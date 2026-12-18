@@ -1,0 +1,65 @@
+{
+  "quarters": [
+    "Q2 FY26",
+    "Q1 FY25",
+    "Q4 FY24"
+  ],
+  "metrics": {
+    "Number of Customers Number": {
+      "Q2 FY26": null,
+      "Q1 FY25": null,
+      "Q4 FY24": null
+    },
+    "Bio-Coal Production (Subsidiary) MT": {
+      "Q2 FY26": null,
+      "Q1 FY25": null,
+      "Q4 FY24": null
+    },
+    "Installed Production Capacity (Iodine Derivatives) MTPA": {
+      "Q2 FY26": "1,800 MTPA",
+      "Q1 FY25": null,
+      "Q4 FY24": "1,800 MT"
+    },
+    "Number of APIs in Portfolio Number": {
+      "Q2 FY26": "19 APIs",
+      "Q1 FY25": "7+ APIs",
+      "Q4 FY24": "7+ APIs"
+    },
+    "Number of Countries (Export Footprint) Number": {
+      "Q2 FY26": "30 countries",
+      "Q1 FY25": null,
+      "Q4 FY24": "20+ countries"
+    },
+    "Number of Employees Number": {
+      "Q2 FY26": null,
+      "Q1 FY25": null,
+      "Q4 FY24": null
+    },
+    "Number of Iodine Derivatives in Portfolio Number": {
+      "Q2 FY26": "220+ derivatives",
+      "Q1 FY25": "200+ derivatives",
+      "Q4 FY24": "200+ derivatives"
+    },
+    "Annual Production Volume (Iodine Derivatives) MT": {
+      "Q2 FY26": "293 MT",
+      "Q1 FY25": null,
+      "Q4 FY24": "360 MT"
+    },
+    "Capacity Utilization (Derived) %": {
+      "Q2 FY26": null,
+      "Q1 FY25": null,
+      "Q4 FY24": null
+    },
+    "Domestic Market Share (Iodine Market) %": {
+      "Q2 FY26": null,
+      "Q1 FY25": null,
+      "Q4 FY24": null
+    },
+    "EU-REACH Registrations Number": {
+      "Q2 FY26": "16 products approved; 1 in pipeline",
+      "Q1 FY25": null,
+      "Q4 FY24": null
+    }
+  },
+  "extraction_notes": "Several operational metrics such as customers, employees, capacity utilization, domestic iodine market share, and bio-coal production were not explicitly disclosed in the transcripts or presentations. Capacity and production figures vary by period based on presentation disclosures; no estimation or derivation was applied."
+}

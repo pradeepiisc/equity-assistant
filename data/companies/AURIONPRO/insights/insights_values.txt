@@ -1,0 +1,16 @@
+# Insights Values — Aurionpro Solutions Ltd (AURIONPRO)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Employee count, client count, and geographic presence are generally provided as company-wide snapshot figures rather than quarter-specific changes. The metric 'xxx.xx' was not explicitly defined or mentioned in any transcript or presentation and is therefore null across all quarters. Sales of software services and equipment/licenses were extracted from investor presentation 'Key Statistics' tables. Order book values vary by presentation and reflect stated minimums (e.g., '1,700+')._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 | Q3 FY25 |
+|--------||---------||---------||---------||---------||---------|
+| Employee Count Number | 3,000+ employees | 3,000+ employees | 3,000+ employees | 3,000+ employees | null |
+| xxx.xx | null | null | null | null | null |
+| Number of Clients Number | 350+ clients | 350+ clients | 350+ clients | 350+ clients | null |
+| Sale of Equipment & Product Licenses INR Cr | 151 INR Cr | 168 INR Cr | 84 INR Cr | 81 INR Cr | null |
+| Sale of Software Service INR Cr | 255 INR Cr | 372 INR Cr | 253 INR Cr | 181 INR Cr | null |
+| Geographic Presence (Countries) Number | 30+ countries | 30+ countries | 27+ countries | null | null |
+| New Clients Added Number | 23 new clients | 19 new clients | 16 new clients | 42 new clients | null |
+| Order Book INR Cr | 1,700+ INR Cr | 1,500+ INR Cr | 1,460+ INR Cr | 1,400+ INR Cr | 660 INR Cr |

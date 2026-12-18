@@ -1,0 +1,15 @@
+# Insights Values — M&B Engineering Ltd (MBEL)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Gross Current Assets (GCA) Days was not explicitly disclosed in any transcript or presentation; only Net Working Capital days were reported. Installed capacities and mobile unit counts are point-in-time disclosures from management commentary or company snapshot slides, not repeated every quarter._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 | Q3 FY25 |
+|--------||---------||---------||---------||---------||---------|
+| Consolidated Order Book INR Crore | ₹1,059 Cr (as of 31 Dec 2025) | ₹930.56 Cr (as of 30 Sep / 01 Oct 2025) | ₹843 Cr (as of 01 Jul 2025) | — | — |
+| Gross Current Assets (GCA) Days Days | — | — | — | — | — |
+| Phenix Division Installed Capacity MTPA | >100,000 MTPA (installed capacity, company snapshot) | — | — | — | — |
+| Proflex Mobile Manufacturing Units Number | 15 mobile manufacturing units | — | 14 mobile manufacturing units (existing, with additions planned) | — | — |
+| Phenix Division (PEB) Sales Quantity Metric Tons | 20,228 MT | 15,809.42 MT | 14,822.05 MT | 19,778.29 MT | 19,362 MT |
+| Proflex Division (Roofing) Sales Quantity Lakh Square Meters | 3.81 lakh sq. m. (3,80,871 sq. m.) | 3.67 lakh sq. m. (3,66,678 sq. m.) | 3.21 lakh sq. m. (3,21,050 sq. m.) | 4.11 lakh sq. m. (4,11,436 sq. m.) | 3.43 lakh sq. m. (3,42,824 sq. m.) |
+| Proflex Division Installed Capacity Sq. m. per annum | Incremental ~3 lakh sq. m. per annum (post commissioning of 3 new units) | — | — | — | — |

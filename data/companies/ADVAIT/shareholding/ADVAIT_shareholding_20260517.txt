@@ -1,0 +1,49 @@
+# Shareholding Pattern — Advait Infrastructure Ltd (ADVAIT)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Mar 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 73.53% | 73.53% | 73.53% | 73.53% | 73.47% | 69.44% | 69.46% | 69.46% | 67.45% | 66.81% | 66.80% | 66.80% |
+| FIIs+ | 0.00% | 0.00% | 0.00% | 0.00% | 0.01% | 0.01% | 0.00% | 0.00% | 0.00% | 0.00% | 0.02% | 0.21% |
+| DIIs+ | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.31% | 0.72% | 0.57% | 0.35% | 0.13% |
+| Public+ | 26.46% | 26.48% | 26.48% | 26.48% | 26.52% | 30.56% | 30.55% | 30.22% | 31.84% | 32.63% | 32.82% | 32.84% |
+| No. of Shareholders | 508 | 4,165 | 6,325 | 11,926 | 16,899 | 21,644 | 24,660 | 25,560 | 29,389 | 32,571 | 33,123 | 33,066 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 66.80%
+- **FIIs+**: 0.21%
+- **DIIs+**: 0.13%
+- **Public+**: 32.84%
+
+## Individual Holder Detail
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Tanvi Jignesh Mehta | 2.30% | 2.30% | → |
+| Ashish Kacholia | 2.06% | 1.83% | ⬇ |
+| Kedia Securities Private Limited | 1.14% | 1.14% | → |
+| Suresh Kumar Agarwal | 1.08% | 1.08% | → |
+| Pihans Trading Private Limited | —% | —% | — |
+| Kavan Nayankumar Sheth | —% | —% | — |
+| Shaishav Shirishchandra Desai | —% | —% | — |
+| Vora Financial Services Pvt Ltd | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Sheth Shalin Rahulkumar | 51.23% | 51.23% | → |
+| Rahulkumar Chandrakant Sheth | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- ⬇ **Ashish Kacholia** — latest: 1.83  prev: 2.06  trend: DECREASING
+- → **Kedia Securities Private Limited** — latest: 1.14  prev: 1.14  trend: STABLE

@@ -1,0 +1,65 @@
+# Shareholding Pattern — Apollo Pipes Ltd (APOLLOPIPE)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 50.80% | 50.80% | 50.80% | 50.77% | 45.90% | 45.90% | 46.49% | 46.84% | 46.84% | 46.84% | 46.84% | 51.72% |
+| FIIs+ | 2.56% | 2.67% | 3.23% | 4.24% | 4.14% | 4.47% | 4.03% | 3.47% | 4.28% | 3.71% | 3.58% | 2.22% |
+| DIIs+ | 13.09% | 14.87% | 14.70% | 14.68% | 17.19% | 16.59% | 15.26% | 14.08% | 15.26% | 14.59% | 12.43% | 10.77% |
+| Public+ | 33.01% | 31.11% | 30.74% | 29.87% | 32.37% | 32.62% | 33.83% | 35.29% | 33.31% | 34.57% | 36.86% | 35.01% |
+| Others+ | 0.53% | 0.53% | 0.53% | 0.43% | 0.41% | 0.41% | 0.39% | 0.32% | 0.31% | 0.31% | 0.31% | 0.29% |
+| No. of Shareholders | 35,245 | 38,472 | 41,443 | 40,999 | 40,786 | 43,309 | 44,497 | 44,552 | 45,226 | 46,095 | 46,766 | 44,305 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 51.72%
+- **FIIs+**: 2.22%
+- **DIIs+**: 10.77%
+- **Public+**: 35.01%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Amicorp Capital (mauritius) Limited | —% | 1.62% | — |
+| Alps/kotak India Esg Fund | 1.29% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Franklin India Small Cap Fund | 4.59% | 4.59% | → |
+| Ohana India Growth Fund | 1.75% | 1.75% | → |
+| Mahindra Manulife Multi Cap Fund | —% | —% | — |
+| Bandhan Elss Tax Saver Fund | 1.14% | —% | — |
+| Singularity Equity Fund I | 1.46% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Mukul Mahavir Agrawal | 3.41% | 3.41% | → |
+| Sahil Gupta | 1.14% | 1.14% | → |
+| Arun Agarwal | 1.14% | 1.14% | → |
+| Megha Gupta | —% | —% | — |
+| Homedge Infracon Private  Limited | —% | —% | — |
+| Sanjeev Singhal | 1.19% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Meenakshi Gupta | 23.40% | 23.40% | → |
+| Sameer Gupta | 22.30% | 22.30% | → |
+| S Gupta Holding Private Limited | —% | 4.88% | — |
+| Dhruv Gupta | 1.14% | 1.14% | → |
+| Sanjay Gupta | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Mukul Mahavir Agrawal** — latest: 3.41  prev: 3.41  trend: STABLE

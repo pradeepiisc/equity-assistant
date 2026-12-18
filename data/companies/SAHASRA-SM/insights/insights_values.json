@@ -1,0 +1,55 @@
+{
+  "quarters": [
+    "H1 FY26",
+    "H2 FY25",
+    "H1 FY25"
+  ],
+  "metrics": {
+    "Domestic Share of Revenue %": {
+      "H1 FY26": "45%–50%",
+      "H2 FY25": null,
+      "H1 FY25": null
+    },
+    "Export Share of Revenue %": {
+      "H1 FY26": "50%–55%",
+      "H2 FY25": "51%",
+      "H1 FY25": "80%+"
+    },
+    "xx.xx": {
+      "H1 FY26": null,
+      "H2 FY25": null,
+      "H1 FY25": null
+    },
+    "x,xxx,xxx": {
+      "H1 FY26": null,
+      "H2 FY25": null,
+      "H1 FY25": null
+    },
+    "Number of Employees Employees": {
+      "H1 FY26": "201 employees",
+      "H2 FY25": "168 employees",
+      "H1 FY25": "160 employees"
+    },
+    "Number of SMT Lines Lines": {
+      "H1 FY26": "6 SMT lines",
+      "H2 FY25": "6 SMT lines",
+      "H1 FY25": "4 SMT lines"
+    },
+    "Capacity Utilization (Group level) %": {
+      "H1 FY26": null,
+      "H2 FY25": null,
+      "H1 FY25": "55%"
+    },
+    "Geographic Reach (Number of Countries) Countries": {
+      "H1 FY26": null,
+      "H2 FY25": null,
+      "H1 FY25": null
+    },
+    "Total Manufacturing Capacity Units": {
+      "H1 FY26": "3,500,000 units",
+      "H2 FY25": "3,500,000 units",
+      "H1 FY25": "1,800,000 units"
+    }
+  },
+  "extraction_notes": "Several metrics are disclosed only in investor presentations rather than transcripts. Domestic/export revenue mix is provided as ranges in H1 FY26, not precise figures. Geographic reach is described qualitatively or via country-wise revenue tables, but an explicit count of countries is not stated. Group-level capacity utilization is not disclosed beyond PCBA utilization for FY24."
+}

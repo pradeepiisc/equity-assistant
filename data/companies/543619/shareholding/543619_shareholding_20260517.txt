@@ -1,0 +1,66 @@
+# Shareholding Pattern — Concord Control Systems Ltd (543619)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Oct 2022, Mar 2023, Sep 2023, Oct 2023, Mar 2024, Sep 2024, Mar 2025, Sep 2025, Oct 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Oct 2022 | Mar 2023 | Sep 2023 | Oct 2023 | Mar 2024 | Sep 2024 | Mar 2025 | Sep 2025 | Oct 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 73.53% | 73.53% | 73.53% | 70.21% | 70.21% | 70.63% | 67.06% | 67.06% | 66.80% | 65.57% |
+| FIIs+ | 6.44% | 0.00% | 0.00% | 0.00% | 0.00% | 0.02% | 0.00% | 0.00% | 0.00% | 0.05% |
+| DIIs+ | 4.17% | 2.24% | 2.21% | 1.96% | 1.63% | 0.44% | 0.43% | 0.23% | 0.23% | 0.63% |
+| Public+ | 15.86% | 24.23% | 24.26% | 27.84% | 28.16% | 28.92% | 32.51% | 32.71% | 32.97% | 33.76% |
+| No. of Shareholders | 382 | 295 | 583 | 694 | 908 | 1,328 | 1,621 | 1,869 | 1,883 | 1,914 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 65.57%
+- **FIIs+**: 0.05%
+- **DIIs+**: 0.63%
+- **Public+**: 33.76%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Oct 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Maven India Fund | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Oct 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| India-Ahead Venture Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Oct 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Mukul Mahavir Agrawal | 3.96% | 4.20% | ⬆ |
+| Asha Mukul Agrawal | 1.51% | 1.51% | → |
+| Ashish Kacholia | 1.21% | 1.45% | ⬆ |
+| Ashish Agarwal | 1.21% | 1.21% | → |
+| Opuleny Advisors And Consultants Llp | —% | 1.11% | — |
+| Hem Chand Jain | 1.04% | 1.06% | ⬆ |
+| Vivek Parakh | 1.03% | 1.03% | → |
+| Gaurav Jain | 1.01% | 1.01% | → |
+| Hem Securities Limited | —% | —% | — |
+| Prateek Jain | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Oct 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Gaurav Lath | 33.39% | 32.78% | ⬇ |
+| Nitin Jain | 33.39% | 32.78% | ⬇ |
+| Ashok Jain | 0.00% | 0.00% | → |
+| Mahima Jain | 0.00% | 0.00% | → |
+| Govind Prasad Lath | 0.00% | 0.00% | → |
+| Rekha Lath | 0.00% | 0.00% | → |
+| Pankhuri Lath | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- ⬆ **Mukul Mahavir Agrawal** — latest: 4.20  prev: 3.96  trend: INCREASING
+- ⬆ **Ashish Kacholia** — latest: 1.45  prev: 1.21  trend: INCREASING

@@ -1,0 +1,77 @@
+{
+  "quarters": [
+    "Q1 FY24",
+    "Q4 FY23",
+    "Q3 FY23",
+    "Q2 FY23",
+    "Q1 FY23",
+    "Q4 FY22",
+    "Q1 FY21"
+  ],
+  "metrics": {
+    "Sales Volume KL": {
+      "Q1 FY24": "11,310 KL",
+      "Q4 FY23": "11,835 KL",
+      "Q3 FY23": null,
+      "Q2 FY23": null,
+      "Q1 FY23": null,
+      "Q4 FY22": null,
+      "Q1 FY21": "2,814 KL"
+    },
+    "R&D Expenditure (Percentage of Turnover) %": {
+      "Q1 FY24": null,
+      "Q4 FY23": null,
+      "Q3 FY23": null,
+      "Q2 FY23": null,
+      "Q1 FY23": null,
+      "Q4 FY22": null,
+      "Q1 FY21": null
+    },
+    "x,xxx": {
+      "Q1 FY24": null,
+      "Q4 FY23": null,
+      "Q3 FY23": null,
+      "Q2 FY23": null,
+      "Q1 FY23": null,
+      "Q4 FY22": null,
+      "Q1 FY21": null
+    },
+    "Dealer Network Size Number": {
+      "Q1 FY24": null,
+      "Q4 FY23": null,
+      "Q3 FY23": null,
+      "Q2 FY23": null,
+      "Q1 FY23": null,
+      "Q4 FY22": "3,000+ dealers",
+      "Q1 FY21": "5,300+ dealers"
+    },
+    "Registered Painters in Loyalty Program Number": {
+      "Q1 FY24": null,
+      "Q4 FY23": null,
+      "Q3 FY23": null,
+      "Q2 FY23": null,
+      "Q1 FY23": null,
+      "Q4 FY22": null,
+      "Q1 FY21": null
+    },
+    "Total Installed Capacity KLPA": {
+      "Q1 FY24": "78,000 KLPA",
+      "Q4 FY23": "78,000 KLPA",
+      "Q3 FY23": null,
+      "Q2 FY23": null,
+      "Q1 FY23": null,
+      "Q4 FY22": null,
+      "Q1 FY21": "69,000 KLPA"
+    },
+    "Number of Tinting Machines Added Number": {
+      "Q1 FY24": null,
+      "Q4 FY23": "250+ machines",
+      "Q3 FY23": null,
+      "Q2 FY23": null,
+      "Q1 FY23": null,
+      "Q4 FY22": null,
+      "Q1 FY21": null
+    }
+  },
+  "extraction_notes": "Most operational metrics are disclosed in investor presentations rather than verbatim earnings call transcripts. Sales volume figures are available only for select quarters (Q1 FY24, Q4 FY23, FY21). R&D spend as a percentage of turnover is discussed qualitatively but never quantified. Dealer and painter metrics are often expressed as growth percentages rather than absolute counts, limiting extractability."
+}

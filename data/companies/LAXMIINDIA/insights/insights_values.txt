@@ -1,0 +1,17 @@
+# Insights Values — Laxmi India Finance Ltd (LAXMIINDIA)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: AUM figures were reported in ₹ crore and converted to ₹ million (1 crore = 10 million). Q3 FY26 data is based on the Feb 2026 investor knowledge session (AUM ₹1,451 crore, 170 branches, GNPA 2.4%). Q2 FY26 data is from the Nov 2025 earnings call (AUM ₹1,386.49 crore, 164 branches, GNPA 1.59%). Q1 FY26 only disclosed branch count (159). Several requested metrics—active customers, collection efficiency, disbursements, AUM per branch/employee—were not explicitly stated in any transcript or presentation._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 |
+|--------||---------||---------||---------|
+| Assets Under Management (AUM) ₹ Million | ₹14,510 million | ₹13,864.9 million | — |
+| xxx.xx | — | — | — |
+| Number of Branches Count | 170 branches | 164 branches | 159 branches |
+| Active Customer Base Count | — | — | — |
+| Collection Efficiency % | — | — | — |
+| Gross NPA Ratio % | 2.4% | 1.59% | — |
+| Total Disbursements ₹ Million | — | — | — |
+| AUM per Branch ₹ Million | — | — | — |
+| AUM per Employee ₹ Million | — | — | — |

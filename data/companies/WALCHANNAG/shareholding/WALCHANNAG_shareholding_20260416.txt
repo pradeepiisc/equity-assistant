@@ -1,0 +1,65 @@
+# Shareholding Pattern — Walchandnagar Industries Ltd (WALCHANNAG)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2023, Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 34.87% | 34.87% | 34.87% | 34.84% | 31.55% | 31.55% | 31.55% | 31.53% | 31.76% | 31.76% | 31.59% | 31.59% |
+| FIIs+ | 0.22% | 0.19% | 0.03% | 0.33% | 0.28% | 0.35% | 0.31% | 0.52% | 0.64% | 0.36% | 0.38% | 0.46% |
+| DIIs+ | 0.18% | 0.18% | 0.18% | 0.18% | 0.23% | 0.15% | 0.28% | 0.15% | 0.14% | 0.70% | 0.80% | 0.80% |
+| Government+ | 0.03% | 0.03% | 0.03% | 0.03% | 0.02% | 0.02% | 0.02% | 0.02% | 0.02% | 0.02% | 0.02% | 0.02% |
+| Public+ | 64.69% | 64.73% | 64.88% | 64.63% | 67.91% | 67.92% | 67.84% | 67.78% | 67.42% | 67.14% | 67.20% | 67.12% |
+| No. of Shareholders | 55,550 | 55,345 | 57,973 | 55,725 | 57,593 | 59,811 | 73,686 | 77,386 | 79,698 | 80,371 | 78,880 | 83,130 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 31.59%
+- **FIIs+**: 0.46%
+- **DIIs+**: 0.80%
+- **Public+**: 67.12%
+
+## Individual Holder Detail
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Mahima Stocks Private Limited | 3.23% | 3.23% | → |
+| Ashish Kacholia | 2.59% | 2.06% | ⬇ |
+| Ashibhadarsh Ventures | 1.62% | 1.60% | ⬇ |
+| Rakesh S Kathotia | 1.16% | 1.16% | → |
+| Investor Education And Protection Fund Authority Ministry Of Corporate Affairs | 1.02% | 1.02% | → |
+| Assets Care And Reconstruction Enterprise Limited | —% | —% | — |
+| Pivotal Business Managers Llp | —% | —% | — |
+| Si Investments And Broking Private Limited | —% | —% | — |
+| Ajay Upadhyaya | —% | —% | — |
+| Subhkam Ventures (I) Private Limited | —% | —% | — |
+| Khazana Tradelinks Pvt Ltd | 1.15% | —% | — |
+| Ashika Global Finance Private Limited | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Walchand Kamdhenu Commercials Pvt. Ltd. | 14.49% | 14.48% | → |
+| Walchand Great Achievers Private Limited | 8.52% | 8.52% | → |
+| Rodin Holdings Inc | 4.42% | 4.42% | → |
+| Olsson Holdings Inc | 2.95% | 2.95% | → |
+| Smt Lalitabai Lalchand Charity  Trust (Trustee Chakor L Doshi) | 0.56% | 0.56% | → |
+| Walchand Chiranika Trading Private Limited | 0.50% | 0.50% | → |
+| Chakor Lalchand Doshi | 0.09% | 0.09% | → |
+| Chirag Chakor Doshi | 0.03% | 0.03% | → |
+| Champa Chakor Doshi | 0.02% | 0.02% | → |
+| Chakor L Doshi Huf (Karta Chirag C Doshi) | 0.01% | 0.01% | → |
+| Walchand Charitable Trust (Trustee Chakor L Doshi) | 0.01% | 0.01% | → |
+| Smt Lalitabai Lalchand Charity  Trust | —% | —% | — |
+| Walchand Charitable Trust | —% | —% | — |
+| Chakor L Doshi Huf | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- ⬇ **Ashish Kacholia** — latest: 2.06%  prev: 2.59%  trend: DOWN

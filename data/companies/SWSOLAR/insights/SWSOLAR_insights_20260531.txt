@@ -1,0 +1,16 @@
+# Screener Insights — SWSOLAR
+**Company:** Sterling & Wilson Renewable Energy Ltd
+**Source:** https://www.screener.in/company/SWSOLAR/
+**Fetched:** 20260531
+**Total insights:** 7
+
+## Order Book
+- ℹ️ Order Book (Unexecuted Order Value) INR Crore  [values require Screener login]
+- ℹ️ Order Inflow INR Crore  [values require Screener login]
+
+## General
+- ℹ️ x.xx  [values require Screener login]
+- ℹ️ O&M Portfolio Size GWp  [values require Screener login]
+- ℹ️ EPC Portfolio / Cumulative Capacity GWp  [values require Screener login]
+- ℹ️ Global Solar EPC Market Share (excl. China) %  [values require Screener login]
+- ℹ️ Total Bid Conversion Ratio (Capacity based) %  [values require Screener login]

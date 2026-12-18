@@ -1,0 +1,18 @@
+# Insights Values — Unicommerce E Solutions Ltd (UNIECOM)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Order item volumes are reported as annualized run-rates and discontinued after Q3 FY26. Several requested metrics (SMB clients, integrations, revenue per employee) are not disclosed in the provided transcripts or presentations. Placeholder metric names (xxx.xx etc.) do not correspond to identifiable disclosures and are therefore null across all quarters._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 |
+|--------||---------||---------||---------||---------|
+| Number of order items processed (Uniware) | — | over 1.1 billion order items annually | over 1.0 billion order items annually | 982 million order items annually |
+| xxx.xx | — | — | — | — |
+| x.xx | — | — | — | — |
+| xx.xx | — | — | — | — |
+| x,xxx | — | — | — | — |
+| Total Enterprise Clients (Uniware) | — | 1,000+ enterprise clients | — | — |
+| Total SMB Clients (Uniware) | — | — | — | — |
+| Marketplace and Webstore Integrations | — | — | — | — |
+| Revenue per Employee | — | — | — | — |
+| Share of Revenue from Top 10 Clients (Uniware) | nearly 12% | — | — | — |

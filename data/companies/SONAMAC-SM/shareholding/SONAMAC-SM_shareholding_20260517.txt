@@ -1,0 +1,53 @@
+# Shareholding Pattern — Sona Machinery Ltd (SONAMAC-SM)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2024, Sep 2024, Mar 2025, Sep 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Mar 2024 | Sep 2024 | Mar 2025 | Sep 2025 | Mar 2026 |
+|---|---|---|---|---|---|
+| Promoters+ | 73.59% | 73.59% | 73.59% | 73.59% | 73.59% |
+| FIIs+ | 2.67% | 0.24% | 0.24% | 0.20% | 0.00% |
+| DIIs+ | 6.03% | 2.19% | 2.04% | 2.04% | 0.00% |
+| Public+ | 17.71% | 23.98% | 24.13% | 24.16% | 26.41% |
+| No. of Shareholders | 1,716 | 2,084 | 2,015 | 1,907 | 1,792 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 73.59%
+- **FIIs+**: 0.00%
+- **DIIs+**: 0.00%
+- **Public+**: 26.41%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Meru Investment Fund Pcc-Cell 1 | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| NBFCs registered with RBI | 2.04% | —% | — |
+| Bengal Finance And Investment Pvt Ltd | 2.04% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Hem Finlease Private Limited | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Vasu Naren | 66.23% | 66.23% | → |
+| Narender Kumar | 5.15% | 5.15% | → |
+| Shweta Baisla | 2.21% | 2.21% | → |
+
+## Tracked Investor Alerts
+
+- ? **Bengal Finance And Investment Pvt Ltd** — latest:   prev: 2.04  trend: UNKNOWN

@@ -1,0 +1,63 @@
+# Shareholding Pattern — Megatherm Induction Ltd (MEGATHERM-SM)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2024, Sep 2024, Mar 2025, Sep 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Mar 2024 | Sep 2024 | Mar 2025 | Sep 2025 | Mar 2026 |
+|---|---|---|---|---|---|
+| Promoters+ | 72.71% | 72.79% | 72.79% | 71.83% | 71.85% |
+| FIIs+ | 1.80% | 0.28% | 0.27% | 0.27% | 0.27% |
+| DIIs+ | 1.13% | 0.00% | 0.00% | 0.00% | 0.04% |
+| Public+ | 24.37% | 26.93% | 26.94% | 27.90% | 27.84% |
+| No. of Shareholders | 1,781 | 3,772 | 3,360 | 3,260 | 3,139 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 71.85%
+- **FIIs+**: 0.27%
+- **DIIs+**: 0.04%
+- **Public+**: 27.84%
+
+## Individual Holder Detail
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Janak Dinkarrai Desai | 1.85% | 2.00% | ⬆ |
+| Ashish Kacholia | 1.68% | 1.68% | → |
+| Bengal Finance And Investment Pvt Ltd | 1.48% | 1.48% | → |
+| Ajay Kumar Aggarwal | —% | —% | — |
+| Firm | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Megatherm Electronics Pvt Ltd | 71.67% | 71.69% | ⬆ |
+| Shesadri Bhusan Chanda | 0.04% | 0.04% | → |
+| Avishek Paul Chowdhury | 0.04% | 0.04% | → |
+| Aninda Paul Chowdhury | 0.04% | 0.04% | → |
+| Ayati  Chanda | 0.02% | 0.02% | → |
+| Satadri Chanda | 0.02% | 0.02% | → |
+| Aaditeya  Datta | 0.00% | 0.00% | → |
+| Christina  Paulchowdhury | 0.00% | 0.00% | → |
+| Subhendu Sekhar Chanda | 0.00% | —% | — |
+| Ardhendu Sekhar Chanda | 0.00% | —% | — |
+| Himadri Bhusan Chanda | 0.00% | —% | — |
+| Subhra Som | 0.00% | —% | — |
+| Adrived Chanda | 0.00% | —% | — |
+| S B Chanda Family Trust | —% | —% | — |
+| Sc Aqua Vitae Private Limited | —% | —% | — |
+| Jhunu Paul Chowdhury | 0.00% | —% | — |
+| Ayatakshi Tikader | 0.00% | —% | — |
+| Sukla Majumdar | 0.00% | —% | — |
+
+## Tracked Investor Alerts
+
+- → **Ashish Kacholia** — latest: 1.68  prev: 1.68  trend: STABLE
+- → **Bengal Finance And Investment Pvt Ltd** — latest: 1.48  prev: 1.48  trend: STABLE
+- ? **Ajay Kumar Aggarwal** — latest:   prev:   trend: UNKNOWN

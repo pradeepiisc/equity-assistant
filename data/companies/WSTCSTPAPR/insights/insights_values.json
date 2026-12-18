@@ -1,0 +1,67 @@
+{
+  "quarters": [
+    "FY2024",
+    "FY2023"
+  ],
+  "metrics": {
+    "Production Volume - Paper & Paper Board (Standalone) MT": {
+      "FY2024": null,
+      "FY2023": null
+    },
+    "Capacity Utilization - Paper & Paper Board (Standalone) %": {
+      "FY2024": null,
+      "FY2023": null
+    },
+    "Installed Capacity - Paper & Paper Board (Standalone) MTPA": {
+      "FY2024": "3,20,000 MTPA",
+      "FY2023": "3,20,000 MTPA"
+    },
+    "Specific Water Consumption KL/MT of product": {
+      "FY2024": null,
+      "FY2023": null
+    },
+    "xxx,xxx": {
+      "FY2024": null,
+      "FY2023": null
+    },
+    "Distribution Network - Established Dealers Number": {
+      "FY2024": null,
+      "FY2023": null
+    },
+    "Production Volume - Optical Fibre Cables Kms": {
+      "FY2024": "84,719 Kms",
+      "FY2023": null
+    },
+    "Seedlings Distributed to Farmers Lakhs": {
+      "FY2024": null,
+      "FY2023": null
+    },
+    "Sales Volume - Paper & Paper Board (Standalone) MT": {
+      "FY2024": "3,03,766 MT",
+      "FY2023": "3,10,349 MT"
+    }
+  },
+  "sources": {
+    "Installed Capacity - Paper & Paper Board (Standalone) MTPA|FY2024": {
+      "file": "WSTCSTPAPR_PPT_Nov2024Transcript.pdf",
+      "excerpt": "Installed Capacity –3,20,000 Mtpa"
+    },
+    "Installed Capacity - Paper & Paper Board (Standalone) MTPA|FY2023": {
+      "file": "WSTCSTPAPR_PPT_Nov2023Transcript.pdf",
+      "excerpt": "Installed Capacity — 3,20,000 Mtpa"
+    },
+    "Production Volume - Optical Fibre Cables Kms|FY2024": {
+      "file": "WSTCSTPAPR_PPT_Nov2024Transcript.pdf",
+      "excerpt": "FY24 Production: 84,719 Kms of cables"
+    },
+    "Sales Volume - Paper & Paper Board (Standalone) MT|FY2024": {
+      "file": "WSTCSTPAPR_PPT_Nov2024Transcript.pdf",
+      "excerpt": "Sales Volume –3,03,766 Mtpa"
+    },
+    "Sales Volume - Paper & Paper Board (Standalone) MT|FY2023": {
+      "file": "WSTCSTPAPR_PPT_Nov2023Transcript.pdf",
+      "excerpt": "Sales Volume — 3,10,349 Mtpa"
+    }
+  },
+  "extraction_notes": "The provided documents are investor presentations with FY-level standalone data rather than quarterly earnings call transcripts. Several requested metrics (capacity utilization, water consumption, dealer count, seedlings distribution) are not disclosed in any of the supplied presentations and are therefore recorded as null. Production volume for paper is not explicitly stated; only sales volume is disclosed."
+}

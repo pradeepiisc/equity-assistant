@@ -1,0 +1,82 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25",
+    "Q2 FY25",
+    "Q1 FY25",
+    "Q4 FY24",
+    "Q3 FY24"
+  ],
+  "metrics": {
+    "Outstanding Order Book Rs Cr": {
+      "Q3 FY26": "Rs 2,684 Cr",
+      "Q2 FY26": "Rs 2,541 Cr",
+      "Q1 FY26": "Rs 2,684 Cr",
+      "Q4 FY25": "Rs 2,361 Cr",
+      "Q3 FY25": "Rs 2,100 Cr",
+      "Q2 FY25": null,
+      "Q1 FY25": null,
+      "Q4 FY24": "Rs 2,235 Cr",
+      "Q3 FY24": "Rs 2,500 Cr"
+    },
+    "Book to Bill Ratio x": {
+      "Q3 FY26": "3.31x",
+      "Q2 FY26": "3.31x",
+      "Q1 FY26": "3.31x",
+      "Q4 FY25": "3.31x",
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null,
+      "Q4 FY24": null,
+      "Q3 FY24": null
+    },
+    "Closure Order Book - Hydro and Water segment Rs Cr": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "Rs 1,903 Cr",
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null,
+      "Q4 FY24": null,
+      "Q3 FY24": null
+    },
+    "Closure Order Book - Jal Jeevan Mission segment Rs Cr": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "Rs 458 Cr",
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null,
+      "Q4 FY24": null,
+      "Q3 FY24": null
+    },
+    "xxx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null,
+      "Q4 FY24": null,
+      "Q3 FY24": null
+    },
+    "Fabrication Capacity MTPA": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null,
+      "Q4 FY24": null,
+      "Q3 FY24": null
+    }
+  },
+  "extraction_notes": "Outstanding order book and book-to-bill ratios are consistently disclosed in investor presentations, while segment-wise closure order book is explicitly available only in Q4 FY25. Fabrication capacity and metric 'xxx.xx' are not mentioned in any provided transcript or presentation."
+}

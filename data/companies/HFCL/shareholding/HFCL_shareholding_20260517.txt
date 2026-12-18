@@ -1,0 +1,111 @@
+# Shareholding Pattern — HFCL Ltd (HFCL)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 39.24% | 37.84% | 37.84% | 37.69% | 37.63% | 36.24% | 35.90% | 34.37% | 31.58% | 30.02% | 28.29% | 28.29% |
+| FIIs+ | 7.53% | 8.35% | 8.18% | 7.66% | 7.02% | 6.68% | 6.70% | 6.97% | 7.75% | 7.48% | 7.48% | 7.08% |
+| DIIs+ | 2.95% | 4.64% | 4.55% | 5.68% | 7.39% | 8.69% | 10.96% | 13.26% | 14.04% | 13.57% | 9.07% | 8.57% |
+| Public+ | 50.19% | 49.09% | 49.37% | 48.91% | 47.91% | 48.33% | 46.40% | 45.36% | 46.61% | 48.89% | 55.13% | 56.02% |
+| Others+ | 0.09% | 0.08% | 0.08% | 0.06% | 0.06% | 0.05% | 0.04% | 0.04% | 0.04% | 0.04% | 0.03% | 0.02% |
+| No. of Shareholders | 5,85,647 | 5,89,482 | 6,51,786 | 7,29,536 | 7,70,791 | 7,73,276 | 8,20,639 | 8,40,219 | 8,58,638 | 8,69,442 | 8,42,209 | 8,03,693 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 28.29%
+- **FIIs+**: 7.08%
+- **DIIs+**: 8.57%
+- **Public+**: 56.02%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Government Pension Fund Global | —% | —% | — |
+| Ayushmat Ltd | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Quant Mutual Fund - Quant Multi Cap Fund | 6.34% | 6.54% | ⬆ |
+| Reliance Ventures Limited | 1.48% | 1.48% | → |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Reliance Strategic Business Ventures Limited | 3.17% | 3.17% | → |
+| Dhwaja Shares & Securities Private Limited | —% | 1.76% | — |
+| Mkj Enterprises Limited | —% | —% | — |
+| Grd Securities Ltd. | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Mn Ventures Private Limited | 13.92% | 13.92% | → |
+| Nextwave Communications Private Limited | 12.73% | 12.73% | → |
+| Fitcore Tech-Solutions Private Limited | 1.45% | 1.45% | → |
+| Mahendra Nahata | 0.09% | 0.09% | → |
+| Satellite Finance Pvt. Ltd | 0.05% | 0.06% | → |
+| Anant Nahata | 0.04% | 0.04% | → |
+| Vinsan Brothers Private Limited | 0.02% | —% | — |
+| Shankar Sales Promotion Private Limited | —% | —% | — |
+| Vanaik Investors Ltd | 0.00% | 0.00% | → |
+| Kamal Oswal | 0.00% | 0.00% | → |
+| Abhinav Oswal | 0.00% | 0.00% | → |
+| Rishabh Oswal | 0.00% | 0.00% | → |
+| Manisha Oswal | 0.00% | 0.00% | → |
+| Suvrat Trading Co. Ltd | 0.00% | 0.00% | → |
+| J.L. Growth Fund Limited | 0.00% | 0.00% | → |
+| Abhilash Growth Fund Pvt Ltd | 0.00% | 0.00% | → |
+| Atam Vallabh Financiers Ltd. | 0.00% | 0.00% | → |
+| Offspring Infratech Pvt Limited | 0.00% | 0.00% | → |
+| Mnv Alliances Private Limited | 0.00% | 0.00% | → |
+| Abrotex Apparels Pvt Ltd | 0.00% | 0.00% | → |
+| Owm Logipark Gzb Llp | 0.00% | 0.00% | → |
+| Centurion Enterprise Private Limited | 0.00% | 0.00% | → |
+| Logipark Patna Pvt Ltd | 0.00% | 0.00% | → |
+| Hairdramaco India Private Limited | 0.00% | 0.00% | → |
+| Exicom Power Systems Private Limited | 0.00% | 0.00% | → |
+| Rosemary  Commodities Llp | 0.00% | 0.00% | → |
+| Owm Renew Llp | 0.00% | 0.00% | → |
+| Mnvpl Projects Private Limited | 0.00% | 0.00% | → |
+| Media Matrix Worldwide Limited | 0.00% | 0.00% | → |
+| Kmra Associates Llp | 0.00% | 0.00% | → |
+| Share Square Properties Llc | 0.00% | 0.00% | → |
+| Neha Nahata | 0.00% | 0.00% | → |
+| Priyanka Sanghi | 0.00% | 0.00% | → |
+| Krishiv Nahata | 0.00% | 0.00% | → |
+| Aariv Nahata | 0.00% | 0.00% | → |
+| Resolute Ventures Dmcc | 0.00% | 0.00% | → |
+| Hair Drama International Trading Llc | 0.00% | 0.00% | → |
+| Evanser Spaces Llp | 0.00% | 0.00% | → |
+| Hair Drama Fashion Fzco | 0.00% | 0.00% | → |
+| Horizon Tele-Systems Sdn Bhd | 0.00% | 0.00% | → |
+| Mn Televentures Llp | 0.00% | 0.00% | → |
+| Jai Kumar Choraria | 0.00% | 0.00% | → |
+| Pushpa Devi Maloo | 0.00% | 0.00% | → |
+| Dhanpat Singh Choraria | 0.00% | 0.00% | → |
+| Kanchan Devi Choraria | 0.00% | 0.00% | → |
+| Bijay Kumar Choraria | 0.00% | 0.00% | → |
+| Exicom Tele Singapore Ptd Ltd | 0.00% | 0.00% | → |
+| Exicom Power Solutions Bv, Netherlands | 0.00% | 0.00% | → |
+| Horizon Power Solution Llc-Fz, Dubai | 0.00% | 0.00% | → |
+| Tritium Nexgen Solutions Bv, Nehterlands | 0.00% | 0.00% | → |
+| Tritium Power Solutions, Pty Australia | 0.00% | 0.00% | → |
+| Daffodil Hotels Private Limited | 0.00% | 0.00% | → |
+| Nahar Growth Fund Pvt.Ltd. | 0.00% | 0.00% | → |
+| Nexg Devices Private Limited | 0.00% | 0.00% | → |
+| Oswal Wollen Mills Limited | 0.00% | 0.00% | → |
+| Hair Drama  Usa Inc. | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+*No tracked investors from your watchlist found in this shareholding data.*

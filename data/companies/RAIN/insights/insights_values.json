@@ -1,0 +1,99 @@
+{
+  "quarters": [
+    "Q4 2025",
+    "Q3 2025",
+    "Q2 2025",
+    "Q1 2025",
+    "Q4 2024",
+    "Q3 2024",
+    "Q2 2024",
+    "Q1 2024"
+  ],
+  "metrics": {
+    "Carbon Segment Sales Volume Million Metric Tonnes": {
+      "Q4 2025": null,
+      "Q3 2025": "0.673 million MT",
+      "Q2 2025": null,
+      "Q1 2025": null,
+      "Q4 2024": null,
+      "Q3 2024": null,
+      "Q2 2024": null,
+      "Q1 2024": null
+    },
+    "Cement Segment Sales Volume Million Metric Tonnes": {
+      "Q4 2025": null,
+      "Q3 2025": "0.603 million MT",
+      "Q2 2025": null,
+      "Q1 2025": null,
+      "Q4 2024": null,
+      "Q3 2024": null,
+      "Q2 2024": null,
+      "Q1 2024": null
+    },
+    "x.xx": {
+      "Q4 2025": null,
+      "Q3 2025": null,
+      "Q2 2025": null,
+      "Q1 2025": null,
+      "Q4 2024": null,
+      "Q3 2024": null,
+      "Q2 2024": null,
+      "Q1 2024": null
+    },
+    "CPC Calcination Capacity MTPA": {
+      "Q4 2025": null,
+      "Q3 2025": null,
+      "Q2 2025": null,
+      "Q1 2025": null,
+      "Q4 2024": null,
+      "Q3 2024": null,
+      "Q2 2024": null,
+      "Q1 2024": null
+    },
+    "Installed Cement Capacity MTPA": {
+      "Q4 2025": null,
+      "Q3 2025": "4.3 Million Tons",
+      "Q2 2025": null,
+      "Q1 2025": null,
+      "Q4 2024": null,
+      "Q3 2024": null,
+      "Q2 2024": null,
+      "Q1 2024": null
+    },
+    "GPC Import Quota for Indian Calciners Million Tonnes": {
+      "Q4 2025": null,
+      "Q3 2025": null,
+      "Q2 2025": null,
+      "Q1 2025": null,
+      "Q4 2024": null,
+      "Q3 2024": null,
+      "Q2 2024": null,
+      "Q1 2024": null
+    },
+    "Cement Capacity Utilization Percentage": {
+      "Q4 2025": null,
+      "Q3 2025": null,
+      "Q2 2025": null,
+      "Q1 2025": null,
+      "Q4 2024": null,
+      "Q3 2024": null,
+      "Q2 2024": null,
+      "Q1 2024": null
+    }
+  },
+  "sources": {
+    "Carbon Segment Sales Volume Million Metric Tonnes|Q3 2025": {
+      "file": "RAIN_PPT_Nov2025Transcript.pdf",
+      "excerpt": "Performance by Segment – Q3 2025 Vs Q2 2025: Carbon – Sales volumes: 673k MT"
+    },
+    "Cement Segment Sales Volume Million Metric Tonnes|Q3 2025": {
+      "file": "RAIN_PPT_Nov2025Transcript.pdf",
+      "excerpt": "Performance by Segment – Q3 2025 Vs Q2 2025: Cement – Sales volumes: 603k MT"
+    },
+    "Installed Cement Capacity MTPA|Q3 2025": {
+      "file": "RAIN_PPT_Nov2025Transcript.pdf",
+      "excerpt": "Current Capacity of Cement is 4.3 Million Tons (with One-line in Ramapuram... and Two-lines in Boincheruvupalli...)"
+    }
+  },
+  "extraction_notes": "Most requested metrics such as CPC calcination capacity, GPC import quota, and cement capacity utilization percentage were not explicitly stated in the provided transcripts or presentations. Only clearly quantified sales volumes and installed cement capacity were extracted where explicitly disclosed."
+}

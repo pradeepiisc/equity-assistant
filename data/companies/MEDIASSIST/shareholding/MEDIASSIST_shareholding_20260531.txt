@@ -1,0 +1,97 @@
+# Shareholding Pattern — Medi Assist Healthcare Services Ltd (MEDIASSIST)
+*Fetched: 31 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 38.91% | 38.85% | 20.60% | 20.56% | 20.56% | 20.55% | 4.87% | 4.62% | 4.61% |
+| FIIs+ | 9.67% | 9.76% | 16.25% | 14.04% | 13.26% | 13.89% | 23.00% | 25.27% | 24.31% |
+| DIIs+ | 30.60% | 29.18% | 41.33% | 42.72% | 42.91% | 42.30% | 48.90% | 49.91% | 49.18% |
+| Public+ | 20.80% | 22.21% | 21.83% | 22.68% | 23.25% | 23.27% | 23.24% | 20.19% | 21.90% |
+| No. of Shareholders | 92,833 | 78,445 | 88,203 | 95,871 | 99,984 | 1,02,991 | 98,805 | 93,181 | 88,970 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 4.61%
+- **FIIs+**: 24.31%
+- **DIIs+**: 49.18%
+- **Public+**: 21.90%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Goldman Sachs Funds - Goldman Sachs India Equity Portfolio | 5.20% | 5.19% | → |
+| Massachusetts Institute Of Technology | 3.88% | 3.87% | → |
+| Wasatch Emerging India Fund | 3.84% | 3.54% | ⬇ |
+| Eastspring Investments India Consumer Equity Open Limited | 2.02% | 1.96% | ⬇ |
+| Ntasain Discovery Master Fund | 1.34% | 1.40% | ⬆ |
+| 238 Plan Associates LLC | 1.09% | 1.09% | → |
+| Jupiter India Fund | 1.06% | 1.05% | → |
+| Smallcap World Fund, Inc | —% | —% | — |
+| The Nomura Trust And Banking Co., Ltd As The Trustee Of Nomura India Stock Mother Fund | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Hdfc Large And Mid Cap Fund | 8.80% | 8.78% | ⬇ |
+| ICICI Prudential Banking And Financial Services Fund | 7.47% | 7.46% | → |
+| Aditya Birla Sun Life Trustee Private Limited A/C - Aditya Birla Sun Life Elss Tax Saver Fund | 7.07% | 7.06% | ⬇ |
+| Kotak Small Cap Fund | 4.95% | 4.98% | ⬆ |
+| Canara Robeco Mutual Fund A/C Canara Robeco Elss Tax Saver | 2.87% | 2.86% | ⬇ |
+| Sundaram Mutual Fund A/C Sundaram Services Fund | 2.82% | 2.85% | ⬆ |
+| Sbi Life Insurance Co. Ltd | 3.05% | 2.83% | ⬇ |
+| 360 One Special Opportunities Fund - Series 9 | 2.74% | 2.73% | ⬇ |
+| Old Bridge Focused Fund | —% | 1.42% | — |
+| Invesco India Esg Integration Strategy Fund | —% | —% | — |
+| Icici Prudential Pharma Healthcare And Diaganostics (P.H.D) Fund | —% | —% | — |
+| Volrado Venture Partners Fund - Iii - Volrado Venture Partners Fund Iii - Beta | —% | —% | — |
+| Inevsco India Smallcap Fund | —% | —% | — |
+| Whiteoak Capital Flexi Cap Fund | —% | —% | — |
+| Kotak Mahindra Trustee Co Ltd A/C Kotak Business Cycle Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Novo Holdings A/S | 3.41% | 3.41% | → |
+| Ashoka India Equity Investment Trust Plc | —% | —% | — |
+| Ajay Kumar Aggarwal | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Medimatter Health Management Private Limited | 4.62% | 4.61% | → |
+| Bessemer India Capital Holdings II Ltd | 0.00% | 0.00% | → |
+| Bessemer Venture Partners Trust | 0.00% | 0.00% | → |
+| Lentra AI Private Limited | 0.00% | 0.00% | → |
+| Perfios Software Solutions Private Limited | 0.00% | 0.00% | → |
+| Manas Factories Combine (Private) Limited | 0.00% | 0.00% | → |
+| Plobal Apps Inc | 0.00% | 0.00% | → |
+| Bessemer Health Capital LLC | 0.00% | 0.00% | → |
+| Manas Products (Protein) Private Limited | 0.00% | 0.00% | → |
+| Manas Traders | 0.00% | 0.00% | → |
+| VSMM Consultants Private Limited | 0.00% | 0.00% | → |
+| Major General M J S  Chhatwal HUF | 0.00% | 0.00% | → |
+| Uttara Choudhury | 0.00% | 0.00% | → |
+| Nikhil Choudhury | 0.00% | 0.00% | → |
+| Maya Choudhury | 0.00% | 0.00% | → |
+| Ashok Kumar Choudhury | 0.00% | 0.00% | → |
+| Geetali Chhatwal Jonsson | 0.00% | 0.00% | → |
+| Harita Gupta | 0.00% | 0.00% | → |
+| Mira Mallika Chhatwal | 0.00% | 0.00% | → |
+| Meher Savika Chhatwal | 0.00% | 0.00% | → |
+| Savitri Choudhury | 0.00% | 0.00% | → |
+| Sushma Chhatwal | 0.00% | 0.00% | → |
+| Vikram Jit  Singh Chhatwal | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Massachusetts Institute Of Technology** — latest: 3.87  prev: 3.88  trend: STABLE
+- ? **Ajay Kumar Aggarwal** — latest:   prev:   trend: UNKNOWN

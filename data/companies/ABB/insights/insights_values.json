@@ -1,0 +1,54 @@
+{
+  "quarters": [
+    "Q4 CY2025",
+    "Q3 CY2025",
+    "Q2 CY2025",
+    "Q1 CY2025",
+    "Q4 CY2024"
+  ],
+  "metrics": {
+    "Order Backlog INR Crores": {
+      "Q4 CY2025": "INR 10,471 crore",
+      "Q3 CY2025": "INR 9,895 crore",
+      "Q2 CY2025": "Above INR 10,000 crore",
+      "Q1 CY2025": "INR 9,958 crore",
+      "Q4 CY2024": null
+    },
+    "Total Orders Received INR Crores": {
+      "Q4 CY2025": "INR 14,115 crore (full-year CY2025 orders)",
+      "Q3 CY2025": null,
+      "Q2 CY2025": null,
+      "Q1 CY2025": null,
+      "Q4 CY2024": null
+    },
+    "x,xxx": {
+      "Q4 CY2025": null,
+      "Q3 CY2025": null,
+      "Q2 CY2025": null,
+      "Q1 CY2025": null,
+      "Q4 CY2024": null
+    },
+    "Water Positive Units No.": {
+      "Q4 CY2025": null,
+      "Q3 CY2025": "3 units (one more under certification)",
+      "Q2 CY2025": null,
+      "Q1 CY2025": null,
+      "Q4 CY2024": null
+    },
+    "Number of Shop floors No.": {
+      "Q4 CY2025": "25 shop floors",
+      "Q3 CY2025": "25 shop floors",
+      "Q2 CY2025": "25 shop floors",
+      "Q1 CY2025": "25 shop floors",
+      "Q4 CY2024": "25 shop floors"
+    },
+    "Water Recyclability %": {
+      "Q4 CY2025": null,
+      "Q3 CY2025": "44%",
+      "Q2 CY2025": null,
+      "Q1 CY2025": null,
+      "Q4 CY2024": null
+    }
+  },
+  "extraction_notes": "Order backlog figures are consistently disclosed per quarter except Q4 CY2024. Total orders received are only explicitly disclosed at full-year CY2025 level. Sustainability metrics (water positive units and water recyclability) are explicitly stated only in Q3 CY2025 disclosures. The metric labeled 'x,xxx' is not defined or quantified in any transcript and is therefore null across all quarters."
+}

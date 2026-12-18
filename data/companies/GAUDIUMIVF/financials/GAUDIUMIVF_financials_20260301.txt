@@ -1,0 +1,85 @@
+## Key Ratios (Current)
+
+Market Cap  ₹ 584 Cr.  584
+Current Price  ₹ 80.3  80.3
+High / Low  ₹ 87.2 / 79.0  87.2  79.0
+Stock P/E  24.9  24.9
+Book Value  ₹  
+Dividend Yield  0.00 %  0.00
+ROCE  48.6 %  48.6
+ROE  52.2 %  52.2
+Face Value  ₹ 5.00  5.00
+
+---
+
+## Annual Profit & Loss
+
+ | Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025
+Sales + | 37 | 44 | 48 | 71
+Expenses + | 23 | 24 | 28 | 42
+Operating Profit | 14 | 20 | 19 | 29
+OPM % | 37% | 46% | 41% | 41%
+Other Income + | 0 | 0 | 0 | 0
+Interest | 1 | 0 | 1 | 2
+Depreciation | 1 | 1 | 2 | 2
+Profit before tax | 12 | 18 | 17 | 25
+Tax % | 26% | 26% | 38% | 25%
+Net Profit + | 9 | 14 | 10 | 19
+EPS in Rs | 89.17 | 136.54 | 104.22 | 3.12
+Dividend Payout % | 0% | 0% | 0% | 0%
+
+---
+
+## Quarterly Results
+
+ | Sep 2024 | Sep 2025
+Sales + | 32 | 50
+Expenses + | 19 | 31
+Operating Profit | 13 | 19
+OPM % | 40% | 38%
+Other Income + | 0 | 0
+Interest | 1 | 1
+Depreciation | 1 | 1
+Profit before tax | 11 | 17
+Tax % | 25% | 25%
+Net Profit + | 8 | 13
+EPS in Rs | 1.33 | 2.04
+Raw PDF |  | 
+
+---
+
+## Balance Sheet
+
+ | Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025 | Sep 2025
+Equity Capital | 0.99 | 0.99 | 0.99 | 31 | 31
+Reserves | 8 | 22 | 26 | 16 | 28
+Borrowings + | 6 | 12 | 17 | 21 | 24
+Other Liabilities + | 3 | 2 | 7 | 22 | 24
+Total Liabilities | 18 | 37 | 51 | 89 | 107
+Fixed Assets + | 4 | 18 | 19 | 18 | 30
+CWIP | 0 | 0 | 0 | 7 | 0
+Investments | 0 | 0 | 0 | 5 | 5
+Other Assets + | 14 | 18 | 32 | 58 | 72
+Total Assets | 18 | 37 | 51 | 89 | 107
+
+---
+
+## Cash Flow Statement
+
+ | Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025
+Cash from Operating Activity + | -1 | 24 | 3 | 9
+Cash from Investing Activity + | -1 | -16 | -5 | -15
+Cash from Financing Activity + | 3 | 5 | -1 | 2
+Net Cash Flow | 0 | 13 | -3 | -5
+
+---
+
+## Historical Key Ratios
+
+ | Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025
+Debtor Days | 65 | 8 | 104 | 170
+Inventory Days | 29 | 111 | 168 | 175
+Days Payable | 114 | 77 | 62 | 338
+Cash Conversion Cycle | -20 | 41 | 210 | 7
+Working Capital Days | 61 | -52 | -15 | 44
+ROCE % |  | 76% | 45% | 49%

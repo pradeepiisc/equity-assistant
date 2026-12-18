@@ -1,0 +1,86 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25",
+    "Q2 FY25",
+    "Q1 FY25"
+  ],
+  "metrics": {
+    "Volume of Polymers Processed Metric Tonnes": {
+      "Q3 FY26": "5,541 tonnes",
+      "Q2 FY26": "6,652 tonnes",
+      "Q1 FY26": "7,016 tonnes",
+      "Q4 FY25": "6,536 tonnes",
+      "Q3 FY25": "6,308 tonnes",
+      "Q2 FY25": "6,186 tonnes",
+      "Q1 FY25": "5,902 tonnes"
+    },
+    "xx,xxx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "xx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Machine Utilization %": {
+      "Q3 FY26": "47.1%",
+      "Q2 FY26": "48%",
+      "Q1 FY26": "49%",
+      "Q4 FY25": "44%",
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": "39%"
+    },
+    "Number of Injection Molding Machines Units": {
+      "Q3 FY26": null,
+      "Q2 FY26": "19 new machines installed",
+      "Q1 FY26": "19 injection molding machines added",
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": "over 200 injection molding machines"
+    },
+    "Export Share of Revenue %": {
+      "Q3 FY26": "71%",
+      "Q2 FY26": "68%",
+      "Q1 FY26": "76%",
+      "Q4 FY25": "80%",
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Healthcare Segment Revenue Contribution %": {
+      "Q3 FY26": "42%",
+      "Q2 FY26": "38%",
+      "Q1 FY26": "31%",
+      "Q4 FY25": "21%",
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Pen Manufacturing Capacity Million Units": {
+      "Q3 FY26": "80 million pens per year (current), planned 150 million with Abu Dhabi facility",
+      "Q2 FY26": "40 million pens expanding to 80 million pens",
+      "Q1 FY26": "45 million pens expanding to 70–75 million pens",
+      "Q4 FY25": "additional 40–50 million pens per year planned",
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    }
+  },
+  "extraction_notes": "Metrics are taken directly from management commentary and operating metrics sections of earnings call transcripts and investor presentations. Some placeholders (xx,xxx; xx.xx) were not defined in any document and are therefore null across all quarters. Injection molding machine count is sometimes given as additions or as a company-wide figure rather than a precise quarter-end total."
+}

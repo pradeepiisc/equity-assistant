@@ -1,0 +1,41 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Number of Branches Absolute": {
+      "Q3 FY26": "1017 branches",
+      "Q2 FY26": "1015 branches",
+      "Q1 FY26": "1019 branches",
+      "Q4 FY25": "1019 branches"
+    },
+    "Number of ATMs Absolute": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "1424 ATMs"
+    },
+    "CASA Ratio %": {
+      "Q3 FY26": "44.10%",
+      "Q2 FY26": "45.89%",
+      "Q1 FY26": "45.71%",
+      "Q4 FY25": "47.01%"
+    },
+    "Business per Employee INR Crore": {
+      "Q3 FY26": "₹22.02 crores",
+      "Q2 FY26": "₹20.92 crores",
+      "Q1 FY26": "₹20.20 crores",
+      "Q4 FY25": null
+    },
+    "Digital Transactions Percentage %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "92.46%"
+    }
+  },
+  "extraction_notes": "Branch counts and business per employee figures are taken from investor presentations corresponding to each quarter. CASA ratios are explicitly stated in earnings call transcripts. ATM count and digital transaction percentage were only explicitly disclosed in the FY2024–25 (Q4 FY25) investor presentation; these metrics were not mentioned in later quarter transcripts or presentations."
+}

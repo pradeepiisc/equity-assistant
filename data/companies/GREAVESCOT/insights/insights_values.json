@@ -1,0 +1,71 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Automotive Engine Sales Units": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Genset Sales Units": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "R&D Expenditure (Percentage of Turnover) %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "xxx,xxx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "x,xxx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "x.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "E2W Market Share %": {
+      "Q3 FY26": null,
+      "Q2 FY26": "4.2%",
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Mechanic Network Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": "21,500+ mechanics",
+      "Q1 FY26": "21,000+ mechanics",
+      "Q4 FY25": "21,500+ mechanics"
+    },
+    "Retailer Network Size Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": "10,000+ retailers",
+      "Q1 FY26": "10,000+ retailers",
+      "Q4 FY25": "10,000+ retailers"
+    },
+    "Managed AUM (Greaves Finance) INR Crore": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    }
+  },
+  "extraction_notes": "Most operating metrics such as engine or genset sales units and R&D as % of turnover are not explicitly disclosed in the transcripts or presentations. E2W market share is clearly stated for H1/Q2 FY26. Mechanic and retailer network sizes are consistently mentioned at an aggregate level but not always quarter-specific; the most explicit figures per quarter were used. Managed AUM for Greaves Finance is not disclosed in the provided materials."
+}

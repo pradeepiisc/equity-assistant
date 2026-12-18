@@ -1,0 +1,15 @@
+# Insights Values — Suryoday Small Finance Bank Ltd (SURYODAY)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Metrics were consistently available from management commentary and investor presentation summary tables for FY26 and FY25 quarters. Collection Efficiency (Current Bucket) was not explicitly stated for Q4 FY25 in the provided transcripts/presentations, hence marked null. Inclusive Finance mix is taken as the IF share of total advances as reported in asset mix tables._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 |
+|--------||---------||---------||---------||---------|
+| Gross Advances (AUM) | ₹11,885 Cr | ₹11,124 Cr | ₹10,846 Cr | ₹10,251 Cr |
+| Number of Banking Outlets / Branches | 712 branches | 712 branches | 710 branches | 710 branches |
+| Employee Count | 8,759 employees | 8,828 employees | 8,633 employees | 8,649 employees |
+| Number of Customers | 3.8 million | 3.6 million | 3.5 million | 3.4 million |
+| CASA Ratio | 21.2% | 20.7% | 17.7% | 20.9% |
+| Portfolio Mix - Inclusive Finance (IF) | 45.1% | 45.1% | 48.0% | 49.6% |
+| Collection Efficiency (Current Bucket) | 99.0% | 98.6% | 98.3% | null |

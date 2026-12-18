@@ -1,0 +1,72 @@
+# Shareholding Pattern — TBI Corn Ltd (TBI-SM)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2024, Sep 2024, Mar 2025, Sep 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2024 | Sep 2024 | Mar 2025 | Sep 2025 | Mar 2026 |
+|---|---|---|---|---|---|
+| Promoters+ | 56.47% | 56.47% | 56.47% | 56.47% | 56.47% |
+| FIIs+ | 4.87% | 1.63% | 0.36% | 0.34% | 0.01% |
+| DIIs+ | 6.64% | 4.77% | 2.86% | 2.25% | 0.94% |
+| Public+ | 32.02% | 37.14% | 40.31% | 40.94% | 42.59% |
+| No. of Shareholders | 1,989 | 1,511 | 1,830 | 2,119 | 2,086 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 56.47%
+- **FIIs+**: 0.01%
+- **DIIs+**: 0.94%
+- **Public+**: 42.59%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| India Emerging Giants Fund Limited | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Next Orbit Ventures Fund | 1.23% | —% | — |
+| Venture Capital Funds | 1.23% | —% | — |
+| Persistent Growth Fund-Varsu India Growth Story Sc | 1.02% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ashish Kacholia | 4.22% | 4.22% | → |
+| Jinendra Kumar Jain | —% | 2.60% | — |
+| Comercinate Enterprises Private Limited | —% | —% | — |
+| Ss Corporate Securities Limited | —% | —% | — |
+| Ankush Kedia | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Yogesh Laxman Rajhans | 54.52% | 54.52% | → |
+| Sushma Yogesh Rajhans | 0.36% | 0.36% | → |
+| Avanti Yogesh Rajhans | 0.36% | 0.36% | → |
+| Asha Laxman Rajhans | 0.36% | 0.36% | → |
+| Tbi Maize-Processors Private Limited | 0.00% | 0.00% | → |
+| Sangli Maize Products Foundation | 0.00% | 0.00% | → |
+| Gurukrupa Agro Industries | 0.00% | 0.00% | → |
+| Sangram Hindurao Shinde | 0.00% | 0.00% | → |
+| Sushila Hindurao Yesugade | 0.00% | 0.00% | → |
+| Dawana Maize Private Limited | 0.00% | 0.00% | → |
+| Jyotsna Gajanan Kulkarni | 0.00% | 0.00% | → |
+| Charushila Chandrshekhar Gulavni | 0.00% | 0.00% | → |
+| Avadhut Yogesh Rajhans | 0.00% | 0.00% | → |
+| Sudha Dattatray Dhavalikar | 0.00% | 0.00% | → |
+| Hindurao Bhimrao Yesugade | 0.00% | 0.00% | → |
+| Subhash Shamrao Rajhans | 0.00% | 0.00% | → |
+| Sadguru Enterprises | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Ashish Kacholia** — latest: 4.22  prev: 4.22  trend: STABLE

@@ -1,0 +1,54 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25"
+  ],
+  "metrics": {
+    "Total Shrimp Sales Volume MT": {
+      "Q3 FY26": "2,754 MT",
+      "Q2 FY26": "2,606 MT",
+      "Q1 FY26": "3,015 MT",
+      "Q4 FY25": "2,349 MT",
+      "Q3 FY25": "2,903 MT"
+    },
+    "Average Shrimp Sales Realization Rs/Kg": {
+      "Q3 FY26": "null",
+      "Q2 FY26": "₹870 per Kg",
+      "Q1 FY26": "₹811 per Kg",
+      "Q4 FY25": "₹794 per Kg",
+      "Q3 FY25": "null"
+    },
+    "x,xxx": {
+      "Q3 FY26": "null",
+      "Q2 FY26": "null",
+      "Q1 FY26": "null",
+      "Q4 FY25": "null",
+      "Q3 FY25": "null"
+    },
+    "USA Export Mix Share %": {
+      "Q3 FY26": "~49%",
+      "Q2 FY26": "44%",
+      "Q1 FY26": "55%",
+      "Q4 FY25": "~53%",
+      "Q3 FY25": "null"
+    },
+    "Hatchery Seed Capacity Billion Seeds": {
+      "Q3 FY26": "1.2–1.4 billion seeds",
+      "Q2 FY26": "1.2–1.4 billion seeds",
+      "Q1 FY26": "1.2–1.4 billion seeds",
+      "Q4 FY25": "1.2–1.4 billion seeds",
+      "Q3 FY25": "1.2–1.4 billion seeds"
+    },
+    "Total Processing Capacity MTPA": {
+      "Q3 FY26": "34,240 MTPA",
+      "Q2 FY26": "34,240 MTPA",
+      "Q1 FY26": "34,240 MTPA",
+      "Q4 FY25": "34,240 MTPA",
+      "Q3 FY25": "34,240 MTPA"
+    }
+  },
+  "extraction_notes": "Quarterly shrimp volumes and realizations are explicitly disclosed in earnings call transcripts. USA export mix percentages are taken from management commentary or presentation sales mix charts where available and are sometimes approximate (denoted by '~'). Hatchery seed capacity and total processing capacity are structural metrics disclosed in investor presentations and remain constant across quarters. The metric labeled 'x,xxx' was not defined or mentioned in any transcript or presentation."
+}

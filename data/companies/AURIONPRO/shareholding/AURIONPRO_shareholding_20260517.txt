@@ -1,0 +1,69 @@
+# Shareholding Pattern — Aurionpro Solutions Ltd (AURIONPRO)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 31.19% | 30.79% | 30.17% | 29.91% | 26.88% | 26.88% | 26.88% | 26.88% | 26.88% | 26.88% | 26.88% | 26.88% |
+| FIIs+ | 2.90% | 4.44% | 6.22% | 6.27% | 12.85% | 13.93% | 14.82% | 15.01% | 14.58% | 15.55% | 16.77% | 16.29% |
+| DIIs+ | 0.22% | 0.58% | 0.86% | 0.73% | 1.64% | 1.44% | 2.73% | 3.00% | 3.08% | 1.89% | 0.89% | 1.25% |
+| Public+ | 65.70% | 64.17% | 62.76% | 63.09% | 58.65% | 57.74% | 55.58% | 55.10% | 55.45% | 55.67% | 55.47% | 55.58% |
+| No. of Shareholders | 12,023 | 11,830 | 12,767 | 13,473 | 19,803 | 24,627 | 27,222 | 31,827 | 35,915 | 45,242 | 49,178 | 50,976 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 26.88%
+- **FIIs+**: 16.29%
+- **DIIs+**: 1.25%
+- **Public+**: 55.58%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Malabar India Fund Limited | 3.74% | 4.24% | ⬆ |
+| Goldman Sachs Funds - Goldman Sachs India Equity Portfolio | 2.16% | 2.54% | ⬆ |
+| Varanium India Opportunity Ltd | 1.42% | 1.42% | → |
+| Hornbill Orchid India Fund | 1.11% | 1.11% | → |
+| Steadview Capital Master Fund Ltd | 1.01% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ashish  Rai | 7.01% | 7.01% | → |
+| Ajay Dilkush Sarupria | 4.23% | 4.23% | → |
+| Sundar Iyer | 3.56% | 3.73% | ⬆ |
+| RAHUL KAMBLE (ASL ESPS Trust) | 2.65% | 2.65% | → |
+| Sam Financial Services | 2.64% | 2.25% | ⬇ |
+| Daga Sandeep Ramdas | 1.26% | 1.26% | → |
+| Indusvaley Holdings Pte Ltd | 1.02% | 1.02% | → |
+| Karthik Sundar | —% | —% | — |
+| Naishadh Jawahar  Paleja - 2 | —% | —% | — |
+| Siddharth Iyer | —% | —% | — |
+| Shobhanaben K Timbadia | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Paresh Chandulal Zaveri | 15.47% | 15.47% | → |
+| Amit Sheth | 5.83% | 5.83% | → |
+| Kairoleaf Holdings Pte Ltd | 5.26% | 5.26% | → |
+| Niharika B Zaveri | 0.32% | 0.32% | → |
+| Nalini Ramesh Sheth | 0.00% | 0.00% | → |
+| Bhavesh Zaveri | 0.00% | 0.00% | → |
+| Hitesh Chandulal Zaveri | 0.00% | 0.00% | → |
+| Kavita Paresh Zaveri | 0.00% | 0.00% | → |
+| Ashish Ramesh Sheth | 0.00% | 0.00% | → |
+| Ramesh Lallubhai Sheth | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- ⬆ **Malabar India Fund Limited** — latest: 4.24  prev: 3.74  trend: INCREASING
+- ⬆ **Sundar Iyer** — latest: 3.73  prev: 3.56  trend: INCREASING

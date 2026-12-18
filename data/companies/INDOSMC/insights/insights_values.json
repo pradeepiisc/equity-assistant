@@ -1,0 +1,26 @@
+{
+  "quarters": [
+    "Q3 FY26"
+  ],
+  "metrics": {
+    "Capacity Utilization - Ahmedabad Plant %": {
+      "Q3 FY26": null
+    },
+    "Installed Capacity - SMC & FRP (Ahmedabad Plant) Metric Tons": {
+      "Q3 FY26": null
+    },
+    "Production Volume - SMC & FRP (Ahmedabad Plant) Metric Tons": {
+      "Q3 FY26": null
+    },
+    "Installed Capacity - Electrical Components (Nashik Plant) Nos.": {
+      "Q3 FY26": null
+    },
+    "Production Volume - Electrical Components (Nashik Plant) Nos.": {
+      "Q3 FY26": null
+    },
+    "Revenue Concentration - Maharashtra %": {
+      "Q3 FY26": null
+    }
+  },
+  "extraction_notes": "The Q3 FY26 earnings call transcript and February 2026 investor presentation do not explicitly disclose plant-wise capacity utilization, installed capacity, production volumes, or state-wise revenue concentration. Only qualitative descriptions of facilities and expansions are provided; hence all requested metrics are unavailable for this quarter."
+}

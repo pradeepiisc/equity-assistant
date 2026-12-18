@@ -1,0 +1,136 @@
+# Shareholding Pattern — HFCL Ltd (HFCL)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2023, Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 39.24% | 39.24% | 37.84% | 37.84% | 37.69% | 37.63% | 36.24% | 35.90% | 34.37% | 31.58% | 30.02% | 28.29% |
+| FIIs+ | 6.77% | 7.53% | 8.35% | 8.18% | 7.66% | 7.02% | 6.68% | 6.70% | 6.97% | 7.75% | 7.48% | 7.48% |
+| DIIs+ | 2.78% | 2.95% | 4.64% | 4.55% | 5.68% | 7.39% | 8.69% | 10.96% | 13.26% | 14.04% | 13.57% | 9.07% |
+| Public+ | 51.12% | 50.19% | 49.09% | 49.37% | 48.91% | 47.91% | 48.33% | 46.40% | 45.36% | 46.61% | 48.89% | 55.13% |
+| Others+ | 0.10% | 0.09% | 0.08% | 0.08% | 0.06% | 0.06% | 0.05% | 0.04% | 0.04% | 0.04% | 0.04% | 0.03% |
+| No. of Shareholders | 5,90,692 | 5,85,647 | 5,89,482 | 6,51,786 | 7,29,536 | 7,70,791 | 7,73,276 | 8,20,639 | 8,40,219 | 8,58,638 | 8,69,442 | 8,42,209 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 28.29%
+- **FIIs+**: 7.48%
+- **DIIs+**: 9.07%
+- **Public+**: 55.13%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Government Pension Fund Global | —% | —% | — |
+| Ayushmat Ltd | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Quant Mutual Fund - Quant Multi Cap Fund | —% | 6.34% | — |
+| Reliance Ventures Limited | 1.57% | 1.48% | ⬇ |
+| Quant Mutual Fund - Quant Active Fund | —% | —% | — |
+| Quant Mutual Fund - Quant Business Cycle Fund | 6.72% | —% | — |
+| Quant Capital Mutual Fund-Quant Active Fundplan | —% | —% | — |
+| Quant Capital Trustee Ltd A/C Quant Mutual Fund-Tax
+Plan | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Reliance Strategic Business Ventures Limited | 3.36% | 3.17% | ⬇ |
+| Mkj Enterprises Limited | —% | —% | — |
+| Reliance Ventures Limited | —% | —% | — |
+| Grd Securities Ltd. | —% | —% | — |
+| Dhwaja Shares & Securities Private Limited | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Mn Ventures Private Limited | 14.77% | 13.92% | ⬇ |
+| Nextwave Communications Private Limited | 13.51% | 12.73% | ⬇ |
+| Fitcore Tech-Solutions Private Limited | 1.54% | 1.45% | ⬇ |
+| Mahendra Nahata | 0.09% | 0.09% | → |
+| Satellite Finance Pvt. Ltd | 0.00% | 0.05% | ⬆ |
+| Anant Nahata | 0.04% | 0.04% | → |
+| Vinsan Brothers Private Limited | 0.05% | 0.02% | ⬇ |
+| Shankar Sales Promotion Private Limited | 0.02% | —% | — |
+| Vanaik Investors Ltd | 0.00% | 0.00% | → |
+| Kamal Oswal | 0.00% | 0.00% | → |
+| Abhinav Oswal | 0.00% | 0.00% | → |
+| Rishabh Oswal | 0.00% | 0.00% | → |
+| Manisha Oswal | 0.00% | 0.00% | → |
+| Suvrat Trading Co. Ltd | 0.00% | 0.00% | → |
+| J.L. Growth Fund Limited | 0.00% | 0.00% | → |
+| Abhilash Growth Fund Pvt Ltd | 0.00% | 0.00% | → |
+| Atam Vallabh Financiers Ltd. | 0.00% | 0.00% | → |
+| Offspring Infratech Pvt Limited | 0.00% | 0.00% | → |
+| Offspring Projects Pvt Ltd | 0.00% | 0.00% | → |
+| Krishiv Ventures Pvt Ltd | 0.00% | 0.00% | → |
+| Mnv Alliances Private Limited | 0.00% | 0.00% | → |
+| Abrotex Apparels Pvt Ltd | 0.00% | 0.00% | → |
+| Owm Logipark Gzb Llp | 0.00% | 0.00% | → |
+| Owm Logipark Varanasi Llp | 0.00% | 0.00% | → |
+| Centurion Enterprise Private Limited | 0.00% | 0.00% | → |
+| Logipark Patna Pvt Ltd | 0.00% | 0.00% | → |
+| Hairdramaco India Private Limited | 0.00% | 0.00% | → |
+| Logipark Ghaziabad Pvt. Ltd. | 0.00% | 0.00% | → |
+| Exicom Power Systems Private Limited | 0.00% | 0.00% | → |
+| Rosemary  Commodities Llp | 0.00% | 0.00% | → |
+| Owm Renew Llp | 0.00% | 0.00% | → |
+| Mnvpl Projects Private Limited | 0.00% | 0.00% | → |
+| Media Matrix Worldwide Limited | 0.00% | 0.00% | → |
+| Mn Televentures Private Limited | 0.00% | 0.00% | → |
+| Oswal Logipark Pvt. Ltd. | 0.00% | 0.00% | → |
+| Kmra Associates Llp | 0.00% | 0.00% | → |
+| Share Square Properties Llc | 0.00% | 0.00% | → |
+| Neha Nahata | 0.00% | 0.00% | → |
+| Priyanka Sanghi | 0.00% | 0.00% | → |
+| Krishiv Nahata | 0.00% | 0.00% | → |
+| Aariv Nahata | 0.00% | 0.00% | → |
+| Mahendra Nahata Huf | 0.00% | 0.00% | → |
+| Resolute Ventures Dmcc | 0.00% | 0.00% | → |
+| Hair Drama International Trading Llc | 0.00% | 0.00% | → |
+| Share Square Llc Fz | 0.00% | 0.00% | → |
+| Evanser Spaces Llp | 0.00% | 0.00% | → |
+| Hair Drama Fashion Fzco | 0.00% | 0.00% | → |
+| Horizon Tele-Systems Sdn Bhd | 0.00% | 0.00% | → |
+| Share Square Investments Llc | 0.00% | 0.00% | → |
+| Mn Televentures Llp | 0.00% | 0.00% | → |
+| Exicom Energy Systems Private Limited | 0.00% | 0.00% | → |
+| Jai Kumar Choraria | 0.00% | 0.00% | → |
+| Pushpa Devi Maloo | 0.00% | 0.00% | → |
+| Dhanpat Singh Choraria | 0.00% | 0.00% | → |
+| Kanchan Devi Choraria | 0.00% | 0.00% | → |
+| Bijay Kumar Choraria | 0.00% | 0.00% | → |
+| Dhanpat Singh Choraria Huf | 0.00% | 0.00% | → |
+| Jai Kumar Choraria Huf | 0.00% | 0.00% | → |
+| Bijay Kumar Choraria Huf | 0.00% | 0.00% | → |
+| Exicom Tele Singapore Ptd Ltd | 0.00% | 0.00% | → |
+| Exicom Power Solutions Bv, Netherlands | 0.00% | 0.00% | → |
+| Horizon Power Solution Llc-Fz, Dubai | 0.00% | 0.00% | → |
+| Tritium Nexgen Solutions Bv, Nehterlands | 0.00% | 0.00% | → |
+| Tritium Power Solutions, Pty Australia | 0.00% | 0.00% | → |
+| Tritium Power Solutions, Uk | 0.00% | 0.00% | → |
+| Tritium Power Solutions, Usa | 0.00% | 0.00% | → |
+| Bhubaneshwar Logipark Pvt Ltd | 0.00% | 0.00% | → |
+| Daffodil Hotels Private Limited | 0.00% | 0.00% | → |
+| Exicom Tele-Systems Limited | 0.00% | 0.00% | → |
+| Media Matrix Enterprises Private Limited | 0.00% | 0.00% | → |
+| Nahar Growth Fund Pvt.Ltd. | 0.00% | 0.00% | → |
+| Nexg Devices Private Limited | 0.00% | 0.00% | → |
+| Oswal Wollen Mills Limited | 0.00% | 0.00% | → |
+| Pranatharthi Ventures Pvt. Ltd | 0.00% | 0.00% | → |
+| Exitech Ventures Private Limited | —% | 0.00% | — |
+| Logipark Bhagalpur Private Limited | —% | 0.00% | — |
+| Logipark Moradabad Private Limited | —% | 0.00% | — |
+| Logipark Jorhat Private Limited | —% | 0.00% | — |
+| Hair Drama  Usa Inc. | —% | 0.00% | — |

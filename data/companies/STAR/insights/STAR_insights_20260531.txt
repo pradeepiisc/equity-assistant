@@ -1,0 +1,20 @@
+# Screener Insights — STAR
+**Company:** Strides Pharma Science Ltd
+**Source:** https://www.screener.in/company/STAR/
+**Fetched:** 20260531
+**Total insights:** 9
+
+## General
+- ℹ️ US FDA ANDA Approvals (Annual) Number  [values require Screener login]
+- ℹ️ US FDA ANDA Filings (Annual) Number  [values require Screener login]
+- ℹ️ Commercialized Products (US Market) Number  [values require Screener login]
+- ℹ️ Number of Manufacturing Facilities Number  [values require Screener login]
+- ℹ️ USFDA Approved Facilities Number  [values require Screener login]
+- ℹ️ Products Ranking in Top 3 (US Market) Number  [values require Screener login]
+- ℹ️ Total Manufacturing Capacity Billion Units  [values require Screener login]
+
+## Revenue
+- ℹ️ Fixed Asset Turnover Ratio x  [values require Screener login]
+
+## Cash Flow
+- ℹ️ Cash to Cash Cycle Days  [values require Screener login]

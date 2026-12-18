@@ -1,0 +1,95 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25",
+    "Q2 FY25",
+    "Q1 FY25"
+  ],
+  "metrics": {
+    "Days Inventory Outstanding Days": {
+      "Q3 FY26": "73 days",
+      "Q2 FY26": "71 days",
+      "Q1 FY26": "70 days",
+      "Q4 FY25": "77 days",
+      "Q3 FY25": "57 days",
+      "Q2 FY25": "50 days",
+      "Q1 FY25": "129 days"
+    },
+    "Days Sales Outstanding Days": {
+      "Q3 FY26": "76 days",
+      "Q2 FY26": "72 days",
+      "Q1 FY26": "74 days",
+      "Q4 FY25": "76 days",
+      "Q3 FY25": "76 days",
+      "Q2 FY25": "82 days",
+      "Q1 FY25": "92 days"
+    },
+    "Manufacturing Capacity Area Square Feet": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Number of SMT Lines Count": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Total Workforce Strength Count": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Customer Count Count": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Box Build Revenue Share %": {
+      "Q3 FY26": "31%",
+      "Q2 FY26": "30%",
+      "Q1 FY26": "29%",
+      "Q4 FY25": "26%",
+      "Q3 FY25": "23%",
+      "Q2 FY25": "30%",
+      "Q1 FY25": "29%"
+    },
+    "Build-to-Spec (B2S) Revenue Share %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Order Book / Backlog INR Million": {
+      "Q3 FY26": "₹23,494 million",
+      "Q2 FY26": "₹22,911 million",
+      "Q1 FY26": "₹21,318 million",
+      "Q4 FY25": "₹19,061 million",
+      "Q3 FY25": "₹21,267 million",
+      "Q2 FY25": "₹21,429 million",
+      "Q1 FY25": "₹19,790 million"
+    }
+  },
+  "extraction_notes": "Operational metrics such as DIO, DSO and Order Book were consistently disclosed in KPI tables in investor presentations. Box Build revenue share was available via revenue mix charts. No explicit quantitative disclosure was found for manufacturing area, SMT lines, workforce strength, customer count, or B2S revenue share percentage; B2S was discussed only qualitatively."
+}

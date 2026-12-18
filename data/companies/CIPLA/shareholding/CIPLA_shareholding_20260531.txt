@@ -1,0 +1,105 @@
+# Shareholding Pattern — Cipla Ltd (CIPLA)
+*Fetched: 31 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 33.46% | 33.46% | 33.46% | 33.46% | 30.91% | 30.93% | 29.19% | 29.20% | 29.19% | 29.22% | 29.22% | 29.22% |
+| FIIs+ | 25.49% | 25.74% | 25.73% | 25.82% | 27.82% | 28.80% | 26.65% | 26.28% | 25.24% | 24.54% | 23.93% | 22.55% |
+| DIIs+ | 24.05% | 23.90% | 24.05% | 24.15% | 24.66% | 23.95% | 27.49% | 27.89% | 28.98% | 29.98% | 30.45% | 31.71% |
+| Government+ | 0.21% | 0.21% | 0.21% | 0.21% | 0.21% | 0.21% | 0.23% | 0.26% | 0.27% | 0.27% | 0.27% | 0.27% |
+| Public+ | 16.76% | 16.68% | 16.53% | 16.36% | 16.40% | 16.11% | 16.43% | 16.36% | 16.30% | 15.99% | 16.12% | 16.26% |
+| No. of Shareholders | 4,66,515 | 4,26,863 | 4,25,731 | 4,36,154 | 4,63,569 | 4,70,234 | 5,25,114 | 5,43,420 | 5,49,655 | 5,34,587 | 5,40,521 | 5,84,217 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 29.22%
+- **FIIs+**: 22.55%
+- **DIIs+**: 31.71%
+- **Public+**: 16.26%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Government Pension Fund Global | 1.84% | 1.37% | ⬇ |
+| Vanguard Total International Stock Index Fund | 1.01% | 1.02% | → |
+| Government Of Singapore | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Lici New Endowment Plus-
+Secured Fund | —% | 9.62% | — |
+| Hdfc Large And Mid Cap Fund | —% | 4.35% | — |
+| Sbi Nifty 50 Etf | —% | 2.96% | — |
+| Icici Prudential Pharma
+Healthcare And Diaganostic | —% | 2.40% | — |
+| Dsp Healthcare Fund | —% | 1.78% | — |
+| Nps Trust A/C - Lic Pension
+ Fund - Ups - Cg  Schem | 1.51% | 1.69% | ⬆ |
+| Nippon Life India Trustee Ltd-A/C
+ Nippon India Arb | 1.59% | 1.69% | ⬆ |
+| Parag Parikh Flexi Cap Fund | 1.43% | 1.69% | ⬆ |
+| Lici Asm Non Par | 7.71% | —% | — |
+| Hdfc Mutual Fund-Hdfc Arbitrage Fund | 4.70% | —% | — |
+| Lici Index Plus Flexi Smart Growth Fund | —% | —% | — |
+| Sbi Mutual Fund | —% | —% | — |
+| Hdfc Trustee Company Ltd. A/C Hdfc Balanced Advant | —% | —% | — |
+| Sbi Arbitrage Opportunities Fund | 3.46% | —% | — |
+| Sbi Balanced Advantage Fund | —% | —% | — |
+| Lici Money Plus Balanced Fund | —% | —% | — |
+| Sbi Long Term Equity Fund | —% | —% | — |
+| Dsp Regular Savings Fund | —% | —% | — |
+| Dsp Multicap Fund | —% | —% | — |
+| Icici Prudential Nifty 50 Index Fund | 1.88% | —% | — |
+| Icici Prudential Bharat Consumption Fund | —% | —% | — |
+| Dsp Msci India Etf | 1.56% | —% | — |
+| Axis Elss Tax Saver Fund | —% | —% | — |
+| Kotak Mahindra Trustee Co Ltd A/C Kotak Nifty 100 | —% | —% | — |
+| Uti Nifty India Manufacturing Index Fund | —% | —% | — |
+| Axis Mutual Fund Trustee Limited A/C Axis Mutual F | —% | —% | — |
+| Icici Prudential S&P Bse 500 Etf | —% | —% | — |
+| Icici Prudential Equity Arbitrage Fund | —% | —% | — |
+| Kotak Mutual Fund | —% | —% | — |
+| Kotak Equity Hybrid | —% | —% | — |
+| Aditya Birla Sun Life Trustee Private Limited A/C | —% | —% | — |
+| Franklin India Arbitrage Fund | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Yusuf Khwaja Hameid | 18.69% | 18.69% | → |
+| Sophie  Ahmed | 5.71% | 5.71% | → |
+| M K Hamied | 3.46% | 3.46% | → |
+| Kamil Hamied | 1.36% | 1.36% | → |
+| Samina Hamied | 0.00% | 0.00% | → |
+| Rumana Hamied | 0.00% | 0.00% | → |
+| Shirin Hamied | 0.00% | 0.00% | → |
+| Okasa Pharma Private Limited | 0.00% | 0.00% | → |
+| MN Rajkumar Garments LLP | 0.00% | 0.00% | → |
+| Shree Riddhi Chemicals LLP | 0.00% | 0.00% | → |
+| Alps Remedies Private Limited | 0.00% | 0.00% | → |
+| Hamsons Laboratories LLP | 0.00% | 0.00% | → |
+| Farida Hamied | 0.00% | 0.00% | → |
+| NCE Research Labs Private Limited | 0.00% | 0.00% | → |
+| Famid Sports Private Limited | 0.00% | 0.00% | → |
+| Floral Fantasy LLP | 0.00% | 0.00% | → |
+| Sparkwater Productions India Private Limited | 0.00% | 0.00% | → |
+| Synergy Medicines Private Limited | 0.00% | 0.00% | → |
+| Veha Foundation | 0.00% | 0.00% | → |
+| Ayra Venture LLP | 0.00% | 0.00% | → |
+| AMR Associates | 0.00% | 0.00% | → |
+| Kalpataru Trust | 0.00% | 0.00% | → |
+| Hamied Family Trust | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+*No tracked investors from your watchlist found in this shareholding data.*

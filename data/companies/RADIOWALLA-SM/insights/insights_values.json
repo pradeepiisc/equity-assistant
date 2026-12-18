@@ -1,0 +1,45 @@
+{
+  "quarters": [
+    "H1 FY26",
+    "FY25 (H2 / Full Year context)",
+    "FY24"
+  ],
+  "metrics": {
+    "Active Client Base Counts": {
+      "H1 FY26": "681 clients",
+      "FY25 (H2 / Full Year context)": "650+ brands serviced",
+      "FY24": "600+ brands"
+    },
+    "Number of Connected Stores Counts": {
+      "H1 FY26": "30,000+ stores",
+      "FY25 (H2 / Full Year context)": "30,000+ stores",
+      "FY24": "30,000+ stores"
+    },
+    "Ad Campaigns Executed Counts": {
+      "H1 FY26": null,
+      "FY25 (H2 / Full Year context)": null,
+      "FY24": null
+    },
+    "Digital Hoardings (DOOH) Counts": {
+      "H1 FY26": "15 digital hoardings",
+      "FY25 (H2 / Full Year context)": "14 digital hoardings",
+      "FY24": null
+    },
+    "Digital Screens Under Content Management Counts": {
+      "H1 FY26": "800+ screens",
+      "FY25 (H2 / Full Year context)": "800+ screens",
+      "FY24": null
+    },
+    "Number of Cities Serviced in India Counts": {
+      "H1 FY26": "1,400+ cities and towns",
+      "FY25 (H2 / Full Year context)": "1,400+ cities and towns",
+      "FY24": "1,000+ cities and towns"
+    },
+    "Permanent Employees Counts": {
+      "H1 FY26": null,
+      "FY25 (H2 / Full Year context)": null,
+      "FY24": "54 employees"
+    }
+  },
+  "extraction_notes": "Most operational metrics are consistently reported at a company-wide level rather than quarter-specific. H1 FY26 values are taken from the Nov 2025 earnings call and investor presentation. FY25 metrics largely reflect full-year or H2 context from May 2025 materials. Employee count was only explicitly disclosed in the May 2024 (FY24) transcript. Ad campaign execution counts were not explicitly quantified in any transcript or presentation."
+}

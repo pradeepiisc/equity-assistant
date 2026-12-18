@@ -1,0 +1,53 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26"
+  ],
+  "metrics": {
+    "Number of Distributors": {
+      "Q3 FY26": "1000+ distributors",
+      "Q2 FY26": null
+    }, // 500, 550, 814, 881, 
+    "Number of SKUs": {
+      "Q3 FY26": "244 SKUs",
+      "Q2 FY26": "200+ SKUs"
+    },// 80, 90, 150, 176
+    "Retail Touchpoints / Outlets": {
+      "Q3 FY26": "3.5 lakh+ outlets",
+      "Q2 FY26": "350,000+ retail touchpoints"
+    },// 1.35 lakh, 1.5 lakh, 1.8 lakh, 2 lakh
+    "Total Installed Capacity": {
+      "Q3 FY26": "4.2 lakh tons installed capacity",
+      "Q2 FY26": null
+    },// 3.35 lakh, 3.35 lakh, 3.33lakh, 3.72lakh, 3.19lakh(Dec 2025)
+    "Aggregate Manufacturing Capacity": {
+      "Q3 FY26": "1,312 MT per day",
+      "Q2 FY26": null
+    },
+    "Carry and Forwarding (C&F) Agents": {
+      "Q3 FY26": "29 C&F agents",
+      "Q2 FY26": null
+    },
+    "Growth in B2C Staples Volume (excl. Sattu)": {
+      "Q3 FY26": null,
+      "Q2 FY26": "6.4%"
+    },
+    "Household Reach": {
+      "Q3 FY26": "10 million+ households",
+      "Q2 FY26": null
+    },
+    "Market Share - Sattu (East India)": {
+      "Q3 FY26": "~43.4%",
+      "Q2 FY26": null
+    },
+    "Market Share - Sooji & Dalia (East India)": {
+      "Q3 FY26": "~31.2%",
+      "Q2 FY26": null
+    },
+    "Market Share - Wheat & Gram based derivatives (East India)": {
+      "Q3 FY26": "~12.6%",
+      "Q2 FY26": null
+    }
+  },
+  "extraction_notes": "Q2 FY26 metrics are sourced only from the November 2025 earnings call transcript, which focused on performance and distribution scale but did not disclose market share or capacity data. Most structural and market leadership metrics (market share, capacity, distributors, household reach) are disclosed in the Q3 & 9M FY26 February 2026 investor presentation and mapped to Q3 FY26."
+}

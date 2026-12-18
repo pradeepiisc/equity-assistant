@@ -1,0 +1,75 @@
+# Shareholding Pattern — Khadim India Ltd (KHADIM)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 60.28% | 60.28% | 60.28% | 60.64% | 60.09% | 59.83% | 59.83% | 59.83% | 59.86% | 59.86% | 59.86% | 59.88% |
+| FIIs+ | 0.00% | 0.00% | 0.01% | 0.10% | 0.02% | 0.00% | 0.00% | 0.02% | 0.00% | 0.01% | 0.31% | 1.06% |
+| DIIs+ | 5.87% | 5.67% | 6.37% | 6.66% | 6.77% | 6.55% | 6.34% | 5.77% | 5.18% | 3.21% | 2.55% | 1.31% |
+| Public+ | 33.86% | 34.06% | 33.35% | 32.60% | 33.13% | 33.62% | 33.83% | 34.38% | 34.97% | 36.92% | 37.28% | 37.76% |
+| No. of Shareholders | 39,112 | 38,770 | 36,789 | 34,855 | 33,905 | 33,462 | 32,595 | 32,044 | 32,334 | 33,752 | 34,055 | 34,640 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 59.88%
+- **FIIs+**: 1.06%
+- **DIIs+**: 1.31%
+- **Public+**: 37.76%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Mauryan India Fund | 1.25% | 1.25% | → |
+| Bandhan Elss Tax Saver Fund | —% | —% | — |
+| Trustline Deep Alpha AIF | —% | —% | — |
+| Mauryan First | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Pankaj Prasoon | 1.27% | 1.57% | ⬆ |
+| Girish Gulati Huf | 1.39% | 1.34% | ⬇ |
+| Bharadhwajan jaganathan velamur | 1.36% | —% | — |
+| Bharadhwajan V J | —% | —% | — |
+| Jaganathan V G | —% | —% | — |
+| Kalyani Jaganathan | —% | —% | — |
+| Santosh  Bhajanka | —% | —% | — |
+| Sumangal Business Private Limited | —% | —% | — |
+| Ajay Kumar Aggarwal | —% | —% | — |
+| Prem Kumar Bhajanka | —% | —% | — |
+| Sonia Gulati | —% | —% | — |
+| Shalu Aggarwal | 1.05% | —% | — |
+| Anshul Saigal | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Khadim Development Company Private Limited | 50.46% | 50.46% | → |
+| Siddhartha Royburman | 8.88% | 8.89% | → |
+| Tanusree Royburman | 0.48% | 0.48% | → |
+| Rittick Roy Burman | 0.03% | 0.04% | → |
+| Ritoban Roy Burman | 0.02% | 0.02% | → |
+| Siddhartha Roy Burman Family | 0.00% | 0.00% | → |
+| St Marys Clinic & Drug Stores | 0.00% | 0.00% | → |
+| Khadim Enterprises | 0.00% | 0.00% | → |
+| S P Roy Burman Foundation | 0.00% | 0.00% | → |
+| Bee Tee Enterprise | 0.00% | 0.00% | → |
+| Rilina Mitra | 0.00% | 0.00% | → |
+| Timir Baran Dutta | 0.00% | 0.00% | → |
+| Jayasri Maity Burman | 0.00% | 0.00% | → |
+| Manjusree Pandey | 0.00% | 0.00% | → |
+| K M Khadim & Company | 0.00% | 0.00% | → |
+| Sheila Departmental Stores Private Limited | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- ? **Ajay Kumar Aggarwal** — latest:   prev:   trend: UNKNOWN

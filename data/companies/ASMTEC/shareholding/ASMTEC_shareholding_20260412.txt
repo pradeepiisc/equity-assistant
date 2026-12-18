@@ -1,0 +1,49 @@
+# Shareholding Pattern — ASM Technologies Ltd (ASMTEC)
+*Fetched: 12 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 62.79% | 62.79% | 62.79% | 61.54% | 61.54% | 57.09% | 57.09% | 57.09% | 56.83% | 57.41% | 57.96% | 57.96% |
+| FIIs+ | 0.00% | 0.02% | 0.00% | 0.66% | 0.25% | 0.21% | 0.23% | 0.23% | 0.67% | 0.53% | 0.50% | 0.23% |
+| DIIs+ | 0.02% | 0.00% | 0.02% | 0.00% | 0.00% | 0.02% | 0.00% | 0.00% | 0.02% | 0.08% | 0.36% | 0.43% |
+| Public+ | 37.19% | 37.19% | 37.19% | 37.81% | 38.21% | 42.67% | 42.68% | 42.67% | 42.47% | 41.99% | 41.18% | 41.39% |
+| No. of Shareholders | 16,574 | 17,103 | 17,219 | 17,460 | 18,746 | 22,297 | 23,517 | 22,680 | 21,747 | 26,400 | 28,238 | 28,455 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 57.96%
+- **FIIs+**: 0.23%
+- **DIIs+**: 0.43%
+- **Public+**: 41.39%
+
+## Individual Holder Detail
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Mukul Mahavir Agrawal | 10.28% | 10.28% | → |
+| Sundar Kannan | 5.04% | 5.01% | ⬇ |
+| Iepf | 1.56% | 1.56% | → |
+| Anantharamakrishna P | —% | —% | — |
+| Riddhi Harshit Kalariya | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Rabindra Srikantan | —% | 44.29% | — |
+| R Preeti | 6.51% | 6.51% | → |
+| Ids Systems Llp | 3.04% | 3.04% | → |
+| Nikhil R | 2.06% | 2.06% | → |
+| Akhil Rabindra | 2.06% | 2.06% | → |
+| S Rabindra | 44.29% | —% | — |
+
+## Tracked Investor Alerts
+
+- → **Mukul Mahavir Agrawal** — latest: 10.28%  prev: 10.28%  trend: STABLE

@@ -1,0 +1,17 @@
+# Insights Values — Effwa Infra & Research Ltd (EFFWA-SM)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Metrics are primarily disclosed in investor presentations rather than call transcripts. Engineer headcount and total projects completed were not explicitly quantified. Quarter-level granularity is limited, with most disclosures provided on a half-year or full-year basis._
+
+| Metric | H1 FY26 | H2 FY25 | H1 FY25 |
+|--------||---------||---------||---------|
+| Revenue Contribution - ZLD Systems % | 90.60% | null | 85.36% |
+| Domestic Revenue Contribution % | 69.0% | 89.14% | null |
+| Export Revenue Contribution % | 31.0% | 10.86% | null |
+| Single Project Execution Capacity (Max) MLD | 135 MLD | 135 MLD | 135 MLD |
+| Number of Design Engineers Number | null | null | null |
+| Number of Field Engineers Number | null | null | null |
+| Number of Projects Completed Number | null | null | null |
+| Bidding Pipeline INR Crores | ₹2,600+ Cr | ₹2,000+ Cr | ₹1,800 Cr |
+| Order Book INR Crores | ₹450+ Cr | ₹350+ Cr | ₹500+ Cr |

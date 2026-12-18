@@ -1,0 +1,33 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26"
+  ],
+  "metrics": {
+    "Total Annual Installed Capacity Metric Tons (MT)": {
+      "Q3 FY26": "1,23,446 MT per annum (including 4 existing facilities with 72,246 MT and 1 upcoming facility with 51,200 MT)",
+      "Q2 FY26": "72,000 MT per annum (annual available capacity across 4 manufacturing facilities)"
+    },
+    "Consolidated Capacity Utilization %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "Total Actual Production Volume Metric Tons (MT)": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "Net Working Capital Days Days": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "Sales Volume - Pharma, Food & Nutrition Metric Tons (MT)": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "Sales Volume - Specialty Ingredients Metric Tons (MT)": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    }
+  },
+  "extraction_notes": "Installed capacity is disclosed in Q2 FY26 transcript (72,000 MT annual available) and updated in Feb 2026 investor presentation to 1,23,446 MT including an upcoming facility; other requested operational metrics such as utilization, production volume, working capital days, and sales volumes in MT are not explicitly stated in the provided transcripts or presentations."
+}

@@ -1,0 +1,75 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "FY25"
+  ],
+  "metrics": {
+    "Visa Applications Processed Million": {
+      "Q3 FY26": "10.7 lakh applications (≈1.07 million)",
+      "Q2 FY26": "11.3 lakh applications (≈1.13 million)",
+      "Q1 FY26": "11.4 lakh applications (≈1.14 million)",
+      "Q4 FY25": "9.8 lakh applications (≈0.98 million)",
+      "FY25": "37.51 lakh applications (≈3.75 million)"
+    },
+    "x.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "FY25": null
+    },
+    "Number of Business Correspondents (BCs) Number": {
+      "Q3 FY26": "45,800+ service channel partners",
+      "Q2 FY26": "45,400+ BCs",
+      "Q1 FY26": null,
+      "Q4 FY25": "44,800+ CSPs",
+      "FY25": "44,800+ CSPs"
+    },
+    "Digital Service Touchpoints Number": {
+      "Q3 FY26": "1,51,000+ touchpoints",
+      "Q2 FY26": "147,000+ touchpoints",
+      "Q1 FY26": "1,44,000+ touchpoints",
+      "Q4 FY25": "1,42,000+ touchpoints",
+      "FY25": "1,42,000+ touchpoints"
+    },
+    "Digital Service Gross Transaction Value INR Crore": {
+      "Q3 FY26": "₹27,000 crore",
+      "Q2 FY26": "₹27,300 crore",
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "FY25": "₹87,000 crore"
+    },
+    "Digital Service Transactions Crore": {
+      "Q3 FY26": null,
+      "Q2 FY26": "3.5 crore transactions",
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "FY25": "14.0 crore transactions"
+    },
+    "Global Visa Outsourcing Market Share (Values) %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "FY25": "17% by value; 10% by volume"
+    },
+    "Countries of Operation Number": {
+      "Q3 FY26": "70+ countries",
+      "Q2 FY26": null,
+      "Q1 FY26": "70+ countries",
+      "Q4 FY25": null,
+      "FY25": "70+ countries"
+    },
+    "Net Revenue per Visa Application INR": {
+      "Q3 FY26": "₹3,383",
+      "Q2 FY26": "₹3,223",
+      "Q1 FY26": "₹3,167",
+      "Q4 FY25": "₹3,149",
+      "FY25": "₹2,903"
+    }
+  },
+  "extraction_notes": "Some metrics such as market share and countries of operation are disclosed at a company/FY level rather than quarterly. Digital transactions are inconsistently reported by quarter; FY25 figure is from investor presentation. Metric 'x.xx' was not defined or mentioned in any transcript or presentation."
+}

@@ -1,0 +1,64 @@
+# Shareholding Pattern — Indo Count Industries Ltd (ICIL)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2023, Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 58.74% | 58.74% | 58.74% | 58.74% | 58.74% | 58.74% | 58.74% | 58.74% | 58.74% | 58.74% | 58.74% | 58.74% |
+| FIIs+ | 9.28% | 9.14% | 10.24% | 10.66% | 10.74% | 10.69% | 10.69% | 10.35% | 10.12% | 9.89% | 9.98% | 9.86% |
+| DIIs+ | 0.04% | 0.02% | 0.12% | 0.79% | 1.06% | 2.16% | 3.67% | 4.57% | 4.96% | 5.15% | 5.31% | 6.03% |
+| Public+ | 31.93% | 32.10% | 30.88% | 29.80% | 29.45% | 28.40% | 26.89% | 26.34% | 26.18% | 26.22% | 25.95% | 25.37% |
+| No. of Shareholders | 67,263 | 61,537 | 61,813 | 67,626 | 73,384 | 69,110 | 77,053 | 74,189 | 73,380 | 77,264 | 78,854 | 76,462 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 58.74%
+- **FIIs+**: 9.86%
+- **DIIs+**: 6.03%
+- **Public+**: 25.37%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Hsbc Mutual Fund - Hsbc Small Cap Fund | —% | 2.98% | — |
+| Uti Aggressive Hybrid Fund | 1.76% | 1.66% | ⬇ |
+| Uti Small Cap Fund | —% | —% | — |
+| Hsbc Small Cap Fund | 2.18% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Investor Education And Protection Fund Authority Ministry Of Corporate Affairs | 1.28% | 1.28% | → |
+| Mukul Mahavir Agrawal | 1.26% | 1.26% | → |
+| Uniworth Finance And Securities Pvt Ltd | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Sandridge Investments Limited | 31.31% | 31.31% | → |
+| Indocount Securities Limited | 15.67% | 15.67% | → |
+| Gayatri Devi Jain | 3.38% | 3.38% | → |
+| Shikha Jain | 2.65% | 2.65% | → |
+| Yarntex Exports Ltd | 1.17% | 1.17% | → |
+| Neha Singhvi | 1.15% | 1.15% | → |
+| Shivani Patodia | 1.10% | 1.10% | → |
+| Anil Kumar Jain | 0.94% | 0.94% | → |
+| Margo Finance Limited | 0.77% | 0.77% | → |
+| Mohit Anilkumar Jain | 0.35% | 0.35% | → |
+| Slab Promoters Private Limited | 0.16% | 0.16% | → |
+| Rini Investment And Finance Private Limited | 0.06% | 0.06% | → |
+| Anil Kumar Jain Huf | 0.04% | 0.04% | → |
+| Sunita Jaipuria | 0.01% | 0.01% | → |
+| Anil Kumar Jain HUF - Karta Mr. Anil Kumar Jain | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- → **Mukul Mahavir Agrawal** — latest: 1.26%  prev: 1.26%  trend: STABLE

@@ -1,0 +1,75 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25"
+  ],
+  "metrics": {
+    "Order Book INR Crore": {
+      "Q3 FY26": "₹1,000 Cr",
+      "Q2 FY26": "₹1,070 Cr",
+      "Q1 FY26": null,
+      "Q4 FY25": "₹800 Cr",
+      "Q3 FY25": null
+    },
+    "Solar EPC Project Pipeline/Execution MW": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": "200 MW pipeline (30 MW under execution/completed)"
+    },
+    "xx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "Verified Carbon Credits Managed Million": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "Green Hydrogen Electrolyser Manufacturing Capacity (Planned/Under Development) MW": {
+      "Q3 FY26": "300 MW per annum",
+      "Q2 FY26": "300 MW per annum",
+      "Q1 FY26": null,
+      "Q4 FY25": "300 MW per annum",
+      "Q3 FY25": "300 MW per annum"
+    },
+    "Target Market Share in India ERS Market %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "ACS Wires Manufacturing Capacity MT per annum": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "OPGW Cables Manufacturing Capacity KM per annum": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "Number of Shareholders Count": {
+      "Q3 FY26": null,
+      "Q2 FY26": "32,500 shareholders",
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    }
+  },
+  "extraction_notes": "Only explicitly stated numeric metrics were extracted. Several requested metrics (carbon credits managed, ERS market share %, ACS/OPGW capacity) were discussed qualitatively but without quantified values, hence marked null. Order book values vary by reference date; the most definitive figures per quarter were used (e.g., ₹1,070 Cr as of 30 Sep 2025 for Q2 FY26). Solar EPC data was explicitly quantified only in Q3 FY25."
+}

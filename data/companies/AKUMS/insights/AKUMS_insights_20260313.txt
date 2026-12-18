@@ -1,0 +1,21 @@
+# Screener Insights — AKUMS
+**Company:** Akums Drugs & Pharmaceuticals Ltd
+**Source:** https://www.screener.in/company/AKUMS/consolidated/
+**Fetched:** 20260313
+**Total insights:** 12
+
+## General
+- ℹ️ Total Formulations Installed Production Capacity Million Units  [values require Screener login]
+- ℹ️ xx.xx  [values require Screener login]
+- ℹ️ Number of Manufacturing Facilities Units  [values require Screener login]
+- ℹ️ CDMO Customer Count Units  [values require Screener login]
+- ℹ️ Combined Capacity Utilization - Oral Solids %  [values require Screener login]
+- ℹ️ Combined Capacity Utilization - Sterile %  [values require Screener login]
+- ℹ️ Production Share of Total Drugs Consumed in India %  [values require Screener login]
+- ℹ️ Number of SKUs Units  [values require Screener login]
+- ℹ️ DCGI Approvals Units  [values require Screener login]
+- ℹ️ Indian Domestic CDMO Market Share (by Value) %  [values require Screener login]
+
+## Revenue
+- ℹ️ R&D Spend as % of Adjusted Revenue %  [values require Screener login]
+- ℹ️ R&D Expenditure (Percentage of Turnover) % ・Standalone data  [values require Screener login]

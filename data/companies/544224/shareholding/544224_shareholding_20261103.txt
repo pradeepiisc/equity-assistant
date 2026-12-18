@@ -1,0 +1,66 @@
+# Shareholding Pattern — Afcom Holdings Limited (544224)
+*Fetched: 03 Nov 2026 | Source: Screener.in*
+
+## Quarters Covered
+Sep 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026, Jun 2026, Sep 2026
+
+## Full Shareholding Table
+
+| Category | Sep 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Jun 2026 | Sep 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 42.73% | 42.73% | 42.73% | 42.59% | 42.59% | 40.61% | 35.84% | 35.40% |
+| FIIs+ | 3.51% | 0.00% | 0.00% | 0.11% | 0.05% | 0.05% | 0.68% | 0.28% |
+| DIIs+ | 0.90% | 1.00% | 1.26% | 1.59% | 1.90% | 0.85% | 7.96% | 7.61% |
+| Public+ | 52.87% | 56.26% | 56.01% | 55.72% | 55.48% | 58.49% | 55.52% | 56.70% |
+| No. of Shareholders | 1,567 | 3,439 | 3,672 | 5,193 | 5,729 | 6,454 | 6,978 | 7,689 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Sep 2026*
+
+- **Promoters+**: 35.40%
+- **FIIs+**: 0.28%
+- **DIIs+**: 7.61%
+- **Public+**: 56.70%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Vikasa India Eif I Fund - Incube Global Opportunities | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Bandhan Small Cap Fund | 3.18% | 2.90% | ⬇ |
+| Abakkus Emerging Opportunities Fund-1 | 1.97% | 1.95% | ⬇ |
+
+### Public Anchor Investors
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Ritu  Bapna | 2.22% | 2.20% | ⬇ |
+| Vijay Kumar | 1.80% | 1.78% | ⬇ |
+| Sanjay  Katkar | 1.65% | 1.64% | → |
+| Purvesh Mukeshkumar Shah | 1.39% | 1.25% | ⬇ |
+| Bengal Finance And Investment Pvt Ltd | 1.26% | 1.25% | → |
+| Chartered Finance & Leasing Limited | 1.05% | 1.04% | → |
+| S Nagarajan | —% | —% | — |
+| Mayur Vijay Patwa | 1.06% | —% | — |
+| Thomas Pangaraj William | —% | —% | — |
+| Thiruppathy Palaniappan | —% | —% | — |
+| Kailash Sahebrao Katkar | —% | —% | — |
+| Pratik Bharat Shah | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Deepak Parasuraman | 15.37% | 15.25% | ⬇ |
+| Manjula | 12.39% | 12.30% | ⬇ |
+| Jaganmohan Manthena | 4.50% | 4.47% | ⬇ |
+| Thiagaraja | 2.74% | 2.54% | ⬇ |
+| R Kannan | 0.84% | 0.84% | → |
+
+## Tracked Investor Alerts
+
+- → **Bengal Finance And Investment Pvt Ltd** — latest: 1.25  prev: 1.26  trend: STABLE

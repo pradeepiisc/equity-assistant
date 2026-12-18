@@ -1,0 +1,16 @@
+# Screener Insights — EMMIL-SM
+**Company:** EMM Ltd
+**Source:** https://www.screener.in/company/EMMIL/
+**Fetched:** 20260306
+**Total insights:** 5
+
+## Valuation
+- ℹ️ Manufacturing Capacity machines per annum  [values require Screener login]
+
+## Order Book
+- ℹ️ Order Book INR Lacs  [values require Screener login]
+
+## General
+- ℹ️ Solar Power Capacity kW  [values require Screener login]
+- ℹ️ Manufacturing Cycle Time months  [values require Screener login]
+- ℹ️ Total Installations numbers  [values require Screener login]

@@ -1,0 +1,15 @@
+# Screener Insights — MPSLTD
+**Company:** MPS Ltd
+**Source:** https://www.screener.in/company/MPSLTD/
+**Fetched:** 20260531
+**Total insights:** 6
+
+## General
+- ℹ️ Employee Headcount Number of employees  [values require Screener login]
+- ℹ️ x,xxx  [values require Screener login]
+- ℹ️ Number of Clients Billed (B2B) Number  [values require Screener login]
+- ℹ️ Manuscripts Edited (AJE Cumulative) Million  [values require Screener login]
+- ℹ️ Number of Delivery Centers Number  [values require Screener login]
+
+## Revenue
+- ℹ️ Days Sales Outstanding (DSO) Days  [values require Screener login]

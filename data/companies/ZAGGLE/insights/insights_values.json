@@ -1,0 +1,85 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25",
+    "Q2 FY25"
+  ],
+  "metrics": {
+    "Aggregate Users on Platform Million": {
+      "Q3 FY26": "3.71 million",
+      "Q2 FY26": "3.51 million",
+      "Q1 FY26": "3.3 million",
+      "Q4 FY25": "3.28 million",
+      "Q3 FY25": "3.16 million",
+      "Q2 FY25": "3.03 million"
+    },
+    "Corporate Customers Number": {
+      "Q3 FY26": "3,794 customers",
+      "Q2 FY26": "3,674 customers",
+      "Q1 FY26": "3,559 customers",
+      "Q4 FY25": "3,455 customers",
+      "Q3 FY25": "3,337 customers",
+      "Q2 FY25": "3,213 customers"
+    },
+    "Customer Churn Rate %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Total Employees Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Bank Partners Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Cards Issued (Cumulative) Million": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Prepaid Card Transaction Volume Share (India) %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Cross-sell Percentage %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Incentive Efficiency (Cash back per Re 1 Revenue) Ratio": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    }
+  },
+  "extraction_notes": "Aggregate users and total corporate customers are consistently disclosed in KPI tables across investor presentations. Other requested metrics (churn, employees, bank partners as a count, cards issued, market share, cross-sell %, incentive efficiency ratio) are discussed qualitatively or implied but not explicitly quantified in the provided transcripts or presentations, hence marked null."
+}

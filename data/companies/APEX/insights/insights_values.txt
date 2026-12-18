@@ -1,0 +1,14 @@
+# Insights Values — Apex Frozen Foods Ltd (APEX)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Quarterly shrimp volumes and realizations are explicitly disclosed in earnings call transcripts. USA export mix percentages are taken from management commentary or presentation sales mix charts where available and are sometimes approximate (denoted by '~'). Hatchery seed capacity and total processing capacity are structural metrics disclosed in investor presentations and remain constant across quarters. The metric labeled 'x,xxx' was not defined or mentioned in any transcript or presentation._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 | Q3 FY25 |
+|--------||---------||---------||---------||---------||---------|
+| Total Shrimp Sales Volume MT | 2,754 MT | 2,606 MT | 3,015 MT | 2,349 MT | 2,903 MT |
+| Average Shrimp Sales Realization Rs/Kg | null | ₹870 per Kg | ₹811 per Kg | ₹794 per Kg | null |
+| x,xxx | null | null | null | null | null |
+| USA Export Mix Share % | ~49% | 44% | 55% | ~53% | null |
+| Hatchery Seed Capacity Billion Seeds | 1.2–1.4 billion seeds | 1.2–1.4 billion seeds | 1.2–1.4 billion seeds | 1.2–1.4 billion seeds | 1.2–1.4 billion seeds |
+| Total Processing Capacity MTPA | 34,240 MTPA | 34,240 MTPA | 34,240 MTPA | 34,240 MTPA | 34,240 MTPA |

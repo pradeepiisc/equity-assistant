@@ -1,0 +1,65 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Optical Fiber Cable (OFC) Manufacturing Capacity mn fkm p.a.": {
+      "Q3 FY26": "42.36 mn fkm p.a. (by June 2026)",
+      "Q2 FY26": "42.36 mn fkm p.a. (post expansion)",
+      "Q1 FY26": "42.36 mn fkm p.a. (planned)",
+      "Q4 FY25": "30.5 mn fkm p.a."
+    },
+    "Optical Fiber (OF) Manufacturing Capacity mn fkm p.a.": {
+      "Q3 FY26": "28 mn fkm p.a. (with further expansion to 34 mn fkm by Dec 2026)",
+      "Q2 FY26": "28 mn fkm p.a.",
+      "Q1 FY26": "14 mn fkm p.a.",
+      "Q4 FY25": "14 mn fkm p.a."
+    },
+    "R&D Headcount Number": {
+      "Q3 FY26": "351 employees",
+      "Q2 FY26": "351 employees",
+      "Q1 FY26": "351 employees",
+      "Q4 FY25": "351 employees"
+    },
+    "Intermittently Bonded Ribbon (IBR) Cable Capacity mn fkm p.a.": {
+      "Q3 FY26": "19.01 mn fkm p.a.",
+      "Q2 FY26": "19.01 mn fkm p.a.",
+      "Q1 FY26": "19.01 mn fkm p.a. (approved expansion from 1.73)",
+      "Q4 FY25": "1.73 mn fkm p.a."
+    },
+    "Global Presence (Countries) Number": {
+      "Q3 FY26": "60+ countries",
+      "Q2 FY26": "60+ countries",
+      "Q1 FY26": "60+ countries",
+      "Q4 FY25": "60+ countries"
+    },
+    "Order Book INR Crores": {
+      "Q3 FY26": "₹11,125 crore",
+      "Q2 FY26": "₹9,981 crore",
+      "Q1 FY26": "₹10,480 crore",
+      "Q4 FY25": "₹6,776 crore"
+    },
+    "Product-led vs Project-led Revenue Mix (Product Share) %": {
+      "Q3 FY26": "60%",
+      "Q2 FY26": "null",
+      "Q1 FY26": "null",
+      "Q4 FY25": "null"
+    },
+    "5G FWA CPE Sales Volume Units": {
+      "Q3 FY26": "null",
+      "Q2 FY26": "null",
+      "Q1 FY26": "null",
+      "Q4 FY25": "null"
+    },
+    "R&D Expenditure (Percentage of Turnover) %": {
+      "Q3 FY26": "null",
+      "Q2 FY26": "null",
+      "Q1 FY26": "null",
+      "Q4 FY25": "null"
+    }
+  },
+  "extraction_notes": "Capacity, order book, global presence and R&D headcount are consistently disclosed in investor presentations and management commentary. R&D spend as % of turnover and 5G FWA CPE sales volumes were not explicitly quantified in any transcript or presentation. Product-led revenue share was explicitly stated only in Q3 FY26 presentation."
+}

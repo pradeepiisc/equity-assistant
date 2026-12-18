@@ -1,0 +1,21 @@
+# Screener Insights — AVALON
+**Company:** Avalon Technologies Ltd
+**Source:** https://www.screener.in/company/AVALON/
+**Fetched:** 20260306
+**Total insights:** 8
+
+## Order Book
+- ℹ️ Order Book INR Cr  [values require Screener login]
+
+## General
+- ℹ️ xxx.xx  [values require Screener login]
+- ℹ️ Number of Manufacturing Units Number  [values require Screener login]
+
+## Revenue
+- ℹ️ Asset Turnover x  [values require Screener login]
+- ℹ️ Box-build Revenue Contribution %  [values require Screener login]
+- ℹ️ Revenue from India Market Customers %  [values require Screener login]
+- ℹ️ Revenue from US Market Customers %  [values require Screener login]
+
+## Working Capital
+- ℹ️ Net Working Capital Days Days  [values require Screener login]

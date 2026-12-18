@@ -1,0 +1,16 @@
+# Insights Values — Beta Drugs Ltd (BETA)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Several metrics are disclosed only at half-year or annual level rather than quarterly. API backward integration (70%) and international presence (46+ countries) are repeatedly stated across presentations. GCA Days is not mentioned in any transcript or presentation. Cosmeceutical prescriber numbers vary by period and are explicitly extracted where stated; customer counts were not treated as prescribers unless explicitly labeled._
+
+| Metric | H1 FY26 | H2 FY25 | H1 FY25 | Q4 FY24 |
+|--------||---------||---------||---------||---------|
+| API Backward Integration (%) | 70% | 70% | 70% | 70% |
+| International Presence (Number of Countries) | 46+ countries | 46+ countries | 46+ countries | 46+ countries |
+| Total Active International Registrations | 268 registrations | — | — | — |
+| Number of Prescribers (Cosmeceuticals) | 1500+ prescribers | 2600 prescribers | 1100 prescribers | 6000 customers (prescribers not explicitly stated) |
+| Gross Current Assets (GCA) Days | — | — | — | — |
+| Number of SKUs (Dermatology) | — | — | — | 14 SKUs |
+| Pipeline Registrations Dossiers | 600+ registrations (pipeline) | 200+ dossiers in preparation | 100+ dossiers filed | 350+ registrations in pipeline |
+| Major Brands with Revenue > Rs 5 Cr | 6 brands | — | — | — |

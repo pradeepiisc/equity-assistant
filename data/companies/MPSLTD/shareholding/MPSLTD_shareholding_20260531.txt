@@ -1,0 +1,62 @@
+# Shareholding Pattern — MPS Ltd (MPSLTD)
+*Fetched: 31 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 68.34% | 68.34% | 68.34% | 68.34% | 68.34% | 68.34% | 68.34% | 68.34% | 68.34% | 68.34% | 68.34% | 68.34% |
+| FIIs+ | 3.85% | 3.80% | 3.71% | 3.70% | 3.45% | 2.69% | 2.02% | 1.98% | 1.82% | 1.47% | 1.63% | 1.47% |
+| DIIs+ | 0.60% | 0.60% | 0.56% | 0.48% | 0.33% | 0.34% | 0.43% | 0.88% | 0.78% | 0.47% | 1.16% | 1.96% |
+| Public+ | 26.37% | 26.42% | 26.53% | 26.61% | 27.02% | 27.77% | 28.36% | 27.95% | 28.23% | 28.90% | 28.06% | 27.41% |
+| Others+ | 0.85% | 0.85% | 0.85% | 0.85% | 0.85% | 0.85% | 0.85% | 0.85% | 0.82% | 0.82% | 0.82% | 0.82% |
+| No. of Shareholders | 13,602 | 14,299 | 15,737 | 15,627 | 15,376 | 16,091 | 18,333 | 26,119 | 26,529 | 29,852 | 29,778 | 25,010 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 68.34%
+- **FIIs+**: 1.47%
+- **DIIs+**: 1.96%
+- **Public+**: 27.41%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Pinebridge Global Funds - 
+Pinebridge India Equity Fund | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Airavat Capital Trust - Airavat Capital Trust Ii | —% | 1.42% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Mukul Mahavir Agrawal | 4.46% | 4.46% | → |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Adi Bpo Services Limited | 68.34% | 68.34% | → |
+| Anju Arora | 0.00% | 0.00% | → |
+| Rahul Arora | 0.00% | 0.00% | → |
+| Saina Arora | 0.00% | 0.00% | → |
+| Neil Arora | 0.00% | 0.00% | → |
+| Amaira Rathor | 0.00% | 0.00% | → |
+| Aaryaman Rathor | 0.00% | 0.00% | → |
+| Yamini Tandon | 0.00% | 0.00% | → |
+| Neha Rathor | 0.00% | 0.00% | → |
+| Nishith Arora | 0.00% | 0.00% | → |
+| Neha Family Trust | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Mukul Mahavir Agrawal** — latest: 4.46  prev: 4.46  trend: STABLE

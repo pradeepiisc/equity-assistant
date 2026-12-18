@@ -1,0 +1,11 @@
+# Screener Insights Values - SGFIN
+
+| Metric | Q4 FY26 | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 |
+|---|---|---|---|---|---|
+| Assets Under Management (AUM) / Loan Book | ₹3,936 crore | ₹3,210 crore | ₹2,878 crore | ₹2,630 crore | ₹2,326 crore |
+| Gross Disbursements | ₹25,000+ crore (FY26) | ₹6,524 crore | ₹5,846 crore | ₹5,284 crore | ₹5,058 crore |
+| Number of Anchor Partners | null | None | None | 48 anchor partners | more than 45 anchor partners |
+| Number of Employees | null | None | None | less than 100 employees | None |
+| Number of Locations | null | 30 locations | None | None | None |
+| Cumulative Invoices Financed | null | 4.65 lakh+ invoices | 4.25 lakh+ invoices | 3.86 lakh+ invoices | None |
+| Return on Assets (RoA) - Annualized | 4.50% - 5.00% (target) | 4.4% | 4.50% | 4.68% | 5.36% |

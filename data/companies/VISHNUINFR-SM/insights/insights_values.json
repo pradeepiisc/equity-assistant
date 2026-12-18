@@ -1,0 +1,101 @@
+{
+  "quarters": [
+    "H1 FY26",
+    "FY25",
+    "H1 FY25",
+    "FY24"
+  ],
+  "metrics": {
+    "Order Book INR Cr": {
+      "H1 FY26": "₹220 Cr (company share in SIPCOT desalination project)",
+      "FY25": "₹330 Cr",
+      "H1 FY25": "₹337.4 Cr",
+      "FY24": "₹337 Cr"
+    },
+    "Aruppukottai Metso Plant Capacity Utilization %": {
+      "H1 FY26": null,
+      "FY25": "73%",
+      "H1 FY25": "90%",
+      "FY24": "81%"
+    },
+    "Aruppukottai Metso Plant Production Volume MT": {
+      "H1 FY26": null,
+      "FY25": "710,046 MT",
+      "H1 FY25": "442,189 MT",
+      "FY24": "692,750 MT"
+    },
+    "M-Sand Production Volume - Aruppukottai MT": {
+      "H1 FY26": null,
+      "FY25": "134,958 MT",
+      "H1 FY25": "83,265 MT",
+      "FY24": "153,950 MT"
+    },
+    "M-Sand Production Volume - Vandavasi MT": {
+      "H1 FY26": null,
+      "FY25": "9,865 MT",
+      "H1 FY25": "270,679 MT",
+      "FY24": "90,890 MT"
+    },
+    "Vandavasi Metso Plant Capacity Utilization %": {
+      "H1 FY26": null,
+      "FY25": "41%",
+      "H1 FY25": "39%",
+      "FY24": "60%"
+    },
+    "Vandavasi Metso Plant Production Volume MT": {
+      "H1 FY26": null,
+      "FY25": "159,039 MT",
+      "H1 FY25": "110,335 MT",
+      "FY24": "561,506 MT"
+    },
+    "Crusher Plant Annual Capacity - Aruppukottai MT": {
+      "H1 FY26": null,
+      "FY25": "9,80,000 MT",
+      "H1 FY25": "9,80,000 MT",
+      "FY24": "9,80,000 MT"
+    },
+    "Crusher Plant Annual Capacity - Hosur MT": {
+      "H1 FY26": null,
+      "FY25": "13,25,000 MT",
+      "H1 FY25": null,
+      "FY24": null
+    },
+    "Crusher Plant Annual Capacity - Vandavasi MT": {
+      "H1 FY26": null,
+      "FY25": "13,75,000 MT",
+      "H1 FY25": "13,75,000 MT",
+      "FY24": "13,75,000 MT"
+    },
+    "M-Sand Plant Capacity - Aruppukottai MT": {
+      "H1 FY26": null,
+      "FY25": "2,60,000 MT",
+      "H1 FY25": "2,60,000 MT",
+      "FY24": "2,60,000 MT"
+    },
+    "M-Sand Plant Capacity - Vandavasi MT": {
+      "H1 FY26": null,
+      "FY25": "3,93,000 MT",
+      "H1 FY25": "3,93,000 MT",
+      "FY24": "3,93,000 MT"
+    },
+    "Owned Equipment Count Units": {
+      "H1 FY26": null,
+      "FY25": "80+ units",
+      "H1 FY25": "80+ units",
+      "FY24": "80+ units"
+    },
+    "Projects Executed Since Inception Number": {
+      "H1 FY26": null,
+      "FY25": "18 projects",
+      "H1 FY25": "18 projects",
+      "FY24": "18 projects"
+    },
+    "Construction Specialty (Residential/Commercial) Lakh Sq. Ft.": {
+      "H1 FY26": "1.4 Lakh sq. ft.",
+      "FY25": null,
+      "H1 FY25": null,
+      "FY24": null
+    }
+  },
+  "extraction_notes": "Most operational metrics are disclosed on an annual or H1 basis in investor presentations rather than quarterly earnings calls. H1 FY26 data is limited mainly to order book and construction area commentary; plant utilization and production volumes are last comprehensively reported in FY25/H1 FY25 mining slides."
+}

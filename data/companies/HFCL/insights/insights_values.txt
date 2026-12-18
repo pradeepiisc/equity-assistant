@@ -1,0 +1,17 @@
+# Insights Values — HFCL Ltd (HFCL)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Capacity, order book, global presence and R&D headcount are consistently disclosed in investor presentations and management commentary. R&D spend as % of turnover and 5G FWA CPE sales volumes were not explicitly quantified in any transcript or presentation. Product-led revenue share was explicitly stated only in Q3 FY26 presentation._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 |
+|--------||---------||---------||---------||---------|
+| Optical Fiber Cable (OFC) Manufacturing Capacity mn fkm p.a. | 42.36 mn fkm p.a. (by June 2026) | 42.36 mn fkm p.a. (post expansion) | 42.36 mn fkm p.a. (planned) | 30.5 mn fkm p.a. |
+| Optical Fiber (OF) Manufacturing Capacity mn fkm p.a. | 28 mn fkm p.a. (with further expansion to 34 mn fkm by Dec 2026) | 28 mn fkm p.a. | 14 mn fkm p.a. | 14 mn fkm p.a. |
+| R&D Headcount Number | 351 employees | 351 employees | 351 employees | 351 employees |
+| Intermittently Bonded Ribbon (IBR) Cable Capacity mn fkm p.a. | 19.01 mn fkm p.a. | 19.01 mn fkm p.a. | 19.01 mn fkm p.a. (approved expansion from 1.73) | 1.73 mn fkm p.a. |
+| Global Presence (Countries) Number | 60+ countries | 60+ countries | 60+ countries | 60+ countries |
+| Order Book INR Crores | ₹11,125 crore | ₹9,981 crore | ₹10,480 crore | ₹6,776 crore |
+| Product-led vs Project-led Revenue Mix (Product Share) % | 60% | null | null | null |
+| 5G FWA CPE Sales Volume Units | null | null | null | null |
+| R&D Expenditure (Percentage of Turnover) % | null | null | null | null |

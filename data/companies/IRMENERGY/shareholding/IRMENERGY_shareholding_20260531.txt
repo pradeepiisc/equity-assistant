@@ -1,0 +1,77 @@
+# Shareholding Pattern — IRM Energy Ltd (IRMENERGY)
+*Fetched: 31 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 50.07% | 50.07% | 50.07% | 50.07% | 50.07% | 50.07% | 50.07% | 50.07% | 50.07% | 50.07% |
+| FIIs+ | 0.50% | 1.08% | 0.48% | 1.90% | 1.65% | 1.69% | 1.63% | 1.57% | 1.56% | 1.59% |
+| DIIs+ | 12.58% | 12.86% | 11.17% | 6.75% | 6.96% | 6.62% | 5.64% | 4.98% | 4.97% | 3.58% |
+| Public+ | 36.84% | 35.99% | 38.29% | 41.28% | 41.31% | 41.63% | 42.65% | 43.39% | 43.40% | 44.77% |
+| No. of Shareholders | 77,357 | 60,026 | 60,410 | 63,722 | 64,351 | 63,983 | 63,785 | 67,674 | 65,772 | 64,935 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 50.07%
+- **FIIs+**: 1.59%
+- **DIIs+**: 3.58%
+- **Public+**: 44.77%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Massachusetts Institute Of Technology | 1.38% | 1.38% | → |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Dsp Small Cap Fund | 2.38% | 1.37% | ⬇ |
+| Quant Mutual Fund - Quant Active Fund | —% | —% | — |
+| Hdfc Life Insurance Company Limited | —% | —% | — |
+| Sbi General Insurance Company Limited | —% | —% | — |
+| Pnb Metlife India Insurance Company Limited | 1.26% | —% | — |
+| Mauryan First | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Enertech Distribution Management Private Limited | 21.12% | 21.12% | → |
+| Shizuoka Gas Co., Ltd. | 2.17% | 2.17% | → |
+| Windy Investments Private Limited | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Cadila Pharmaceuticals Limited | 36.48% | 36.48% | → |
+| IRM Trust | 13.59% | 13.59% | → |
+| CPL Infrastructure Private Limited | 0.00% | 0.00% | → |
+| Modi Indravadan Ambalal Family Trust | 0.00% | 0.00% | → |
+| La Vie Biologicals Private Limited | 0.00% | 0.00% | → |
+| Cadila Laboratories Private Limited | 0.00% | 0.00% | → |
+| CPL Holdings LLP | 0.00% | 0.00% | → |
+| Redefine Leisure Private Limited | 0.00% | 0.00% | → |
+| IRM Private Limited | 0.00% | 0.00% | → |
+| Apollo Hospitals International Limited | 0.00% | 0.00% | → |
+| Inverika Bioresearch Private Limited | 0.00% | 0.00% | → |
+| Stemcyte India Therapeutics Private Limited | 0.00% | 0.00% | → |
+| CAD Ventures Private Limited | 0.00% | 0.00% | → |
+| Satellite Overseas (Holdings) Limited | 0.00% | 0.00% | → |
+| Martand Aviation Global Holdings Limited | 0.00% | 0.00% | → |
+| Indrashil Kaka Ba & Kala Budh Public Charitable Trust | 0.00% | 0.00% | → |
+| Shila Charitable Trust | 0.00% | 0.00% | → |
+| Ambalal J Modi | 0.00% | 0.00% | → |
+| Indravadan Ambalal Modi HUF No 2 | 0.00% | 0.00% | → |
+| Indravadan A Modi HUF No 3 | 0.00% | 0.00% | → |
+| Modi Rajiv I | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Massachusetts Institute Of Technology** — latest: 1.38  prev: 1.38  trend: STABLE

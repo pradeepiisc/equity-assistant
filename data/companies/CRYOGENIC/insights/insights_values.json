@@ -1,0 +1,63 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26"
+  ],
+  "metrics": {
+    "Capacity Utilization %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "x.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "xx,xxx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "Employee Count Number": {
+      "Q3 FY26": "12–15 employees (production & QC)",
+      "Q2 FY26": null
+    },
+    "Installation Locations Locations": {
+      "Q3 FY26": null,
+      "Q2 FY26": "200+ locations"
+    },
+    "Manufacturing Facility Size sq meters": {
+      "Q3 FY26": "8,300 sq meters",
+      "Q2 FY26": "8,300 sq meters"
+    },
+    "Cumulative Units Delivered Units": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "Market Share in Traditional Liquid Fuel Segments %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "Debtors Turnover Ratio x": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    }
+  },
+  "sources": {
+    "Employee Count Number|Q3 FY26": {
+      "file": "CRYOGENIC_Transcript_Jan2026AISummary.pdf",
+      "excerpt": "We have around 12 to 15 total people in production and in QC right now."
+    },
+    "Manufacturing Facility Size sq meters|Q3 FY26": {
+      "file": "CRYOGENIC_Transcript_Jan2026AISummary.pdf",
+      "excerpt": "We have a Manufacturing facility of 8,300 square meters and it on National Highway Number 8, connecting Ahmedabad and Mumbai seamlessly."
+    },
+    "Manufacturing Facility Size sq meters|Q2 FY26": {
+      "file": "CRYOGENIC_PPT_Oct2025Transcript.pdf",
+      "excerpt": "Integrated facility with 8,300 sq. meters of manufacturing space, fully ISO-certified."
+    },
+    "Installation Locations Locations|Q2 FY26": {
+      "file": "CRYOGENIC_PPT_Oct2025Transcript.pdf",
+      "excerpt": "Supplies to leading PSUs (IOCL, BPCL, HPCL) and major private sector clients (ABB, Honeywell, Emerson India), with presence at 200+ locations."
+    }
+  },
+  "extraction_notes": "Only limited operational metrics were explicitly disclosed. No capacity utilization, market share, debtor ratios, cumulative units delivered, or total employee count were stated. Employee count refers only to production and QC staff. Installation locations were mentioned only in the Oct 2025 investor presentation (H1 FY26 context), not in the Jan 2026 transcript."
+}

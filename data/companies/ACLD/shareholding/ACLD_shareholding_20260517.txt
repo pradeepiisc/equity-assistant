@@ -1,0 +1,57 @@
+# Shareholding Pattern — Aelea Commodities Ltd (ACLD)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Sep 2024, Dec 2024, Mar 2025, Sep 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Sep 2024 | Dec 2024 | Mar 2025 | Sep 2025 | Mar 2026 |
+|---|---|---|---|---|---|
+| Promoters+ | 63.66% | 63.66% | 63.66% | 63.66% | 63.74% |
+| FIIs+ | 1.23% | 0.18% | 0.18% | 0.18% | 0.07% |
+| DIIs+ | 3.43% | 2.15% | 1.78% | 0.00% | 0.00% |
+| Public+ | 31.70% | 34.00% | 34.37% | 36.16% | 36.18% |
+| No. of Shareholders | 1,867 | 1,633 | 1,913 | 2,048 | 2,245 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 63.74%
+- **FIIs+**: 0.07%
+- **DIIs+**: 0.00%
+- **Public+**: 36.18%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Sb Opportunities Fund I | —% | —% | — |
+| Strategic Sixth Sense Capital Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ashish Kacholia | —% | 4.29% | — |
+| Yatin Ahuja | 1.03% | 1.21% | ⬆ |
+| Suryavanshi Commotrade Private Limited | 3.80% | —% | — |
+| Comercinate Enterprises Private Limited | —% | —% | — |
+| Ravi Kalidas Kedia | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Hozefa Shabbir Husain Jawadwala . | 29.08% | 29.16% | ⬆ |
+| Satyanarayan Patro | 29.09% | 29.09% | → |
+| Rashida Hozefa Jawadwala . | 1.47% | 1.47% | → |
+| Sonali Malla | 1.47% | 1.47% | → |
+| Ashok Patel | 0.98% | 0.98% | → |
+| Firoz Gulamhusein Hathiyari . | 0.98% | 0.98% | → |
+| Farida Firoz Hathiyari . | 0.29% | 0.29% | → |
+
+## Tracked Investor Alerts
+
+- ? **Ashish Kacholia** — latest: 4.29  prev:   trend: UNKNOWN
+- ? **Suryavanshi Commotrade Private Limited** — latest:   prev: 3.80  trend: UNKNOWN

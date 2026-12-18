@@ -1,0 +1,63 @@
+# Shareholding Pattern — Shree Refrigerations Ltd (SHREEREF)
+*Fetched: 02 Nov 2026 | Source: Screener.in*
+
+## Quarters Covered
+Sep 2025, Mar 2026, Sep 2026
+
+## Full Shareholding Table
+
+| Category | Sep 2025 | Mar 2026 | Sep 2026 |
+|---|---|---|---|
+| Promoters+ | 44.60% | 44.60% | 44.39% |
+| FIIs+ | 0.70% | 0.12% | 0.05% |
+| DIIs+ | 9.60% | 8.74% | 6.16% |
+| Public+ | 45.10% | 46.56% | 49.40% |
+| No. of Shareholders | 3,381 | 4,461 | 7,695 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Sep 2026*
+
+- **Promoters+**: 44.39%
+- **FIIs+**: 0.05%
+- **DIIs+**: 6.16%
+- **Public+**: 49.40%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Mar 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Maharashtra Defence And Aerospace Venture Fund | 5.03% | 2.65% | ⬇ |
+| Aarth Aif Growth Fund | 2.33% | 2.08% | ⬇ |
+
+### Public Anchor Investors
+| Investor | Mar 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Ashish Kacholia | 3.42% | 3.41% | → |
+| Bengal Finance And Investment Pvt Ltd | 2.25% | 2.23% | ⬇ |
+| Saket Agarwal | 1.73% | 1.68% | ⬇ |
+| Ashaben Amitkumar Patel | 1.04% | 1.03% | → |
+| Meru Investment Fund Pcc-Cell 1 | 1.71% | —% | — |
+
+### Promoters (Individual)
+| Investor | Mar 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Mr. Ravalnath Gopinath Shende | 35.00% | 34.84% | ⬇ |
+| Mrs. Rajashree Ravalnath Shende | 9.56% | 9.52% | ⬇ |
+| Mrs. Varsha Shreeprasad Sidhaye | 0.03% | 0.03% | → |
+| Ms. Riana Vishwesh Nampurkar | 0.00% | 0.00% | → |
+| Mr. Rajas Vishwesh Nampurkar | 0.00% | 0.00% | → |
+| Mrs. Ishani Gaganjeet Mahajani | 0.00% | 0.00% | → |
+| Mrs.  Amruta Anant Nampurkar | 0.00% | 0.00% | → |
+| Mr. Anant Gajanan Nampurkar | 0.00% | 0.00% | → |
+| Mrs. Varsha Sakharam Sonawane | 0.00% | 0.00% | → |
+| Mr. Devendra Prabhakar Kulkarni | 0.00% | 0.00% | → |
+| Ms. Rucha Ravalnath Shende | 0.00% | 0.00% | → |
+| Mrs. Devashree Vishwesh Nampurkar | 0.00% | 0.00% | → |
+| Mrs. Ashwini Shirish Kokate | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Ashish Kacholia** — latest: 3.41  prev: 3.42  trend: STABLE
+- → **Bengal Finance And Investment Pvt Ltd** — latest: 2.23  prev: 2.25  trend: STABLE

@@ -1,0 +1,16 @@
+# Insights Values — SPM Infrastructure Ltd (SPMLINFRA)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Order book, order inflow and L1 values are clearly disclosed in management remarks and investor presentations. BESS Phase 2 capacity is stated as 5 GW/GWh by FY28; unit interpreted as GWh in line with metric definition. No transcripts explicitly mention cumulative water pipeline length, rural power connection numbers, or placeholder metrics (x,xxx / xxx,xxx), hence marked null._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 |
+|--------||---------||---------||---------||---------|
+| Order Book Size Rs. Crore | ₹4,358 Cr (including taxes, proportionate JV share) | ₹1,600 Cr | ₹4,500 Cr | ₹3,000 Cr |
+| Water Pipeline Laid (Cumulative) Kilometers | — | — | — | — |
+| New Order Inflow (Actual) Rs. Crore | ₹4,324 Cr | ₹3,772 Cr | — | — |
+| L1 Status Orders (Near Conversion) Rs. Crore | — | ₹1,125 Cr | ₹2,200 Cr | ₹2,571 Cr |
+| x,xxx | — | — | — | — |
+| xxx,xxx | — | — | — | — |
+| Rural Power Connections (Cumulative) Numbers | — | — | — | — |
+| BESS Manufacturing Capacity Phase 2 (Targeted FY28) GWh | 5 GWh | — | 5 GWh | — |

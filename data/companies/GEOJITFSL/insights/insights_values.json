@@ -1,0 +1,85 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q2 FY24",
+    "Q4 FY24"
+  ],
+  "metrics": {
+    "Lending Book (MTF/LAS) Rs. Crores": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY24": "₹353 Cr (Margin Funding Book)",
+      "Q4 FY24": null
+    },
+    "Mutual Fund AUM Rs. Crores": {
+      "Q3 FY26": "₹17,092 Cr",
+      "Q2 FY26": "₹16,751 Cr",
+      "Q1 FY26": null,
+      "Q4 FY25": "₹14,728 Cr",
+      "Q2 FY24": "₹10,227 Cr",
+      "Q4 FY24": "₹12,200 Cr"
+    },
+    "PMS AUM (Geojit) Rs. Crores": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "₹1,262 Cr",
+      "Q2 FY24": null,
+      "Q4 FY24": "₹914 Cr"
+    },
+    "Customer Assets (AUM and Custody) Rs. Crores": {
+      "Q3 FY26": "₹1.07 lakh Cr",
+      "Q2 FY26": "₹1,09,947 Cr",
+      "Q1 FY26": "₹1,11,252 Cr",
+      "Q4 FY25": "₹1,00,000 Cr",
+      "Q2 FY24": null,
+      "Q4 FY24": null
+    },
+    "Number of Clients (Cumulative) Lakhs": {
+      "Q3 FY26": "16+ lakh clients",
+      "Q2 FY26": "15.89 lakh clients",
+      "Q1 FY26": "15.51 lakh clients",
+      "Q4 FY25": "15.20 lakh clients",
+      "Q2 FY24": null,
+      "Q4 FY24": null
+    },
+    "Total Offices/Branches Number": {
+      "Q3 FY26": "514 offices",
+      "Q2 FY26": "510 offices",
+      "Q1 FY26": "508 offices",
+      "Q4 FY25": "506 offices",
+      "Q2 FY24": null,
+      "Q4 FY24": null
+    },
+    "Number of Employees Number": {
+      "Q3 FY26": "3,718 employees",
+      "Q2 FY26": "3,501 employees",
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY24": null,
+      "Q4 FY24": null
+    },
+    "Clients Added during the period Number": {
+      "Q3 FY26": "45,207 clients",
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY24": null,
+      "Q4 FY24": null
+    },
+    "NSE Active Retail Clients Market Share Percentage": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY24": null,
+      "Q4 FY24": null
+    }
+  },
+  "extraction_notes": "Metrics were extracted only where explicitly stated in transcripts or investor presentations. Lending Book data is disclosed only once (Q2 FY24 as Margin Funding Book). NSE Active Retail Client market share was not mentioned in any provided document. Some quarters lack disclosures for employee count and client additions."
+}

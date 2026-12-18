@@ -1,0 +1,23 @@
+# Screener Insights — COSMICCRF
+**Company:** Cosmic CRF Ltd
+**Source:** https://www.screener.in/company/543928/consolidated/
+**Fetched:** 20260531
+**Total insights:** 10
+
+## Valuation
+- ℹ️ Installed Capacity (Cosmic CRF Standalone) Metric Tonnes Per Annum ・Standalone data  [values require Screener login]
+- ℹ️ Capacity Utilization Percentage  [values require Screener login]
+- ℹ️ Installed Capacity (NSEPL Subsidiary) Metric Tonnes Per Annum ・Standalone data  [values require Screener login]
+- ℹ️ Operational Cost (Conversion Cost) Rs. Per Metric Tonne ・Standalone data  [values require Screener login]
+- ℹ️ Installed Capacity (Cosmic Springs Subsidiary) Metric Tonnes Per Annum ・Standalone data  [values require Screener login]
+- ℹ️ Total Installed Capacity (Consolidated) Metric Tonnes Per Annum  [values require Screener login]
+
+## General
+- ℹ️ x,xxx  [values require Screener login]
+- ℹ️ Number of SKUs Count  [values require Screener login]
+
+## Revenue
+- ℹ️ Sales Volume Metric Tonnes  [values require Screener login]
+
+## Order Book
+- ℹ️ Order Book Rs. Crores  [values require Screener login]

@@ -1,0 +1,89 @@
+{
+  "quarters": [
+    "H1 FY26",
+    "FY25",
+    "H1 FY25",
+    "FY24",
+    "H1 FY24"
+  ],
+  "metrics": {
+    "Average Revenue per Order (AOV) INR": {
+      "H1 FY26": null,
+      "FY25": null,
+      "H1 FY25": null,
+      "FY24": null,
+      "H1 FY24": null
+    },
+    "Revenue Share from Own Brands Percentage": {
+      "H1 FY26": "close to 50%",
+      "FY25": null,
+      "H1 FY25": null,
+      "FY24": null,
+      "H1 FY24": null
+    },
+    "x,xxx": {
+      "H1 FY26": null,
+      "FY25": null,
+      "H1 FY25": null,
+      "FY24": null,
+      "H1 FY24": null
+    },
+    "xx,xxx": {
+      "H1 FY26": null,
+      "FY25": null,
+      "H1 FY25": null,
+      "FY24": null,
+      "H1 FY24": null
+    },
+    "x.xx": {
+      "H1 FY26": null,
+      "FY25": null,
+      "H1 FY25": null,
+      "FY24": null,
+      "H1 FY24": null
+    },
+    "Number of Brands on Platform Number": {
+      "H1 FY26": "470 brands",
+      "FY25": "468 brands",
+      "H1 FY25": "450+ brands",
+      "FY24": "450+ brands",
+      "H1 FY24": "341 brands"
+    },
+    "Number of SKUs Number": {
+      "H1 FY26": "23,000+ SKUs",
+      "FY25": "22,468 SKUs",
+      "H1 FY25": "20,000+ SKUs",
+      "FY24": "18,000+ SKUs",
+      "H1 FY24": "15,000+ SKUs"
+    },
+    "Unique Customers / Professionals Number": {
+      "H1 FY26": "2.7 lakh professionals",
+      "FY25": "209,000 professionals",
+      "H1 FY25": "191,000 professionals",
+      "FY24": "167,600 professionals",
+      "H1 FY24": "147,000 professionals"
+    },
+    "Warehouse Space Sq. Ft.": {
+      "H1 FY26": "approximately 58,000 sq. ft.",
+      "FY25": "57,775 sq. ft.",
+      "H1 FY25": "43,900 sq. ft.",
+      "FY24": "34,000 sq. ft.",
+      "H1 FY24": "16,000 sq. ft."
+    },
+    "Average Delivery Time Days": {
+      "H1 FY26": "less than 4.2 days",
+      "FY25": "less than 4 days",
+      "H1 FY25": "4.5 days",
+      "FY24": "4.5 days",
+      "H1 FY24": "5.28 days"
+    },
+    "Number of Orders Number": {
+      "H1 FY26": "3.4 lakh orders",
+      "FY25": "5.36 lakh orders",
+      "H1 FY25": "2.61 lakh orders",
+      "FY24": "4,30,574 orders",
+      "H1 FY24": "2.02 lakh orders"
+    }
+  },
+  "extraction_notes": "Some metrics such as AOV were referenced graphically without clear numeric values, so they are marked null. Own brands revenue share was explicitly stated only in H1 FY26. Quarters are consolidated to half-year or full-year periods where quarterly splits were not explicitly provided in transcripts or presentations."
+}

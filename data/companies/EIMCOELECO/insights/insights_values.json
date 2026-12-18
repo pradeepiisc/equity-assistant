@@ -1,0 +1,33 @@
+{
+  "quarters": [
+    "Q1 FY26",
+    "Q1 FY25"
+  ],
+  "metrics": {
+    "Employee Strength (Permanent) Number": {
+      "Q1 FY26": null,
+      "Q1 FY25": null
+    },
+    "Net Fixed Assets Turnover Ratio Ratio": {
+      "Q1 FY26": null,
+      "Q1 FY25": null
+    },
+    "R&D Expenditure (Percentage of Turnover) %": {
+      "Q1 FY26": null,
+      "Q1 FY25": null
+    },
+    "Production Volume - Mining Machinery Units": {
+      "Q1 FY26": null,
+      "Q1 FY25": null
+    },
+    "Market Share in Intermediate Technology UG Coal Production %": {
+      "Q1 FY26": null,
+      "Q1 FY25": null
+    },
+    "Order Book INR Cr": {
+      "Q1 FY26": "₹39 Cr",
+      "Q1 FY25": "₹125 Cr"
+    }
+  },
+  "extraction_notes": "Only Q1 FY26 investor presentation was provided. Among requested metrics, only Order Book was explicitly disclosed (as 'Open Order as at 30th June 2025'), with comparative figures for Q1 FY25 and Q1 FY26. No explicit mentions were found for employee strength, net fixed assets turnover, R&D spend as % of turnover, production volumes, or market share."
+}

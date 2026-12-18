@@ -1,0 +1,61 @@
+{
+  "quarters": [
+    "Q4 FY26",
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Assets Under Management (AUM) / Loan Book": {
+      "Q3 FY26": "\u20b93,210 crore",
+      "Q2 FY26": "\u20b92,878 crore",
+      "Q1 FY26": "\u20b92,630 crore",
+      "Q4 FY25": "\u20b92,326 crore",
+      "Q4 FY26": "\u20b93,936 crore"
+    },
+    "Gross Disbursements": {
+      "Q3 FY26": "\u20b96,524 crore",
+      "Q2 FY26": "\u20b95,846 crore",
+      "Q1 FY26": "\u20b95,284 crore",
+      "Q4 FY25": "\u20b95,058 crore",
+      "Q4 FY26": "\u20b925,000+ crore (FY26)"
+    },
+    "Number of Anchor Partners": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": "48 anchor partners",
+      "Q4 FY25": "more than 45 anchor partners",
+      "Q4 FY26": "null"
+    },
+    "Number of Employees": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": "less than 100 employees",
+      "Q4 FY25": null,
+      "Q4 FY26": "null"
+    },
+    "Number of Locations": {
+      "Q3 FY26": "30 locations",
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q4 FY26": "null"
+    },
+    "Cumulative Invoices Financed": {
+      "Q3 FY26": "4.65 lakh+ invoices",
+      "Q2 FY26": "4.25 lakh+ invoices",
+      "Q1 FY26": "3.86 lakh+ invoices",
+      "Q4 FY25": null,
+      "Q4 FY26": "null"
+    },
+    "Return on Assets (RoA) - Annualized": {
+      "Q3 FY26": "4.4%",
+      "Q2 FY26": "4.50%",
+      "Q1 FY26": "4.68%",
+      "Q4 FY25": "5.36%",
+      "Q4 FY26": "4.50% - 5.00% (target)"
+    }
+  },
+  "extraction_notes": "Metrics are taken from management commentary and investor presentations for each earnings quarter. Some operational metrics such as number of anchors, employees, and locations were not consistently disclosed every quarter; null indicates no explicit disclosure. Where ranges or qualifiers were used (e.g., 'more than 45', 'less than 100'), the exact phrasing from the transcript was retained."
+}

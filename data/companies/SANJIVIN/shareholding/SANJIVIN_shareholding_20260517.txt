@@ -1,0 +1,54 @@
+# Shareholding Pattern — Sanjivani Parentals Ltd (SANJIVIN)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 31.70% | 32.34% | 32.34% | 27.67% | 27.67% | 27.67% | 27.67% | 28.87% | 28.87% | 31.20% | 31.20% | 31.26% |
+| DIIs+ | 11.89% | 8.16% | 6.01% | 9.71% | 9.36% | 6.26% | 6.26% | 6.15% | 6.15% | 6.02% | 6.03% | 6.03% |
+| Public+ | 56.40% | 59.51% | 61.65% | 62.62% | 62.98% | 66.08% | 66.09% | 64.97% | 64.98% | 62.77% | 62.76% | 62.71% |
+| No. of Shareholders | 4,758 | 4,500 | 4,500 | 4,911 | 6,166 | 6,731 | 6,618 | 6,447 | 6,429 | 6,286 | 6,017 | 5,933 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 31.26%
+- **DIIs+**: 6.03%
+- **Public+**: 62.71%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| India Equity Fund 1 | 4.97% | 4.97% | → |
+| Next Orbit Ventures Fund | 1.06% | 1.06% | → |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Suresh Pukhraj Jain . | 6.84% | 6.89% | ⬆ |
+| Kanta Suresh Jain . | 6.01% | 6.01% | → |
+| Sun Capital Advisory Services Private Limited | 4.07% | 4.20% | ⬆ |
+| Ashish Kacholia | 3.01% | 3.01% | → |
+| Usha Ravindra Bhat | 2.66% | 2.66% | → |
+| Monika Garware | —% | —% | — |
+| Setu Securities Private Limited | —% | —% | — |
+| Rajesh  Chimanlal  Jogani | —% | —% | — |
+| Surekha  Haran | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ashwani Khemka | 29.51% | 29.57% | ⬆ |
+| Naina Khemka | 1.69% | 1.69% | → |
+
+## Tracked Investor Alerts
+
+- → **Ashish Kacholia** — latest: 3.01  prev: 3.01  trend: STABLE
+- ? **Setu Securities Private Limited** — latest:   prev:   trend: UNKNOWN

@@ -1,0 +1,45 @@
+# Shareholding Pattern — Greaves Cotton Ltd (GREAVESCOT)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2023, Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 55.74% | 55.87% | 56.00% | 56.00% | 56.00% | 55.88% | 55.88% | 55.88% | 55.88% | 55.81% | 55.80% | 55.80% |
+| FIIs+ | 4.54% | 4.94% | 4.57% | 3.18% | 2.81% | 1.15% | 1.04% | 2.41% | 2.86% | 2.45% | 2.64% | 2.25% |
+| DIIs+ | 4.22% | 3.63% | 3.42% | 3.44% | 3.75% | 3.76% | 3.81% | 3.50% | 3.31% | 3.52% | 3.80% | 4.08% |
+| Public+ | 35.50% | 35.56% | 35.99% | 37.36% | 37.43% | 39.18% | 39.23% | 38.20% | 37.93% | 38.21% | 37.75% | 37.86% |
+| No. of Shareholders | 2,21,327 | 2,18,641 | 2,18,731 | 2,11,694 | 2,05,042 | 2,12,801 | 2,02,891 | 2,64,745 | 3,01,509 | 3,01,474 | 3,02,226 | 3,31,612 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 55.80%
+- **FIIs+**: 2.25%
+- **DIIs+**: 4.08%
+- **Public+**: 37.86%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| The New India Assurance Company Limited | 1.81% | 1.92% | ⬆ |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Dbh Investment Capital India Private Limited | 55.80% | 55.80% | → |
+| Karun Carpets Pvt Ltd | —% | —% | — |
+| DBH Global Holdings Limited | 0.00% | 0.00% | → |
+| EICL Limited | 0.00% | 0.00% | → |
+| DBH Holdings(India) Private Ltd | 0.00% | 0.00% | → |
+| Premium Transmission Limited | 0.00% | 0.00% | → |
+| Kaolin India Private Limited | 0.00% | 0.00% | → |
+| Premium Motion Private Limited | 0.00% | 0.00% | → |
+| Premium Care Private Limited | 0.00% | 0.00% | → |
+| Pygmalion Foundation | —% | 0.00% | — |

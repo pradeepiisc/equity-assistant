@@ -1,0 +1,61 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25"
+  ],
+  "metrics": {
+    "Number of Dealers in India Units": {
+      "Q3 FY26": "4,000+ dealers",
+      "Q2 FY26": "4,000+ dealers",
+      "Q1 FY26": "4,000+ dealers",
+      "Q4 FY25": "4,000+ dealers",
+      "Q3 FY25": null
+    },
+    "Installed Capacity - Quartz Sinks Units p.a.": {
+      "Q3 FY26": "1,000,000 units p.a.",
+      "Q2 FY26": "1,000,000 units p.a.",
+      "Q1 FY26": "1,000,000 units p.a.",
+      "Q4 FY25": "1,000,000 units p.a.",
+      "Q3 FY25": null
+    },
+    "Number of Distributors in India Units": {
+      "Q3 FY26": "95 distributors",
+      "Q2 FY26": "95 distributors",
+      "Q1 FY26": "95 distributors",
+      "Q4 FY25": "95 distributors",
+      "Q3 FY25": null
+    },
+    "Installed Capacity - Stainless Steel Sinks Units p.a.": {
+      "Q3 FY26": "180,000 units p.a.",
+      "Q2 FY26": "180,000 units p.a.",
+      "Q1 FY26": "180,000 units p.a.",
+      "Q4 FY25": "180,000 units p.a.",
+      "Q3 FY25": null
+    },
+    "Quartz Sink Capacity Utilization %": {
+      "Q3 FY26": null,
+      "Q2 FY26": "88%",
+      "Q1 FY26": "75%",
+      "Q4 FY25": "67%",
+      "Q3 FY25": null
+    },
+    "Quartz Sink Sales Volume Units": {
+      "Q3 FY26": null,
+      "Q2 FY26": "197,000 units",
+      "Q1 FY26": "189,000 units",
+      "Q4 FY25": "645,000 units (FY25)",
+      "Q3 FY25": null
+    },
+    "Stainless Steel Sink Sales Volume Units": {
+      "Q3 FY26": null,
+      "Q2 FY26": "43,400 units",
+      "Q1 FY26": "42,500 units",
+      "Q4 FY25": "155,000 units (FY25)",
+      "Q3 FY25": null
+    }
+  },
+  "extraction_notes": "Dealer and distributor counts are disclosed at FY25 level and reiterated in FY26 presentations, not quarter-specific. Installed capacities are taken from investor presentations; stainless steel capacity expansion to 250,000 units p.a. was announced but not yet operational during FY26 quarters. Some quarters only reported growth percentages without absolute volumes, hence null values."
+}

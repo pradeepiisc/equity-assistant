@@ -1,0 +1,68 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25",
+    "Q2 FY25",
+    "Q1 FY25"
+  ],
+  "metrics": {
+    "Average Length of Stay (ALOS) Days": {
+      "Q3 FY26": "4.32 days",
+      "Q2 FY26": "4.04 days",
+      "Q1 FY26": "4.10 days",
+      "Q4 FY25": "4.20 days",
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Bed Capacity Beds": {
+      "Q3 FY26": "2,550+ beds",
+      "Q2 FY26": "2,550+ beds",
+      "Q1 FY26": "2,300+ beds",
+      "Q4 FY25": "2,300+ beds",
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Bed Occupancy Rate %": {
+      "Q3 FY26": "67%",
+      "Q2 FY26": "66%",
+      "Q1 FY26": "65%",
+      "Q4 FY25": "61%",
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": "61%"
+    },
+    "IPD Volumes Number (000s)": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": "19 (000s)",
+      "Q4 FY25": "18 (000s)",
+      "Q3 FY25": "17 (000s)",
+      "Q2 FY25": "17 (000s)",
+      "Q1 FY25": "15 (000s)"
+    },
+    "OPD Volumes Number (000s)": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": "105 (000s)",
+      "Q4 FY25": "103 (000s)",
+      "Q3 FY25": "92 (000s)",
+      "Q2 FY25": "99 (000s)",
+      "Q1 FY25": "87 (000s)"
+    },
+    "Average Revenue Per Occupied Bed (ARPOB) INR": {
+      "Q3 FY26": "INR 33,744",
+      "Q2 FY26": "INR 32,015",
+      "Q1 FY26": "INR 32,395",
+      "Q4 FY25": "INR 31,441",
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": "INR 30,551"
+    }
+  },
+  "extraction_notes": "ALOS, occupancy, bed capacity and ARPOB are consistently disclosed in investor presentations rather than verbatim call transcripts. IPD/OPD volumes are available only up to Q1 FY26 from the Q1 FY26 presentation; later quarters do not explicitly disclose volumes in the provided materials."
+}

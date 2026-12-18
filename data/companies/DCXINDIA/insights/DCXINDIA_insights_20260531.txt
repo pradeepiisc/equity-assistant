@@ -1,0 +1,22 @@
+# Screener Insights — DCXINDIA
+**Company:** DCX Systems Ltd
+**Source:** https://www.screener.in/company/DCXINDIA/
+**Fetched:** 20260531
+**Total insights:** 9
+
+## Order Book
+- ℹ️ Order Book INR Crores  [values require Screener login]
+
+## General
+- ℹ️ x,xxx.xx  [values require Screener login]
+- ℹ️ xx.xx  [values require Screener login]
+- ℹ️ Customer Concentration (Top 3 Customers) %  [values require Screener login]
+- ℹ️ Manufacturing Facility Size Sq. Ft.  [values require Screener login]
+
+## Revenue
+- ℹ️ Exports as % of Revenue %  [values require Screener login]
+- ℹ️ System Integration Revenue Mix %  [values require Screener login]
+- ℹ️ Raneal External Sales INR Crores  [values require Screener login]
+
+## Cash Flow
+- ℹ️ Gross Current Assets (GCA) Days (net of cash) Days  [values require Screener login]

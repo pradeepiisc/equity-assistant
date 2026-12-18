@@ -1,0 +1,65 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Installed Bed Linen Processing Capacity Million Meters": {
+      "Q3 FY26": "153 million meters",
+      "Q2 FY26": "153 million meters",
+      "Q1 FY26": "153 million meters",
+      "Q4 FY25": "153 million meters"
+    },
+    "Sales Volume Million Meters": {
+      "Q3 FY26": "27.7 million meters",
+      "Q2 FY26": "25.2 million meters",
+      "Q1 FY26": "25.3 million meters",
+      "Q4 FY25": "106.4 million meters (FY25 total)"
+    },
+    "Revenue Contribution - New Business %": {
+      "Q3 FY26": "20%",
+      "Q2 FY26": "17%",
+      "Q1 FY26": "13%",
+      "Q4 FY25": "7% (FY25)"
+    },
+    "Revenue Mix - Non-US Core Business %": {
+      "Q3 FY26": "30%",
+      "Q2 FY26": "30%",
+      "Q1 FY26": "30%",
+      "Q4 FY25": "30%"
+    },
+    "Domestic Retail Reach (MBO Outslets) Number": {
+      "Q3 FY26": "2,000 MBOs",
+      "Q2 FY26": null,
+      "Q1 FY26": "2,000 MBOs",
+      "Q4 FY25": null
+    },
+    "Capacity Utilization (Bed Linen) %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Spinning Capacity Spindles": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Utility Bedding Annual Production Capacity Million Pillows": {
+      "Q3 FY26": "31 million pillows per annum",
+      "Q2 FY26": "18 million pillows per annum (greenfield facility)",
+      "Q1 FY26": null,
+      "Q4 FY25": "13 million pillows per annum (existing facilities)"
+    },
+    "Weaving Capacity Looms": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    }
+  },
+  "extraction_notes": "Several capacity-related metrics such as spinning capacity, weaving looms, and bed linen capacity utilization were not explicitly disclosed in the transcripts. Installed bed linen capacity of 153 million meters is cited in FY25 investor presentation and remains unchanged across FY26. Utility bedding pillow capacity figures are drawn from management commentary on US facilities. Sales volume for Q4 FY25 is annual FY25 volume as quarterly split was not stated."
+}

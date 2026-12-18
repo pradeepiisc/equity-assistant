@@ -1,0 +1,64 @@
+# Shareholding Pattern — Nuvama Wealth Management Ltd (NUVAMA)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 56.19% | 56.19% | 55.95% | 55.81% | 55.68% | 55.17% | 54.93% | 54.79% | 54.74% | 54.64% | 54.20% | 54.13% |
+| FIIs+ | 9.40% | 9.45% | 7.16% | 6.91% | 6.73% | 13.87% | 15.46% | 16.58% | 17.14% | 16.30% | 16.39% | 16.94% |
+| DIIs+ | 0.79% | 0.78% | 0.92% | 1.26% | 1.43% | 1.53% | 4.71% | 5.80% | 6.35% | 7.59% | 8.37% | 8.30% |
+| Public+ | 32.17% | 32.13% | 35.95% | 36.00% | 36.15% | 29.39% | 24.90% | 22.83% | 21.77% | 21.46% | 21.04% | 20.62% |
+| Others+ | 1.43% | 1.43% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% |
+| No. of Shareholders | 95,067 | 94,906 | 78,627 | 79,220 | 92,591 | 1,10,219 | 1,28,525 | 1,33,244 | 1,23,779 | 1,31,029 | 1,26,810 | 1,22,511 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 54.13%
+- **FIIs+**: 16.94%
+- **DIIs+**: 8.30%
+- **Public+**: 20.62%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Smallcap World Fund, Inc | 4.90% | 4.94% | ⬆ |
+| Government Pension Fund Global | —% | —% | — |
+| Goldman Sachs Funds - Goldman Sachs India Equity Portfolio | —% | —% | — |
+| Morgan Stanley Asia (Singapore) Pte. - Odi | —% | —% | — |
+| Bih Sa | —% | —% | — |
+| Baron Emerging Markets Fund | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Kotak Midcap Fund | 4.48% | 4.03% | ⬇ |
+| Invesco India Focused Fund | 1.19% | 1.49% | ⬆ |
+| Kotak Emerging Equity Scheme | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Rashesh Chandrakant Shah | 2.45% | 2.44% | ⬇ |
+| Mukul Mahavir Agrawal | 1.38% | 1.37% | → |
+| Mabella Trustee Services Private Limited | 1.19% | 1.13% | ⬇ |
+| Ecap Equities Limited | —% | —% | — |
+| Edel Finance Company Limited | —% | —% | — |
+| Venkatchalam A Ramaswamy | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Pagac Ecstasy Pte Ltd | 53.33% | 53.26% | ⬇ |
+| Asia Pragati Strategic Investment Fund | 0.87% | 0.87% | → |
+
+## Tracked Investor Alerts
+
+- → **Mukul Mahavir Agrawal** — latest: 1.37%  prev: 1.38%  trend: STABLE

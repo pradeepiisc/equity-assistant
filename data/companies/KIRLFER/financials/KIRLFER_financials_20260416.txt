@@ -1,0 +1,87 @@
+## Key Ratios (Current)
+
+Market Cap ₹ 7,289 Cr.
+Current Price ₹ 442
+High / Low ₹ 618 / 336
+Stock P/E 21.6
+Book Value ₹ 217
+Dividend Yield 1.24 %
+ROCE 12.2 %
+ROE 8.94 %
+Face Value ₹ 5.00
+
+---
+
+## Annual Profit & Loss
+
+| Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025 | TTM
+Sales + | 3,748 | 6,417 | 6,146 | 6,564 | 6,808
+Expenses + | 3,105 | 5,582 | 5,284 | 5,802 | 5,990
+Operating Profit | 643 | 836 | 863 | 762 | 818
+OPM % | 17% | 13% | 14% | 12% | 12%
+Other Income + | 12 | 49 | -50 | 47 | 27
+Interest | 30 | 95 | 120 | 144 | 131
+Depreciation | 92 | 173 | 239 | 256 | 264
+Profit before tax | 533 | 617 | 453 | 408 | 451
+Tax % | 44% | 29% | 34% | 28% | 
+Net Profit + | 300 | 437 | 298 | 294 | 327
+EPS in Rs | 25.02 | 31.47 | 21.37 | 17.86 | 19.86
+Dividend Payout % | 22% | 17% | 26% | 31% |
+
+---
+
+## Quarterly Results
+
+| Dec 2022 | Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025
+Sales + | 1,601 | 1,566 | 1,502 | 1,560 | 1,548 | 1,536 | 1,554 | 1,666 | 1,608 | 1,737 | 1,698 | 1,755 | 1,618
+Expenses + | 1,359 | 1,345 | 1,295 | 1,306 | 1,316 | 1,371 | 1,367 | 1,472 | 1,434 | 1,536 | 1,481 | 1,541 | 1,432
+Operating Profit | 241 | 221 | 207 | 253 | 232 | 165 | 187 | 194 | 174 | 201 | 217 | 214 | 186
+OPM % | 15% | 14% | 14% | 16% | 15% | 11% | 12% | 12% | 11% | 12% | 13% | 12% | 11%
+Other Income + | 5 | 12 | 4 | -33 | 9 | -25 | 6 | 14 | 9 | 24 | 11 | 4 | -13
+Interest | 25 | 26 | 29 | 30 | 30 | 32 | 33 | 37 | 39 | 35 | 34 | 33 | 29
+Depreciation | 43 | 48 | 47 | 57 | 63 | 72 | 61 | 63 | 65 | 67 | 64 | 66 | 67
+Profit before tax | 178 | 159 | 136 | 133 | 148 | 36 | 99 | 108 | 79 | 124 | 130 | 120 | 77
+Tax % | 27% | 41% | 32% | 39% | 29% | 51% | 29% | 28% | 31% | 25% | 27% | 28% | 31%
+Net Profit + | 130 | 95 | 93 | 82 | 105 | 18 | 70 | 78 | 54 | 92 | 95 | 86 | 53
+EPS in Rs | 8.40 | 6.35 | 5.32 | 5.87 | 7.56 | 1.28 | 5.00 | 4.72 | 3.30 | 5.61 | 5.78 | 5.24 | 3.23
+Raw PDF |  |  |  |  |  |  |  |  |  |  |  |  |
+
+---
+
+## Balance Sheet
+
+| Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025 | Sep 2025
+Equity Capital | 69 | 69 | 70 | 82 | 82
+Reserves | 1,696 | 2,939 | 3,162 | 3,353 | 3,497
+Borrowings + | 1,208 | 971 | 1,224 | 1,278 | 1,290
+Other Liabilities + | 2,341 | 1,502 | 1,440 | 1,635 | 1,558
+Total Liabilities | 5,314 | 5,482 | 5,894 | 6,349 | 6,428
+Fixed Assets + | 2,734 | 3,067 | 3,219 | 3,513 | 3,541
+CWIP | 222 | 205 | 495 | 339 | 297
+Investments | 4 | 1 | 1 | 1 | 1
+Other Assets + | 2,353 | 2,208 | 2,180 | 2,496 | 2,589
+Total Assets | 5,314 | 5,482 | 5,894 | 6,349 | 6,428
+
+---
+
+## Cash Flow Statement
+
+| Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025
+Cash from Operating Activity + | 345 | 798 | 562 | 654
+Cash from Investing Activity + | -190 | -399 | -521 | -475
+Cash from Financing Activity + | -85 | -423 | -62 | -173
+Net Cash Flow | 71 | -25 | -20 | 7
+Free Cash Flow | -79 | 382 | 37 | 176
+CFO/OP | 72% | 115% | 82% | 98%
+
+---
+
+## Historical Key Ratios
+
+| Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025
+Debtor Days | 79 | 47 | 53 | 58
+Inventory Days | 160 | 106 | 111 | 110
+Days Payable | 173 | 102 | 93 | 105
+Cash Conversion Cycle | 66 | 51 | 72 | 64
+Working Capital Days | -13 | 9 | 9 | 4
+ROCE % |  | 18% | 15% | 12%

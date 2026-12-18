@@ -1,0 +1,14 @@
+# Insights Values — OM Infra Ltd (OMINFRAL)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Outstanding order book and book-to-bill ratios are consistently disclosed in investor presentations, while segment-wise closure order book is explicitly available only in Q4 FY25. Fabrication capacity and metric 'xxx.xx' are not mentioned in any provided transcript or presentation._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 | Q3 FY25 | Q2 FY25 | Q1 FY25 | Q4 FY24 | Q3 FY24 |
+|--------||---------||---------||---------||---------||---------||---------||---------||---------||---------|
+| Outstanding Order Book Rs Cr | Rs 2,684 Cr | Rs 2,541 Cr | Rs 2,684 Cr | Rs 2,361 Cr | Rs 2,100 Cr | — | — | Rs 2,235 Cr | Rs 2,500 Cr |
+| Book to Bill Ratio x | 3.31x | 3.31x | 3.31x | 3.31x | — | — | — | — | — |
+| Closure Order Book - Hydro and Water segment Rs Cr | — | — | — | Rs 1,903 Cr | — | — | — | — | — |
+| Closure Order Book - Jal Jeevan Mission segment Rs Cr | — | — | — | Rs 458 Cr | — | — | — | — | — |
+| xxx.xx | — | — | — | — | — | — | — | — | — |
+| Fabrication Capacity MTPA | — | — | — | — | — | — | — | — | — |

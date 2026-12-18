@@ -1,0 +1,35 @@
+{
+  "quarters": [
+    "Q4 FY22",
+    "FY21-22",
+    "Q1 FY22"
+  ],
+  "metrics": {
+    "Production Volume Metric Tonnes (MT)": {
+      "Q4 FY22": null,
+      "FY21-22": "190,884 MT",
+      "Q1 FY22": null
+    },
+    "Capacity Utilization %": {
+      "Q4 FY22": null,
+      "FY21-22": null,
+      "Q1 FY22": null
+    },
+    "Installed Capacity Metric Tonnes Per Annum (MTPA)": {
+      "Q4 FY22": null,
+      "FY21-22": null,
+      "Q1 FY22": null
+    },
+    "Geographic Sales - Domestic (India) %": {
+      "Q4 FY22": null,
+      "FY21-22": null,
+      "Q1 FY22": null
+    },
+    "Geographic Sales - Exports %": {
+      "Q4 FY22": null,
+      "FY21-22": null,
+      "Q1 FY22": null
+    }
+  },
+  "extraction_notes": "Only total annual production volume for FY21-22 (190,884 MT) is explicitly disclosed in the May 2022 investor presentation. No quarterly production split, capacity utilization, installed capacity, or geographic sales mix (domestic vs exports) figures are mentioned in any of the provided transcripts or presentations."
+}

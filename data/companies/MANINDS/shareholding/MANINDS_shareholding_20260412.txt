@@ -1,0 +1,74 @@
+# Shareholding Pattern — Man Industries (India) Ltd (MANINDS)
+*Fetched: 12 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2023, Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 45.68% | 45.68% | 49.61% | 49.61% | 46.15% | 46.12% | 46.15% | 46.15% | 46.20% | 48.21% | 43.21% | 43.21% |
+| FIIs+ | 1.60% | 2.22% | 1.61% | 2.14% | 1.64% | 1.84% | 2.52% | 2.16% | 3.33% | 2.19% | 2.32% | 3.35% |
+| DIIs+ | 0.23% | 0.04% | 0.04% | 0.64% | 3.31% | 3.31% | 3.27% | 2.64% | 1.03% | 0.88% | 1.68% | 1.26% |
+| Public+ | 52.48% | 52.05% | 48.72% | 47.60% | 48.90% | 48.72% | 48.05% | 49.05% | 49.43% | 48.73% | 52.77% | 52.18% |
+| No. of Shareholders | 37,549 | 31,539 | 34,330 | 35,193 | 44,206 | 46,295 | 53,582 | 56,984 | 56,405 | 59,257 | 54,425 | 51,822 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 43.21%
+- **FIIs+**: 3.35%
+- **DIIs+**: 1.26%
+- **Public+**: 52.18%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| India Max Investment Fund Limited | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Carnelian Structural Shift Fund | 1.02% | 1.02% | → |
+| Iti Multi Cap Fund | —% | —% | — |
+| Turnaround Opportunities Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Suresh Kumar Agarwal | 3.04% | 3.04% | → |
+| Ashish Kacholia | 3.04% | 3.04% | → |
+| Vikas Vijaykumar Khemani | 2.18% | 2.39% | ⬆ |
+| Hiten Dilip Bhatia | 1.32% | 1.61% | ⬆ |
+| The Court Receiver High Court Bombay(Com Arb Pet No 31/2020) | 1.29% | 1.29% | → |
+| B Arunkumar Capital And Credit Services Pvt Ltd | 1.26% | 1.26% | → |
+| Anil Laxmichand Shah | 1.09% | 1.12% | ⬆ |
+| Heena Vinay Kalantri | —% | —% | — |
+| Rba & Finance Investment Co. (Partnership Firm Represented By Its Partners - Suresh Kumar Agarwal And Sarita Agarwal) | —% | —% | — |
+| Rba & Finance Investment Co. (Partnership Firm) | —% | —% | — |
+| Ashok Kumar Lodha Huf | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Rameshchandra Mansukhani | 15.00% | 15.00% | → |
+| Man Finance Private Limited | 11.96% | 11.96% | → |
+| Heena Vinay Kalantri | 6.48% | 6.48% | → |
+| Nikhil  Mansukhani | 4.78% | 4.78% | → |
+| Man Global Limited | 2.46% | 2.46% | → |
+| Deepadevi Rameshchandra Mansukhani | 2.41% | 2.41% | → |
+| Rameshchandra Mansukhani (HUF) | 0.10% | 0.10% | → |
+| Jagdishchandra Jhamaklal Mansukhani (Refer note) | 0.02% | 0.02% | → |
+| Anita Jagdish Mansukhani (Refer note) | 0.01% | 0.01% | → |
+| Priyal Mansukhani (Refer note) | 0.00% | 0.00% | → |
+| Jpa Solutions Private Limited (Refer note) | 0.00% | 0.00% | → |
+| Man Steel And Power Limited (Refer note) | —% | —% | — |
+| Man Tubinox Limited (Refer note) | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Ashish Kacholia** — latest: 3.04%  prev: 3.04%  trend: STABLE

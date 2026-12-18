@@ -1,0 +1,64 @@
+# Shareholding Pattern — Deep Industries Ltd (DEEPINDS)
+*Fetched: 14 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 63.49% | 63.49% | 63.49% | 63.49% | 63.49% | 63.49% | 63.49% | 63.49% | 63.49% | 63.49% | 63.49% | 63.49% |
+| FIIs+ | 1.19% | 2.18% | 2.03% | 1.82% | 2.11% | 2.08% | 1.99% | 2.17% | 1.50% | 2.08% | 1.71% | 1.81% |
+| DIIs+ | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 1.03% | 1.17% | 1.15% | 1.15% | 1.10% | 1.13% |
+| Public+ | 35.32% | 34.34% | 34.47% | 34.67% | 34.40% | 34.43% | 33.48% | 33.17% | 33.85% | 33.26% | 33.71% | 33.57% |
+| No. of Shareholders | 21,644 | 25,940 | 26,355 | 29,241 | 28,922 | 31,981 | 35,849 | 38,459 | 39,019 | 37,606 | 37,201 | 37,304 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 63.49%
+- **FIIs+**: 1.81%
+- **DIIs+**: 1.13%
+- **Public+**: 33.57%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Mavira Growth Opportunities Fund | 1.03% | 1.03% | → |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Monit Exim Llp | 3.71% | 3.71% | → |
+| Pushpaben Gadhecha | 1.08% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Rupesh Kantilal Savla Family Trust | —% | 31.49% | — |
+| Shantilal Savla Family Trust | 12.70% | 12.70% | → |
+| Priti Paras Savla | 6.43% | 6.43% | → |
+| Dharen Shantilal Savla | 6.43% | 6.43% | → |
+| Mita Manoj Savla | 4.16% | 4.16% | → |
+| Shail M Savla | 2.27% | 2.27% | → |
+| Rupesh Savla Family Trust | 31.49% | —% | — |
+| Rupesh Savla Family Trust (Through its trustees Mr. Rupesh Kantilal Savla and Mrs. Sheetal Rupesh Savla) | —% | —% | — |
+| Rupesh Savla Family Trust (Through its trustees Rupesh Savla and Sheetal Savla) | —% | —% | — |
+| Rupesh Kantilal Savla on behalf of Rupesh Savla Family Trust | —% | —% | — |
+| Shantilal Savla Family Trust (Through its trustees Mr. Manoj Shantilal Savla and Mr. Paras Shantilal Savla) | —% | —% | — |
+| Shantilal Savla Family Trust (Through its trustees Manoj  Savla and Paras Savla) | —% | —% | — |
+| Manoj Shantilal Savla on behalf of Shantilal Savla Family Trust | —% | —% | — |
+| Manoj Savla Family Trust | —% | —% | — |
+| Shantilal Murjibhai Savla | 0.00% | 0.00% | → |
+| Avani Dharen Savla | 0.00% | 0.00% | → |
+| Parasbhai Shantilal Savla | 0.00% | 0.00% | → |
+| Manoj Shantilal Savla | 0.00% | 0.00% | → |
+| Prabhaben Shantilal Savla | 0.00% | 0.00% | → |
+| Rupesh Kantilal Savla | 0.00% | 0.00% | → |
+| Sheetal Rupesh Savla | 0.00% | 0.00% | → |
+| Aarav Rupesh Savla | 0.00% | 0.00% | → |
+| Savla Oil and Gas Private Limited | 0.00% | —% | — |

@@ -1,0 +1,68 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25"
+  ],
+  "metrics": {
+    "Consolidated Domestic Sales Mix %": {
+      "Q3 FY26": "49%",
+      "Q2 FY26": "49%",
+      "Q1 FY26": "55%",
+      "Q4 FY25": null,
+      "Q3 FY25": "61%"
+    },
+    "Consolidated Export Sales Mix %": {
+      "Q3 FY26": "51%",
+      "Q2 FY26": "51%",
+      "Q1 FY26": "45%",
+      "Q4 FY25": null,
+      "Q3 FY25": "39%"
+    },
+    "xx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "Consolidated Installed Capacity MTPA": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "Sodium Dichromate Installed Capacity TPA": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "Barium Carbonate Capacity Utilization %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "Sodium Dichromate Capacity Utilization %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "Operating Cycle Days": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    }
+  },
+  "extraction_notes": "Domestic/export sales mix was explicitly disclosed for Q3 FY26 (9MFY26), Q2 FY26 (investor presentation), Q1 FY26, and Q3 FY25. Q4 FY25 disclosures provided only full-year FY25 mix (54:46), not a quarter-specific Q4 figure, hence left null. No explicit disclosures were found across transcripts or presentations for installed capacities, sodium dichromate capacities or utilization, barium carbonate utilization, operating cycle days, or the placeholder metric 'xx.xx'."
+}

@@ -1,0 +1,19 @@
+# Screener Insights — LOKESHMACH
+**Company:** Lokesh Machines Ltd
+**Source:** https://www.screener.in/company/LOKESHMACH/
+**Fetched:** 20260531
+**Total insights:** 8
+
+## Valuation
+- ℹ️ Permanent Employee Count Number  [values require Screener login]
+
+## General
+- ℹ️ Manufacturing Units Number  [values require Screener login]
+- ℹ️ Machine Tools Production Capacity Units/Year  [values require Screener login]
+- ℹ️ Machines Sold Units  [values require Screener login]
+- ℹ️ Overall Capacity Utilization %  [values require Screener login]
+- ℹ️ Auto Components Production Capacity Units/Year  [values require Screener login]
+- ℹ️ Defence Division Production Capacity Units/Year  [values require Screener login]
+
+## Order Book
+- ℹ️ Total Order Book Value INR Cr  [values require Screener login]

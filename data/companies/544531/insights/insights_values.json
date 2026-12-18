@@ -1,0 +1,47 @@
+{
+  "quarters": [
+    "Q2 FY26"
+  ],
+  "metrics": {
+    "Machine Sales Volume Units": {
+      "Q2 FY26": null
+    },
+    "Active Machine Base for Recurring Revenue Units": {
+      "Q2 FY26": null
+    },
+    "Cotton Printing Installed Capacity Meters": {
+      "Q2 FY26": null
+    },
+    "Digital Printing Capacity Utilization %": {
+      "Q2 FY26": null
+    },
+    "Polyester Printing Installed Capacity Meters": {
+      "Q2 FY26": null
+    },
+    "Energy Self-Generation Ratio %": {
+      "Q2 FY26": null
+    },
+    "Solar Power Generation Units/Day": {
+      "Q2 FY26": null
+    },
+    "Total Installed Base of Machines Units": {
+      "Q2 FY26": null
+    },
+    "Sublimation Paper Capacity Utilization %": {
+      "Q2 FY26": null
+    },
+    "Sublimation Paper Installed Capacity (Monthly) Meters": {
+      "Q2 FY26": "30 lakh meters per month"
+    },
+    "Estimated Digital Printing Market Penetration in India Meters (Crore)": {
+      "Q2 FY26": null
+    }
+  },
+  "sources": {
+    "Sublimation Paper Installed Capacity (Monthly) Meters|Q2 FY26": {
+      "file": "544531_PPT_Nov2025Transcript.pdf",
+      "excerpt": "“Established an advanced facility spanning 2,00,000 sq. ft., with a production capacity of 75,000 meters of digitally printed fabric daily, 30 lakh meter per month sublimation paper”"
+    }
+  },
+  "extraction_notes": "Most of the requested operational metrics (machine base, utilization rates, energy metrics, market penetration) are not explicitly disclosed in the Nov 2025 H1 FY26 earnings transcript or investor presentation. Only sublimation paper installed capacity is clearly stated in the presentation. All other values are therefore reported as null in line with the instruction to avoid estimation."
+}

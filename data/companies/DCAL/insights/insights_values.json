@@ -1,0 +1,60 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26"
+  ],
+  "metrics": {
+    "Global Manufacturing Facilities Number": {
+      "Q3 FY26": "32 facilities",
+      "Q2 FY26": "32 facilities",
+      "Q1 FY26": null
+    },
+    "Number of Clients Number": {
+      "Q3 FY26": "250+ clients",
+      "Q2 FY26": "250+ clients",
+      "Q1 FY26": null
+    },
+    "Number of Late Phase III Molecules Number": {
+      "Q3 FY26": "12 molecules",
+      "Q2 FY26": "12 molecules",
+      "Q1 FY26": null
+    },
+    "Number of Marketable Molecules Commercialised Number": {
+      "Q3 FY26": "28 molecules",
+      "Q2 FY26": "28 molecules",
+      "Q1 FY26": null
+    },
+    "R&D Labs and HIPO Labs Number": {
+      "Q3 FY26": "4 labs",
+      "Q2 FY26": "4 labs",
+      "Q1 FY26": null
+    },
+    "Bavla Site Capacity Utilization %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    },
+    "New Product Development Pipeline CHF Million": {
+      "Q3 FY26": "CHF 115 million",
+      "Q2 FY26": "CHF 115 million",
+      "Q1 FY26": null
+    },
+    "Commercial Pipeline (Carbogen Amcis) CHF Million": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    },
+    "Working Capital Cycle Days": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    },
+    "R&D Expenditure (Percentage of Turnover) %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    }
+  },
+  "extraction_notes": "Most operational metrics (facilities, clients, pipelines, molecules) are disclosed in the Nov 2025 investor presentation and appear to be group-level static disclosures rather than quarter-specific changes. Several requested metrics such as Bavla capacity utilization, working capital cycle, commercial pipeline value, and R&D spend as % of turnover are not explicitly stated in the provided transcripts or presentations."
+}

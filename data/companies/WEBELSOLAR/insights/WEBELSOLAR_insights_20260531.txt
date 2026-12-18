@@ -1,0 +1,16 @@
+# Screener Insights — WEBELSOLAR
+**Company:** Websol Energy System Ltd
+**Source:** https://www.screener.in/company/WEBELSOLAR/
+**Fetched:** 20260531
+**Total insights:** 7
+
+## General
+- ℹ️ Installed Solar Cell Capacity MW  [values require Screener login]
+- ℹ️ Installed Solar Module Capacity MW  [values require Screener login]
+- ℹ️ Solar Cell Efficiency (Average) %  [values require Screener login]
+- ℹ️ Annual Solar Cell Production Volume MW  [values require Screener login]
+- ℹ️ Annual Solar Module Production Volume MW  [values require Screener login]
+- ℹ️ Cell Capacity Utilization % %  [values require Screener login]
+
+## Revenue
+- ℹ️ Annual Total Sales Volume MW  [values require Screener login]

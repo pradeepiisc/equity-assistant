@@ -1,0 +1,17 @@
+# Insights Values — BLS International Services Ltd (BLS)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Some metrics such as market share and countries of operation are disclosed at a company/FY level rather than quarterly. Digital transactions are inconsistently reported by quarter; FY25 figure is from investor presentation. Metric 'x.xx' was not defined or mentioned in any transcript or presentation._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 | FY25 |
+|--------||---------||---------||---------||---------||---------|
+| Visa Applications Processed Million | 10.7 lakh applications (≈1.07 million) | 11.3 lakh applications (≈1.13 million) | 11.4 lakh applications (≈1.14 million) | 9.8 lakh applications (≈0.98 million) | 37.51 lakh applications (≈3.75 million) |
+| x.xx | — | — | — | — | — |
+| Number of Business Correspondents (BCs) Number | 45,800+ service channel partners | 45,400+ BCs | — | 44,800+ CSPs | 44,800+ CSPs |
+| Digital Service Touchpoints Number | 1,51,000+ touchpoints | 147,000+ touchpoints | 1,44,000+ touchpoints | 1,42,000+ touchpoints | 1,42,000+ touchpoints |
+| Digital Service Gross Transaction Value INR Crore | ₹27,000 crore | ₹27,300 crore | — | — | ₹87,000 crore |
+| Digital Service Transactions Crore | — | 3.5 crore transactions | — | — | 14.0 crore transactions |
+| Global Visa Outsourcing Market Share (Values) % | — | — | — | — | 17% by value; 10% by volume |
+| Countries of Operation Number | 70+ countries | — | 70+ countries | — | 70+ countries |
+| Net Revenue per Visa Application INR | ₹3,383 | ₹3,223 | ₹3,167 | ₹3,149 | ₹2,903 |

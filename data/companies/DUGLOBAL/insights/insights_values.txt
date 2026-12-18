@@ -1,0 +1,16 @@
+# Insights Values — DU Digital Global Ltd (DUGLOBAL)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Across the H1 FY26 (half-year ended 30 Sept 2025, mapped to Q2 FY26) and FY25 (year ended 31 Mar 2025, mapped to Q4 FY25) investor presentations, no explicit numeric disclosures were provided for employee counts, visa center locations, cumulative visa applications, DuVerify application volumes, or number of countries of operation. Workforce growth was described qualitatively (e.g., 'increased manpower by over 50% YoY') without base figures, so values are recorded as null per instructions._
+
+| Metric | Q2 FY26 | Q4 FY25 |
+|--------||---------||---------|
+| Total Employees Number | — | — |
+| x.xx | — | — |
+| xx,xxx | — | — |
+| Number of Locations (Visa Centers) Number | — | — |
+| Group Employee Count Number | — | — |
+| Cumulative Visa Applications Processed | — | — |
+| DuVerify Applications Processed Number | — | — |
+| Number of Countries of Operation Number | — | — |

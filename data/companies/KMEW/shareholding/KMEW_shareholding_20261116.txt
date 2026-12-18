@@ -1,0 +1,86 @@
+# Shareholding Pattern — Knowledge Marine & Engineering Works Ltd (KMEW)
+*Fetched: 16 Nov 2026 | Source: Screener.in*
+
+## Quarters Covered
+Sep 2023, Dec 2023, Mar 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026, Jun 2026, Sep 2026
+
+## Full Shareholding Table
+
+| Category | Sep 2023 | Dec 2023 | Mar 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Jun 2026 | Sep 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 67.09% | 67.09% | 60.61% | 60.66% | 60.69% | 60.69% | 60.69% | 60.69% | 53.63% | 53.63% | 51.56% | 50.30% |
+| FIIs+ | 0.33% | 0.17% | 1.20% | 1.03% | 0.82% | 0.61% | 0.48% | 0.74% | 11.00% | 11.75% | 12.12% | 12.72% |
+| DIIs+ | 0.00% | 0.00% | 2.18% | 2.85% | 2.24% | 1.92% | 0.15% | 0.15% | 0.46% | 1.71% | 1.54% | 3.76% |
+| Public+ | 32.58% | 32.73% | 36.01% | 35.46% | 36.26% | 36.78% | 38.67% | 38.41% | 34.92% | 32.91% | 34.79% | 33.23% |
+| No. of Shareholders | 1,760 | 1,963 | 2,168 | 2,345 | 3,949 | 4,513 | 6,006 | 7,503 | 13,168 | 15,365 | 22,941 | 29,613 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Sep 2026*
+
+- **Promoters+**: 50.30%
+- **FIIs+**: 12.72%
+- **DIIs+**: 3.76%
+- **Public+**: 33.23%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Infinity Direct Capital | 4.47% | 4.31% | ⬇ |
+| Infinity Direct Holdings | 3.80% | 3.66% | ⬇ |
+| Infinity Partners Ii - Direct | 2.07% | 1.99% | ⬇ |
+
+### DIIs (Individual)
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| 360 One Pipe Fund | —% | 1.51% | — |
+| Bank Of India Small Cap Fund | —% | 1.22% | — |
+| Bandhan Focused Equity Fund | —% | —% | — |
+| Invesco India Flexi Cap Fund | 1.46% | —% | — |
+
+### Public Anchor Investors
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Ashish Kacholia | 2.89% | 2.27% | ⬇ |
+| Vijay Mohan Karnani | 2.05% | 1.97% | ⬇ |
+| Vimana Capital Management LLP | 1.32% | 1.28% | ⬇ |
+| Vanaja Sundar Iyer | —% | —% | — |
+| Avarjit Singh Birghi | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Kanak Sujay Kewalramani | 27.81% | 26.80% | ⬇ |
+| Saurabh Mukesh Daswani | 10.52% | 10.14% | ⬇ |
+| Pinkesh Pritam Kewalramani | 10.49% | 10.11% | ⬇ |
+| Kashish Dinesh Kewalramani | —% | 2.57% | — |
+| Sujay Mohanlal Kewalramani | 0.08% | 0.69% | ⬆ |
+| Dinesh Mohanlal Kewalramani | 2.66% | 0.00% | ⬇ |
+| Knowledge Marine Co. W. L. L. | 0.00% | 0.00% | → |
+| KMEW Offshore Private Limited | 0.00% | 0.00% | → |
+| Knowledge Infra Ports Private Limited | 0.00% | 0.00% | → |
+| Indian Ports Dredging Private Limited | 0.00% | 0.00% | → |
+| Knowledge Shipyard Private Limited (Formerly Known as Kamal Marine & Engineering Works Private Limited) | 0.00% | —% | — |
+| Bharti Mukesh Daswani | 0.00% | 0.00% | → |
+| Pankaj Gurbani | 0.00% | 0.00% | → |
+| Divya Chandnani | 0.00% | 0.00% | → |
+| Jasmine Andnani | 0.00% | 0.00% | → |
+| Inder Chandnani | 0.00% | 0.00% | → |
+| Yash Chandnani | 0.00% | 0.00% | → |
+| Narayandas Gurbani	 | 0.00% | 0.00% | → |
+| Chandra Gurbani | 0.00% | 0.00% | → |
+| Lalit Gurbani | 0.00% | 0.00% | → |
+| Viyan Kewalramani | 0.00% | 0.00% | → |
+| Viya Kewalramani | 0.00% | 0.00% | → |
+| Kavita Kewalramani | 0.00% | 0.00% | → |
+| Poonam Nankani | 0.00% | 0.00% | → |
+| Tanya Karamchandani | 0.00% | 0.00% | → |
+| Reshma Chandnani | 0.00% | 0.00% | → |
+| Knowledge Shipyard Limited (Formerly Known as Knowledge Shipyard Private Limited) | —% | 0.00% | — |
+
+## Tracked Investor Alerts
+
+- ⬇ **Ashish Kacholia** — latest: 2.27  prev: 2.89  trend: DECREASING
+- ? **Vanaja Sundar Iyer** — latest:   prev:   trend: UNKNOWN

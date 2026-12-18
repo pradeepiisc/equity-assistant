@@ -1,0 +1,93 @@
+{
+  "quarters": [
+    "Q2 FY26",
+    "Q4 FY25",
+    "Q2 FY25",
+    "Q2 FY24",
+    "Q2 FY23",
+    "Q2 FY22"
+  ],
+  "metrics": {
+    "Export Share of Revenue %": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null,
+      "Q2 FY24": "54%",
+      "Q2 FY23": "58%",
+      "Q2 FY22": null
+    },
+    "Number of Commercialized Products Numbers": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null,
+      "Q2 FY24": null,
+      "Q2 FY23": null,
+      "Q2 FY22": "450+ products"
+    },
+    "Number of Customers Numbers": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null,
+      "Q2 FY24": null,
+      "Q2 FY23": null,
+      "Q2 FY22": "150 customers"
+    },
+    "Installed Production Capacity (MTPA)": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null,
+      "Q2 FY24": null,
+      "Q2 FY23": null,
+      "Q2 FY22": null
+    },
+    "R&D Headcount Numbers": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null,
+      "Q2 FY24": null,
+      "Q2 FY23": null,
+      "Q2 FY22": null
+    },
+    "Geographical Presence (Countries) Numbers": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null,
+      "Q2 FY24": null,
+      "Q2 FY23": null,
+      "Q2 FY22": "25 countries"
+    },
+    "Capacity Utilization %": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null,
+      "Q2 FY24": null,
+      "Q2 FY23": null,
+      "Q2 FY22": null
+    },
+    "Installed Production Capacity KL": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null,
+      "Q2 FY24": null,
+      "Q2 FY23": null,
+      "Q2 FY22": null
+    },
+    "Supply Chain: Raw Material Import from China %": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null,
+      "Q2 FY24": null,
+      "Q2 FY23": null,
+      "Q2 FY22": null
+    },
+    "Patents Granted Numbers": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null,
+      "Q2 FY24": "3 process patents granted",
+      "Q2 FY23": null,
+      "Q2 FY22": null
+    }
+  },
+  "extraction_notes": "Many operational metrics (capacity, utilization, R&D headcount, China import share) are not explicitly disclosed in earnings calls. Customer, product, and geography numbers are largely static disclosures from investor presentations rather than quarter-specific updates. Export share is only stated explicitly in select quarters."
+}

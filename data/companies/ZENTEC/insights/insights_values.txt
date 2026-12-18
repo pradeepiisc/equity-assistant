@@ -1,0 +1,17 @@
+# Insights Values — Zen Technologies Ltd (ZENTEC)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Order book figures are explicitly disclosed as of quarter-end dates and, in Q3 FY26, also updated to Jan 2026. R&D spend values are taken from investor presentation charts where quarterly figures are shown. AMC and Equipment revenues are from standalone revenue segmentation slides. Training systems shipped, patents granted, and R&D as % of turnover were not explicitly stated in the provided transcripts or presentations._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 |
+|--------||---------||---------||---------||---------|
+| Order Book ₹ Crore | ₹1,427 Cr (as of 31 Jan 2026); ₹1,082.76 Cr (as of 31 Dec 2025) | ₹675.04 Cr (as of 30 Sep 2025) | ₹754.56 Cr (as of 30 Jun 2025) | ₹691.94 Cr (as of 31 Mar 2025) |
+| xxx.xx | — | — | — | — |
+| xx.xx | — | — | — | — |
+| R&D Expenditure ₹ Crore | — | ₹6.90 Cr | ₹6.97 Cr | ₹5.82 Cr |
+| Training Systems Shipped (Cumulative) Number | — | — | — | — |
+| Patents Granted (Cumulative) Number | — | — | — | — |
+| Segment Revenue: Annual Maintenance Contract (AMC) ₹ Crore | ₹10.05 Cr | ₹9.76 Cr | ₹9.78 Cr | ₹10.98 Cr |
+| Segment Revenue: Sale of Equipment ₹ Crore | ₹106.11 Cr | ₹114.90 Cr | ₹101.28 Cr | ₹227.73 Cr |
+| R&D Expenditure (Percentage of Turnover) % | — | — | — | — |

@@ -1,0 +1,61 @@
+# Shareholding Pattern — Infinium Pharmachem Ltd (INFINIUM-SM)
+*Fetched: 27 Jun 2026 | Source: Screener.in*
+
+## Quarters Covered
+Sep 2023, Mar 2024, Sep 2024, Nov 2024, Mar 2025, Sep 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Sep 2023 | Mar 2024 | Sep 2024 | Nov 2024 | Mar 2025 | Sep 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|
+| Promoters+ | 73.05% | 73.05% | 73.05% | 65.24% | 65.24% | 59.91% | 64.91% |
+| DIIs+ | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.02% | 0.21% |
+| Public+ | 26.95% | 26.95% | 26.95% | 34.76% | 34.76% | 40.07% | 34.87% |
+| No. of Shareholders | 646 | 771 | 947 | 998 | 958 | 1,052 | 1,061 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 64.91%
+- **DIIs+**: 0.21%
+- **Public+**: 34.87%
+
+## Individual Holder Detail
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ashish Agarwal | 4.62% | 4.62% | → |
+| Ashish Kacholia | 4.62% | 4.62% | → |
+| Dipen Babulal Dobariya | 1.90% | 1.61% | ⬇ |
+| Vinitkumar Maheshkumar Dobariya | 1.85% | 1.61% | ⬇ |
+| Madhani Krunal Pravinbhai | 5.00% | —% | — |
+| Swastika Investmart Ltd | —% | —% | — |
+| Patel Bhupesh Vahalabhai | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Pravin Bhadabhai Madhani | 21.66% | 21.66% | → |
+| Sanjaykumar Viththalbhai Patel | 10.25% | 10.25% | → |
+| Lavjibhai Ramjibhai Chikhaliya | 7.60% | 7.60% | → |
+| Madhani Krunal Pravinbhai | —% | 5.00% | — |
+| Mitesh Lavjibhai Chikhaliya | 4.78% | 4.78% | → |
+| Daxa Sanjaykumar Patel | 3.68% | 3.68% | → |
+| Bharat Khodabhai Madhani | 3.28% | 3.28% | → |
+| Varshaben Pravinbhai Madhani | 2.35% | 2.35% | → |
+| Shardaben Lavjibhai Chikhaliya | 2.00% | 2.00% | → |
+| Mignesh Lavjibhai Chikhaliya | 1.45% | 1.45% | → |
+| Piyush Viththalbhai Chikhaliya | 0.81% | 0.81% | → |
+| Urvishaben Piyushbhai Chikhaliya | 0.72% | 0.72% | → |
+| Vitthalbhai Ramjibhai Chikhalia | 0.43% | 0.43% | → |
+| Pratikshaben Lavjibhai Chikhaliya | 0.24% | 0.24% | → |
+| Krupaben Miteshbhai Chikhaliya | 0.24% | 0.24% | → |
+| Varsha Virani | 0.24% | 0.24% | → |
+| Manjulaben Vitthalbhai Chikhalia | 0.18% | 0.18% | → |
+| Bhadabhai Kacharabhai Madhani | —% | 0.00% | — |
+
+## Tracked Investor Alerts
+
+- → **Ashish Kacholia** — latest: 4.62  prev: 4.62  trend: STABLE

@@ -1,0 +1,58 @@
+# Shareholding Pattern — Gravita India Ltd (GRAVITA)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2023, Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 73.00% | 66.48% | 66.48% | 66.48% | 66.48% | 63.37% | 63.37% | 59.27% | 59.27% | 55.88% | 55.88% | 55.88% |
+| FIIs+ | 3.08% | 9.32% | 9.99% | 10.58% | 11.08% | 13.40% | 14.01% | 14.12% | 14.03% | 15.09% | 14.65% | 15.75% |
+| DIIs+ | 0.25% | 0.39% | 0.42% | 0.43% | 0.43% | 2.61% | 3.21% | 5.41% | 5.44% | 4.41% | 4.87% | 4.71% |
+| Public+ | 21.66% | 21.81% | 21.66% | 21.06% | 20.56% | 19.18% | 17.95% | 19.83% | 19.90% | 23.27% | 23.26% | 22.33% |
+| Others+ | 2.00% | 1.98% | 1.45% | 1.45% | 1.45% | 1.45% | 1.45% | 1.35% | 1.35% | 1.33% | 1.33% | 1.32% |
+| No. of Shareholders | 53,190 | 62,916 | 76,242 | 81,524 | 75,335 | 75,740 | 97,869 | 1,25,894 | 1,26,954 | 1,50,647 | 1,60,487 | 1,46,728 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 55.88%
+- **FIIs+**: 15.75%
+- **DIIs+**: 4.71%
+- **Public+**: 22.33%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Oxbow Master Fund Limited | 2.44% | 2.35% | ⬇ |
+| Goldman Sachs Funds - Goldman Sachs India Equity P | 2.23% | 2.23% | → |
+| Jupiter India Fund | 1.11% | 1.11% | → |
+| Nomura India Investment Fund Mother Fund | —% | —% | — |
+| Abu Dhabi Investment Authority - Monsoon | —% | —% | — |
+| Nomura Funds Ireland Public Limited Company- Nomur | —% | —% | — |
+| The Nomura Trust And Banking Co., Ltd As The Trust | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Tata Mutual Fund - Tata Elss Fund | —% | 1.28% | — |
+| Tata Mutual Fund - Tata Elss Tax Saver Fund | —% | —% | — |
+| Tata Children'S Fund | 1.28% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Ashish Kacholia | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Rajat Agrawal | 32.38% | 32.38% | → |
+| Rajat Agrawal Trustee of Agrawal Family Private Trust | 23.50% | 23.50% | → |
+| Mahavir Prasad Agarwal Trustee of Agrawal family Private Trust | —% | —% | — |
+| Mahavir Prasad Agarwal | 0.00% | 0.00% | → |

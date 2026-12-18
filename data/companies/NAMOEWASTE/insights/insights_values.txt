@@ -1,0 +1,18 @@
+# Insights Values — Namo e-Waste Management Ltd (NAMOEWASTE)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Quarterly data is often presented on a half-year basis (H1/H2) rather than discrete quarters. Capacities and cumulative recycling figures are consistently reported, but formal-sector market share is not explicitly stated in any transcript or presentation._
+
+| Metric | H1 FY26 | H2 FY25 | H1 FY25 |
+|--------||---------||---------||---------|
+| Collection Centers Numbers | 26+ collection centers | 26+ collection centres | 26+ collection centers |
+| Cumulative E-Waste Recycled MT | 77,437,697+ kg (≈77,438 MT) as of March 2025 | 70 million kg (≈70,000 MT) recycled as of FY25 | 70,932,314+ kg (≈70,932 MT) as per 2024 |
+| Cumulative Laptops Recycled Numbers | 517,157+ laptops recycled as of March 2025 | — | 485,000+ laptops recycled as per 2024 |
+| Cumulative Mobiles Recycled Numbers | 34,036,458+ mobiles recycled as of March 2025 | — | 33,636,400+ mobiles recycled as per 2024 |
+| Total Installed Recycling Capacity MTPA | 42,900 MTPA (current); 68,000 MTPA post Hyderabad plant | 30,500+ MTPA (scaling to 68,000 MTPA by Q3 FY26) | 30,500+ MTPA |
+| Unit-wise Installed Capacity - Faridabad (E-waste) MTPA | 16,000 MTPA | — | — |
+| Unit-wise Installed Capacity - Nashik (E-waste) MTPA | 9,300 MTPA | — | — |
+| Unit-wise Installed Capacity - Palwal (E-waste) MTPA | 5,200 MTPA | — | — |
+| Estimated Market Share (Formal Sector) % | — | — | — |
+| Unit-wise Installed Capacity - Nashik (Lithium-Ion) MTPA | 12,400 MTPA | 11,050 MTPA (planned/under commissioning) | 11,050 MTPA (announced) |

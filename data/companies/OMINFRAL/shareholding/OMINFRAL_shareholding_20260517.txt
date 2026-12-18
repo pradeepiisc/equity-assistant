@@ -1,0 +1,73 @@
+# Shareholding Pattern — OM Infra Ltd (OMINFRAL)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 71.68% | 69.09% | 69.09% | 69.09% | 67.33% | 67.01% | 67.05% | 67.05% | 67.05% | 67.05% | 67.05% | 67.05% |
+| FIIs+ | 0.01% | 0.02% | 0.36% | 0.38% | 0.37% | 0.06% | 0.03% | 0.04% | 0.02% | 0.11% | 0.11% | 0.11% |
+| DIIs+ | 0.00% | 0.00% | 0.00% | 0.00% | 1.86% | 3.92% | 4.06% | 4.06% | 4.06% | 4.06% | 4.06% | 4.06% |
+| Public+ | 28.31% | 30.88% | 30.55% | 30.53% | 30.42% | 28.99% | 28.86% | 28.85% | 28.86% | 28.76% | 28.77% | 28.78% |
+| No. of Shareholders | 19,079 | 16,457 | 21,266 | 26,631 | 32,830 | 33,484 | 38,617 | 42,309 | 42,106 | 40,763 | 39,447 | 38,688 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 67.05%
+- **FIIs+**: 0.11%
+- **DIIs+**: 4.06%
+- **Public+**: 28.78%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Quant Mutual Fund A/C Quant Infrastructure Fund | 4.06% | 4.06% | → |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Kedia Securities Private Limited | 2.49% | 2.49% | → |
+| Dheeraj Kumar Lohia | 1.02% | 1.02% | → |
+| Madhukar Sheth | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| T C Kothari And Sons Family Trust | 11.85% | 11.85% | → |
+| Sunil Kothari | 7.43% | 7.43% | → |
+| C P Kothari | 7.24% | 7.24% | → |
+| Anita Kothari | 6.12% | 6.12% | → |
+| Dharam Prakash Kothari | 5.04% | 5.04% | → |
+| Vivek Kothari | 3.00% | 3.00% | → |
+| Seema Kothari | 2.64% | 2.64% | → |
+| Lad Kothari Trust | 2.32% | 2.32% | → |
+| Bahubali Kothari | 2.30% | 2.30% | → |
+| Manjula Kothari | 2.23% | 2.23% | → |
+| Jupiter Metal Private Limited | 1.93% | 1.93% | → |
+| Vishal Kothari | 1.87% | 1.87% | → |
+| Vikas Kothari | 1.86% | 1.86% | → |
+| Bharat Kothari | 1.84% | 1.84% | → |
+| Kuldeep Kothari & Sons | 1.79% | 1.79% | → |
+| Siddarth Kothari | 1.60% | 1.60% | → |
+| C Manju Kothari | 1.11% | 1.11% | → |
+| Vidushi Kothari | 1.06% | 1.06% | → |
+| D P Kothari & Sons (Huf) | 0.84% | 0.84% | → |
+| Surbhi Kothari | 0.69% | 0.69% | → |
+| Jyoti Kothari | 0.25% | 0.25% | → |
+| Vedika Kothari | 0.23% | 0.23% | → |
+| Khushi Kothari | 0.23% | 0.23% | → |
+| Devansh Kothari | 0.23% | 0.23% | → |
+| Vaibhav Kothari | 0.01% | 0.01% | → |
+| Om Kothari Parivarik Trust | 0.01% | 0.01% | → |
+| Om Kothari Foundation | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Kedia Securities Private Limited** — latest: 2.49  prev: 2.49  trend: STABLE

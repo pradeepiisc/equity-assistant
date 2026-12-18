@@ -1,0 +1,68 @@
+# Shareholding Pattern — Recode Studios Ltd (RECODE)
+*Fetched: 03 Dec 2026 | Source: Screener.in*
+
+## Quarters Covered
+May 2026, Sep 2026
+
+## Full Shareholding Table
+
+| Category | May 2026 | Sep 2026 |
+|---|---|---|
+| Promoters+ | 65.02% | 65.18% |
+| FIIs+ | 3.41% | 0.64% |
+| DIIs+ | 12.26% | 5.65% |
+| Public+ | 19.32% | 28.53% |
+| No. of Shareholders | 856 | 475 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Sep 2026*
+
+- **Promoters+**: 65.18%
+- **FIIs+**: 0.64%
+- **DIIs+**: 5.65%
+- **Public+**: 28.53%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | May 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Mint Focused Growth Fund Pcc- Cell 1 | 2.26% | —% | — |
+
+### DIIs (Individual)
+| Investor | May 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Sanshi Fund-I | 2.38% | 2.38% | → |
+| Rgsl Investment Fund - Rgsl Investment Lvf 1 | 1.87% | 1.74% | ⬇ |
+| Asnani Stock Broker Private Limited .-Prop | 1.36% | —% | — |
+| Shrem Investments Private Limited | 1.08% | —% | — |
+
+### Public Anchor Investors
+| Investor | May 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Mukul Mahavir Agrawal | —% | 5.64% | — |
+| Opuleny Advisors And Consultants Llp | —% | 3.30% | — |
+| Gautam Fatehpuria | 1.42% | 1.28% | ⬇ |
+| Sanjay Sahebrao Katkar | 1.15% | 1.15% | → |
+| Cosmos Prime Projects Limited | —% | 1.02% | — |
+| Kifs Trade Capital Private Limited | —% | 1.02% | — |
+
+### Promoters (Individual)
+| Investor | May 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Shalini Trehan | 12.13% | 12.13% | → |
+| Preeti Trehan | 11.12% | 11.12% | → |
+| Neeraj Bansal | 7.58% | 7.58% | → |
+| Rahul Sachdeva | 7.39% | 7.39% | → |
+| Dheeraj Bansal | 6.99% | 7.11% | ⬆ |
+| Saloni Tanwar Sachdeva | 5.56% | 5.56% | → |
+| Shelly Bansal | 5.14% | 5.14% | → |
+| Karan Bansal | 3.55% | 3.59% | ⬆ |
+| Madan Lal Sachdeva | 2.78% | 2.78% | → |
+| Neelam Sachdeva | 2.78% | 2.78% | → |
+
+## Tracked Investor Alerts
+
+- → **Sanshi Fund-I** — latest: 2.38  prev: 2.38  trend: STABLE
+- ? **Mukul Mahavir Agrawal** — latest: 5.64  prev:   trend: UNKNOWN

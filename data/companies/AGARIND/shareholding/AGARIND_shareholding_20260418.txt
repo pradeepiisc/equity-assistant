@@ -1,0 +1,80 @@
+# Shareholding Pattern — Agarwal Industrial Corporation Ltd (AGARIND)
+*Fetched: 18 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 57.20% | 57.20% | 57.20% | 57.20% | 57.20% | 57.20% | 57.20% | 57.20% | 57.20% | 57.20% | 57.20% | 57.20% |
+| FIIs+ | 6.34% | 6.24% | 6.24% | 6.32% | 5.97% | 5.51% | 6.26% | 5.98% | 6.04% | 5.91% | 5.05% | 4.69% |
+| DIIs+ | 0.07% | 0.08% | 0.14% | 0.17% | 0.48% | 0.38% | 0.38% | 0.54% | 0.01% | 0.01% | 0.01% | 0.01% |
+| Public+ | 36.40% | 36.49% | 36.43% | 36.32% | 36.35% | 36.91% | 36.16% | 36.28% | 36.75% | 36.88% | 37.75% | 38.11% |
+| No. of Shareholders | 14,738 | 17,765 | 16,672 | 16,562 | 20,887 | 22,835 | 20,553 | 20,119 | 20,011 | 20,094 | 19,379 | 18,780 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 57.20%
+- **FIIs+**: 4.69%
+- **DIIs+**: 0.01%
+- **Public+**: 38.11%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Nexpact Limited | 4.70% | 3.40% | ⬇ |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ashish Kacholia | 4.33% | 4.33% | → |
+| Hem Securities Limited | 1.20% | 1.20% | → |
+| Valueworth Advisors Llp | 1.24% | 1.11% | ⬇ |
+| Prateek Jain | —% | —% | — |
+| Hem Chand Jain | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Jai Prakash Agarwal | 5.85% | 5.85% | → |
+| Mahendra  Agarwal . | 5.53% | 5.53% | → |
+| Kishan  Agarwal . | 4.94% | 4.94% | → |
+| Jugal Kishore Agarwal | 3.84% | 3.84% | → |
+| Ramchandra Agarwal | 3.76% | 3.76% | → |
+| Usha  Agarwal . | 3.57% | 3.57% | → |
+| Lalit Agarwal | 3.53% | 3.53% | → |
+| Rekha Agarwal | 2.68% | 2.68% | → |
+| Padma  Agarwal | 2.63% | 2.63% | → |
+| Shailesh Rameshchandra Agarwal | 2.62% | 2.62% | → |
+| Uma  Agarwal . | 2.31% | 2.31% | → |
+| Nilesh Agarwal | 2.24% | 2.24% | → |
+| Sushila Agarwal | 2.19% | 2.19% | → |
+| Vipin Agarwal | 1.90% | 1.90% | → |
+| Sudha  Agarwal . | 1.65% | 1.65% | → |
+| Jai Prakash Agarwal (Huf) . | 1.23% | 1.23% | → |
+| Ramchandra Agarwal Huf . | 0.96% | 0.96% | → |
+| Mangilal Agarwal Huf . | 0.88% | 0.88% | → |
+| Lalit Agarwal Huf . | 0.84% | 0.84% | → |
+| Kishan Agarwal Huf . | 0.72% | 0.72% | → |
+| Mukul  Agarwal . | 0.64% | 0.64% | → |
+| Virel Agarwal | 0.53% | 0.53% | → |
+| Pooja Agarwal | 0.49% | 0.49% | → |
+| Mahendra Agarwal Huf . | 0.43% | 0.43% | → |
+| Yash Agarwal | 0.41% | 0.41% | → |
+| Jugal Kishore Agarwal Huf . . | 0.37% | 0.37% | → |
+| Lakshya Agarwal | 0.32% | 0.32% | → |
+| Nilesh Agarwal Huf . | 0.10% | 0.10% | → |
+| Namrata Shailesh Agrawal | 0.05% | 0.05% | → |
+| Jaiprakash Rahulkumar Huf . | —% | —% | — |
+| Sanchi  Agarwal . | 0.00% | 0.00% | → |
+| Aayushi Agarwal . | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Ashish Kacholia** — latest: 4.33  prev: 4.33  trend: STABLE

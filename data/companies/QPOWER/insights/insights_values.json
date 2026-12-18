@@ -1,0 +1,54 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25"
+  ],
+  "metrics": {
+    "Coil Products Capacity Utilization (Sangli) Percentage": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "Number of Operating Facilities Count": {
+      "Q3 FY26": "6 facilities",
+      "Q2 FY26": "6 facilities",
+      "Q1 FY26": null,
+      "Q4 FY25": "3 facilities",
+      "Q3 FY25": "3 facilities"
+    },
+    "Coil Products Installed Capacity (Sangli) MVAR": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "Number of Customers Count": {
+      "Q3 FY26": "200+ customers",
+      "Q2 FY26": "200+ customers",
+      "Q1 FY26": null,
+      "Q4 FY25": "200+ customers",
+      "Q3 FY25": "200+ customers"
+    },
+    "Revenue from International Markets Percentage": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": "81%"
+    },
+    "Order Book INR Million": {
+      "Q3 FY26": "8,950 million",
+      "Q2 FY26": "8,300 million",
+      "Q1 FY26": null,
+      "Q4 FY25": "7,500 million",
+      "Q3 FY25": "5,170 million"
+    }
+  },
+  "extraction_notes": "Several requested metrics, including Sangli coil capacity utilization and installed capacity in MVAR, are not explicitly disclosed in the transcripts or presentations. Operating facilities count changes over time due to acquisitions; Q3 FY26 and Q2 FY26 presentations list six facilities, while FY25-era presentations list three. International revenue percentage is disclosed only in the March 2025 (Q3 FY25) presentation. Order book figures are consistently disclosed and extracted per quarter from management commentary or operational highlights."
+}

@@ -1,0 +1,71 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Number of Service Franchises": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Number of IFB Points (Exclusive Stores)": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Market Share - Front Load Washing Machines (High-End)": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Market Share - Microwave Ovens (High-End Segment)": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Product Revenue - Air Conditioners": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Product Revenue - Washing Machines": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Product Revenue - Fine Blanked Components": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Air Conditioners - Total Sales Volume (Brand + OEM)": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Washing Machines - Brand Sales Volume (IFB Brand)": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Refrigerator Production Run-rate (IFB Refrigeration Ltd)": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    }
+  },
+  "extraction_notes": "Across Q4 FY25 to Q3 FY26 transcripts and investor presentations, the requested operational and market metrics (service franchises, IFB points, high-end market share, product-wise revenues, volumes, and refrigerator run-rate) were not explicitly disclosed with numeric values. Discussions focused on financial performance, cost initiatives, qualitative market share commentary, and category trends without quantified figures for the specified metrics."
+}

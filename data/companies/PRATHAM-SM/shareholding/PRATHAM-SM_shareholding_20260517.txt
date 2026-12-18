@@ -1,0 +1,60 @@
+# Shareholding Pattern — Pratham EPC Projects Ltd (PRATHAM-SM)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2024, Sep 2024, Mar 2025, Apr 2025, Sep 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Mar 2024 | Sep 2024 | Mar 2025 | Apr 2025 | Sep 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|
+| Promoters+ | 72.97% | 72.97% | 72.97% | 71.16% | 71.16% | 71.16% |
+| FIIs+ | 8.11% | 1.17% | 0.04% | 0.04% | 0.01% | 0.01% |
+| DIIs+ | 0.14% | 0.06% | 0.04% | 0.04% | 0.00% | 0.00% |
+| Public+ | 18.77% | 25.79% | 26.95% | 28.77% | 28.83% | 28.83% |
+| No. of Shareholders | 810 | 1,062 | 1,566 | 1,568 | 1,682 | 1,668 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 71.16%
+- **FIIs+**: 0.01%
+- **DIIs+**: 0.00%
+- **Public+**: 28.83%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Zinnia Global Fund Pcc - Cell Dewcap Fund | —% | —% | — |
+| Nav Capital Vcc - Nav Capital Emerging Star Fund | —% | —% | — |
+| Craft Emerging Market Fund Pcc-Citadel Capital Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ghanshyambhai Vithalbhai Shingala | 1.66% | 1.88% | ⬆ |
+| Yash Ghanshyambhai Shingala | 1.66% | 1.83% | ⬆ |
+| Vilasben Ghansyambhai Shingala | 1.61% | 1.67% | ⬆ |
+| Madhulika Agarwal | 1.24% | 1.24% | → |
+| Ashish Kacholia | 1.24% | 1.24% | → |
+| Firm | —% | —% | — |
+| Spread X Securities Private Limited | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Nayankumar Manubhai Pansuriya | 35.58% | 35.58% | → |
+| Pratikkumar Maganlal Vekariya | 35.58% | 35.58% | → |
+| Maganlal Mohanbhai Vekaria | 0.00% | 0.00% | → |
+| Mitalbahen Pratikkumar Vekariya | 0.00% | 0.00% | → |
+| Nutan Nayankumar Pansuriya | 0.00% | 0.00% | → |
+| Piyushbhai M Shingala | 0.00% | 0.00% | → |
+| Sanket Parshottambhai Kakadiya | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Ashish Kacholia** — latest: 1.24  prev: 1.24  trend: STABLE
+- ? **Spread X Securities Private Limited** — latest:   prev:   trend: UNKNOWN

@@ -1,0 +1,74 @@
+# Shareholding Pattern — Zaggle Prepaid Ocean Services Ltd (ZAGGLE)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 44.07% | 44.07% | 43.93% | 43.93% | 43.88% | 40.09% | 44.21% | 44.20% | 44.20% | 44.13% |
+| FIIs+ | 15.60% | 13.03% | 11.70% | 5.95% | 6.14% | 9.17% | 8.44% | 8.50% | 8.64% | 7.61% |
+| DIIs+ | 8.54% | 6.56% | 4.57% | 5.44% | 10.69% | 14.56% | 13.26% | 10.64% | 8.63% | 7.75% |
+| Public+ | 31.80% | 36.34% | 39.82% | 44.68% | 39.27% | 36.17% | 34.09% | 36.64% | 38.53% | 40.50% |
+| No. of Shareholders | 21,416 | 29,323 | 46,567 | 67,620 | 75,100 | 91,311 | 1,06,663 | 1,08,821 | 1,12,493 | 1,15,806 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 44.13%
+- **FIIs+**: 7.61%
+- **DIIs+**: 7.75%
+- **Public+**: 40.50%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Acm Global Fund Vcc | 2.42% | 2.42% | → |
+| Ventureast Proactive Fund Llc | —% | —% | — |
+| Gkff Ventures | —% | —% | — |
+| Matthews India Fund | —% | —% | — |
+| Neuberger Berman Emerging Markets Equity Fund | —% | —% | — |
+| Eastspring Investments India Fund | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Bank Of India Large & Mid Cap Fund | 2.53% | 2.49% | ⬇ |
+| Bengal Finance And Investment Pvt Ltd | 1.73% | 1.72% | → |
+| Valuequest S C A L E Fund | 1.71% | 1.71% | → |
+| Icici Prudential Flexicap Fund | —% | —% | — |
+| Bank Of India Business Cycle Fund | —% | —% | — |
+| Bank Of India Multi Asset Allocation Fund | —% | —% | — |
+| Bank Of India Large & Midcap Equity Fund | —% | —% | — |
+| Iti Large & Mid Cap Fund | —% | —% | — |
+| Iti Multi Cap Fund | —% | —% | — |
+| Kotak Equity Opportunities Fund | —% | —% | — |
+| Icici Prudential Banking And Financial Services Fu | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Zuzu Software Services Llp | 3.91% | 3.90% | ⬇ |
+| Ashish Kacholia | 2.24% | 2.23% | ⬇ |
+| Quadigo Ventures Llp | —% | —% | — |
+| Bengal Finance And Investment Pvt Ltd | —% | —% | — |
+| Ajay Kumar Aggarwal | 1.09% | —% | — |
+| Abhay Deshpande | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Raj P Narayanam | 34.38% | 34.33% | ⬇ |
+| Avinash Ramesh Godkhindi | 5.72% | 5.71% | → |
+| Quadigo Ventures Llp | 3.92% | 3.92% | → |
+| Ran Ventures Private Limited | 0.18% | 0.18% | → |
+
+## Tracked Investor Alerts
+
+- → **Bengal Finance And Investment Pvt Ltd** — latest: 1.72%  prev: 1.73%  trend: STABLE
+- ⬇ **Ashish Kacholia** — latest: 2.23%  prev: 2.24%  trend: DOWN

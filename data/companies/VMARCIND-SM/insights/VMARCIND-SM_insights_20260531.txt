@@ -1,0 +1,18 @@
+# Screener Insights — VMARCIND-SM
+**Company:** V-Marc India Ltd
+**Source:** https://www.screener.in/company/VMARCIND/
+**Fetched:** 20260531
+**Total insights:** 7
+
+## General
+- ℹ️ Dealer Network Number  [values require Screener login]
+- ℹ️ Number of Manufacturing Facilities Number  [values require Screener login]
+- ℹ️ Geographic Presence (States) Number  [values require Screener login]
+- ℹ️ Number of Employees Number  [values require Screener login]
+- ℹ️ Production Capacity Km  [values require Screener login]
+
+## Revenue
+- ℹ️ Debtors Turnover Ratio Times  [values require Screener login]
+
+## Order Book
+- ℹ️ Order Book Rs. Crore  [values require Screener login]

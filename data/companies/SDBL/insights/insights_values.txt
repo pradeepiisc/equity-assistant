@@ -1,0 +1,15 @@
+# Insights Values — Som Distilleries and Breweries Ltd (SDBL)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Beer and IMFL volumes are consistently disclosed per quarter in management commentary and financial highlights. Beer market share for Karnataka and Madhya Pradesh is not explicitly quantified in any transcript. Installed capacity figures are taken from investor presentations listing plant-wise capacities; Hassan beer capacity increased from 14.0 to 14.7 mn cases between FY25 and FY26 presentations, explaining the slight difference for Q4 FY25 versus FY26 quarters._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 |
+|--------||---------||---------||---------||---------|
+| Beer Volume Sold Lakh cases | 35.3 lakh cases | 36 lakh cases | 85 lakh cases | 57 lakh cases |
+| IMFL Volume Sold Lakh cases | 5 lakh cases | 4.1 lakh cases | 4 lakh cases | 3 lakh cases |
+| Total Volume Sold Lakh cases | 40 lakh cases | 40 lakh cases | 89 lakh cases | 60 lakh cases |
+| Beer Market Share - Karnataka % | — | — | — | — |
+| Beer Market Share - Madhya Pradesh % | — | — | — | — |
+| Total Installed Beer Capacity Million cases per annum | 38.9 million cases per annum | 38.9 million cases per annum | 38.9 million cases per annum | 38.2 million cases per annum |
+| Total Installed IMFL Capacity Million cases per annum | 3.9 million cases per annum | 3.9 million cases per annum | 3.9 million cases per annum | 3.9 million cases per annum |

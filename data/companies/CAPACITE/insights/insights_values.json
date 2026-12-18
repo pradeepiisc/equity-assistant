@@ -1,0 +1,77 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Net Asset Turnover (Core Assets) x": {
+      "Q3 FY26": "5.5x (annualized)",
+      "Q2 FY26": "5.4x",
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Order Book to Sales Ratio x": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": "4.8x",
+      "Q4 FY25": null
+    },
+    "x.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "x,xxx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "xx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Constructed Area mn sq ft": {
+      "Q3 FY26": "70+ mn sq ft",
+      "Q2 FY26": "70+ mn sq ft",
+      "Q1 FY26": "70+ mn sq ft",
+      "Q4 FY25": "70+ mn sq ft"
+    },
+    "Order Book ₹ Cr": {
+      "Q3 FY26": "₹13,188 Cr",
+      "Q2 FY26": "₹11,991 Cr",
+      "Q1 FY26": "₹11,254 Cr",
+      "Q4 FY25": "₹10,545 Cr"
+    },
+    "Order Inflow ₹ Cr": {
+      "Q3 FY26": "₹3,909 Cr (YTD)",
+      "Q2 FY26": "₹3,464 Cr (YTD)",
+      "Q1 FY26": "₹1,290 Cr",
+      "Q4 FY25": "₹2,823 Cr (FY25)"
+    },
+    "Private Sector Order Book Share %": {
+      "Q3 FY26": "39%",
+      "Q2 FY26": "40%",
+      "Q1 FY26": "38%",
+      "Q4 FY25": "32%"
+    },
+    "Public Sector Order Book Share %": {
+      "Q3 FY26": "61%",
+      "Q2 FY26": "60%",
+      "Q1 FY26": "62%",
+      "Q4 FY25": "68%"
+    },
+    "Working Capital Days Days": {
+      "Q3 FY26": null,
+      "Q2 FY26": "Reduced by 14 days vs FY25 (absolute days not stated)",
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    }
+  },
+  "extraction_notes": "Net asset turnover and order book metrics are clearly stated in management commentary. Working capital days are discussed only in terms of reduction, not absolute days. Placeholder metrics (x.xx, x,xxx, xx.xx) are not defined or referenced in any transcript or presentation."
+}

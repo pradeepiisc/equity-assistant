@@ -1,0 +1,20 @@
+# Insights Values — Megatherm Induction Ltd (MEGATHERM-SM)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Only a subset of requested metrics are explicitly disclosed in transcripts/presentations. Several operational metrics such as annual induction equipment capacity, utilization %, revenue mix %, employee retention ratio, and transformer capacity in INR terms are not quantified in the provided materials. Transformer capacity is disclosed in MVA (2,000 MVA) in the H1 FY26 investor presentation. Quarter labels are based on transcript headings (H1/H2) rather than exact fiscal quarters due to lack of explicit Q-wise mapping._
+
+| Metric | H1 FY26 | H2 & FY25 | H1 FY25 |
+|--------||---------||---------||---------|
+| Annual Production Capacity (Induction Equipment) Units per year | — | — | — |
+| xx.xx | — | — | — |
+| Global Presence (Number of Countries) Count | 52+ countries | 52+ countries | 52 odd countries |
+| Capacity Utilization Rate % | — | — | — |
+| Cumulative Installations Count | 3000+ installations | — | 1000+ clients |
+| Employee Retention Ratio (>10 Years Tenure) % | — | — | — |
+| Number of Engineers Count | — | roughly about 100 engineers | — |
+| Transformer Manufacturing Capacity MVA | 2,000 MVA capacity | — | — |
+| Transformer Manufacturing Capacity INR Crores | — | — | — |
+| Revenue Mix - Domestic % | — | — | — |
+| Revenue Mix - Exports % | — | — | — |
+| Order Book INR Crores | ₹430 crores | — | — |

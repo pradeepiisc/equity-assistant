@@ -1,0 +1,59 @@
+{
+  "quarters": [
+    "H1 FY26",
+    "H2 FY25",
+    "H1 FY25",
+    "Q4 FY24"
+  ],
+  "metrics": {
+    "API Backward Integration (%)": {
+      "H1 FY26": "70%",
+      "H2 FY25": "70%",
+      "H1 FY25": "70%",
+      "Q4 FY24": "70%"
+    },
+    "International Presence (Number of Countries)": {
+      "H1 FY26": "46+ countries",
+      "H2 FY25": "46+ countries",
+      "H1 FY25": "46+ countries",
+      "Q4 FY24": "46+ countries"
+    },
+    "Total Active International Registrations": {
+      "H1 FY26": "268 registrations",
+      "H2 FY25": null,
+      "H1 FY25": null,
+      "Q4 FY24": null
+    },
+    "Number of Prescribers (Cosmeceuticals)": {
+      "H1 FY26": "1500+ prescribers",
+      "H2 FY25": "2600 prescribers",
+      "H1 FY25": "1100 prescribers",
+      "Q4 FY24": "6000 customers (prescribers not explicitly stated)"
+    },
+    "Gross Current Assets (GCA) Days": {
+      "H1 FY26": null,
+      "H2 FY25": null,
+      "H1 FY25": null,
+      "Q4 FY24": null
+    },
+    "Number of SKUs (Dermatology)": {
+      "H1 FY26": null,
+      "H2 FY25": null,
+      "H1 FY25": null,
+      "Q4 FY24": "14 SKUs"
+    },
+    "Pipeline Registrations Dossiers": {
+      "H1 FY26": "600+ registrations (pipeline)",
+      "H2 FY25": "200+ dossiers in preparation",
+      "H1 FY25": "100+ dossiers filed",
+      "Q4 FY24": "350+ registrations in pipeline"
+    },
+    "Major Brands with Revenue > Rs 5 Cr": {
+      "H1 FY26": "6 brands",
+      "H2 FY25": null,
+      "H1 FY25": null,
+      "Q4 FY24": null
+    }
+  },
+  "extraction_notes": "Several metrics are disclosed only at half-year or annual level rather than quarterly. API backward integration (70%) and international presence (46+ countries) are repeatedly stated across presentations. GCA Days is not mentioned in any transcript or presentation. Cosmeceutical prescriber numbers vary by period and are explicitly extracted where stated; customer counts were not treated as prescribers unless explicitly labeled."
+}

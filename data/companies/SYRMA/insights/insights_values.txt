@@ -1,0 +1,15 @@
+# Insights Values — Syrma SGS Technology Ltd (SYRMA)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Export share and NWC days are primarily sourced from investor presentations where explicitly stated as percentages or ratios. ODM revenue share is disclosed only in Q2 FY26, Q1 FY26, and Q4 FY25 transcripts. Metrics such as manufacturing facilities count, employee strength, utility metering production, and order book visibility were not explicitly quantified on a quarterly basis in the provided transcripts or presentations._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 |
+|--------||---------||---------||---------||---------|
+| Export Share of Revenue Percentage | 26% | 23% | 25% | 23% |
+| ODM Revenue Share Percentage | — | 38% | 12% | 12% |
+| Number of Manufacturing Facilities Count | — | — | — | — |
+| Total Employee Strength Count | — | — | — | — |
+| Utility Metering Annual Production Million Units | — | — | — | — |
+| Order Book Visibility INR Million | — | — | — | — |
+| Net Working Capital Cycle Days | 76 days | 73 days | 69 days | 69 days |

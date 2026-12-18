@@ -1,0 +1,13 @@
+# Insights Values — Utkarsh Small Finance Bank Ltd (UTKARSHBNK)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Metrics are primarily sourced from management commentary and investor presentations. Where both excluding-BC and including-BC JLG shares were disclosed, the core (excluding BC) figure was used for consistency. Some metrics (e.g., banking outlets and employees in Q1 FY26) were not explicitly stated and are left null._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 |
+|--------||---------||---------||---------||---------|
+| Joint Liability Group (JLG) share in portfolio % | 33% | 39% | — | 47% |
+| Number of Banking Outlets Units | 1,105 units | 1,104 units | — | 1,092 units |
+| Number of Employees Units | 18,827 units | 19,474 units | — | 19,779 units |
+| Total Customers Million | 5.14 million | 5.13 million | 5.07 million | 4.99 million |
+| Secured Loans in Gross Loan Portfolio % | 50% | 47% | 45% | 43% |

@@ -1,0 +1,54 @@
+# Shareholding Pattern — Emkay Global Financial Services Ltd (EMKAY)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2023, Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 74.49% | 74.49% | 74.49% | 74.49% | 74.34% | 74.27% | 73.89% | 73.36% | 72.36% | 72.03% | 71.68% | 71.91% |
+| FIIs+ | 0.76% | 0.76% | 0.77% | 0.76% | 1.17% | 0.76% | 0.77% | 0.83% | 0.82% | 0.85% | 0.88% | 0.80% |
+| DIIs+ | 0.00% | 0.00% | 0.00% | 0.00% | 0.07% | 0.00% | 0.00% | 0.10% | 0.10% | 0.01% | 0.03% | 0.05% |
+| Public+ | 24.75% | 24.74% | 24.74% | 24.74% | 24.41% | 24.97% | 25.34% | 25.71% | 26.74% | 27.11% | 27.41% | 27.24% |
+| No. of Shareholders | 14,922 | 14,753 | 13,593 | 12,961 | 11,766 | 12,354 | 11,469 | 12,132 | 11,900 | 11,436 | 12,349 | 11,470 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 71.91%
+- **FIIs+**: 0.80%
+- **DIIs+**: 0.05%
+- **Public+**: 27.24%
+
+## Individual Holder Detail
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Dolly Khanna | 2.73% | 2.31% | ⬇ |
+| Sanjiv  Dhireshbhai  Shah | 1.44% | 1.42% | ⬇ |
+| Mahi Madhusudan Kela . | —% | 1.12% | — |
+| Rajiv P Shroff | —% | 1.02% | — |
+| Clover Infotech Private Limited | —% | —% | — |
+| Vara Future Llp | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Krishna Kumar Karwa | 19.22% | 20.07% | ⬆ |
+| Emkay Corporate Services Private Limited | 18.95% | 18.72% | ⬇ |
+| Prakash Kacholia | 18.55% | 18.33% | ⬇ |
+| Priti Prakash Kacholia | 7.34% | 7.26% | ⬇ |
+| Raunak Karwa | 6.83% | 6.75% | ⬇ |
+| Murlidhar Karwa HUF | 0.39% | 0.39% | → |
+| Krishna Kumar Karwa HUF	 | 0.39% | 0.39% | → |
+| Krishna Kumar Karwa - 2 | —% | —% | — |
+| Krishna Kumar Karwa (For Krishna Kumar Karwa HUF) | —% | —% | — |
+| Krishna Kumar Karwa (For Murlidhar Karwa HUF) | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- ⬇ **Dolly Khanna** — latest: 2.31%  prev: 2.73%  trend: DOWN

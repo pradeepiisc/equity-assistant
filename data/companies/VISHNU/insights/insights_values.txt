@@ -1,0 +1,16 @@
+# Insights Values — Vishnu Chemicals Ltd (VISHNU)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Domestic/export sales mix was explicitly disclosed for Q3 FY26 (9MFY26), Q2 FY26 (investor presentation), Q1 FY26, and Q3 FY25. Q4 FY25 disclosures provided only full-year FY25 mix (54:46), not a quarter-specific Q4 figure, hence left null. No explicit disclosures were found across transcripts or presentations for installed capacities, sodium dichromate capacities or utilization, barium carbonate utilization, operating cycle days, or the placeholder metric 'xx.xx'._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 | Q3 FY25 |
+|--------||---------||---------||---------||---------||---------|
+| Consolidated Domestic Sales Mix % | 49% | 49% | 55% | — | 61% |
+| Consolidated Export Sales Mix % | 51% | 51% | 45% | — | 39% |
+| xx.xx | — | — | — | — | — |
+| Consolidated Installed Capacity MTPA | — | — | — | — | — |
+| Sodium Dichromate Installed Capacity TPA | — | — | — | — | — |
+| Barium Carbonate Capacity Utilization % | — | — | — | — | — |
+| Sodium Dichromate Capacity Utilization % | — | — | — | — | — |
+| Operating Cycle Days | — | — | — | — | — |

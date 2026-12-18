@@ -1,0 +1,59 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Order Book INR Cr": {
+      "Q3 FY26": "₹1,103 Cr",
+      "Q2 FY26": "₹1,099 Cr",
+      "Q1 FY26": "₹1,022 Cr",
+      "Q4 FY25": "₹893 Cr"
+    },
+    "x.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Cumulative Units of ESP Transformers & Rectifiers Units": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "20,000+ units"
+    },
+    "Market Share in Railway Traction Products (Estimated) %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": "40%–45%",
+      "Q4 FY25": "45%"
+    },
+    "Capital Expenditure INR Cr": {
+      "Q3 FY26": null,
+      "Q2 FY26": "₹56 Cr",
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Number of Permanent Employees Count": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Working Capital Days Days": {
+      "Q3 FY26": null,
+      "Q2 FY26": "80 days",
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "R&D Expenditure (Percentage of Turnover) %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    }
+  },
+  "extraction_notes": "Order book figures are consistently disclosed each quarter; for Q3 FY26, management commentary (₹1,103 Cr) was used over presentation figures showing a slightly lower backlog. Working capital days are disclosed only on an H1 basis in Q2 FY26. Cumulative ESP transformer & rectifier units are disclosed in the May 2025 investor presentation only. No explicit disclosures were found for permanent employee count or R&D expenditure as a percentage of turnover."
+}

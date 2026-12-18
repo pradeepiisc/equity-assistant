@@ -1,0 +1,56 @@
+# Shareholding Pattern — Stovekraft Ltd (STOVEKRAFT)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 55.92% | 55.92% | 55.88% | 55.88% | 55.88% | 55.88% | 55.88% | 55.84% | 55.84% | 55.80% | 55.79% | 55.79% |
+| FIIs+ | 0.98% | 0.46% | 0.42% | 0.78% | 0.92% | 1.53% | 1.68% | 1.21% | 1.20% | 0.95% | 0.87% | 0.81% |
+| DIIs+ | 1.15% | 2.39% | 3.02% | 3.44% | 4.69% | 5.48% | 5.41% | 7.03% | 7.77% | 7.90% | 8.34% | 7.97% |
+| Public+ | 41.95% | 41.23% | 40.68% | 39.92% | 38.50% | 37.11% | 37.04% | 35.95% | 35.20% | 35.36% | 35.00% | 35.45% |
+| No. of Shareholders | 86,063 | 79,536 | 77,766 | 74,196 | 69,598 | 57,889 | 55,179 | 54,786 | 56,939 | 54,705 | 54,139 | 59,006 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 55.79%
+- **FIIs+**: 0.81%
+- **DIIs+**: 7.97%
+- **Public+**: 35.45%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Bandhan Small Cap Fund | 4.07% | 3.74% | ⬇ |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Suresh Kumar Agarwal | 2.81% | 2.81% | → |
+| Ashish Kacholia | 1.74% | 1.74% | → |
+| Bengal Finance And Investment Pvt Ltd | —% | —% | — |
+| Si Investments And Broking Private Limited | —% | —% | — |
+| Vanaja Sundar Iyer | —% | —% | — |
+| Dolly Khanna | —% | —% | — |
+| Veluru Girinatha Prakash | —% | —% | — |
+| Palani Andavar Holdings Private Limited | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Rajendra Gandhi | 55.18% | 55.18% | → |
+| Neha Gandhi | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- ? **Bengal Finance And Investment Pvt Ltd** — latest:   prev:   trend: UNKNOWN
+- → **Ashish Kacholia** — latest: 1.74  prev: 1.74  trend: STABLE
+- ? **Vanaja Sundar Iyer** — latest:   prev:   trend: UNKNOWN
+- ? **Dolly Khanna** — latest:   prev:   trend: UNKNOWN

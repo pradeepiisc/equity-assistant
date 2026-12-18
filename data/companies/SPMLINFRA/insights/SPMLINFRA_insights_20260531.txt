@@ -1,0 +1,17 @@
+# Screener Insights — SPMLINFRA
+**Company:** SPML Infra Ltd
+**Source:** https://www.screener.in/company/SPMLINFRA/
+**Fetched:** 20260531
+**Total insights:** 8
+
+## Order Book
+- ℹ️ Order Book Size Rs. Crore  [values require Screener login]
+- ℹ️ Water Pipeline Laid (Cumulative) Kilometers  [values require Screener login]
+- ℹ️ New Order Inflow (Actual) Rs. Crore  [values require Screener login]
+- ℹ️ L1 Status Orders (Near Conversion) Rs. Crore  [values require Screener login]
+
+## General
+- ℹ️ x,xxx  [values require Screener login]
+- ℹ️ xxx,xxx  [values require Screener login]
+- ℹ️ Rural Power Connections (Cumulative) Numbers  [values require Screener login]
+- ℹ️ BESS Manufacturing Capacity Phase 2 (Targeted FY28) GWh  [values require Screener login]

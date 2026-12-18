@@ -1,0 +1,155 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Capacity Utilization %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Installed Reactor Capacity KLPD": {
+      "Q3 FY26": "932 KLPD",
+      "Q2 FY26": "932 KLPD",
+      "Q1 FY26": "932 KLPD",
+      "Q4 FY25": "932 KLPD"
+    },
+    "Backward Integrated Products Number": {
+      "Q3 FY26": "20 products",
+      "Q2 FY26": null,
+      "Q1 FY26": "18 products",
+      "Q4 FY25": "18 products"
+    },
+    "CEP (Certificates of Suitability) Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "10 CEPs"
+    },
+    "Global Footprint (Countries Presence) Number": {
+      "Q3 FY26": "120+ countries",
+      "Q2 FY26": "120+ countries",
+      "Q1 FY26": "120+ countries",
+      "Q4 FY25": "120+ countries"
+    },
+    "Total Customer Base Number": {
+      "Q3 FY26": "1,500+ customers",
+      "Q2 FY26": "1,500+ customers",
+      "Q1 FY26": "1,500+ customers",
+      "Q4 FY25": "1,500+ customers"
+    },
+    "USDMF (Active US Drug Master Files) Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "18 USDMFs"
+    },
+    "Exports as % of Total Revenue %": {
+      "Q3 FY26": "82%",
+      "Q2 FY26": "81%",
+      "Q1 FY26": "85%",
+      "Q4 FY25": "85%"
+    },
+    "Backward Integration Contribution to Revenue %": {
+      "Q3 FY26": "74%",
+      "Q2 FY26": "79%",
+      "Q1 FY26": "81%",
+      "Q4 FY25": "72%"
+    },
+    "Revenue Contribution - Anesthetic Therapy %": {
+      "Q3 FY26": null,
+      "Q2 FY26": "54%",
+      "Q1 FY26": "53%",
+      "Q4 FY25": "49%"
+    },
+    "R&D Expenditure (Percentage of Turnover) %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    }
+  },
+  "sources": {
+    "Installed Reactor Capacity KLPD|Q3 FY26": {
+      "file": "SUPRIYA_PPT_Feb2026Transcript.pdf",
+      "excerpt": "Manufacturing facility spread across Reactor capacity 932 KLPD"
+    },
+    "Backward Integrated Products Number|Q3 FY26": {
+      "file": "SUPRIYA_PPT_Feb2026Transcript.pdf",
+      "excerpt": "20 products are backward integrated* in following therapies"
+    },
+    "Global Footprint (Countries Presence) Number|Q3 FY26": {
+      "file": "SUPRIYA_PPT_Feb2026Transcript.pdf",
+      "excerpt": "Presence in 120+ Countries Across Globe"
+    },
+    "Total Customer Base Number|Q3 FY26": {
+      "file": "SUPRIYA_PPT_Feb2026Transcript.pdf",
+      "excerpt": "1,500+ customers"
+    },
+    "Exports as % of Total Revenue %|Q3 FY26": {
+      "file": "SUPRIYA_Transcript_Feb2026AISummary.pdf",
+      "excerpt": "Exports continued to be a key growth driver of the business, contributing 82% of Q3 revenues."
+    },
+    "Backward Integration Contribution to Revenue %|Q3 FY26": {
+      "file": "SUPRIYA_Transcript_Feb2026AISummary.pdf",
+      "excerpt": "our backward integration initiatives continued to advance during Q3FY26, which was 74% of revenues"
+    },
+    "Installed Reactor Capacity KLPD|Q2 FY26": {
+      "file": "SUPRIYA_PPT_Nov2025Transcript.pdf",
+      "excerpt": "Manufacturing facility spread across Reactor capacity 932 KLPD"
+    },
+    "Exports as % of Total Revenue %|Q2 FY26": {
+      "file": "SUPRIYA_Transcript_Nov2025AISummary.pdf",
+      "excerpt": "exports remain the cornerstone of our business, accounting for 81% of our Q2 FY ‘26 revenues."
+    },
+    "Backward Integration Contribution to Revenue %|Q2 FY26": {
+      "file": "SUPRIYA_Transcript_Nov2025AISummary.pdf",
+      "excerpt": "with a significant 79% Q2 FY ‘26 revenues, now fully integrated."
+    },
+    "Revenue Contribution - Anesthetic Therapy %|Q2 FY26": {
+      "file": "SUPRIYA_PPT_Nov2025Transcript.pdf",
+      "excerpt": "Performance of the Top Therapeutic Areas – Anesthetic 54%"
+    },
+    "Backward Integrated Products Number|Q1 FY26": {
+      "file": "SUPRIYA_PPT_Aug2025Transcript.pdf",
+      "excerpt": "18 products are backward integrated* in following therapies"
+    },
+    "Exports as % of Total Revenue %|Q1 FY26": {
+      "file": "SUPRIYA_Transcript_Aug2025AISummary.pdf",
+      "excerpt": "Exports remained the mainstay of our business, contributing 85% of Q1 FY '26 revenue."
+    },
+    "Backward Integration Contribution to Revenue %|Q1 FY26": {
+      "file": "SUPRIYA_Transcript_Aug2025AISummary.pdf",
+      "excerpt": "Backward integration continued to improve, rising to 81% from 69% in Q1 FY '25."
+    },
+    "Revenue Contribution - Anesthetic Therapy %|Q1 FY26": {
+      "file": "SUPRIYA_PPT_Aug2025Transcript.pdf",
+      "excerpt": "Performance of the Top Therapeutic Areas – Anesthetic 53%"
+    },
+    "CEP (Certificates of Suitability) Number|Q4 FY25": {
+      "file": "SUPRIYA_PPT_May2025Transcript.pdf",
+      "excerpt": "10 CEP granted"
+    },
+    "USDMF (Active US Drug Master Files) Number|Q4 FY25": {
+      "file": "SUPRIYA_PPT_May2025Transcript.pdf",
+      "excerpt": "18 DMFs with USFDA"
+    },
+    "Exports as % of Total Revenue %|Q4 FY25": {
+      "file": "SUPRIYA_Transcript_May2025AISummary.pdf",
+      "excerpt": "Our export business continues to be a major growth engine, accounting for 85% of FY'25 revenue"
+    },
+    "Backward Integration Contribution to Revenue %|Q4 FY25": {
+      "file": "SUPRIYA_Transcript_May2025AISummary.pdf",
+      "excerpt": "Reaching 72% in FY '25 from 68% in FY'24"
+    },
+    "Revenue Contribution - Anesthetic Therapy %|Q4 FY25": {
+      "file": "SUPRIYA_PPT_May2025Transcript.pdf",
+      "excerpt": "Performance of the Top Therapeutic Areas – Anesthetic 49%"
+    }
+  },
+  "extraction_notes": "Several metrics such as capacity utilization and R&D expenditure as % of turnover were not explicitly disclosed in the transcripts or presentations. Therapy revenue contributions are based on presentation charts and in some cases represent period aggregates rather than standalone quarterly numbers."
+}

@@ -1,0 +1,15 @@
+# Insights Values — Kaynes Technology India Ltd (KAYNES)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Only order book, net working capital days, and manufacturing facilities were explicitly disclosed in the transcripts/presentations. Employee strength, SMT lines, and smart meter capacity/volumes were not quantified in any quarter and are therefore reported as null._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 | Q3 FY25 | Q2 FY25 | Q1 FY25 |
+|--------||---------||---------||---------||---------||---------||---------||---------|
+| Employee Strength Number | — | — | — | — | — | — | — |
+| Number of SMT Lines Number | — | — | — | — | — | — | — |
+| Number of Manufacturing Facilities Number | 21 advanced manufacturing & design facilities | 19 advanced manufacturing facilities | 21 advanced manufacturing & design facilities | 19 advanced manufacturing facilities | — | — | — |
+| Smart Meter Manufacturing Capacity Million Units/Year | — | — | — | — | — | — | — |
+| Smart Meters Production Volume Million Units | — | — | — | — | — | — | — |
+| Order Book INR Million | INR 90,000 million | INR 80,994 million | INR 74,011 million | INR 65,969 million | — | — | — |
+| Net Working Capital Days Days | 139 days | 116 days | 132 days | 87 days | — | — | — |

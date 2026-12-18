@@ -1,0 +1,24 @@
+# Screener Insights — MANAPPURAM
+**Company:** Manappuram Finance Ltd
+**Source:** https://www.screener.in/company/MANAPPURAM/
+**Fetched:** 20260306
+**Total insights:** 13
+
+## Shareholding
+- ℹ️ Consolidated Gold Holdings Tonnes  [values require Screener login]
+
+## General
+- ℹ️ xx.xx  [values require Screener login]
+- ℹ️ x.xx  [values require Screener login]
+- ℹ️ x,xxx  [values require Screener login]
+- ℹ️ xx,xxx  [values require Screener login]
+- ℹ️ Microfinance Number of Borrowers (Asirvad) Lakh  [values require Screener login]
+- ℹ️ Microfinance Number of Branches (Asirvad) Nos  [values require Screener login]
+- ℹ️ Consolidated Employee Strength Nos  [values require Screener login]
+
+## Debt
+- ℹ️ Gold Loan AUM Per Branch Rs Cr  [values require Screener login]
+- ℹ️ Gold Loan Customer Base Lakh  [values require Screener login]
+- ℹ️ Number of Gold Loan Branches Nos  [values require Screener login]
+- ℹ️ Average Gold Loan Ticket Size Rs '000  [values require Screener login]
+- ℹ️ Share of Online Gold Loan (OGL) in Total Gold AUM %  [values require Screener login]

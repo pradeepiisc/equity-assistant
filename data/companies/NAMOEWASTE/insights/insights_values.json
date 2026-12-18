@@ -1,0 +1,60 @@
+{
+  "quarters": [
+    "H1 FY26",
+    "H2 FY25",
+    "H1 FY25"
+  ],
+  "metrics": {
+    "Collection Centers Numbers": {
+      "H1 FY26": "26+ collection centers",
+      "H2 FY25": "26+ collection centres",
+      "H1 FY25": "26+ collection centers"
+    },
+    "Cumulative E-Waste Recycled MT": {
+      "H1 FY26": "77,437,697+ kg (≈77,438 MT) as of March 2025",
+      "H2 FY25": "70 million kg (≈70,000 MT) recycled as of FY25",
+      "H1 FY25": "70,932,314+ kg (≈70,932 MT) as per 2024"
+    },
+    "Cumulative Laptops Recycled Numbers": {
+      "H1 FY26": "517,157+ laptops recycled as of March 2025",
+      "H2 FY25": null,
+      "H1 FY25": "485,000+ laptops recycled as per 2024"
+    },
+    "Cumulative Mobiles Recycled Numbers": {
+      "H1 FY26": "34,036,458+ mobiles recycled as of March 2025",
+      "H2 FY25": null,
+      "H1 FY25": "33,636,400+ mobiles recycled as per 2024"
+    },
+    "Total Installed Recycling Capacity MTPA": {
+      "H1 FY26": "42,900 MTPA (current); 68,000 MTPA post Hyderabad plant",
+      "H2 FY25": "30,500+ MTPA (scaling to 68,000 MTPA by Q3 FY26)",
+      "H1 FY25": "30,500+ MTPA"
+    },
+    "Unit-wise Installed Capacity - Faridabad (E-waste) MTPA": {
+      "H1 FY26": "16,000 MTPA",
+      "H2 FY25": null,
+      "H1 FY25": null
+    },
+    "Unit-wise Installed Capacity - Nashik (E-waste) MTPA": {
+      "H1 FY26": "9,300 MTPA",
+      "H2 FY25": null,
+      "H1 FY25": null
+    },
+    "Unit-wise Installed Capacity - Palwal (E-waste) MTPA": {
+      "H1 FY26": "5,200 MTPA",
+      "H2 FY25": null,
+      "H1 FY25": null
+    },
+    "Estimated Market Share (Formal Sector) %": {
+      "H1 FY26": null,
+      "H2 FY25": null,
+      "H1 FY25": null
+    },
+    "Unit-wise Installed Capacity - Nashik (Lithium-Ion) MTPA": {
+      "H1 FY26": "12,400 MTPA",
+      "H2 FY25": "11,050 MTPA (planned/under commissioning)",
+      "H1 FY25": "11,050 MTPA (announced)"
+    }
+  },
+  "extraction_notes": "Quarterly data is often presented on a half-year basis (H1/H2) rather than discrete quarters. Capacities and cumulative recycling figures are consistently reported, but formal-sector market share is not explicitly stated in any transcript or presentation."
+}

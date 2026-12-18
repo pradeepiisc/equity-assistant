@@ -1,0 +1,17 @@
+# Screener Insights — FINBUD
+**Company:** Finbud Financial Services Ltd
+**Source:** https://www.screener.in/company/FINBUD/
+**Fetched:** 20260417
+**Total insights:** 8
+
+## General
+- ℹ️ Disbursal Volume INR Crores  [values require Screener login]
+- ℹ️ x,xxx  [values require Screener login]
+- ℹ️ Customer Data Lake Size Crores  [values require Screener login]
+- ℹ️ Geographic Reach (Pin Codes Covered) Number  [values require Screener login]
+- ℹ️ Last Mile Agents Number  [values require Screener login]
+- ℹ️ Master Agents Number  [values require Screener login]
+
+## Revenue
+- ℹ️ Revenue Mix - Agent Channel Percentage  [values require Screener login]
+- ℹ️ Revenue Mix - Digital Channel Percentage  [values require Screener login]

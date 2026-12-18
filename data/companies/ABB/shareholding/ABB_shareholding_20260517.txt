@@ -1,0 +1,44 @@
+# Shareholding Pattern — ABB India Ltd (ABB)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 75.00% | 75.00% | 75.00% | 75.00% | 75.00% | 75.00% | 75.00% | 75.00% | 75.00% | 75.00% | 75.00% | 75.00% |
+| FIIs+ | 9.46% | 10.18% | 10.72% | 11.89% | 12.06% | 12.28% | 11.85% | 10.27% | 9.25% | 8.29% | 7.64% | 8.19% |
+| DIIs+ | 8.07% | 7.37% | 6.92% | 5.95% | 5.64% | 5.42% | 5.70% | 7.01% | 7.66% | 8.31% | 9.15% | 9.28% |
+| Public+ | 7.48% | 7.47% | 7.36% | 7.15% | 7.29% | 7.29% | 7.45% | 7.70% | 8.08% | 8.39% | 8.20% | 7.50% |
+| No. of Shareholders | 1,09,435 | 1,12,399 | 1,02,093 | 1,02,557 | 1,32,505 | 1,38,259 | 1,48,890 | 1,71,077 | 1,82,397 | 2,02,400 | 2,00,657 | 1,81,528 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 75.00%
+- **FIIs+**: 8.19%
+- **DIIs+**: 9.28%
+- **Public+**: 7.50%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Lici Jeevan Plus Growth Fund | 3.03% | 3.03% | → |
+| Icici Prudential Large Cap Fund | —% | 1.19% | — |
+| Icici Prudential Balanced Advantage Fund | 1.24% | —% | — |
+| Nps Trust- A/C Sbi Pension Fund Scheme E - Tier I | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| ABB Asea Brown Boveri Limited | 75.00% | 75.00% | → |
+| Abb Norden Holding Ab | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+*No tracked investors from your watchlist found in this shareholding data.*

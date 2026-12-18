@@ -1,0 +1,69 @@
+# Shareholding Pattern — Indiabulls Ltd (IBULLSLTD)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 27.46% | 27.46% | 27.46% | 27.46% | 27.46% | 27.46% | 27.46% | 27.46% | 27.46% | 27.46% | 32.89% | 32.89% |
+| FIIs+ | 11.66% | 10.47% | 9.15% | 9.06% | 8.47% | 0.00% | 0.01% | 0.50% | 0.53% | 1.29% | 17.92% | 17.00% |
+| DIIs+ | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.05% | 0.05% | 0.08% | 0.16% |
+| Public+ | 59.13% | 60.32% | 61.64% | 61.75% | 62.33% | 70.81% | 70.78% | 70.29% | 70.21% | 69.46% | 45.21% | 46.05% |
+| Others+ | 1.75% | 1.75% | 1.75% | 1.75% | 1.75% | 1.75% | 1.75% | 1.75% | 1.75% | 1.75% | 3.92% | 3.92% |
+| No. of Shareholders | 67,900 | 67,171 | 66,649 | 66,493 | 65,369 | 64,678 | 63,447 | 61,705 | 60,247 | 56,661 | 2,50,082 | 2,49,915 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 32.89%
+- **FIIs+**: 17.00%
+- **DIIs+**: 0.16%
+- **Public+**: 46.05%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Acm Global Fund Vcc | 6.56% | 6.56% | → |
+| Maybank Securities Pte Ltd - Odi | 2.10% | 3.19% | ⬆ |
+| Cohesion Mk Best Ideas Sub-Trust | 1.26% | 1.26% | → |
+| Think India Opportunities Master Fund Lp | 1.20% | 1.20% | → |
+| Steadview  Capital Mauritius Limited | —% | —% | — |
+| Goldman Sachs Bank Europe Se - Odi | 1.41% | —% | — |
+| Societe Generale - Odi | 1.27% | —% | — |
+| Timf Holdings | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Montecino Constructions | 3.27% | 2.38% | ⬇ |
+| Mahi Madhusudan Kela | —% | 2.22% | — |
+| Anand Shaktikumar Sancheti | 1.97% | 1.89% | ⬇ |
+| Jainam Broking Limited | 1.41% | 1.40% | → |
+| Divyesh Bharatkumar Shah | 1.29% | 1.29% | → |
+| Rishikesh  Parthasarathi | —% | —% | — |
+| Anil Kantiprasad Poddar | —% | —% | — |
+| Stratagem Stock Broker Private Limited | —% | —% | — |
+| Brijkishor Trading Private Limited | 1.92% | —% | — |
+| Vandana Ashwini Kumar | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Inuus Developers Private Limited | 19.72% | 19.72% | → |
+| Sameer Gehlaut | 4.35% | 4.35% | → |
+| Valerian Real Estate Private Limited | 4.34% | 4.34% | → |
+| Calleis Infracon Private Limited | 2.89% | 2.89% | → |
+| Kritikka Infrastructure Private Limited | 1.15% | 1.15% | → |
+| Karanbhumi Estates Private Limited | 0.43% | 0.43% | → |
+| Powerscreen Media Private Limited | —% | —% | — |
+| Meru Minerals Private Limited | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- ? **Mahi Madhusudan Kela** — latest: 2.22  prev:   trend: UNKNOWN

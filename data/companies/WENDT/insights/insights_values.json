@@ -1,0 +1,77 @@
+{
+  "quarters": [
+    "FY25",
+    "FY24"
+  ],
+  "metrics": {
+    "Net Sales (Standalone) ₹ lakhs": {
+      "FY25": "₹ 23,114 lakhs",
+      "FY24": "₹ 22,482 lakhs"
+    },
+    "Export Sales Share (Standalone) %": {
+      "FY25": "21.9%",
+      "FY24": "30.2%"
+    },
+    "Sales per employee ₹ lakhs": {
+      "FY25": "₹ 54.2 lakhs",
+      "FY24": "₹ 54.6 lakhs"
+    },
+    "Net Sales (Consolidated) ₹ lakhs": {
+      "FY25": "₹ 23,114 lakhs",
+      "FY24": "₹ 22,482 lakhs"
+    },
+    "R&D Expenditure (Percentage of Turnover) %": {
+      "FY25": "2.6%",
+      "FY24": "2.2%"
+    },
+    "x,xxx": {
+      "FY25": null,
+      "FY24": null
+    },
+    "x.xx": {
+      "FY25": null,
+      "FY24": null
+    },
+    "Capacity utilization - EP (Electroplated) %": {
+      "FY25": "75%",
+      "FY24": null
+    },
+    "Capacity utilization - Metal Bond %": {
+      "FY25": "89%",
+      "FY24": null
+    },
+    "Capacity utilization - Resin Bond %": {
+      "FY25": "87%",
+      "FY24": null
+    },
+    "Capacity utilization - Rotary %": {
+      "FY25": "77%",
+      "FY24": null
+    },
+    "Capacity utilization - Vitrification %": {
+      "FY25": "70%",
+      "FY24": null
+    },
+    "Number of Dealers count": {
+      "FY25": "78 dealers",
+      "FY24": "78 dealers"
+    },
+    "Global Agents count": {
+      "FY25": null,
+      "FY24": null
+    },
+    "Number of Stockists count": {
+      "FY25": null,
+      "FY24": null
+    },
+    "Number of Permanent Employees count": {
+      "FY25": "490+ employees",
+      "FY24": null
+    },
+    "Net Working Capital Days days": {
+      "FY25": null,
+      "FY24": null
+    }
+  },
+  "extraction_notes": "The provided materials are investor presentations, not quarterly earnings call transcripts. Metrics are disclosed on an annual basis (FY24 and FY25), not by quarter. Capacity utilization and R&D % are only explicitly disclosed for FY25. Several requested metrics (working capital days, stockists, global agents) are not mentioned in the documents."
+}

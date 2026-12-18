@@ -1,0 +1,109 @@
+# Shareholding Pattern — Bandhan Bank Ltd (BANDHANBNK)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2023, Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 39.99% | 39.99% | 39.98% | 39.98% | 39.98% | 39.98% | 39.98% | 39.98% | 39.98% | 40.92% | 40.29% | 39.74% |
+| FIIs+ | 31.93% | 33.53% | 32.78% | 34.75% | 31.20% | 28.25% | 26.73% | 23.23% | 22.73% | 24.34% | 23.44% | 22.32% |
+| DIIs+ | 13.24% | 12.40% | 17.45% | 14.79% | 12.42% | 15.06% | 16.33% | 15.41% | 16.36% | 16.52% | 17.82% | 18.76% |
+| Government+ | 0.07% | 0.07% | 0.07% | 0.07% | 0.07% | 0.07% | 0.07% | 0.07% | 0.07% | 0.07% | 0.07% | 0.07% |
+| Public+ | 14.77% | 14.02% | 9.73% | 10.42% | 16.32% | 16.63% | 16.89% | 21.32% | 20.86% | 18.14% | 18.39% | 19.11% |
+| No. of Shareholders | 5,28,876 | 4,87,855 | 5,32,157 | 5,50,138 | 7,24,153 | 7,58,715 | 7,49,315 | 8,61,228 | 8,59,472 | 7,88,123 | 7,69,192 | 7,67,136 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 39.74%
+- **FIIs+**: 22.32%
+- **DIIs+**: 18.76%
+- **Public+**: 19.11%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Caladium Investment Pte. Ltd. | 2.46% | 2.46% | → |
+| Government Pension Fund Global | 1.56% | 2.00% | ⬆ |
+| Caladium Investment Pte. Ltd. - 2 | 1.82% | 1.82% | → |
+| Vontobel Fund - Mtx Sustainable Emerging Markets L | —% | 1.57% | — |
+| Mfs Emerging Markets Equity Fund | 1.02% | 1.46% | ⬆ |
+| Bnp Paribas Financial Markets | —% | —% | — |
+| Fidelity Investment Trust Fidelity Series Emerging | —% | —% | — |
+| VONTOBEL FUND - A/c | 1.60% | —% | — |
+| Bnp Paribas Arbitrage | —% | —% | — |
+| Kuwait Investment Authority Fund 222 | —% | —% | — |
+| Kotak Funds - India Midcap Fund | —% | —% | — |
+| Matthews Emerging Markets Small Companies Fund | 1.07% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Life Insurance Corporation Of India | 3.69% | 3.69% | → |
+| Sbi Balanced Advantage Fund | —% | 3.45% | — |
+| Hdfc Large And Mid Cap Fund | 1.31% | 1.69% | ⬆ |
+| Icici Prudential Banking And Financial Services Fund | —% | 1.67% | — |
+| Pi Opportunities Aif V Llp | 1.17% | 1.17% | → |
+| Hdfc Bank Limited | —% | —% | — |
+| Sbi Contra Fund | 2.26% | —% | — |
+| Aditya Birla Sun Life Trustee Private Limited A/C | —% | —% | — |
+| Tata Banking & Financial Services Fund | —% | —% | — |
+| Sbi Capital Protection Oriented Fund - Series A | —% | —% | — |
+| Nippon Life India Trustee Ltd-A/C | —% | —% | — |
+| Sbi Arbitrage Opportunities Fund | —% | —% | — |
+| Sbi Life Insurance Co. Ltd | —% | —% | — |
+| Tata Flexi Cap Fund | —% | —% | — |
+| Kotak Equity Arbitrage Fund | —% | —% | — |
+| Axis Max Life Insurance Limited A/C | 1.27% | —% | — |
+| Tata Large And Mid-Cap Fund | 1.42% | —% | — |
+| Tata Aia Life Insurance Co Ltd Unit Linked India C | —% | —% | — |
+| Tata Arbitrage Fund | —% | —% | — |
+| Tata Aia Life Insurance Co Ltd-Whole Life Mid Cap | —% | —% | — |
+| Hdfc Mutual Fund - Hdfc S&P Bse 500 Etf | —% | —% | — |
+| Tata Aia Life Insurance Company Limited A/C | —% | —% | — |
+| Kotak Mahindra Trustee Co Ltd A/C | —% | —% | — |
+| Tata Aia Life Insurance Co Ltd-Pension Balanced Fu | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Housing Development Finance Corporation Limited | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Bandhan Financial Holdings Limited | 39.41% | 39.07% | ⬇ |
+| BANDHAN MUTUAL FUND (Trustee: Bandhan Mutual Fund Trustee Limited) | 0.88% | 0.67% | ⬇ |
+| Bandhan Financial Services Limited | 0.00% | 0.00% | → |
+| Bandhan Konnagar | 0.00% | 0.00% | → |
+| FINANCIAL INCLUSION TRUST (Trustees: Rajendra Kumar Ghose, Sanjit Kumar Mallick and Arindam Banik) | —% | —% | — |
+| NORTH EAST FINANCIAL INCLUSION TRUST (Trustees: Yogesh Chand Nanda, Amit Hazra, Jayanta Choudhury) | —% | —% | — |
+| IDFC Investment Managers (Mauritius) Limited | —% | —% | — |
+| IDFC Asset Management Company Limited | —% | —% | — |
+| IDFC AMC Trustee Company Limited | —% | —% | — |
+| Bandhan Investment Managers (Mauritius) Limited | 0.00% | 0.00% | → |
+| FINANCIAL INCLUSION TRUST (Trustees: Soumendu Sengupta, Sanjit Kumar Mallick and Arindam Banik) | —% | —% | — |
+| Bandhan Amc Limited | 0.00% | 0.00% | → |
+| Bandhan Mutual Fund Trustee Limited | 0.00% | 0.00% | → |
+| Quadra Medical Research & Foundation Private Limited | 0.00% | 0.00% | → |
+| Gamma Spect - Imaging & Diagnostic Centre Private Limited | 0.00% | 0.00% | → |
+| Quadra Hospital And Medical Services Private Limited | 0.00% | 0.00% | → |
+| Quadra Medical Services Private Limited | 0.00% | 0.00% | → |
+| Aegon Life Insurance Company Limited | —% | —% | — |
+| Bandhan Life Insurance Limited | 0.00% | 0.00% | → |
+| NORTH EAST FINANCIAL INCLUSION TRUST (Trustees: Amit Hazra, Jayanta Choudhury, Subrata Sarkar) | —% | —% | — |
+| Genisys Information Systems (India) Private Limited | 0.00% | —% | — |
+| Genisys Software Limited, Usa | 0.00% | 0.00% | → |
+| Genisys Software Limited, Uk | 0.00% | 0.00% | → |
+| Unnayan Enterprises Private Limited | 0.00% | —% | — |
+| FINANCIAL INCLUSION TRUST (Trustees: Sanjit Kumar Mallick, Arindam Banik and Soumendu Sengupta) | 0.00% | 0.00% | → |
+| NORTH EAST FINANCIAL INCLUSION TRUST (Trustees: Amit Hazra, Jayanta Choudhury, Pradip Dutta Gupta) | 0.00% | 0.00% | → |
+| Bandhan Technologies Llc, Dubai | —% | 0.00% | — |
+| BANDHAN TECHNOLOGIES PRIVATE LIMITED {Previously known as Genisys Information Systems (India) Private Limited} | —% | 0.00% | — |
+| NOVUS GLOBAL HORIZON PRIVATE LIMITED (Previously known as Unnayan Enterprises Private Limited) | —% | 0.00% | — |

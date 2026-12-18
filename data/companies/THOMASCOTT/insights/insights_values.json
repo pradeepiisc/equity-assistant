@@ -1,0 +1,53 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26"
+  ],
+  "metrics": {
+    "Permanent Employee Count Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "Total SKUs (Group) Number": {
+      "Q3 FY26": "22,000+ SKUs",
+      "Q2 FY26": "19,000+ SKUs"
+    },
+    "Average Fulfillment Costs INR/Unit": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "Installed Manufacturing Capacity (Combined) Units/Month": {
+      "Q3 FY26": "140,000 units/month",
+      "Q2 FY26": "140,000 units/month"
+    },
+    "Number of Brands Managed Number": {
+      "Q3 FY26": "15+ brands",
+      "Q2 FY26": "15+ brands"
+    },
+    "Exclusive Brand Outlets (EBOs) Number": {
+      "Q3 FY26": "6 outlets",
+      "Q2 FY26": "6 outlets"
+    },
+    "Fulfilment Centers Number": {
+      "Q3 FY26": "4 fulfilment centers",
+      "Q2 FY26": "4 fulfilment centers"
+    },
+    "Manufacturing Capacity - Bags Units/Month": {
+      "Q3 FY26": "20,000 units/month",
+      "Q2 FY26": "20,000 units/month"
+    },
+    "Manufacturing Capacity - Bottoms Units/Month": {
+      "Q3 FY26": "60,000 units/month",
+      "Q2 FY26": "60,000 units/month"
+    },
+    "Manufacturing Capacity - Shirts Units/Month": {
+      "Q3 FY26": "60,000 units/month",
+      "Q2 FY26": "60,000 units/month"
+    },
+    "Number of Manufacturing Plants Number": {
+      "Q3 FY26": "4 plants",
+      "Q2 FY26": "4 plants"
+    }
+  },
+  "extraction_notes": "Most operational metrics are disclosed in investor presentations rather than explicitly reiterated in quarterly earnings calls. Values for Q2 FY26 are sourced primarily from the November 2025 investor presentation and Q2 FY26 transcript, while Q3 FY26 values align with the February 2026 investor presentation. Employee count and average fulfilment cost per unit were not disclosed in any provided transcripts or presentations."
+}

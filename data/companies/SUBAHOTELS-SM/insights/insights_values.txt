@@ -1,0 +1,14 @@
+# Insights Values — Suba Hotels Ltd (SUBAHOTELS-SM)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Only Q3 FY26 transcript provided. Metrics are portfolio-level figures explicitly stated by management. Owned keys count was not disclosed separately. ARR was stated as approximately INR 3,276 and treated as ADR/ARR._
+
+| Metric | Q3 FY26 |
+|--------||---------|
+| Average Daily Rate (ADR/ARR) INR | INR 3,276 |
+| Average Occupancy Rate % | 73% |
+| Owned Keys Count | — |
+| Number of Operational Hotels Count | 97 hotels |
+| Number of Operational Keys Count | 4,517 keys |
+| Pre-opening Pipeline Keys Count | 901 keys |

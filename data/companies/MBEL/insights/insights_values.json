@@ -1,0 +1,61 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25"
+  ],
+  "metrics": {
+    "Consolidated Order Book INR Crore": {
+      "Q3 FY26": "₹1,059 Cr (as of 31 Dec 2025)",
+      "Q2 FY26": "₹930.56 Cr (as of 30 Sep / 01 Oct 2025)",
+      "Q1 FY26": "₹843 Cr (as of 01 Jul 2025)",
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "Gross Current Assets (GCA) Days Days": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "Phenix Division Installed Capacity MTPA": {
+      "Q3 FY26": ">100,000 MTPA (installed capacity, company snapshot)",
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "Proflex Mobile Manufacturing Units Number": {
+      "Q3 FY26": "15 mobile manufacturing units",
+      "Q2 FY26": null,
+      "Q1 FY26": "14 mobile manufacturing units (existing, with additions planned)",
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "Phenix Division (PEB) Sales Quantity Metric Tons": {
+      "Q3 FY26": "20,228 MT",
+      "Q2 FY26": "15,809.42 MT",
+      "Q1 FY26": "14,822.05 MT",
+      "Q4 FY25": "19,778.29 MT",
+      "Q3 FY25": "19,362 MT"
+    },
+    "Proflex Division (Roofing) Sales Quantity Lakh Square Meters": {
+      "Q3 FY26": "3.81 lakh sq. m. (3,80,871 sq. m.)",
+      "Q2 FY26": "3.67 lakh sq. m. (3,66,678 sq. m.)",
+      "Q1 FY26": "3.21 lakh sq. m. (3,21,050 sq. m.)",
+      "Q4 FY25": "4.11 lakh sq. m. (4,11,436 sq. m.)",
+      "Q3 FY25": "3.43 lakh sq. m. (3,42,824 sq. m.)"
+    },
+    "Proflex Division Installed Capacity Sq. m. per annum": {
+      "Q3 FY26": "Incremental ~3 lakh sq. m. per annum (post commissioning of 3 new units)",
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    }
+  },
+  "extraction_notes": "Gross Current Assets (GCA) Days was not explicitly disclosed in any transcript or presentation; only Net Working Capital days were reported. Installed capacities and mobile unit counts are point-in-time disclosures from management commentary or company snapshot slides, not repeated every quarter."
+}

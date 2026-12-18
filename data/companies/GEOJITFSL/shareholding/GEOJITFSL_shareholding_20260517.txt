@@ -1,0 +1,74 @@
+# Shareholding Pattern — Geojit Financial Services Ltd (GEOJITFSL)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 54.61% | 54.61% | 54.59% | 54.59% | 54.59% | 54.59% | 55.05% | 55.05% | 52.13% | 51.73% | 38.47% | 38.47% |
+| FIIs+ | 1.59% | 1.68% | 2.59% | 2.41% | 3.37% | 3.77% | 3.31% | 3.42% | 3.53% | 2.96% | 2.58% | 1.87% |
+| DIIs+ | 0.00% | 0.00% | 0.00% | 0.00% | 0.02% | 0.05% | 0.04% | 0.16% | 0.83% | 0.83% | 10.13% | 9.87% |
+| Public+ | 43.81% | 43.72% | 42.82% | 43.01% | 42.02% | 41.60% | 41.59% | 41.36% | 43.49% | 44.49% | 48.80% | 49.78% |
+| No. of Shareholders | 90,163 | 87,055 | 87,021 | 85,751 | 81,025 | 89,954 | 95,863 | 97,472 | 1,01,861 | 1,00,952 | 1,00,619 | 97,309 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 38.47%
+- **FIIs+**: 1.87%
+- **DIIs+**: 9.87%
+- **Public+**: 49.78%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Esvee Capital | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Bajaj Life Insurance Limited | 4.84% | 4.84% | → |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Rekha Jhunjhunwala | 7.20% | 7.20% | → |
+| Punnoose George | 4.19% | 4.19% | → |
+| Chander Bhatia | 2.02% | 2.02% | → |
+| Equity Intelligence India Private Limited | 1.43% | 1.43% | → |
+| Rajesh Seth | 1.42% | 1.42% | → |
+| Estate Of Late Mr. Rakesh Jhunjhunwala | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| C J George | 19.53% | 19.53% | → |
+| Kerala State Industrial Development Corporation | 8.36% | 8.36% | → |
+| BNP Paribas SA | 7.44% | 7.44% | → |
+| Jones George C | 1.33% | 1.33% | → |
+| Jyotis Abraham George | 1.33% | 1.33% | → |
+| Annie Vinod Manjila | 0.21% | 0.21% | → |
+| Ann Susan John | 0.21% | 0.21% | → |
+| Eldho Abraham | 0.02% | 0.02% | → |
+| Sara Macheril George | 0.01% | 0.01% | → |
+| Binoy Abraham | 0.01% | 0.01% | → |
+| Emali Rajan | 0.01% | 0.01% | → |
+| Joel Lazar | 0.01% | 0.01% | → |
+| Jerin  Lazar | 0.01% | 0.01% | → |
+| BNP Paribas India Holding Private Limited | 0.00% | 0.00% | → |
+| Lazar M A | 0.00% | 0.00% | → |
+| Emily Rajan | —% | —% | — |
+| Shiny George | 0.00% | 0.00% | → |
+| Susan Raju | 0.00% | 0.00% | → |
+| Sally Sampath | 0.00% | 0.00% | → |
+| Saramma Thomas | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+*No tracked investors from your watchlist found in this shareholding data.*

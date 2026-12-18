@@ -1,0 +1,53 @@
+{
+  "quarters": [
+    "Q4 FY25",
+    "Q4 FY24",
+    "Q4 FY23",
+    "Q4 FY22"
+  ],
+  "metrics": {
+    "Aggregate Production Volume (Yearly) MT": {
+      "Q4 FY25": "33,014 MT",
+      "Q4 FY24": "27,891 MT",
+      "Q4 FY23": null,
+      "Q4 FY22": null
+    },
+    "Biax Division (Dielectric Film) Installed Capacity MTPA": {
+      "Q4 FY25": null,
+      "Q4 FY24": null,
+      "Q4 FY23": null,
+      "Q4 FY22": "4,000 tons per annum"
+    },
+    "Biax Division Capacity Utilization %": {
+      "Q4 FY25": "near full capacity",
+      "Q4 FY24": "almost full capacity",
+      "Q4 FY23": "near full capacity utilization",
+      "Q4 FY22": null
+    },
+    "Coex Division (Sheets) Installed Capacity MTPA": {
+      "Q4 FY25": null,
+      "Q4 FY24": null,
+      "Q4 FY23": null,
+      "Q4 FY22": null
+    },
+    "Domestic Market Share - Dielectric Films %": {
+      "Q4 FY25": ">30%",
+      "Q4 FY24": ">30%",
+      "Q4 FY23": ">30%",
+      "Q4 FY22": "30%–33%"
+    },
+    "Future Capacity Expansion (UAE & Barjora) MTPA": {
+      "Q4 FY25": "capacity to double at Barjora (quantum not specified); new line at Ras Al Khaimah, UAE (MTPA not specified)",
+      "Q4 FY24": null,
+      "Q4 FY23": null,
+      "Q4 FY22": "doubling of existing Barjora capacity planned (exact MTPA not specified)"
+    },
+    "Total Workforce Size Personnel": {
+      "Q4 FY25": null,
+      "Q4 FY24": null,
+      "Q4 FY23": null,
+      "Q4 FY22": null
+    }
+  },
+  "extraction_notes": "Most operational metrics such as production volume and market share are disclosed annually in Q4 calls. Installed capacities for Biax division are explicitly stated only in FY22 materials (4,000 TPA). Capacity utilization is described qualitatively (near/almost full) rather than numerically. Coex division installed capacity, exact future expansion MTPA, and total workforce size are not explicitly disclosed in the provided transcripts or presentations."
+}

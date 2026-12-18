@@ -1,0 +1,95 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25",
+    "Q2 FY25",
+    "Q1 FY25"
+  ],
+  "metrics": {
+    "Consolidated Gold Holdings Tonnes": {
+      "Q3 FY26": "58.96 tonnes",
+      "Q2 FY26": "57.16 tonnes",
+      "Q1 FY26": "56.94 tonnes",
+      "Q4 FY25": "56.36 tonnes",
+      "Q3 FY25": "57.33 tonnes",
+      "Q2 FY25": "59.70 tonnes",
+      "Q1 FY25": "59.59 tonnes"
+    },
+    "Microfinance Number of Borrowers (Asirvad) Lakh": {
+      "Q3 FY26": "14.42 lakh",
+      "Q2 FY26": "16.40 lakh",
+      "Q1 FY26": "19.61 lakh",
+      "Q4 FY25": "24.9 lakh",
+      "Q3 FY25": "30.26 lakh",
+      "Q2 FY25": "38.38 lakh",
+      "Q1 FY25": "33.85 lakh"
+    },
+    "Microfinance Number of Branches (Asirvad) Nos": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Consolidated Employee Strength Nos": {
+      "Q3 FY26": "40,000+ employees",
+      "Q2 FY26": "45,000+ employees",
+      "Q1 FY26": "50,000+ employees",
+      "Q4 FY25": "50,000+ employees",
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Gold Loan AUM Per Branch Rs Cr": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Gold Loan Customer Base Lakh": {
+      "Q3 FY26": "26.28 lakh",
+      "Q2 FY26": "26.06 lakh",
+      "Q1 FY26": "25.90 lakh",
+      "Q4 FY25": "25.8 lakh",
+      "Q3 FY25": "25.99 lakh",
+      "Q2 FY25": "26.55 lakh",
+      "Q1 FY25": "26.00 lakh"
+    },
+    "Number of Gold Loan Branches Nos": {
+      "Q3 FY26": "4,044 branches",
+      "Q2 FY26": "4,044 branches",
+      "Q1 FY26": "4,044 branches",
+      "Q4 FY25": "4,044 branches",
+      "Q3 FY25": "4,044 branches",
+      "Q2 FY25": "4,044 branches",
+      "Q1 FY25": "4,044 branches"
+    },
+    "Average Gold Loan Ticket Size Rs '000": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Share of Online Gold Loan (OGL) in Total Gold AUM %": {
+      "Q3 FY26": "82%",
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "82%",
+      "Q3 FY25": null,
+      "Q2 FY25": "74%",
+      "Q1 FY25": "70%"
+    }
+  },
+  "extraction_notes": "Gold tonnage, customer base, and OGL share were consistently disclosed in investor presentations. Several operational metrics such as AUM per branch, average ticket size, and Asirvad branch count were not explicitly stated in any transcript or presentation and are marked null. Employee strength figures are approximate as disclosed using '+' notation."
+}

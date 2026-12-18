@@ -1,0 +1,65 @@
+# Shareholding Pattern — Rashi Peripherals Ltd (RPTECH)
+*Fetched: 31 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 63.41% | 63.41% | 63.41% | 63.41% | 63.61% | 63.65% | 63.80% | 63.98% | 64.01% |
+| FIIs+ | 1.63% | 1.39% | 0.90% | 1.67% | 1.11% | 1.05% | 1.39% | 0.66% | 0.78% |
+| DIIs+ | 14.41% | 16.18% | 15.28% | 16.09% | 16.36% | 16.39% | 17.84% | 18.45% | 17.45% |
+| Public+ | 20.55% | 19.03% | 20.41% | 18.83% | 18.93% | 18.92% | 16.98% | 16.91% | 17.76% |
+| No. of Shareholders | 64,015 | 55,358 | 52,704 | 51,814 | 52,289 | 51,874 | 49,866 | 47,002 | 43,946 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 64.01%
+- **FIIs+**: 0.78%
+- **DIIs+**: 17.45%
+- **Public+**: 17.76%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Bandhan Small Cap Fund | 7.47% | 7.58% | ⬆ |
+| Volrado Venture Partners Fund - III - Volrado Venture Partners Fund III - Beta | 6.10% | 6.10% | → |
+| New Mark Capital AIF LLP | 1.50% | 1.50% | → |
+| ICICI Prudential Technology Fund | 1.34% | —% | — |
+| Whiteoak Capital Multi Cap Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Madhuri Madhusudan Kela | 2.44% | 2.44% | → |
+| L7 Securities Private Limited | —% | 1.24% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| MKC Family Trust (Richa Vohra, Rashi Choudhary) | 11.22% | 11.22% | → |
+| Meena K Choudhary | 9.77% | 9.77% | → |
+| Krishna Kumar Choudhary (HUF) | 8.76% | 8.76% | → |
+| Kapal Suresh Pansari | 6.21% | 6.21% | → |
+| Chaman Suresh Pansari | 6.21% | 6.21% | → |
+| Manju Suresh Pansari | 5.67% | 5.67% | → |
+| Suresh Mahavirprasad Pansari | 5.67% | 5.67% | → |
+| Suresh M Pansari (HUF) | 2.51% | 2.51% | → |
+| Priyanka Kapal Pansari | 0.17% | 0.17% | → |
+| Gazal Chaman Pansari | 0.09% | 0.09% | → |
+| Rashi Krishnakumar Choudhary | 0.02% | 0.02% | → |
+| Keshav Choudhary | 0.00% | 0.00% | → |
+| Krishnakumar Agarwal | 0.00% | 0.00% | → |
+| Asha Bansal | 0.00% | 0.00% | → |
+| Ravindra Kumar Choudhary | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Madhuri Madhusudan Kela** — latest: 2.44  prev: 2.44  trend: STABLE
+- ? **L7 Securities Private Limited** — latest: 1.24  prev:   trend: UNKNOWN

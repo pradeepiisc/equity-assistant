@@ -1,0 +1,62 @@
+# Shareholding Pattern — Siyaram Silk Mills Ltd (SIYARAM)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Dec 2023, Mar 2024, Sep 2024, Dec 2024, Mar 2025, Sep 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Dec 2023 | Mar 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Sep 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|
+| Promoters+ | 70.55% | 70.82% | 70.87% | 61.13% | 61.17% | 58.84% | 51.12% |
+| FIIs+ | 4.39% | 1.20% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% |
+| DIIs+ | 6.34% | 2.21% | 1.68% | 2.21% | 1.76% | 0.83% | 0.06% |
+| Public+ | 18.73% | 25.78% | 27.46% | 36.65% | 37.08% | 40.33% | 48.83% |
+| No. of Shareholders | 836 | 919 | 1,227 | 1,309 | 1,381 | 1,633 | 2,037 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 51.12%
+- **FIIs+**: 0.00%
+- **DIIs+**: 0.06%
+- **Public+**: 48.83%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Nav Capital Vcc - Nav Capital Emerging Star Fund | —% | —% | — |
+| Lc Radiance Fund Vcc | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| India-Ahead Venture Fund | —% | —% | — |
+| Rajasthan Global Securities  Private Limited | —% | —% | — |
+| Hem Finlease Private Limited 
+.-Prop | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Mukul Mahavir Agrawal | 10.10% | 9.64% | ⬇ |
+| Value Prolific Consulting Services Pvt Ltd | 1.01% | 1.01% | → |
+| Chhattisgarh Investments  Limited | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Dwarkadhish Venture Private Limited | 55.04% | 46.90% | ⬇ |
+| Ramgopal Ochhavlal Maheshwari | 2.38% | 2.71% | ⬆ |
+| Bhavesh Ramgopal Maheshwari | 0.96% | 1.03% | ⬆ |
+| Madhuben Ramgopal Maheshwari | 0.18% | 0.21% | ⬆ |
+| Megha Bhavesh Maheshwari | 0.18% | 0.18% | → |
+| Maheshwari Ramgopal Ochha Vlal . | 0.05% | 0.05% | → |
+| Siyaram Metals Pvt Ltd | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- ⬇ **Mukul Mahavir Agrawal** — latest: 9.64  prev: 10.10  trend: DECREASING

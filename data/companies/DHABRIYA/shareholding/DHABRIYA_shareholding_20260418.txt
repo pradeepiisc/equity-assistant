@@ -1,0 +1,59 @@
+# Shareholding Pattern — Dhabriya Polywood Ltd (DHABRIYA)
+*Fetched: 18 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2023, Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 74.22% | 74.22% | 67.75% | 67.75% | 67.75% | 67.75% | 67.75% | 67.75% | 67.75% | 67.75% | 67.75% | 67.75% |
+| FIIs+ | 1.53% | 1.53% | 0.00% | 0.00% | 0.05% | 0.00% | 0.00% | 0.00% | 1.47% | 1.51% | 1.51% | 1.51% |
+| DIIs+ | 0.00% | 0.00% | 0.53% | 0.63% | 0.63% | 0.52% | 0.00% | 0.00% | 0.37% | 0.37% | 0.37% | 0.37% |
+| Public+ | 24.25% | 24.25% | 31.71% | 31.62% | 31.57% | 31.71% | 32.24% | 32.24% | 30.40% | 30.37% | 30.38% | 30.37% |
+| No. of Shareholders | 1,459 | 1,578 | 2,713 | 4,235 | 4,733 | 5,574 | 7,385 | 7,770 | 7,353 | 7,486 | 7,547 | 7,417 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 67.75%
+- **FIIs+**: 1.51%
+- **DIIs+**: 0.37%
+- **Public+**: 30.37%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Meru Investment Fund Pcc-Cell 1 | 1.51% | 1.51% | → |
+| Maven India Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Ashish Kacholia | 5.79% | 5.79% | → |
+| Gaurav Jain | 1.24% | 1.24% | → |
+| Prateek Jain | 1.02% | 1.02% | → |
+| Mukul Mahavir Agrawal | —% | —% | — |
+| Mahalaxmi Brokerage India Private Limited | —% | —% | — |
+| Mukul Mahavir Agrawal - Firm | —% | —% | — |
+| Hem Securities Limited | —% | —% | — |
+| Hem Chand Jain | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Digvijay Dhabriya | 59.98% | 59.98% | → |
+| Anita Dhabriya | 4.34% | 4.34% | → |
+| Digvijay Dhabriya Huf | 3.05% | 3.05% | → |
+| Sandhya Hiran | 0.30% | 0.30% | → |
+| Usha Jain | 0.08% | 0.08% | → |
+
+## Tracked Investor Alerts
+
+- → **Ashish Kacholia** — latest: 5.79  prev: 5.79  trend: STABLE
+- ? **Mukul Mahavir Agrawal** — latest:   prev:   trend: UNKNOWN
+- ? **Mukul Mahavir Agrawal - Firm** — latest:   prev:   trend: UNKNOWN

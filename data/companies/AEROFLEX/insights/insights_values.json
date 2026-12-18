@@ -1,0 +1,75 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "FY25"
+  ],
+  "metrics": {
+    "Export Presence (Number of Countries)": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "FY25": null
+    },
+    "Capacity Utilization - SS Flexible Hoses": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "FY25": "75%"
+    },
+    "Installed Capacity - SS Flexible Hoses": {
+      "Q3 FY26": "17.5 million meters p.a.",
+      "Q2 FY26": "16.5 million meters p.a.",
+      "Q1 FY26": "16.5 million meters p.a.",
+      "Q4 FY25": "16.5 million meters p.a.",
+      "FY25": "16.5 million meters p.a."
+    },
+    "Actual Production - SS Flexible Hoses": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "FY25": null
+    },
+    "Total Number of SKUs": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": "40+ SKUs",
+      "Q4 FY25": null,
+      "FY25": null
+    },
+    "Metal Bellows Capacity": {
+      "Q3 FY26": "300,000 pieces p.a.",
+      "Q2 FY26": "300,000 pieces p.a.",
+      "Q1 FY26": "300,000 pieces p.a.",
+      "Q4 FY25": "120,000 pieces p.a. (Phase 1)",
+      "FY25": "120,000 pieces p.a."
+    },
+    "Number of Assembly Stations": {
+      "Q3 FY26": "46 units",
+      "Q2 FY26": "40 units",
+      "Q1 FY26": "40 units",
+      "Q4 FY25": "40 units",
+      "FY25": "40 units"
+    },
+    "Export Revenue Contribution": {
+      "Q3 FY26": null,
+      "Q2 FY26": "73%",
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "FY25": null
+    },
+    "Revenue Mix - Assemblies & Others": {
+      "Q3 FY26": "54%",
+      "Q2 FY26": "53%",
+      "Q1 FY26": "50%+",
+      "Q4 FY25": "50%+",
+      "FY25": "50%+"
+    }
+  },
+  "extraction_notes": "Several requested metrics such as export presence by country count, actual production volumes, and SKU counts (except Q1 FY26) were not explicitly disclosed in the transcripts or presentations. Installed capacity and assembly station data are well covered, but some figures (e.g., metal bellows capacity) reflect planned or phased capacities rather than utilization."
+}

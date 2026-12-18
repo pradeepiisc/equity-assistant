@@ -1,0 +1,16 @@
+# Screener Insights — CARYSIL
+**Company:** Carysil Ltd
+**Source:** https://www.screener.in/company/CARYSIL/
+**Fetched:** 20260531
+**Total insights:** 7
+
+## General
+- ℹ️ Number of Dealers in India Units  [values require Screener login]
+- ℹ️ Installed Capacity - Quartz Sinks Units p.a.  [values require Screener login]
+- ℹ️ Number of Distributors in India Units  [values require Screener login]
+- ℹ️ Installed Capacity - Stainless Steel Sinks Units p.a.  [values require Screener login]
+- ℹ️ Quartz Sink Capacity Utilization %  [values require Screener login]
+
+## Revenue
+- ℹ️ Quartz Sink Sales Volume Units  [values require Screener login]
+- ℹ️ Stainless Steel Sink Sales Volume Units  [values require Screener login]

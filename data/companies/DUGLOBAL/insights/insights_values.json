@@ -1,0 +1,41 @@
+{
+  "quarters": [
+    "Q2 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Total Employees Number": {
+      "Q2 FY26": null,
+      "Q4 FY25": null
+    },
+    "x.xx": {
+      "Q2 FY26": null,
+      "Q4 FY25": null
+    },
+    "xx,xxx": {
+      "Q2 FY26": null,
+      "Q4 FY25": null
+    },
+    "Number of Locations (Visa Centers) Number": {
+      "Q2 FY26": null,
+      "Q4 FY25": null
+    },
+    "Group Employee Count Number": {
+      "Q2 FY26": null,
+      "Q4 FY25": null
+    },
+    "Cumulative Visa Applications Processed": {
+      "Q2 FY26": null,
+      "Q4 FY25": null
+    },
+    "DuVerify Applications Processed Number": {
+      "Q2 FY26": null,
+      "Q4 FY25": null
+    },
+    "Number of Countries of Operation Number": {
+      "Q2 FY26": null,
+      "Q4 FY25": null
+    }
+  },
+  "extraction_notes": "Across the H1 FY26 (half-year ended 30 Sept 2025, mapped to Q2 FY26) and FY25 (year ended 31 Mar 2025, mapped to Q4 FY25) investor presentations, no explicit numeric disclosures were provided for employee counts, visa center locations, cumulative visa applications, DuVerify application volumes, or number of countries of operation. Workforce growth was described qualitatively (e.g., 'increased manpower by over 50% YoY') without base figures, so values are recorded as null per instructions."
+}

@@ -1,0 +1,45 @@
+{
+  "quarters": [
+    "H1 FY26 (Sep 2025)",
+    "H1 FY25 (Sep 2024)",
+    "FY25 (Mar 2025)"
+  ],
+  "metrics": {
+    "Electric Vehicles (EV) in Fleet Number": {
+      "H1 FY26 (Sep 2025)": "30+ electric vehicles",
+      "H1 FY25 (Sep 2024)": null,
+      "FY25 (Mar 2025)": "30+ electric vehicles"
+    },
+    "Fleet Size (Total Vehicles) Number": {
+      "H1 FY26 (Sep 2025)": "2,700+ vehicles",
+      "H1 FY25 (Sep 2024)": "2,700+ vehicles",
+      "FY25 (Mar 2025)": "2,700+ vehicles"
+    },
+    "Major Cities Served Number": {
+      "H1 FY26 (Sep 2025)": "10+ major cities",
+      "H1 FY25 (Sep 2024)": "8 cities",
+      "FY25 (Mar 2025)": "10+ major cities"
+    },
+    "Number of Drivers Number": {
+      "H1 FY26 (Sep 2025)": "3,500+ drivers",
+      "H1 FY25 (Sep 2024)": "3,500+ drivers",
+      "FY25 (Mar 2025)": "3,500+ drivers"
+    },
+    "Number of Vendors Number": {
+      "H1 FY26 (Sep 2025)": "1,500+ vendors",
+      "H1 FY25 (Sep 2024)": "1,500+ vendors",
+      "FY25 (Mar 2025)": "1,500+ vendors"
+    },
+    "Owned Vehicles Number": {
+      "H1 FY26 (Sep 2025)": "100 owned vehicles",
+      "H1 FY25 (Sep 2024)": "100 owned vehicles",
+      "FY25 (Mar 2025)": "100 owned vehicles"
+    },
+    "Number of Operational Locations Number": {
+      "H1 FY26 (Sep 2025)": "42+ operational locations",
+      "H1 FY25 (Sep 2024)": "42+ operational locations",
+      "FY25 (Mar 2025)": "42+ operational locations"
+    }
+  },
+  "extraction_notes": "Operational metrics are primarily disclosed in investor presentations (May 2024, Nov 2024, Jun 2025) rather than earnings call dialogue. Most figures are company-wide snapshots and repeated across periods; quarter-specific changes are not explicitly quantified. EV fleet count is only explicitly stated as '30+ electric fleet' in FY25/H2 FY25 investor presentation."
+}

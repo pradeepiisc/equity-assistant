@@ -1,0 +1,26 @@
+{
+  "quarters": [
+    "Q3 FY26"
+  ],
+  "metrics": {
+    "Aerospace Capacity Utilization (India) %": {
+      "Q3 FY26": null
+    },
+    "Consolidated Annual Installed Capacity (Annualized) Million Hours": {
+      "Q3 FY26": "3.96 million hours"
+    },
+    "Consumer Capacity Utilization (India) %": {
+      "Q3 FY26": null
+    },
+    "Workforce - Total Headcount Count": {
+      "Q3 FY26": "2,968 employees"
+    },
+    "Aerospace Portfolio Size (Number of SKUs) Count": {
+      "Q3 FY26": "5,221 SKUs"
+    },
+    "Export Revenue Mix %": {
+      "Q3 FY26": null
+    }
+  },
+  "extraction_notes": "Only Q3 FY26 data is available across the provided transcripts and investor presentations. Installed capacity (3.96 Mn hours), workforce (2,968), and aerospace portfolio size (5,221 SKUs) are explicitly disclosed in the Q3 FY26 investor presentation snapshot. No explicit disclosures were found for aerospace or consumer capacity utilization percentages or export revenue mix in the provided materials."
+}

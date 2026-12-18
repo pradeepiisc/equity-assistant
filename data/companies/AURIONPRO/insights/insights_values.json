@@ -1,0 +1,68 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25"
+  ],
+  "metrics": {
+    "Employee Count Number": {
+      "Q3 FY26": "3,000+ employees",
+      "Q2 FY26": "3,000+ employees",
+      "Q1 FY26": "3,000+ employees",
+      "Q4 FY25": "3,000+ employees",
+      "Q3 FY25": "null"
+    },
+    "xxx.xx": {
+      "Q3 FY26": "null",
+      "Q2 FY26": "null",
+      "Q1 FY26": "null",
+      "Q4 FY25": "null",
+      "Q3 FY25": "null"
+    },
+    "Number of Clients Number": {
+      "Q3 FY26": "350+ clients",
+      "Q2 FY26": "350+ clients",
+      "Q1 FY26": "350+ clients",
+      "Q4 FY25": "350+ clients",
+      "Q3 FY25": "null"
+    },
+    "Sale of Equipment & Product Licenses INR Cr": {
+      "Q3 FY26": "151 INR Cr",
+      "Q2 FY26": "168 INR Cr",
+      "Q1 FY26": "84 INR Cr",
+      "Q4 FY25": "81 INR Cr",
+      "Q3 FY25": "null"
+    },
+    "Sale of Software Service INR Cr": {
+      "Q3 FY26": "255 INR Cr",
+      "Q2 FY26": "372 INR Cr",
+      "Q1 FY26": "253 INR Cr",
+      "Q4 FY25": "181 INR Cr",
+      "Q3 FY25": "null"
+    },
+    "Geographic Presence (Countries) Number": {
+      "Q3 FY26": "30+ countries",
+      "Q2 FY26": "30+ countries",
+      "Q1 FY26": "27+ countries",
+      "Q4 FY25": "null",
+      "Q3 FY25": "null"
+    },
+    "New Clients Added Number": {
+      "Q3 FY26": "23 new clients",
+      "Q2 FY26": "19 new clients",
+      "Q1 FY26": "16 new clients",
+      "Q4 FY25": "42 new clients",
+      "Q3 FY25": "null"
+    },
+    "Order Book INR Cr": {
+      "Q3 FY26": "1,700+ INR Cr",
+      "Q2 FY26": "1,500+ INR Cr",
+      "Q1 FY26": "1,460+ INR Cr",
+      "Q4 FY25": "1,400+ INR Cr",
+      "Q3 FY25": "660 INR Cr"
+    }
+  },
+  "extraction_notes": "Employee count, client count, and geographic presence are generally provided as company-wide snapshot figures rather than quarter-specific changes. The metric 'xxx.xx' was not explicitly defined or mentioned in any transcript or presentation and is therefore null across all quarters. Sales of software services and equipment/licenses were extracted from investor presentation 'Key Statistics' tables. Order book values vary by presentation and reflect stated minimums (e.g., '1,700+')."
+}

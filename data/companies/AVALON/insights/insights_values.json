@@ -1,0 +1,59 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Order Book INR Cr": {
+      "Q3 FY26": "INR 2,016 Cr",
+      "Q2 FY26": "INR 1,863 Cr",
+      "Q1 FY26": "INR 1,790 Cr",
+      "Q4 FY25": "INR 1,761 Cr"
+    },
+    "xxx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Number of Manufacturing Units Number": {
+      "Q3 FY26": "15 units",
+      "Q2 FY26": "15 units",
+      "Q1 FY26": "15 units",
+      "Q4 FY25": "14 units"
+    },
+    "Asset Turnover x": {
+      "Q3 FY26": "9.5x",
+      "Q2 FY26": "8.7x",
+      "Q1 FY26": "8.0x",
+      "Q4 FY25": "7.5x"
+    },
+    "Box-build Revenue Contribution %": {
+      "Q3 FY26": "53%",
+      "Q2 FY26": "53%",
+      "Q1 FY26": "56%",
+      "Q4 FY25": "49%"
+    },
+    "Revenue from India Market Customers %": {
+      "Q3 FY26": "38%",
+      "Q2 FY26": "39%",
+      "Q1 FY26": "40%",
+      "Q4 FY25": "43%"
+    },
+    "Revenue from US Market Customers %": {
+      "Q3 FY26": "62%",
+      "Q2 FY26": "61%",
+      "Q1 FY26": "60%",
+      "Q4 FY25": "57%"
+    },
+    "Net Working Capital Days Days": {
+      "Q3 FY26": "118 days",
+      "Q2 FY26": "131 days",
+      "Q1 FY26": "142 days",
+      "Q4 FY25": "124 days"
+    }
+  },
+  "extraction_notes": "Metrics were extracted from management commentary and investor presentation highlights for each quarter. Manufacturing unit count is taken from 'At a Glance' slides and assumed unchanged within the stated quarter. The metric 'xxx.xx' was not referenced in any transcript or presentation and is therefore null across all quarters."
+}

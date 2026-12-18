@@ -1,0 +1,62 @@
+# Shareholding Pattern — WPIL Ltd (WPIL)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 70.79% | 70.79% | 70.79% | 70.79% | 70.79% | 70.79% | 70.79% | 70.79% | 70.79% | 70.79% | 70.79% | 70.79% |
+| FIIs+ | 5.81% | 5.89% | 5.85% | 5.82% | 5.81% | 5.68% | 5.67% | 5.57% | 5.54% | 5.60% | 5.61% | 5.62% |
+| DIIs+ | 2.84% | 2.70% | 2.68% | 2.62% | 2.62% | 2.61% | 2.58% | 2.56% | 2.56% | 2.56% | 2.57% | 2.59% |
+| Public+ | 20.56% | 20.62% | 20.67% | 20.77% | 20.78% | 20.92% | 20.96% | 21.08% | 21.11% | 21.05% | 21.01% | 20.99% |
+| No. of Shareholders | 10,606 | 11,518 | 11,808 | 12,803 | 14,197 | 23,846 | 26,236 | 28,852 | 27,889 | 26,989 | 26,143 | 25,524 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 70.79%
+- **FIIs+**: 5.62%
+- **DIIs+**: 2.59%
+- **Public+**: 20.99%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Massachusetts Ins. Of Technology | 4.96% | 5.06% | ⬆ |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Kotak Infrastructure & Economic | 2.43% | 2.43% | → |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Jhilik Promoters & Fincon (P) Ltd | 2.19% | 2.19% | → |
+| Mukul Mahavir Agarwal | 1.54% | 1.54% | → |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Hindusthan Udyog Limited | 41.33% | 41.33% | → |
+| Asutosh Enterprises | 19.77% | 19.77% | → |
+| HSM Investments Limited | —% | 6.55% | — |
+| Prakash Agarwal | 1.96% | 1.96% | → |
+| Premlata Agarwal | 0.35% | 0.35% | → |
+| Ritu Agarwal | 0.22% | 0.22% | → |
+| Rohan Agarwal | 0.20% | 0.20% | → |
+| Aanya Agarwal | 0.20% | 0.20% | → |
+| Vishwanath Agarwal | 0.10% | 0.10% | → |
+| V N Enterprises Limited | 6.55% | —% | — |
+| Aanya Aharwal | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- → **Massachusetts Ins. Of Technology** — latest: 5.06  prev: 4.96  trend: STABLE
+- → **Mukul Mahavir Agarwal** — latest: 1.54  prev: 1.54  trend: STABLE

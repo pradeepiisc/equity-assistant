@@ -1,0 +1,19 @@
+# Insights Values — Biocon Ltd (BIOCON)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: R&D % of revenue (excluding Syngene) is consistently disclosed each quarter and used for both R&D metrics due to identical wording. Several operational metrics (API capacity, OSD capacity, patient reach, annual approvals count, total launches) are referenced qualitatively but not quantified in the provided transcripts or presentations, hence marked null. Market share data for Ogivri and Fulphila in the US is explicitly disclosed only in Q4 FY25._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 |
+|--------||---------||---------||---------||---------|
+| R&D Spend (Ex-Syngene) % of Revenue | 8% | 7% | 7% | 7% |
+| R&D Expenditure (Percentage of Turnover) % | 8% | 7% | 7% | 7% |
+| x.xx | — | — | — | — |
+| Regulatory Approvals Received (Annual) Number | — | — | — | — |
+| Global Presence (Countries) Countries | 120+ countries | 120+ countries | 120+ countries | 120 countries |
+| API Manufacturing Capacity Metric Tons | — | — | — | — |
+| Market Share - Ogivri (bTrastuzumab) US % | — | — | — | 26% |
+| Oral Solid Dosage (OSD) Capacity Million Units | — | — | — | — |
+| Total Product Launches (Annual) Number | — | — | — | — |
+| Patient Reach Million | — | — | — | — |
+| Market Share - Fulphila (bPegfilgrastim) US % | — | — | — | 30% |

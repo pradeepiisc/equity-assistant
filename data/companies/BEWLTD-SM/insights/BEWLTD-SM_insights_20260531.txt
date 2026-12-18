@@ -1,0 +1,21 @@
+# Screener Insights — BEWLTD-SM
+**Company:** BEW Engineering Ltd
+**Source:** https://www.screener.in/company/BEWLTD/
+**Fetched:** 20260531
+**Total insights:** 10
+
+## General
+- ℹ️ Number of Machine Units Sold Units  [values require Screener login]
+- ℹ️ Market Share in Agitated Nutsche Filter Dryer (ANFD) Segment %  [values require Screener login]
+- ℹ️ Production Cycle / Lead Time Months  [values require Screener login]
+
+## Order Book
+- ℹ️ Order Book Value INR Crore  [values require Screener login]
+
+## Revenue
+- ℹ️ Export Revenue Contribution %  [values require Screener login]
+- ℹ️ Revenue Contribution from Dryers (Product-wise) %  [values require Screener login]
+- ℹ️ Revenue Contribution from Filters (Product-wise) %  [values require Screener login]
+- ℹ️ Revenue Contribution from Pharma & API Industry %  [values require Screener login]
+- ℹ️ Revenue Contribution from Specialty Chemicals Industry %  [values require Screener login]
+- ℹ️ Export Revenue Contribution INR Crore  [values require Screener login]

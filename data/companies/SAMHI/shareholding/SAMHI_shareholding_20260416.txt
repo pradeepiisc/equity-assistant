@@ -1,0 +1,78 @@
+# Shareholding Pattern — Samhi Hotels Ltd (SAMHI)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| FIIs+ | 64.64% | 64.42% | 69.48% | 63.40% | 58.38% | 54.76% | 51.94% | 47.47% | 45.87% | 44.14% |
+| DIIs+ | 22.44% | 21.43% | 16.60% | 17.81% | 19.67% | 18.56% | 13.97% | 15.06% | 16.48% | 18.07% |
+| Public+ | 12.93% | 14.16% | 13.92% | 18.80% | 21.95% | 26.69% | 34.10% | 37.49% | 37.66% | 37.81% |
+| No. of Shareholders | 34,619 | 35,416 | 44,601 | 60,390 | 66,705 | 79,725 | 88,892 | 93,568 | 94,278 | 90,845 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: —
+- **FIIs+**: 44.14%
+- **DIIs+**: 18.07%
+- **Public+**: 37.81%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Acic Mauritius 1 | 14.98% | 14.98% | → |
+| Government Of Singapore | 7.29% | 7.29% | → |
+| Steinberg India Emerging Opportunities Fund Limited | 3.01% | 3.01% | → |
+| Abu Dhabi Investment Authority - Monsoon | 2.67% | 2.67% | → |
+| Acic Mauritius 2 | 1.95% | 1.95% | → |
+| Flc Investco, Llc | —% | 1.55% | — |
+| Tt Emerging Markets Unconstrained Fund | 1.91% | 1.26% | ⬇ |
+| Goldman Sachs Investments Holdings (Asia) Limited | —% | —% | — |
+| Blue Chandra Pte. Ltd. | —% | —% | — |
+| Gti Capital Alpha Pvt Ltd | —% | —% | — |
+| Bofa Securities Europe Sa - Odi | —% | —% | — |
+| Al Mehwar Commercial Investments L.L.C. - (Treefis) | —% | —% | — |
+| Bnp Paribas Financial Markets - Odi | —% | —% | — |
+| Hsbc Global Investment Funds - Asia Ex Japan Equit | —% | —% | — |
+| Morgan Stanley Asia (Singapore) Pte. - Odi | —% | —% | — |
+| Lion Global Asia Pacific Fund | —% | —% | — |
+| Tt Em Unconstrained Opportunities Fund Limited | —% | —% | — |
+| Timf Holdings | —% | —% | — |
+| Great Eastern Life-Singapore Life Insurance Fund-P | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Tata Mutual Fund - Tata Small Cap Fund | 5.38% | 5.38% | → |
+| Aditya Birla Sun Life Trustee Private Limited A/C | 3.44% | 3.44% | → |
+| Sbi Infrastructure Fund | 1.12% | 2.26% | ⬆ |
+| Persistence Capital Fund I | 1.30% | 1.46% | ⬆ |
+| Mahindra Manulife Multi Cap Fund | 1.36% | 1.36% | → |
+| Sbi Consumption Opportunities Fund | —% | —% | — |
+| Sbi Multicap Fund | —% | —% | — |
+| Sarvara Investment Fund I | —% | —% | — |
+| Icici Prudential Exports And Services Fund | —% | —% | — |
+| Icici Prudential Value Discovery Fund | —% | —% | — |
+| Jm Financial Mutual Fund - Jm Small Cap Fund | —% | —% | — |
+| Jm Financial Mutual Fund - Jm Flexicap Fund | —% | —% | — |
+| Nuvama Private Investments Trust - Nuvama  Crossov | —% | —% | — |
+| Icici Prudential Equity & Debt Fund | —% | —% | — |
+| Nuvama Private Investments Trust - Nuvama Crossove | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Ajay Kumar Aggarwal | 1.11% | 1.11% | → |
+| Ashish Jakhanwala | 1.03% | 1.03% | → |
+| Madhuri Madhusudan Kela | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- → **Ajay Kumar Aggarwal** — latest: 1.11%  prev: 1.11%  trend: STABLE

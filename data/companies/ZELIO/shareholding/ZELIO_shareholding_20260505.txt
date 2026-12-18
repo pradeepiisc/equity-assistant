@@ -1,0 +1,61 @@
+# Shareholding Pattern — Zelio E-mobility Ltd (ZELIO)
+*Fetched: 05 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Sep 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Sep 2025 | Mar 2026 |
+|---|---|---|
+| Promoters+ | 72.77% | 72.77% |
+| FIIs+ | 3.42% | 0.09% |
+| DIIs+ | 10.89% | 2.13% |
+| Public+ | 12.92% | 25.01% |
+| No. of Shareholders | 1,052 | 816 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 72.77%
+- **FIIs+**: 0.09%
+- **DIIs+**: 2.13%
+- **Public+**: 25.01%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| India Max Investment Fund Limited | 2.34% | —% | — |
+| Beacon Stone Capital Vcc - Beacon Stone I | 1.08% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Sanshi Fund-I | 2.61% | 1.89% | ⬇ |
+| Rajasthan Global Securities Private Limited | 3.57% | —% | — |
+| Finavenue Capital Trust - Finavenue Growth Fund | 1.22% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Mukul Mahavir Agrawal | 2.00% | 7.25% | ⬆ |
+| Motilal Oswal Financial  Services Limited - Proprietary Account | —% | 1.65% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Deepak Arya | 24.25% | 24.25% | → |
+| Niraj Arya | 24.25% | 24.25% | → |
+| Kunal Arya | 24.25% | 24.25% | → |
+| Saroj Arya | 0.00% | 0.00% | → |
+| Priyanka Arya | 0.00% | 0.00% | → |
+| Anchal Aggarwal | 0.00% | 0.00% | → |
+| Arun Lata | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- ⬇ **Sanshi Fund-I** — latest: 1.89  prev: 2.61  trend: DECREASING
+- ⬆ **Mukul Mahavir Agrawal** — latest: 7.25  prev: 2.00  trend: INCREASING

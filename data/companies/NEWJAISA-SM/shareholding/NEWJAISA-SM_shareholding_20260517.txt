@@ -1,0 +1,64 @@
+# Shareholding Pattern — Newjaisa Technologies Ltd (NEWJAISA-SM)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2024, Sep 2024, Mar 2025, Sep 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Mar 2024 | Sep 2024 | Mar 2025 | Sep 2025 | Mar 2026 |
+|---|---|---|---|---|---|
+| Promoters+ | 69.35% | 63.36% | 62.89% | 61.76% | 61.03% |
+| FIIs+ | 1.03% | 0.17% | 0.01% | 0.00% | 0.00% |
+| DIIs+ | 8.44% | 8.88% | 8.35% | 8.02% | 7.95% |
+| Public+ | 21.17% | 27.59% | 28.74% | 30.22% | 31.02% |
+| No. of Shareholders | 795 | 1,099 | 1,099 | 1,087 | 1,015 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 61.03%
+- **FIIs+**: 0.00%
+- **DIIs+**: 7.95%
+- **Public+**: 31.02%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Saint Capital Fund | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Augmenta Value Trust - Scheme 1 | 4.03% | 3.83% | ⬇ |
+| Csim India Opportunities Fund 1 | 2.86% | 2.86% | → |
+| Pegasus Growth Fund 1 | 1.01% | 1.27% | ⬆ |
+| Venture Capital Funds | —% | —% | — |
+| Negen Tech Opportunities Angel Fund | —% | —% | — |
+| Negen Undiscovered Value Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ajay Kumar Aggarwal | 3.13% | 3.12% | → |
+| Rishikesh  Parthasarathi | 1.61% | 3.08% | ⬆ |
+| Vineet Kaul | 2.05% | 1.66% | ⬇ |
+| Bajoria Financial Services Private Limited | —% | —% | — |
+| Deepak Jugalkishore Chokhani | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Vishesh Handa | 59.42% | 59.19% | ⬇ |
+| Mukunda Raghavendra | 2.32% | 1.78% | ⬇ |
+| Vijay Kumar Ramteke | 0.02% | 0.05% | ⬆ |
+| Arun Handa | 0.00% | 0.00% | → |
+| Kiran Handa | 0.00% | 0.00% | → |
+| Ankita Handa | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Ajay Kumar Aggarwal** — latest: 3.12  prev: 3.13  trend: STABLE

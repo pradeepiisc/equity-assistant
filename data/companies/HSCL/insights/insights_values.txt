@@ -1,0 +1,14 @@
+# Insights Values — Himadri Speciality Chemical Ltd (HSCL)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Sales volume and capacity metrics are intermittently disclosed; EBITDA per MT is not explicitly stated in any provided transcript or presentation. For H1 figures, the consolidated half-year volume has been attributed to Q2 FY26 as per presentation context. Older quarters primarily disclose installed capacities rather than quarterly operating data._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 | Q3 FY25 | Q2 FY25 | Q1 FY25 | Q4 FY18 | Q4 FY16 | Q3 FY17 |
+|--------||---------||---------||---------||---------||---------||---------||---------||---------||---------||---------|
+| Total Sales Volume MT | — | 2,73,974 MT (H1 FY26 sales volume) | — | — | — | 1,10,211 MT | — | — | 79,834 MT | 96,337 MT |
+| Carbon Black Capacity MTPA | 250,000 MTPA (total carbon black capacity) | 250,000 MTPA (post expansion) | 250,000 MTPA (post expansion) | 250,000 MTPA (post expansion) | — | — | — | 120,000 MTPA | 120,000 MTPA | 120,000 MTPA |
+| Coal Tar Distillation Capacity MTPA | — | — | — | — | — | — | — | 400,000 MTPA (expanding to 500,000 MTPA) | 400,000 MTPA | 400,000 MTPA |
+| SNF Capacity MTPA | — | — | — | — | — | — | — | 68,000 MTPA | 68,000 MTPA | 68,000 MTPA |
+| EBITDA per MT Rs | — | — | — | — | — | — | — | — | — | — |
+| Speciality Carbon Black Capacity MTPA | 130,000 MTPA | 130,000 MTPA | 130,000 MTPA | 130,000 MTPA (under expansion) | — | — | — | 60,000 MTPA (planned) | — | — |

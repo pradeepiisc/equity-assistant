@@ -1,0 +1,13 @@
+# Insights Values — PVR Inox Ltd (PVRINOX)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Metrics were consistently disclosed in investor presentations and earnings calls from FY24 onward. Earlier pandemic-impacted quarters (FY21–FY22) largely did not report operating KPIs like admissions, ATP, SPH, or occupancy due to cinema shutdowns. Screen count was sometimes mentioned as portfolio context rather than a strict quarter-end KPI; such instances are labeled accordingly._
+
+| Metric | Q2 FY26 | Q2 FY25 | Q2 FY24 | Q2 FY23 | Q2 FY22 | Q2 FY21 | Q1 FY21 | Q2 FY20 |
+|--------||---------||---------||---------||---------||---------||---------||---------||---------|
+| Admissions Millions | 44.5 million | 38.8 million | 48.4 million | — | — | — | — | — |
+| Screen Count Numbers | 1,761 screens | 1,747 screens | 1,702 screens | — | — | 831 screens (total portfolio, reopening context) | — | 800 screens |
+| Average Ticket Price (ATP) INR | INR 262 | INR 257 | INR 276 | — | — | — | — | — |
+| Occupancy Percentage % | 28.7% | — | — | — | — | — | — | — |
+| Spend Per Head (SPH) INR | INR 134 | INR 136 | INR 136 | — | — | — | — | — |

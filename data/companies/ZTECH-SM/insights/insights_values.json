@@ -1,0 +1,70 @@
+{
+  "quarters": [
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Completed Projects (Lifetime - All Verticals) Number": {
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "more than 51 projects"
+    },
+    "xxx.xx": {
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "x,xxx.xx": {
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "x,xxx": {
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Number of Clients Number": {
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "more than 75 clients"
+    },
+    "Ongoing Projects (All Verticals) Number": {
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "48 projects"
+    },
+    "CO2 Emissions Avoided MT CO2e": {
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Reclaimed Waste Transformed to Art Tonnes": {
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Total Wastewater Recycled (Lifetime) Million Gallons": {
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "570 million gallons"
+    },
+    "Number of Creative Parks Developed Number": {
+      "Q2 FY26": "around 18 parks",
+      "Q1 FY26": null,
+      "Q4 FY25": "around 13 parks"
+    },
+    "Total Order Book INR Crores": {
+      "Q2 FY26": "around INR 200 crores",
+      "Q1 FY26": null,
+      "Q4 FY25": "around INR 164 crores"
+    },
+    "Upcoming Creative Parks Pipeline Number": {
+      "Q2 FY26": "35+ parks",
+      "Q1 FY26": null,
+      "Q4 FY25": "26+ parks"
+    }
+  },
+  "extraction_notes": "Only explicitly stated metrics in earnings call transcripts were extracted. Several sustainability metrics (CO2 emissions avoided, reclaimed waste transformed to art) appear in later investor presentations but were not clearly tied to a specific quarterly earnings context, so they are left as null. Q1 FY26 transcripts did not disclose lifetime operational KPIs such as completed projects or order book."
+}

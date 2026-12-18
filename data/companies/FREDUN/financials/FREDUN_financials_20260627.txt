@@ -1,0 +1,87 @@
+## Key Ratios (Current)
+
+Market Cap ₹ 1,483 Cr.
+Current Price ₹ 2,690
+High / Low ₹ 2,699 / 794
+Stock P/E 45.4
+Book Value ₹ 508
+Dividend Yield 0.03 %
+ROCE 21.3 %
+ROE 15.6 %
+Face Value ₹ 10.0
+
+---
+
+## Annual Profit & Loss
+
+| Mar 2025 | Mar 2026
+Sales + | 454 | 635
+Expenses + | 401 | 545
+Operating Profit | 52 | 91
+OPM % | 12% | 14%
+Other Income + | 2 | 4
+Interest | 22 | 39
+Depreciation | 5 | 8
+Profit before tax | 27 | 47
+Tax % | 28% | 31%
+Net Profit + | 20 | 33
+EPS in Rs | 41.81 | 59.60
+Dividend Payout % | 2% | 1%
+
+---
+
+## Quarterly Results
+
+| Sep 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026
+Sales + | 0 | 167 | 120 | 145 | 161 | 213
+Expenses + | 0 | 150 | 103 | 123 | 135 | 184
+Operating Profit | 0 | 17 | 17 | 22 | 26 | 29
+OPM % |  | 10% | 14% | 15% | 16% | 14%
+Other Income + | 0 | 0 | 0 | 0 | 0 | 0
+Interest | 0 | 8 | 7 | 8 | 11 | 14
+Depreciation | 0 | 2 | 1 | 2 | 2 | 3
+Profit before tax | 0 | 7 | 9 | 13 | 14 | 11
+Tax % |  | 17% | 25% | 26% | 25% | 4%
+Net Profit + | 0 | 6 | 7 | 9 | 10 | 11
+EPS in Rs | 0.00 | 12.71 | 14.34 | 19.97 | 19.53 | 19.70
+Raw PDF |  |  |  |  |  |
+
+---
+
+## Balance Sheet
+
+| Mar 2025 | Mar 2026
+Equity Capital | 5 | 5
+Reserves | 137 | 273
+Borrowings + | 167 | 222
+Other Liabilities + | 179 | 142
+Total Liabilities | 487 | 642
+Fixed Assets + | 53 | 118
+CWIP | 0 | 0
+Investments | 2 | 2
+Other Assets + | 433 | 522
+Total Assets | 487 | 642
+
+---
+
+## Cash Flow Statement
+
+| Mar 2025 | Mar 2026
+Cash from Operating Activity + | -17 | 12
+Cash from Investing Activity + | -6 | -74
+Cash from Financing Activity + | 27 | 121
+Net Cash Flow | 4 | 60
+Free Cash Flow | -23 | -62
+CFO/OP | -32% | 13%
+
+---
+
+## Historical Key Ratios
+
+| Mar 2025 | Mar 2026
+Debtor Days | 142 | 53
+Inventory Days | 267 | 219
+Days Payable | 161 | 71
+Cash Conversion Cycle | 248 | 201
+Working Capital Days | 76 | 78
+ROCE % |  | 21%

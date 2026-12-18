@@ -1,0 +1,67 @@
+{
+  "quarters": [
+    "Q3 FY26"
+  ],
+  "metrics": {
+    "Active Projects Number": {
+      "Q3 FY26": "50+ projects"
+    },
+    "xxx.xx": {
+      "Q3 FY26": null
+    },
+    "B2B Division Engineers Number": {
+      "Q3 FY26": "70+ engineers"
+    },
+    "B2G Division Engineers Number": {
+      "Q3 FY26": "300+ engineers"
+    },
+    "Geographical Footprint (Countries) Number": {
+      "Q3 FY26": null
+    },
+    "Geographical Footprint (Indian States) Number": {
+      "Q3 FY26": null
+    },
+    "Number of Clients Number": {
+      "Q3 FY26": null
+    },
+    "Projects Completed Number": {
+      "Q3 FY26": "17+ projects"
+    },
+    "Total Skilled Engineers Number": {
+      "Q3 FY26": null
+    },
+    "Design Experts (EDRC) Number": {
+      "Q3 FY26": "45+ experts"
+    },
+    "Order Book INR Cr": {
+      "Q3 FY26": "₹478 crore"
+    }
+  },
+  "sources": {
+    "Active Projects Number|Q3 FY26": {
+      "file": "E2ERAIL_PPT_Jan2026Transcript.pdf",
+      "excerpt": "Order book of ~₹478 crore across 50+ active projects"
+    },
+    "B2B Division Engineers Number|Q3 FY26": {
+      "file": "E2ERAIL_PPT_Jan2026Transcript.pdf",
+      "excerpt": "B2B … • 70+ highly experienced engineers"
+    },
+    "B2G Division Engineers Number|Q3 FY26": {
+      "file": "E2ERAIL_PPT_Jan2026Transcript.pdf",
+      "excerpt": "B2G … • 300+ highly experienced engineers"
+    },
+    "Projects Completed Number|Q3 FY26": {
+      "file": "E2ERAIL_PPT_Jan2026Transcript.pdf",
+      "excerpt": "• 17+ projects completed in the last 5 years"
+    },
+    "Design Experts (EDRC) Number|Q3 FY26": {
+      "file": "E2ERAIL_PPT_Jan2026Transcript.pdf",
+      "excerpt": "EDRC … • 45+ design experts"
+    },
+    "Order Book INR Cr|Q3 FY26": {
+      "file": "E2ERAIL_PPT_Jan2026Transcript.pdf",
+      "excerpt": "Order book of ~₹478 crore across 50+ active projects"
+    }
+  },
+  "extraction_notes": "Only one source document (Jan 2026 Investor Presentation) was provided, corresponding to Q3 FY26. Metrics such as geographical footprint, total skilled engineers, and number of clients were not explicitly quantified and therefore set to null."
+}

@@ -1,0 +1,61 @@
+# Shareholding Pattern — Fineotex Chemical Ltd (FCL)
+*Fetched: 12 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 65.04% | 65.04% | 65.04% | 65.03% | 64.46% | 62.88% | 62.87% | 62.88% | 62.89% | 62.89% | 62.57% | 62.30% |
+| FIIs+ | 0.75% | 0.72% | 0.82% | 1.45% | 0.92% | 3.28% | 3.36% | 2.84% | 2.51% | 2.35% | 2.53% | 2.92% |
+| DIIs+ | 3.65% | 3.86% | 3.69% | 3.70% | 3.68% | 3.63% | 3.61% | 3.71% | 3.17% | 1.63% | 1.28% | 1.27% |
+| Public+ | 30.56% | 30.39% | 30.46% | 29.83% | 30.93% | 30.20% | 30.17% | 30.58% | 31.44% | 33.13% | 33.62% | 33.50% |
+| No. of Shareholders | 1,13,469 | 1,16,801 | 1,16,067 | 1,22,095 | 1,26,673 | 1,28,268 | 1,29,068 | 1,33,899 | 1,36,842 | 1,46,522 | 1,64,466 | 1,62,276 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 62.30%
+- **FIIs+**: 2.92%
+- **DIIs+**: 1.27%
+- **Public+**: 33.50%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Forbes Emf | 1.78% | 1.68% | ⬇ |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Nippon Life India Trustee Ltd-A/C Nippon India Small Cap Fund | 1.28% | 1.27% | → |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ashish Kacholia | —% | 2.58% | — |
+| Suresh Kumar Agarwal | 1.21% | 1.20% | → |
+| Kacholia | 2.59% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Surendrakumar Deviprasad Tibrewala | 52.51% | 52.28% | ⬇ |
+| Sanjay Tibrewala | 3.41% | 3.40% | ⬇ |
+| Kanaklata Tibrewala | 2.83% | 2.82% | ⬇ |
+| Kamal Chemicals Pvt. Ltd. | 2.55% | 2.54% | → |
+| Proton Biochem Pvt Ltd | 0.89% | 0.88% | → |
+| Surendra Tibrewala | 0.30% | 0.30% | → |
+| Aarti Mitesh Jhunjhunwala | 0.07% | 0.07% | → |
+| Ritu Aditya Gupta | 0.01% | 0.01% | → |
+| Nidhi Sanjay Tibrewala | 0.00% | 0.00% | → |
+| Mitesh Vinod Jhunjhunwala | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- 🆕 **Ashish Kacholia** — latest: 2.58%  prev: 0.00%  trend: NEW

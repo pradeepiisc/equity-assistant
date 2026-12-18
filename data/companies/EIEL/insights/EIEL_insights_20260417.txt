@@ -1,0 +1,17 @@
+# Screener Insights — EIEL
+**Company:** Enviro Infra Engineers Ltd
+**Source:** https://www.screener.in/company/EIEL/
+**Fetched:** 20260417
+**Total insights:** 8
+
+## General
+- ℹ️ Number of Employees Number  [values require Screener login]
+- ℹ️ xxx.xx  [values require Screener login]
+- ℹ️ Bid Conversion Rate %  [values require Screener login]
+- ℹ️ Total Delivered Projects Number  [values require Screener login]
+- ℹ️ Cumulative Capacity Delivered (MLD) MLD  [values require Screener login]
+
+## Order Book
+- ℹ️ Order Book - EPC (Excluding O&M) INR Cr  [values require Screener login]
+- ℹ️ Fresh Order Inflow (YTD) INR Cr  [values require Screener login]
+- ℹ️ Order Book - O&M INR Cr  [values require Screener login]

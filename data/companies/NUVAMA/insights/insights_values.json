@@ -1,0 +1,53 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Asset Services Client Assets (Custody & Clearing) INR Crores": {
+      "Q3 FY26": "₹1,20,302 Cr",
+      "Q2 FY26": "US $ 11,977 Mn (≈ Asset Services – Custody & Clearing Client Assets)",
+      "Q1 FY26": "US $ 14,893 Mn",
+      "Q4 FY25": null
+    },
+    "Number of Affluent and HNI Individuals Million": {
+      "Q3 FY26": "13+ lac (≈1.3 million) affluent and HNIs",
+      "Q2 FY26": "1.3+ million",
+      "Q1 FY26": "~1.3 million",
+      "Q4 FY25": null
+    },
+    "Number of Relationship Managers (RMs) Count": {
+      "Q3 FY26": "~1,300 RMs",
+      "Q2 FY26": "~1,300 RMs",
+      "Q1 FY26": "~1,300 RMs",
+      "Q4 FY25": null
+    },
+    "Asset Management AUM INR Crores": {
+      "Q3 FY26": "₹12,605 Cr",
+      "Q2 FY26": "US $ 1,342 Mn (≈₹11,900–12,000 Cr)",
+      "Q1 FY26": "US $ 1,381 Mn",
+      "Q4 FY25": null
+    },
+    "Number of Offices Count": {
+      "Q3 FY26": "100+ offices",
+      "Q2 FY26": "100+ offices",
+      "Q1 FY26": "100+ offices",
+      "Q4 FY25": null
+    },
+    "Number of Ultra High Networth Families Count": {
+      "Q3 FY26": "4,700+ families",
+      "Q2 FY26": "4,500+ families",
+      "Q1 FY26": "4,400+ families",
+      "Q4 FY25": null
+    },
+    "Wealth Management Client Assets INR Crores": {
+      "Q3 FY26": "₹3,29,047 Cr",
+      "Q2 FY26": "US $ 35,997 Mn",
+      "Q1 FY26": "US $ 37,846 Mn",
+      "Q4 FY25": null
+    }
+  },
+  "extraction_notes": "Metrics were primarily sourced from investor presentations where consolidated business summaries are provided. Several values are reported in USD in presentations; INR values are taken only where explicitly stated. Q4 FY25 transcripts did not explicitly disclose the requested operational metrics."
+}

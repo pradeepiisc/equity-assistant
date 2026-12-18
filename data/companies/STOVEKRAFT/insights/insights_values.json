@@ -1,0 +1,71 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Domestic Distributors Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "xx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Retail Outlets Reach (Domestic)": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Number of Pigeon Exclusive Stores": {
+      "Q3 FY26": "313 stores",
+      "Q2 FY26": "300 stores",
+      "Q1 FY26": "281 stores",
+      "Q4 FY25": "262 stores"
+    },
+    "Installed Manufacturing Capacity": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Bengaluru Facility Capacity Utilization": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Cast Iron Capacity (Harohalli)": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "2.2 million pieces per annum"
+    },
+    "Pressure Cooker Volume Growth (YoY)": {
+      "Q3 FY26": "9%",
+      "Q2 FY26": "7.9%",
+      "Q1 FY26": "4.0%",
+      "Q4 FY25": "-13.3%"
+    },
+    "Small Appliances Volume Growth (YoY)": {
+      "Q3 FY26": "38%",
+      "Q2 FY26": "6.7%",
+      "Q1 FY26": "-4.4%",
+      "Q4 FY25": "-7.7%"
+    },
+    "Net Working Capital Days": {
+      "Q3 FY26": "43 days",
+      "Q2 FY26": "51 days",
+      "Q1 FY26": "75 days",
+      "Q4 FY25": "64 days"
+    }
+  },
+  "extraction_notes": "Several operational metrics such as domestic distributor count, retail outlet reach, installed capacity, and Bengaluru facility utilization were not explicitly disclosed in the provided transcripts or presentations. Cast iron capacity refers to initial annualized capacity at the Harohalli foundry as stated in the Q4 FY25 call."
+}

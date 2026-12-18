@@ -1,0 +1,54 @@
+# Shareholding Pattern — KING FA Science and Technology (India) Ltd (KINGFA)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 74.99% | 74.99% | 74.99% | 74.99% | 74.99% | 74.99% | 74.99% | 74.99% | 74.99% | 67.02% | 67.02% | 67.02% |
+| FIIs+ | 6.34% | 6.35% | 6.36% | 6.33% | 6.34% | 6.35% | 6.35% | 6.35% | 6.34% | 7.78% | 7.74% | 7.76% |
+| DIIs+ | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.04% | 0.00% | 0.17% | 0.15% | 8.75% | 8.75% | 8.85% |
+| Public+ | 18.66% | 18.66% | 18.64% | 18.67% | 18.67% | 18.61% | 18.65% | 18.47% | 18.51% | 16.45% | 16.50% | 16.36% |
+| No. of Shareholders | 8,490 | 9,419 | 9,266 | 9,452 | 9,414 | 10,566 | 12,200 | 12,158 | 12,636 | 12,610 | 12,303 | 11,991 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 67.02%
+- **FIIs+**: 7.76%
+- **DIIs+**: 8.85%
+- **Public+**: 16.36%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Hongkong Victory Investment Co Limited | 5.65% | 5.65% | → |
+| Custody Bank of Japan Ltd RE RB Amundi India Small Cap Equity Mother Fund | 2.02% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Sbi Mutual Fund | 6.55% | 6.66% | ⬆ |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Mukul Mahavir Agrawal | 2.21% | 2.21% | → |
+| Panna Lal Bhansali | —% | —% | — |
+| Rajkumari Vimal Chand . | —% | —% | — |
+| V Rajkumari | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Kingfa Sci. And Tech. Co. Ltd | 67.02% | 67.02% | → |
+
+## Tracked Investor Alerts
+
+- → **Mukul Mahavir Agrawal** — latest: 2.21  prev: 2.21  trend: STABLE

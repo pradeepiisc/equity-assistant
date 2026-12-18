@@ -1,0 +1,77 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25",
+    "Q2 FY25",
+    "Q1 FY25"
+  ],
+  "metrics": {
+    "Employee Strength Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Number of SMT Lines Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Number of Manufacturing Facilities Number": {
+      "Q3 FY26": "21 advanced manufacturing & design facilities",
+      "Q2 FY26": "19 advanced manufacturing facilities",
+      "Q1 FY26": "21 advanced manufacturing & design facilities",
+      "Q4 FY25": "19 advanced manufacturing facilities",
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Smart Meter Manufacturing Capacity Million Units/Year": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Smart Meters Production Volume Million Units": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Order Book INR Million": {
+      "Q3 FY26": "INR 90,000 million",
+      "Q2 FY26": "INR 80,994 million",
+      "Q1 FY26": "INR 74,011 million",
+      "Q4 FY25": "INR 65,969 million",
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    },
+    "Net Working Capital Days Days": {
+      "Q3 FY26": "139 days",
+      "Q2 FY26": "116 days",
+      "Q1 FY26": "132 days",
+      "Q4 FY25": "87 days",
+      "Q3 FY25": null,
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    }
+  },
+  "extraction_notes": "Only order book, net working capital days, and manufacturing facilities were explicitly disclosed in the transcripts/presentations. Employee strength, SMT lines, and smart meter capacity/volumes were not quantified in any quarter and are therefore reported as null."
+}

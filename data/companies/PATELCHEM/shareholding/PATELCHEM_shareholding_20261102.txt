@@ -1,0 +1,58 @@
+# Shareholding Pattern — Patel Chem Specialities Ltd (PATELCHEM)
+*Fetched: 02 Nov 2026 | Source: Screener.in*
+
+## Quarters Covered
+Sep 2025, Mar 2026, Sep 2026
+
+## Full Shareholding Table
+
+| Category | Sep 2025 | Mar 2026 | Sep 2026 |
+|---|---|---|---|
+| Promoters+ | 68.36% | 68.64% | 68.90% |
+| FIIs+ | 8.19% | 6.41% | 5.78% |
+| DIIs+ | 1.81% | 1.70% | 1.78% |
+| Public+ | 21.64% | 23.23% | 23.53% |
+| No. of Shareholders | 924 | 1,089 | 1,028 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Sep 2026*
+
+- **Promoters+**: 68.90%
+- **FIIs+**: 5.78%
+- **DIIs+**: 1.78%
+- **Public+**: 23.53%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Mar 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Venus Investments Vcc - Venus Stellar Fund | —% | 2.12% | — |
+| Zeta Global Funds (Oeic) Pcc Limited-Zeta Series B Fund Pc | 1.74% | 1.74% | → |
+| Meru Investment Fund Pcc-Cell 1 | 1.59% | 1.59% | → |
+
+### DIIs (Individual)
+| Investor | Mar 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Venturex Fund I | 1.70% | 1.70% | → |
+
+### Public Anchor Investors
+| Investor | Mar 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Bengal Finance And Investment Pvt Ltd | 2.40% | 2.40% | → |
+| Shree Ram Colloids Private Limited | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Mar 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Bhupesh Vahalabhai Patel | 60.83% | 60.83% | → |
+| Anshu Bhupesh Patel | 6.02% | 6.02% | → |
+| Bhupesh V Patel Huf . | 0.82% | 0.82% | → |
+| Vini Bhupesh Patel . | 0.73% | 0.73% | → |
+| Patel Devansh Bhupesh . | 0.24% | 0.50% | ⬆ |
+| Patwari  Neha  Hemant | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Bengal Finance And Investment Pvt Ltd** — latest: 2.40  prev: 2.40  trend: STABLE

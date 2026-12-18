@@ -1,0 +1,18 @@
+# Screener Insights — SGFIN
+**Company:** SG Finserve Ltd
+**Source:** https://www.screener.in/company/SGFIN/
+**Fetched:** 20260531
+**Total insights:** 7
+
+## Debt
+- ℹ️ Assets Under Management (AUM) / Loan Book INR Crore  [values require Screener login]
+
+## General
+- ℹ️ Gross Disbursements INR Crore  [values require Screener login]
+- ℹ️ Number of Anchor Partners Number  [values require Screener login]
+- ℹ️ Number of Employees Number  [values require Screener login]
+- ℹ️ Number of Locations Number  [values require Screener login]
+- ℹ️ Cumulative Invoices Financed Lakh  [values require Screener login]
+
+## Return Ratios
+- ℹ️ Return on Assets (RoA) - Annualized Percentage  [values require Screener login]

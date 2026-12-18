@@ -1,0 +1,18 @@
+# Insights Values — Deepak Fertilisers and Petrochemicals Corporation Ltd (DEEPAKFERT)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Installed capacities and market share metrics are taken from management presentations and are largely static across quarters. Several volume metrics (notably CNB total sales volume) are not explicitly stated on a quarterly basis in the transcripts and hence marked null. Where YTD figures were provided (e.g., Q3 FY26), they are clearly labeled as such._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 |
+|--------||---------||---------||---------||---------|
+| Nitric Acid Installed Capacity (DNA + CNA) KTPA | 1,116 KTPA (DNA 885 + CNA 231) | 1,116 KTPA (DNA 885 + CNA 231) | 1,116 KTPA (DNA 885 + CNA 231) | 1,116 KTPA (DNA 885 + CNA 231) |
+| Technical Ammonium Nitrate (TAN) Installed Capacity KTPA | 587 KTPA | 587 KTPA | 587 KTPA | 587 KTPA |
+| Iso Propyl Alcohol (IPA) Installed Capacity KTPA | 70 KTPA | 70 KTPA | 70 KTPA | 70 KTPA |
+| NPK Fertiliser Installed Capacity KTPA | 800 KTPA | 800 KTPA | 800 KTPA | 800 KTPA |
+| TAN Domestic Market Share % | ~40% | ~40% | 41% | 40% |
+| B2C Revenue Share in Mining Chemicals (TAN) % | 16% (YTD Dec FY26) | 14% | 16% | 18% |
+| Crop Nutrition (CNB) Total Sales Volume KMT | — | — | — | — |
+| Iso Propyl Alcohol (IPA) Sales Volume KMT | 13 KMT | — | 18 KMT | 17 KMT |
+| Technical Ammonium Nitrate (TAN) Sales Volume KMT | 129 KMT | — | 125 KMT | 151 KMT |
+| Specialty + Croptek Share in CNB Revenue % | 33% (YTD Dec FY26) | — | 45% | — |

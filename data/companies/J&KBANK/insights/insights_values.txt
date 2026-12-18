@@ -1,0 +1,13 @@
+# Insights Values — Jammu & Kashmir Bank Ltd (J&KBANK)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Branch counts and business per employee figures are taken from investor presentations corresponding to each quarter. CASA ratios are explicitly stated in earnings call transcripts. ATM count and digital transaction percentage were only explicitly disclosed in the FY2024–25 (Q4 FY25) investor presentation; these metrics were not mentioned in later quarter transcripts or presentations._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 |
+|--------||---------||---------||---------||---------|
+| Number of Branches Absolute | 1017 branches | 1015 branches | 1019 branches | 1019 branches |
+| Number of ATMs Absolute | — | — | — | 1424 ATMs |
+| CASA Ratio % | 44.10% | 45.89% | 45.71% | 47.01% |
+| Business per Employee INR Crore | ₹22.02 crores | ₹20.92 crores | ₹20.20 crores | — |
+| Digital Transactions Percentage % | — | — | — | 92.46% |

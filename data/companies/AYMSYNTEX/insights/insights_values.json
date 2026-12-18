@@ -1,0 +1,75 @@
+{
+  "quarters": [
+    "FY24",
+    "Q4 FY21",
+    "Q3 FY21",
+    "Q2 FY21",
+    "Q1 FY21"
+  ],
+  "metrics": {
+    "Export Revenue Share %": {
+      "FY24": "49%",
+      "Q4 FY21": "38%",
+      "Q3 FY21": "39%",
+      "Q2 FY21": "43%",
+      "Q1 FY21": "68%"
+    },
+    "Sales Volume Tonnes": {
+      "FY24": "60,866 MT",
+      "Q4 FY21": "16,800 tonnes",
+      "Q3 FY21": "16,185 tonnes",
+      "Q2 FY21": "11,855 tonnes",
+      "Q1 FY21": "5,187 tonnes"
+    },
+    "xx.xx": {
+      "FY24": null,
+      "Q4 FY21": null,
+      "Q3 FY21": null,
+      "Q2 FY21": null,
+      "Q1 FY21": null
+    },
+    "Number of Manufacturing Sites Count": {
+      "FY24": "3",
+      "Q4 FY21": null,
+      "Q3 FY21": null,
+      "Q2 FY21": null,
+      "Q1 FY21": null
+    },
+    "Countries with Presence Count": {
+      "FY24": "55+ countries",
+      "Q4 FY21": null,
+      "Q3 FY21": null,
+      "Q2 FY21": null,
+      "Q1 FY21": null
+    },
+    "Color Shades Offered Count": {
+      "FY24": "70",
+      "Q4 FY21": null,
+      "Q3 FY21": null,
+      "Q2 FY21": null,
+      "Q1 FY21": null
+    },
+    "EBITDA per Kg INR/Kg": {
+      "FY24": null,
+      "Q4 FY21": "25 INR/kg",
+      "Q3 FY21": "22 INR/kg",
+      "Q2 FY21": "70.756 INR/kg",
+      "Q1 FY21": null
+    },
+    "Number of Patents Count": {
+      "FY24": "5",
+      "Q4 FY21": null,
+      "Q3 FY21": null,
+      "Q2 FY21": null,
+      "Q1 FY21": null
+    },
+    "Spinning Throughput Tonnes per Day": {
+      "FY24": null,
+      "Q4 FY21": "90 tonnes/day",
+      "Q3 FY21": null,
+      "Q2 FY21": null,
+      "Q1 FY21": null
+    }
+  },
+  "extraction_notes": "Quarterly metrics are available only from FY21 earnings call transcripts. Structural metrics such as manufacturing sites, patents, color shades, and country presence are disclosed only in the Sep 2024 investor presentation (FY24). EBITDA per kg values were converted directly from explicitly stated EBITDA per tonne figures. The metric 'xx.xx' was not defined or referenced in any source and is therefore null across all periods."
+}

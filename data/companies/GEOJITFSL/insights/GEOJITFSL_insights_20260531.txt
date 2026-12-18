@@ -1,0 +1,21 @@
+# Screener Insights — GEOJITFSL
+**Company:** Geojit Financial Services Ltd
+**Source:** https://www.screener.in/company/GEOJITFSL/
+**Fetched:** 20260531
+**Total insights:** 10
+
+## Order Book
+- ℹ️ Lending Book (MTF/LAS) Rs. Crores  [values require Screener login]
+
+## General
+- ℹ️ x,xxx  [values require Screener login]
+- ℹ️ Mutual Fund AUM Rs. Crores  [values require Screener login]
+- ℹ️ PMS AUM (Geojit) Rs. Crores  [values require Screener login]
+- ℹ️ Customer Assets (AUM and Custody) Rs. Crores  [values require Screener login]
+- ℹ️ Number of Clients (Cumulative) Lakhs  [values require Screener login]
+- ℹ️ Total Offices/Branches Number  [values require Screener login]
+- ℹ️ Number of Employees Number  [values require Screener login]
+
+## Valuation
+- ℹ️ Clients Added during the period Number  [values require Screener login]
+- ℹ️ NSE Active Retail Clients Market Share Percentage  [values require Screener login]

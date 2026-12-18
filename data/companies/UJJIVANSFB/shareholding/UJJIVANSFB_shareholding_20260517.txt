@@ -1,0 +1,67 @@
+# Shareholding Pattern — Ujjivan Small Finance Bank Ltd (UJJIVANSFB)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 73.67% | 73.66% | 73.60% | 73.52% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% |
+| FIIs+ | 3.90% | 3.54% | 3.70% | 3.48% | 24.68% | 20.62% | 17.87% | 19.51% | 19.55% | 17.05% | 15.45% | 17.23% |
+| DIIs+ | 7.07% | 4.21% | 3.99% | 2.33% | 7.33% | 6.50% | 6.58% | 8.47% | 16.82% | 20.13% | 28.67% | 31.12% |
+| Public+ | 15.35% | 18.59% | 18.72% | 20.67% | 67.99% | 72.87% | 75.54% | 72.03% | 63.61% | 62.83% | 55.88% | 51.65% |
+| No. of Shareholders | 2,94,885 | 4,52,749 | 5,98,080 | 6,90,424 | 9,14,077 | 10,68,325 | 11,38,626 | 11,24,090 | 9,84,265 | 9,37,143 | 8,40,960 | 7,87,997 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 0.00%
+- **FIIs+**: 17.23%
+- **DIIs+**: 31.12%
+- **Public+**: 51.65%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| International Finance Corporation | 3.21% | 3.20% | → |
+| Duro One Investments Limited | —% | —% | — |
+| Newquest Asia Investments Ii Limited | —% | —% | — |
+| Bowhead India Fund | —% | —% | — |
+| Ardisia Limited | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Franklin India Multi Cap Fund | 3.58% | 4.09% | ⬆ |
+| Axis Mutual Fund Trustee Limited A/C Axis Mutual F | 1.86% | 2.67% | ⬆ |
+| Union Aggressive Hybrid Fund | 1.79% | 2.06% | ⬆ |
+| Bajaj Finserv Flexi Cap Fund | 1.89% | 2.00% | ⬆ |
+| Mahindra Manulife Small Cap Fund | 1.25% | 1.82% | ⬆ |
+| Aditya Birla Sun Life Trustee Private Limited A/C | —% | 1.76% | — |
+| Canara Robeco Mutual Fund - Canara Robeco Banking | 1.69% | 1.62% | ⬇ |
+| Sundaram Mutual Fund - Sundaram Business Cycle Fun | 2.11% | 1.61% | ⬇ |
+| Dsp Banking & Financial Services Fund | 1.06% | 1.45% | ⬆ |
+| Baroda Bnp Paribas Elss Fund | 1.23% | 1.14% | ⬇ |
+| Bandhan Large & Mid Cap Fund | 2.17% | —% | — |
+| Max Life Insurance Company Limited A/C - Ulif01108 | —% | —% | — |
+| Icici Prudential Life Insurance Company Limited | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Globe Capital Market Limited-Value | —% | —% | — |
+| Dolly Khanna | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ujjivan Financial Services Limited | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- ? **Dolly Khanna** — latest:   prev:   trend: UNKNOWN

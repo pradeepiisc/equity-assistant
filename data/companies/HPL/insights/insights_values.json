@@ -1,0 +1,59 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Installed Capacity - Electronic Meters million units": {
+      "Q3 FY26": "11 million units",
+      "Q2 FY26": "11 million units",
+      "Q1 FY26": "11 million units",
+      "Q4 FY25": "11 million units"
+    },
+    "Installed Capacity - Lighting Equipment million units": {
+      "Q3 FY26": "26 million units",
+      "Q2 FY26": "26 million units",
+      "Q1 FY26": "26 million units",
+      "Q4 FY25": "26 million units"
+    },
+    "Installed Capacity - Switchgear million units": {
+      "Q3 FY26": "16 million units",
+      "Q2 FY26": "16 million units",
+      "Q1 FY26": "16 million units",
+      "Q4 FY25": "16 million units"
+    },
+    "Installed Capacity - Wires and Cables million meters": {
+      "Q3 FY26": "194 million meters",
+      "Q2 FY26": "194 million meters",
+      "Q1 FY26": "194 million meters",
+      "Q4 FY25": "194 million meters"
+    },
+    "Number of Authorized Dealers count": {
+      "Q3 FY26": "900+ dealers",
+      "Q2 FY26": "900+ dealers",
+      "Q1 FY26": "900+ dealers",
+      "Q4 FY25": "900+ dealers"
+    },
+    "Number of Retailers count": {
+      "Q3 FY26": "85,000+ retailers",
+      "Q2 FY26": "85,000+ retailers",
+      "Q1 FY26": "85,000+ retailers",
+      "Q4 FY25": "85,000+ retailers"
+    },
+    "Market Share - Domestic Electric Meters %": {
+      "Q3 FY26": "20%",
+      "Q2 FY26": "20%",
+      "Q1 FY26": "20%",
+      "Q4 FY25": "20%"
+    },
+    "Order Book INR crore": {
+      "Q3 FY26": "₹3,000+ crore",
+      "Q2 FY26": "₹3,300+ crore",
+      "Q1 FY26": "₹3,000+ crore",
+      "Q4 FY25": "₹3,500 crore"
+    }
+  },
+  "extraction_notes": "Installed capacity, market share, and distribution network metrics are disclosed in investor presentations and apply company-wide rather than being quarter-specific; same values are therefore repeated across quarters. Order book figures vary by quarter and were taken from management commentary in the respective earnings calls."
+}

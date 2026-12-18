@@ -1,0 +1,25 @@
+# Screener Insights — WPIL
+**Company:** WPIL Ltd
+**Source:** https://www.screener.in/company/505872/
+**Fetched:** 20260306
+**Total insights:** 10
+
+## General
+- ℹ️ Global Manpower Employees  [values require Screener login]
+- ℹ️ Number of Manufacturing Facilities Units  [values require Screener login]
+
+## Working Capital
+- ℹ️ Working Capital Days Days  [values require Screener login]
+
+## Valuation
+- ℹ️ Average Collection Period Days  [values require Screener login]
+- ℹ️ Average Inventory Period Days  [values require Screener login]
+
+## Order Book
+- ℹ️ Product Order Backlog INR Million  [values require Screener login]
+- ℹ️ Project Order Backlog INR Million  [values require Screener login]
+- ℹ️ Total Order Backlog (Unsatisfied Performance Obligations) INR Million  [values require Screener login]
+- ℹ️ Standalone Order Book INR Crore  [values require Screener login]
+
+## Revenue
+- ℹ️ Sales to Dealers and Distributors (as % of Total Sales) %  [values require Screener login]

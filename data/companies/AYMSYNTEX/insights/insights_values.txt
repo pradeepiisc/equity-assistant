@@ -1,0 +1,17 @@
+# Insights Values — AYM Syntex Ltd (AYMSYNTEX)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Quarterly metrics are available only from FY21 earnings call transcripts. Structural metrics such as manufacturing sites, patents, color shades, and country presence are disclosed only in the Sep 2024 investor presentation (FY24). EBITDA per kg values were converted directly from explicitly stated EBITDA per tonne figures. The metric 'xx.xx' was not defined or referenced in any source and is therefore null across all periods._
+
+| Metric | FY24 | Q4 FY21 | Q3 FY21 | Q2 FY21 | Q1 FY21 |
+|--------||---------||---------||---------||---------||---------|
+| Export Revenue Share % | 49% | 38% | 39% | 43% | 68% |
+| Sales Volume Tonnes | 60,866 MT | 16,800 tonnes | 16,185 tonnes | 11,855 tonnes | 5,187 tonnes |
+| xx.xx | — | — | — | — | — |
+| Number of Manufacturing Sites Count | 3 | — | — | — | — |
+| Countries with Presence Count | 55+ countries | — | — | — | — |
+| Color Shades Offered Count | 70 | — | — | — | — |
+| EBITDA per Kg INR/Kg | — | 25 INR/kg | 22 INR/kg | 70.756 INR/kg | — |
+| Number of Patents Count | 5 | — | — | — | — |
+| Spinning Throughput Tonnes per Day | — | 90 tonnes/day | — | — | — |

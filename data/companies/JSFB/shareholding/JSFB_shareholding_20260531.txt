@@ -1,0 +1,75 @@
+# Shareholding Pattern — Jana Small Finance Bank Ltd (JSFB)
+*Fetched: 31 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 22.54% | 22.54% | 22.38% | 22.35% | 22.28% | 21.88% | 21.87% | 21.86% | 21.85% |
+| FIIs+ | 1.15% | 1.02% | 1.09% | 0.51% | 0.89% | 0.28% | 1.21% | 4.11% | 4.31% |
+| DIIs+ | 17.70% | 17.73% | 17.99% | 18.47% | 15.89% | 16.03% | 14.81% | 12.92% | 14.29% |
+| Government+ | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 1.98% | 1.98% |
+| Public+ | 58.62% | 58.71% | 58.53% | 58.67% | 60.94% | 61.81% | 62.12% | 59.14% | 57.57% |
+| No. of Shareholders | 72,042 | 49,178 | 51,033 | 52,297 | 52,412 | 53,351 | 51,129 | 51,546 | 50,785 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 21.85%
+- **FIIs+**: 4.31%
+- **DIIs+**: 14.29%
+- **Public+**: 57.57%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| 1729 Capital | 1.86% | 1.99% | ⬆ |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Volrado Venture Partners Fund - Iii - Volrado Vent | 2.78% | 2.78% | → |
+| Ananta Capital Ventures Fund 1 | 1.56% | 1.56% | → |
+| Icici Prudential Life Insurance Company Limited | 1.54% | 1.54% | → |
+| Jm Financial Mutual Fund - Jm Small Cap Fund | 1.27% | 1.25% | ⬇ |
+| Kotak Mahindra Life Insurance Company Ltd. | 1.11% | 1.11% | → |
+| Singularity Growth Opportunities Fund I | 1.07% | 1.07% | → |
+| Quant Mutual Fund - Quant Small Cap Fund | —% | —% | — |
+| Motilal Oswal Focused Fund | —% | —% | — |
+| Anchorage Capital Fund - Anchorage Capital Scheme | —% | —% | — |
+| Bajaj Allianz Life Insurance Company Ltd. | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Tpg Asia Vi Sf Pte. Ltd. | 8.11% | 8.11% | → |
+| Sunil Kant Munjal | 3.70% | 3.70% | → |
+| North Haven Private Equity Asia Platinum Pte. Ltd. | 3.18% | 3.18% | → |
+| Bharti (Satya) Trustees Private Limited | 2.74% | 2.74% | → |
+| Harbourvest Partners Co-Investment Fund Iv L.P. | 2.38% | 2.38% | → |
+| Profitex Shares And Securities Private Limited | —% | 1.57% | — |
+| Puran Associates Private Limited | 1.37% | 1.37% | → |
+| Barclays Wealth Trustees India Pvt Ltd | 1.18% | 1.18% | → |
+| Sachin Bansal | —% | 1.14% | — |
+| Bimal Niranjan Parikh | 1.04% | 1.04% | → |
+| Amansa Holdings Private Limited | 4.43% | —% | — |
+| Qrg Investments And Holdings Limited | —% | —% | — |
+| Tree Line Asia Master Fund (Singapore) Pte Ltd | 1.79% | —% | — |
+| Viral Amal Parikh | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Jana Holdings Limited | 21.86% | 21.85% | → |
+| Jana Capital Limited | 0.00% | 0.00% | → |
+| Jana Urban Foundation | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+*No tracked investors from your watchlist found in this shareholding data.*

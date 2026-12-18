@@ -1,0 +1,24 @@
+# Screener Insights — QUADFUTURE
+**Company:** Quadrant Future Tek Ltd
+**Source:** https://www.screener.in/company/QUADFUTURE/
+**Fetched:** 20260306
+**Total insights:** 13
+
+## Valuation
+- ℹ️ Installed Capacity - Specialty Cables MTPA  [values require Screener login]
+- ℹ️ Actual Production Volume - Specialty Cables MT  [values require Screener login]
+- ℹ️ Capacity Utilization - Specialty Cables %  [values require Screener login]
+- ℹ️ Tenders Awarded - Specialty Cable Division Number  [values require Screener login]
+
+## General
+- ℹ️ x,xxx.xx  [values require Screener login]
+- ℹ️ xxx.xx  [values require Screener login]
+- ℹ️ xx.xx  [values require Screener login]
+- ℹ️ Estimated Annual Capacity - Locomotive TCAS units Units  [values require Screener login]
+- ℹ️ Estimated Annual Capacity - Station TCAS units Units  [values require Screener login]
+- ℹ️ R&D Team Size Engineers  [values require Screener login]
+
+## Order Book
+- ℹ️ Order Book - Train Control and Signaling (KAVACH) INR Mn  [values require Screener login]
+- ℹ️ Order Book - Specialty Cables INR Mn  [values require Screener login]
+- ℹ️ Total Order Book INR Mn  [values require Screener login]

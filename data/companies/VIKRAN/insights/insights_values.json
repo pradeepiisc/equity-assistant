@@ -1,0 +1,37 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26"
+  ],
+  "metrics": {
+    "Completed Projects (Cumulative) Number": {
+      "Q3 FY26": "45 projects",
+      "Q2 FY26": null
+    },
+    "xx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "x,xxx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "Number of Professionals/Employees Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": "850 professionals"
+    },
+    "Fixed Asset Turnover Ratio Times": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "Order Book Value INR Cr": {
+      "Q3 FY26": "₹4,700+ Cr",
+      "Q2 FY26": "₹4,000+ Cr"
+    },
+    "Number of States with Operational Presence Number": {
+      "Q3 FY26": "16 states (active); 14 states (completed projects)",
+      "Q2 FY26": "22 states"
+    }
+  },
+  "extraction_notes": "Only Q2 FY26 (Nov 2025 earnings call) and Q3 FY26 (Feb 2026 investor presentation) explicitly mention the requested operational metrics. Fixed Asset Turnover Ratio and placeholder metrics (xx.xx, x,xxx.xx) are not disclosed in any transcript or presentation provided."
+}

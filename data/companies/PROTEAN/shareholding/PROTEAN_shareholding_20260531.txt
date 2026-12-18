@@ -1,0 +1,64 @@
+# Shareholding Pattern — Protean eGov Technologies Ltd (PROTEAN)
+*Fetched: 31 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| FIIs+ | 10.64% | 9.74% | 8.61% | 6.71% | 9.90% | 10.90% | 8.78% | 7.77% | 7.54% | 8.62% |
+| DIIs+ | 51.04% | 40.97% | 30.07% | 28.87% | 30.09% | 27.80% | 24.75% | 21.68% | 21.45% | 21.25% |
+| Public+ | 38.32% | 49.28% | 61.32% | 64.43% | 60.00% | 61.29% | 66.46% | 70.54% | 71.00% | 70.13% |
+| No. of Shareholders | 95,678 | 1,46,313 | 1,57,975 | 1,60,638 | 1,94,623 | 2,09,538 | 2,42,185 | 2,37,719 | 2,28,220 | 2,17,497 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **FIIs+**: 8.62%
+- **DIIs+**: 21.25%
+- **Public+**: 70.13%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| The Hongkong And Shanghai Banking Corp.Ltd. | 3.08% | 3.08% | → |
+| Discovery Global Opportunity (Mauritius) Ltd | 1.62% | 1.54% | ⬇ |
+| Ishares Cybersecurity And Tech Etf | 1.02% | 1.00% | ⬇ |
+| Standard Chartered Bank | —% | —% | — |
+| Deutsche Bank A.G. | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Administrator Of The Specified Undertaking Ofthe Unit Trust Of India-Unit Scheme 1964 | 5.13% | 5.13% | → |
+| State Bank Of India | 4.92% | 4.92% | → |
+| Axis Bank Limited | 3.17% | 3.17% | → |
+| Punjab National Bank | 2.25% | 2.25% | → |
+| Nippon Life India Trustee Ltd-A/C Nippon India Small Cap Fund | 2.22% | 2.22% | → |
+| Bank Of Baroda | 1.54% | 1.54% | → |
+| Canara Bank | 1.23% | 1.23% | → |
+| 360 One Special Opportunities Fund - Series 4 | —% | —% | — |
+| Hdfc Bank Limited | —% | —% | — |
+| Aditya Birla Sun Life Insurance Company Limited | —% | —% | — |
+| Baroda Bnp Paribas Multi Cap Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Vara Future Llp | 1.49% | 2.24% | ⬆ |
+| Mukul Mahavir Agrawal | 1.48% | 1.48% | → |
+| Ramesh Damani | 1.05% | 1.05% | → |
+| Nse Investments Limited | —% | —% | — |
+| Citicorp Finance India Limited | —% | —% | — |
+| Ajay Kumar Aggarwal | 1.30% | —% | — |
+| Shalu Aggarwal | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- → **Mukul Mahavir Agrawal** — latest: 1.48  prev: 1.48  trend: STABLE
+- ? **Ajay Kumar Aggarwal** — latest:   prev: 1.30  trend: UNKNOWN

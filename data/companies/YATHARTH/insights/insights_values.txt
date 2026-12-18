@@ -1,0 +1,14 @@
+# Insights Values — Yatharth Hospital and Trauma Care Services Ltd (YATHARTH)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: ALOS, occupancy, bed capacity and ARPOB are consistently disclosed in investor presentations rather than verbatim call transcripts. IPD/OPD volumes are available only up to Q1 FY26 from the Q1 FY26 presentation; later quarters do not explicitly disclose volumes in the provided materials._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 | Q3 FY25 | Q2 FY25 | Q1 FY25 |
+|--------||---------||---------||---------||---------||---------||---------||---------|
+| Average Length of Stay (ALOS) Days | 4.32 days | 4.04 days | 4.10 days | 4.20 days | — | — | — |
+| Bed Capacity Beds | 2,550+ beds | 2,550+ beds | 2,300+ beds | 2,300+ beds | — | — | — |
+| Bed Occupancy Rate % | 67% | 66% | 65% | 61% | — | — | 61% |
+| IPD Volumes Number (000s) | — | — | 19 (000s) | 18 (000s) | 17 (000s) | 17 (000s) | 15 (000s) |
+| OPD Volumes Number (000s) | — | — | 105 (000s) | 103 (000s) | 92 (000s) | 99 (000s) | 87 (000s) |
+| Average Revenue Per Occupied Bed (ARPOB) INR | INR 33,744 | INR 32,015 | INR 32,395 | INR 31,441 | — | — | INR 30,551 |

@@ -1,0 +1,71 @@
+# Shareholding Pattern — Sterling & Wilson Renewable Energy Ltd (SWSOLAR)
+*Fetched: 31 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 69.03% | 67.56% | 52.99% | 52.94% | 52.92% | 45.75% | 45.74% | 45.74% | 45.74% | 45.73% | 45.73% | 45.73% |
+| FIIs+ | 4.26% | 3.37% | 11.91% | 10.50% | 10.07% | 14.08% | 10.39% | 8.43% | 8.41% | 7.11% | 7.19% | 6.96% |
+| DIIs+ | 5.57% | 5.94% | 9.75% | 10.64% | 9.08% | 9.70% | 9.82% | 7.50% | 5.02% | 3.18% | 2.98% | 3.19% |
+| Public+ | 21.14% | 23.14% | 25.34% | 25.91% | 27.95% | 30.47% | 34.05% | 38.33% | 40.83% | 44.00% | 44.11% | 44.12% |
+| No. of Shareholders | 1,53,128 | 1,58,649 | 1,48,994 | 1,96,308 | 2,44,763 | 2,73,662 | 3,14,074 | 3,40,026 | 3,53,316 | 3,66,222 | 3,54,219 | 3,37,694 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 45.73%
+- **FIIs+**: 6.96%
+- **DIIs+**: 3.19%
+- **Public+**: 44.12%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Government Pension Fund Global | —% | —% | — |
+| Troo Capital Ltd | —% | —% | — |
+| Societe Generale - Odi | —% | —% | — |
+| Goldman Sachs Funds - Goldman Sachs India Equity Portfolio | —% | —% | — |
+| East Bridge Capital Master Fund I Ltd | —% | —% | — |
+| Citigroup Global Markets Mauritius Private Limited - Odi | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Aditya Birla Sun Life Insurance Company Limited | 2.35% | 2.59% | ⬆ |
+| Nippon Life India Trustee Ltd-A/C Nippon India Value Fund | —% | —% | — |
+| Bandhan Sterling Value Fund | —% | —% | — |
+| Hsbc Flexi Cap Fund | —% | —% | — |
+| Hsbc Elss Tax Saver Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ajay Kumar Aggarwal | —% | 1.09% | — |
+| Authum Investment And Infrastructure Limited | —% | —% | — |
+| Shalu Aggarwal | —% | —% | — |
+| Suresh Kumar Agarwal | —% | —% | — |
+| Plutus Wealth Management Llp | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Reliance New Energy Limited | 32.49% | 32.49% | → |
+| Shapoorji Pallonji And Company Private Limited | 6.94% | 6.94% | → |
+| Kainaz K Daruvala | 5.57% | 5.57% | → |
+| Pallon Shapoor Mistry | 0.31% | 0.31% | → |
+| Rohiqa Cyrus Mistry | 0.29% | 0.29% | → |
+| Khurshed Yazdi Daruvala | 0.13% | 0.13% | → |
+| Pervin Zarir Madan | 0.00% | 0.00% | → |
+| Zarine Yazdi Daruvala | 0.00% | 0.00% | → |
+| Zenobia Farhad Unwalla | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- ? **Ajay Kumar Aggarwal** — latest: 1.09  prev:   trend: UNKNOWN

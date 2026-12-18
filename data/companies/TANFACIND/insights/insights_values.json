@@ -1,0 +1,29 @@
+{
+  "quarters": [
+    "Q3 FY26"
+  ],
+  "metrics": {
+    "Installed Capacity - Anhydrous Hydrofluoric Acid (AHF) TPA": {
+      "Q3 FY26": null
+    },
+    "Installed Capacity - Solar Grade Dilute Hydrofluoric Acid (DHF) TPA": {
+      "Q3 FY26": "20,000 MTPA"
+    },
+    "Number of Global Customers Number": {
+      "Q3 FY26": "105+ customers"
+    },
+    "Total Cumulative Annual Manufacturing Capacity MT": {
+      "Q3 FY26": "135,000 MTPA"
+    },
+    "Volumetric Growth %": {
+      "Q3 FY26": null
+    },
+    "Revenue Contribution - Hydrofluoric Acid & Derivatives %": {
+      "Q3 FY26": null
+    },
+    "Revenue Contribution - Aluminium Fluoride %": {
+      "Q3 FY26": null
+    }
+  },
+  "extraction_notes": "Data is sourced solely from the February 2026 investor presentation. Operational metrics are stated as of December 31, 2025. Installed Solar Grade DHF capacity is inferred from explicit Phase 1 (10,000 MTPA) and Phase 2 (10,000 MTPA) announcements. No quarter-wise volumetric growth or revenue contribution breakdowns were disclosed in the provided material."
+}

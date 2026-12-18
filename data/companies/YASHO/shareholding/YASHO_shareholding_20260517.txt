@@ -1,0 +1,61 @@
+# Shareholding Pattern — Yasho Industries Ltd (YASHO)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 71.54% | 71.54% | 72.33% | 71.91% | 71.92% | 71.92% | 71.92% | 67.99% | 67.99% | 67.99% | 67.99% | 67.91% |
+| FIIs+ | 0.13% | 0.13% | 0.13% | 1.05% | 0.97% | 0.99% | 1.41% | 7.24% | 6.98% | 6.90% | 6.99% | 5.70% |
+| DIIs+ | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.09% | 0.28% | 0.51% | 0.94% | 0.96% | 1.05% | 1.97% |
+| Public+ | 28.33% | 28.34% | 27.54% | 27.04% | 27.10% | 26.99% | 26.38% | 24.25% | 24.07% | 24.15% | 23.94% | 24.42% |
+| No. of Shareholders | 39,566 | 37,484 | 36,015 | 37,596 | 35,140 | 32,402 | 29,479 | 27,754 | 26,589 | 26,407 | 25,163 | 23,730 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 67.91%
+- **FIIs+**: 5.70%
+- **DIIs+**: 1.97%
+- **Public+**: 24.42%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Malabar India Fund Limited | 4.37% | 4.37% | → |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ashish Kacholia | 3.81% | 2.27% | ⬇ |
+| Bengal Finance And Investment Pvt Ltd | 1.99% | 1.99% | → |
+| Aniruddha Narayan Malpani | 1.08% | 1.52% | ⬆ |
+| Anjali Aniruddha Malpani | —% | 1.40% | — |
+| Jignesh Amrutlal Thobhani | —% | —% | — |
+| Nishigandha Polymers Pvt | —% | —% | — |
+| Aryaman Capital Markets Limited | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Vinod Harilal Jhaveri | 23.43% | 23.43% | → |
+| Yayesh Vinod Jhaveri | 11.26% | 11.26% | → |
+| Parag Vinod Jhaveri | 10.64% | 10.64% | → |
+| Neha Parag Jhaveri | 6.43% | 6.43% | → |
+| Payal Yayesh Jhaveri | 5.68% | 5.68% | → |
+| Dishit Parag Jhaveri | 3.78% | 3.78% | → |
+| Rajnikant Desai | —% | —% | — |
+| Rajanikant Desai (Huf) | 0.04% | —% | — |
+| Kalpana Desai | 0.02% | —% | — |
+
+## Tracked Investor Alerts
+
+- → **Malabar India Fund Limited** — latest: 4.37  prev: 4.37  trend: STABLE
+- ⬇ **Ashish Kacholia** — latest: 2.27  prev: 3.81  trend: DECREASING
+- → **Bengal Finance And Investment Pvt Ltd** — latest: 1.99  prev: 1.99  trend: STABLE

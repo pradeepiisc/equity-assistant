@@ -1,0 +1,45 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q2 FY25"
+  ],
+  "metrics": {
+    "Total Workforce Size Employees": {
+      "Q3 FY26": "400+ employees",
+      "Q2 FY26": "400+ employees",
+      "Q2 FY25": "350+ employees"
+    },
+    "Total Workspace Size Sq. Ft.": {
+      "Q3 FY26": "3.5 lakh sq. ft.",
+      "Q2 FY26": "350,000 sq. ft.",
+      "Q2 FY25": "350,000 sq. ft."
+    },
+    "Car Park Spaces Installed (Cumulative) Units": {
+      "Q3 FY26": "14,000 units",
+      "Q2 FY26": "14,000 units",
+      "Q2 FY25": "10,000 units"
+    },
+    "Total Order Book Value INR Lakhs": {
+      "Q3 FY26": "18,900 lakhs",
+      "Q2 FY26": "14,166 lakhs",
+      "Q2 FY25": "19,000 lakhs"
+    },
+    "Robots Shipped / Installed (Cumulative) Units": {
+      "Q3 FY26": "7,000+ units",
+      "Q2 FY26": "7,500+ units",
+      "Q2 FY25": "5,000+ units"
+    },
+    "Manufacturing Capacity (Robots) Units per Annum": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q2 FY25": null
+    },
+    "Patents Filed (Cumulative) Units": {
+      "Q3 FY26": "8 patents",
+      "Q2 FY26": null,
+      "Q2 FY25": "8 patents"
+    }
+  },
+  "extraction_notes": "Workforce, workspace size, cumulative robots installed, and car park units are consistently disclosed in investor presentations and reiterated in earnings calls. Order book values vary by reference date; the most definitive figure per quarter was used (e.g., confirmed order book of ~INR 189 crore in Q3 FY26). Manufacturing capacity in units per annum was not explicitly stated in any transcript or presentation. Patent count (8) is sourced from Aug 2023 and referenced again in later materials but not updated quarter-wise."
+}

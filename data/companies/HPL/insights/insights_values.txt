@@ -1,0 +1,16 @@
+# Insights Values — HPL Electric & Power Ltd (HPL)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Installed capacity, market share, and distribution network metrics are disclosed in investor presentations and apply company-wide rather than being quarter-specific; same values are therefore repeated across quarters. Order book figures vary by quarter and were taken from management commentary in the respective earnings calls._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 |
+|--------||---------||---------||---------||---------|
+| Installed Capacity - Electronic Meters million units | 11 million units | 11 million units | 11 million units | 11 million units |
+| Installed Capacity - Lighting Equipment million units | 26 million units | 26 million units | 26 million units | 26 million units |
+| Installed Capacity - Switchgear million units | 16 million units | 16 million units | 16 million units | 16 million units |
+| Installed Capacity - Wires and Cables million meters | 194 million meters | 194 million meters | 194 million meters | 194 million meters |
+| Number of Authorized Dealers count | 900+ dealers | 900+ dealers | 900+ dealers | 900+ dealers |
+| Number of Retailers count | 85,000+ retailers | 85,000+ retailers | 85,000+ retailers | 85,000+ retailers |
+| Market Share - Domestic Electric Meters % | 20% | 20% | 20% | 20% |
+| Order Book INR crore | ₹3,000+ crore | ₹3,300+ crore | ₹3,000+ crore | ₹3,500 crore |

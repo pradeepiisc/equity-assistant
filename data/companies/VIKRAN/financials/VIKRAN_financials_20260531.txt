@@ -1,0 +1,104 @@
+## Key Ratios (Current)
+
+Market Cap ₹ 1,830 Cr.
+Current Price ₹ 71.0
+High / Low ₹ 118 / 51.1
+Stock P/E 19.8
+Book Value ₹ 48.0
+Dividend Yield 0.00 %
+ROCE 16.6 %
+ROE 10.9 %
+Face Value ₹ 1.00
+Debt to equity 0.24
+Debt 3Years back ₹ Cr.
+Debt 5Years back ₹ Cr.
+Pledged percentage 0.00 %
+Sales growth 5Years %
+Profit Var 3Yrs %
+Profit Var 5Yrs %
+Sales growth 3Years %
+ROE 5Yr %
+ROE 3Yr %
+Current ratio 1.98
+EVEBITDA 9.95
+Int Coverage 2.84
+Qtr Sales Var 82.2 %
+PEG Ratio
+Return on assets 4.80 %
+Enterprise Value ₹ 1,911 Cr.
+
+---
+
+## Annual Profit & Loss
+
+| Mar 2025 | Mar 2026
+Sales + | 916 | 1,249
+Expenses + | 756 | 1,074
+Operating Profit | 160 | 175
+OPM % | 18% | 14%
+Other Income + | 7 | 16
+Interest | 54 | 66
+Depreciation | 3 | 3
+Profit before tax | 110 | 121
+Tax % | 29% | 24%
+Net Profit + | 78 | 92
+EPS in Rs | 4.24 | 3.56
+Dividend Payout % | 0% | 0%
+
+---
+
+## Quarterly Results
+
+| Mar 2025 | Dec 2025 | Mar 2026
+Sales + | 355 | 266 | 647
+Expenses + | 288 | 232 | 555
+Operating Profit | 68 | 35 | 92
+OPM % | 19% | 13% | 14%
+Other Income + | 4 | 5 | 7
+Interest | 15 | 13 | 20
+Depreciation | 1 | 1 | 1
+Profit before tax | 56 | 26 | 78
+Tax % | 32% | 19% | 28%
+Net Profit + | 38 | 21 | 56
+EPS in Rs | 2.06 | 0.81 | 2.17
+Raw PDF |  |  |
+
+---
+
+## Balance Sheet
+
+| Mar 2025 | Mar 2026
+Equity Capital | 18 | 26
+Reserves | 450 | 1,212
+Borrowings + | 274 | 301
+Other Liabilities + | 612 | 965
+Total Liabilities | 1,355 | 2,504
+Fixed Assets + | 13 | 21
+CWIP | 0 | 0
+Investments | 1 | 1
+Other Assets + | 1,341 | 2,481
+Total Assets | 1,355 | 2,504
+
+---
+
+## Cash Flow Statement
+
+| Mar 2025 | Mar 2026
+Cash from Operating Activity + | -129 | -437
+Cash from Investing Activity + | -9 | -156
+Cash from Financing Activity + | 141 | 624
+Net Cash Flow | 2 | 31
+Free Cash Flow | -132 | -440
+CFO/OP | -67% | -224%
+
+---
+
+## Historical Key Ratios
+
+| Mar 2025 | Mar 2026
+Debtor Days | 241 | 296
+Inventory Days | 45 | 60
+Days Payable | 360 | 596
+Cash Conversion Cycle | -74 | -240
+Working Capital Days | 138 | 282
+ROCE % |  | 17%

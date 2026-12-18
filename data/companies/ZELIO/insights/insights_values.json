@@ -1,0 +1,108 @@
+{
+  "quarters": [
+    "H1 FY26",
+    "FY25",
+    "FY28 E"
+  ],
+  "metrics": {
+    "Market Share in Low Speed E-2W %": {
+      "H1 FY26": "4-5%",
+      "FY25": "4.8%",
+      "FY28 E": "5-6% (E)"
+    },
+    "Installed Capacity (2-Wheelers) Units per annum": {
+      "H1 FY26": "72,000 units per year (scalable to 120,000 units)",
+      "FY25": "72,000 units per annum",
+      "FY28 E": "120,000 units per annum"
+    },
+    "Sales Volume 2-Wheelers Units": {
+      "H1 FY26": null,
+      "FY25": "37,800 units",
+      "FY28 E": "1,00,000 units (E)"
+    },
+    "Actual Production (2-Wheelers) Units": {
+      "H1 FY26": null,
+      "FY25": null,
+      "FY28 E": null
+    },
+    "Capacity Utilization (2-Wheelers) %": {
+      "H1 FY26": null,
+      "FY25": "36.86%",
+      "FY28 E": null
+    },
+    "Dealer Network Size Number": {
+      "H1 FY26": "300+ dealers",
+      "FY25": "330+ dealers",
+      "FY28 E": "500+ dealers (E)"
+    },
+    "Number of Employees Number": {
+      "H1 FY26": "190+ employees",
+      "FY25": "190+ employees",
+      "FY28 E": null
+    },
+    "Projected Capacity Utilization (FY26) %": {
+      "H1 FY26": null,
+      "FY25": null,
+      "FY28 E": null
+    }
+  },
+  "sources": {
+    "Market Share in Low Speed E-2W %|H1 FY26": {
+      "file": "ZELIO_PPT_Oct2025Transcript.pdf",
+      "excerpt": "70,000+ units sold in last 3 years (4-5 % Market Share)"
+    },
+    "Market Share in Low Speed E-2W %|FY25": {
+      "file": "ZELIO_PPT_Nov2025Transcript.pdf",
+      "excerpt": "2025 11.4 8.02 4.8% [38,400 Units]"
+    },
+    "Market Share in Low Speed E-2W %|FY28 E": {
+      "file": "ZELIO_PPT_Nov2025Transcript.pdf",
+      "excerpt": "2028 E 25.05 17.57 5-6 % (E) [1,00,000 Units]"
+    },
+    "Installed Capacity (2-Wheelers) Units per annum|H1 FY26": {
+      "file": "ZELIO_Transcript_Nov2025AISummary.pdf",
+      "excerpt": "The Hisar plant has an installed capacity of 72,000 units per year and is expendable up to 120,000 units annually"
+    },
+    "Installed Capacity (2-Wheelers) Units per annum|FY25": {
+      "file": "ZELIO_PPT_Oct2025Transcript.pdf",
+      "excerpt": "→ 72,000 120,000 P.A. units (scalable in existing premises)"
+    },
+    "Installed Capacity (2-Wheelers) Units per annum|FY28 E": {
+      "file": "ZELIO_PPT_Nov2025Transcript.pdf",
+      "excerpt": "supported by a scalable manufacturing capacity of 1,20,000 units per annum"
+    },
+    "Sales Volume 2-Wheelers Units|FY25": {
+      "file": "ZELIO_PPT_Oct2025Transcript.pdf",
+      "excerpt": "Scaling from - FY22: ~3,000 units ------------ FY25: 37,800 units with 330+ dealer network."
+    },
+    "Sales Volume 2-Wheelers Units|FY28 E": {
+      "file": "ZELIO_PPT_Nov2025Transcript.pdf",
+      "excerpt": "Scaling from - FY22: ~3,000 units ------------ FY28 E: 1,00,000 units with 500+ dealer network."
+    },
+    "Capacity Utilization (2-Wheelers) %|FY25": {
+      "file": "ZELIO_PPT_Oct2025Transcript.pdf",
+      "excerpt": "85.75% Capacity RoE → 72,000 120,000 P.A. units 36.86%"
+    },
+    "Dealer Network Size Number|H1 FY26": {
+      "file": "ZELIO_Transcript_Nov2025AISummary.pdf",
+      "excerpt": "Supported by a network of more than 300 dealers"
+    },
+    "Dealer Network Size Number|FY25": {
+      "file": "ZELIO_PPT_Oct2025Transcript.pdf",
+      "excerpt": "Scaling from - FY22: ~3,000 units ------------ FY25: 37,800 units with 330+ dealer network."
+    },
+    "Dealer Network Size Number|FY28 E": {
+      "file": "ZELIO_PPT_Nov2025Transcript.pdf",
+      "excerpt": "Scaling from - FY22: ~3,000 units ------------ FY28 E: 1,00,000 units with 500+ dealer network."
+    },
+    "Number of Employees Number|H1 FY26": {
+      "file": "ZELIO_PPT_Oct2025Transcript.pdf",
+      "excerpt": "MANUFACTURING HUMAN RESOURCE OBTAINED 24,458.01 SM 190+ Employees"
+    },
+    "Number of Employees Number|FY25": {
+      "file": "ZELIO_PPT_Oct2025Transcript.pdf",
+      "excerpt": "MANUFACTURING HUMAN RESOURCE OBTAINED 24,458.01 SM 190+ Employees"
+    }
+  },
+  "extraction_notes": "Actual production volumes and projected capacity utilization for FY26 were not explicitly disclosed in the provided transcripts or presentations. H1 FY26 is reported as a half-year period rather than individual quarters."
+}

@@ -1,0 +1,67 @@
+# Shareholding Pattern — Rain Industries Ltd (RAIN)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 41.14% | 41.14% | 41.14% | 41.14% | 41.14% | 41.14% | 41.14% | 41.18% | 41.19% | 41.19% | 41.19% | 41.35% |
+| FIIs+ | 17.08% | 16.32% | 12.09% | 8.76% | 8.40% | 10.07% | 10.48% | 10.65% | 10.82% | 10.40% | 8.54% | 8.06% |
+| DIIs+ | 0.23% | 0.26% | 0.34% | 1.77% | 2.61% | 2.93% | 3.16% | 4.20% | 4.85% | 4.62% | 4.87% | 2.15% |
+| Government+ | 0.34% | 0.34% | 0.34% | 0.34% | 0.34% | 0.34% | 0.34% | 0.34% | 0.34% | 0.34% | 0.34% | 0.34% |
+| Public+ | 41.20% | 41.96% | 46.08% | 47.98% | 47.50% | 45.51% | 44.88% | 43.63% | 42.81% | 43.44% | 45.06% | 48.10% |
+| No. of Shareholders | 2,07,795 | 2,14,311 | 2,30,604 | 2,53,947 | 2,46,344 | 2,30,879 | 2,15,050 | 2,11,239 | 2,04,795 | 2,01,646 | 1,99,261 | 1,95,180 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 41.35%
+- **FIIs+**: 8.06%
+- **DIIs+**: 2.15%
+- **Public+**: 48.10%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| First Water Fund Class C | 2.54% | 2.41% | ⬇ |
+| The Pabrai Investment Fund Ii, Lp | —% | —% | — |
+| Pabrai Investment Fund 3, Ltd | —% | —% | — |
+| College Retirement Equities Fund - Stock Account | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Icici Prudential  Under Various Schemes | 4.07% | 1.47% | ⬇ |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Meghamala Enterprises Private Limited | 2.86% | 2.86% | → |
+| Matruchhaya Mercantile Private Limited | —% | 1.49% | — |
+| Investor Education and Protection Fund Authority | 1.26% | 1.25% | → |
+| Dolly Khanna | —% | 1.05% | — |
+| Vistra ITCL (India) Limited | —% | —% | — |
+| Hitesh Jhawar | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Sujala Investments Private Limited | 11.27% | 11.29% | ⬆ |
+| Ms. N. Anupama Reddy | 8.12% | 8.12% | → |
+| Rain Enterprises Private Limited | 7.53% | 7.53% | → |
+| Mr. N. Radhakrishna Reddy | 3.09% | 3.09% | → |
+| Nivee Holdings Private Limited | 2.42% | 2.56% | ⬆ |
+| PCL Financial Services Private Limited | 1.12% | 1.12% | → |
+| Arunachala Logistics Private Limited | 0.29% | 0.29% | → |
+| Ms. K. V. Arundhathi Reddy | 0.00% | 0.00% | → |
+| Mr. Jagan Mohan Reddy Nellore | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- ? **Dolly Khanna** — latest: 1.05  prev:   trend: UNKNOWN

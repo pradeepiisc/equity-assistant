@@ -1,0 +1,70 @@
+{
+  "quarters": [
+    "H1 FY26",
+    "H2 & FY25",
+    "H1 FY25"
+  ],
+  "metrics": {
+    "Annual Production Capacity (Induction Equipment) Units per year": {
+      "H1 FY26": null,
+      "H2 & FY25": null,
+      "H1 FY25": null
+    },
+    "xx.xx": {
+      "H1 FY26": null,
+      "H2 & FY25": null,
+      "H1 FY25": null
+    },
+    "Global Presence (Number of Countries) Count": {
+      "H1 FY26": "52+ countries",
+      "H2 & FY25": "52+ countries",
+      "H1 FY25": "52 odd countries"
+    },
+    "Capacity Utilization Rate %": {
+      "H1 FY26": null,
+      "H2 & FY25": null,
+      "H1 FY25": null
+    },
+    "Cumulative Installations Count": {
+      "H1 FY26": "3000+ installations",
+      "H2 & FY25": null,
+      "H1 FY25": "1000+ clients"
+    },
+    "Employee Retention Ratio (>10 Years Tenure) %": {
+      "H1 FY26": null,
+      "H2 & FY25": null,
+      "H1 FY25": null
+    },
+    "Number of Engineers Count": {
+      "H1 FY26": null,
+      "H2 & FY25": "roughly about 100 engineers",
+      "H1 FY25": null
+    },
+    "Transformer Manufacturing Capacity MVA": {
+      "H1 FY26": "2,000 MVA capacity",
+      "H2 & FY25": null,
+      "H1 FY25": null
+    },
+    "Transformer Manufacturing Capacity INR Crores": {
+      "H1 FY26": null,
+      "H2 & FY25": null,
+      "H1 FY25": null
+    },
+    "Revenue Mix - Domestic %": {
+      "H1 FY26": null,
+      "H2 & FY25": null,
+      "H1 FY25": null
+    },
+    "Revenue Mix - Exports %": {
+      "H1 FY26": null,
+      "H2 & FY25": null,
+      "H1 FY25": null
+    },
+    "Order Book INR Crores": {
+      "H1 FY26": "₹430 crores",
+      "H2 & FY25": null,
+      "H1 FY25": null
+    }
+  },
+  "extraction_notes": "Only a subset of requested metrics are explicitly disclosed in transcripts/presentations. Several operational metrics such as annual induction equipment capacity, utilization %, revenue mix %, employee retention ratio, and transformer capacity in INR terms are not quantified in the provided materials. Transformer capacity is disclosed in MVA (2,000 MVA) in the H1 FY26 investor presentation. Quarter labels are based on transcript headings (H1/H2) rather than exact fiscal quarters due to lack of explicit Q-wise mapping."
+}

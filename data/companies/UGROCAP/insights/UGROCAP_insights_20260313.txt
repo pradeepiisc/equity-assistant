@@ -1,0 +1,18 @@
+# Screener Insights — UGROCAP
+**Company:** Ugro Capital Ltd
+**Source:** https://www.screener.in/company/UGROCAP/
+**Fetched:** 20260313
+**Total insights:** 7
+
+## General
+- ℹ️ Assets Under Management (AUM) INR Cr  [values require Screener login]
+- ℹ️ x.xx  [values require Screener login]
+- ℹ️ Gross NPA (%) %  [values require Screener login]
+- ℹ️ Number of Branches Numbers  [values require Screener login]
+
+## Debt
+- ℹ️ Net Loan Origination / Disbursements INR Cr  [values require Screener login]
+- ℹ️ Cost of Borrowings (%) %  [values require Screener login]
+
+## Capital Allocation
+- ℹ️ Portfolio Yield (%) %  [values require Screener login]

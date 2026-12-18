@@ -1,0 +1,68 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25"
+  ],
+  "metrics": {
+    "Ethnix by Raymond Store Count Number": {
+      "Q3 FY26": "141 stores",
+      "Q2 FY26": "139 stores",
+      "Q1 FY26": "140 stores",
+      "Q4 FY25": "152 stores",
+      "Q3 FY25": null
+    },
+    "x,xxx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "Exclusive Brand Outlets (EBO) Store Count Number": {
+      "Q3 FY26": "511 stores",
+      "Q2 FY26": "503 stores",
+      "Q1 FY26": "516 stores",
+      "Q4 FY25": "537 stores",
+      "Q3 FY25": "507 stores"
+    },
+    "The Raymond Shop (TRS) Store Count Number": {
+      "Q3 FY26": "1,114 stores",
+      "Q2 FY26": "1,110 stores",
+      "Q1 FY26": "1,105 stores",
+      "Q4 FY25": "1,098 stores",
+      "Q3 FY25": "1,095 stores"
+    },
+    "Total Exclusive Retail Store Count Number": {
+      "Q3 FY26": "1,675 stores",
+      "Q2 FY26": "1,663 stores",
+      "Q1 FY26": "1,675 stores",
+      "Q4 FY25": "1,688 stores",
+      "Q3 FY25": "1,653 stores"
+    },
+    "Market Share in Suiting Segment %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "Net Working Capital Days Days": {
+      "Q3 FY26": "94 days",
+      "Q2 FY26": "105 days",
+      "Q1 FY26": "90 days",
+      "Q4 FY25": "87 days",
+      "Q3 FY25": "89 days"
+    },
+    "Standalone Manufacturing Capacity - Fabrics Million Metres per Annum": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    }
+  },
+  "extraction_notes": "Store count metrics were consistently disclosed in investor presentations via exclusive retail network tables. Ethnix store counts were taken from segment slides/comments per quarter. Market share in suiting and standalone fabric manufacturing capacity were not explicitly disclosed in any transcript or presentation provided."
+}

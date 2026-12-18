@@ -1,0 +1,53 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Beer Volume Sold Lakh cases": {
+      "Q3 FY26": "35.3 lakh cases",
+      "Q2 FY26": "36 lakh cases",
+      "Q1 FY26": "85 lakh cases",
+      "Q4 FY25": "57 lakh cases"
+    },
+    "IMFL Volume Sold Lakh cases": {
+      "Q3 FY26": "5 lakh cases",
+      "Q2 FY26": "4.1 lakh cases",
+      "Q1 FY26": "4 lakh cases",
+      "Q4 FY25": "3 lakh cases"
+    },
+    "Total Volume Sold Lakh cases": {
+      "Q3 FY26": "40 lakh cases",
+      "Q2 FY26": "40 lakh cases",
+      "Q1 FY26": "89 lakh cases",
+      "Q4 FY25": "60 lakh cases"
+    },
+    "Beer Market Share - Karnataka %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Beer Market Share - Madhya Pradesh %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Total Installed Beer Capacity Million cases per annum": {
+      "Q3 FY26": "38.9 million cases per annum",
+      "Q2 FY26": "38.9 million cases per annum",
+      "Q1 FY26": "38.9 million cases per annum",
+      "Q4 FY25": "38.2 million cases per annum"
+    },
+    "Total Installed IMFL Capacity Million cases per annum": {
+      "Q3 FY26": "3.9 million cases per annum",
+      "Q2 FY26": "3.9 million cases per annum",
+      "Q1 FY26": "3.9 million cases per annum",
+      "Q4 FY25": "3.9 million cases per annum"
+    }
+  },
+  "extraction_notes": "Beer and IMFL volumes are consistently disclosed per quarter in management commentary and financial highlights. Beer market share for Karnataka and Madhya Pradesh is not explicitly quantified in any transcript. Installed capacity figures are taken from investor presentations listing plant-wise capacities; Hassan beer capacity increased from 14.0 to 14.7 mn cases between FY25 and FY26 presentations, explaining the slight difference for Q4 FY25 versus FY26 quarters."
+}

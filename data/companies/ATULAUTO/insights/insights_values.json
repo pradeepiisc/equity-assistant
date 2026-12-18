@@ -1,0 +1,59 @@
+{
+  "quarters": [
+    "Q2 FY18",
+    "Q1 FY18",
+    "Q4 FY17",
+    "Q3 FY17"
+  ],
+  "metrics": {
+    "Capacity Utilization %": {
+      "Q2 FY18": null,
+      "Q1 FY18": null,
+      "Q4 FY17": null,
+      "Q3 FY17": null
+    },
+    "xx.xx": {
+      "Q2 FY18": null,
+      "Q1 FY18": null,
+      "Q4 FY17": null,
+      "Q3 FY17": null
+    },
+    "xx,xxx": {
+      "Q2 FY18": null,
+      "Q1 FY18": null,
+      "Q4 FY17": null,
+      "Q3 FY17": null
+    },
+    "Domestic Primary Dealers Number": {
+      "Q2 FY18": null,
+      "Q1 FY18": null,
+      "Q4 FY17": null,
+      "Q3 FY17": null
+    },
+    "Domestic Market Share %": {
+      "Q2 FY18": null,
+      "Q1 FY18": "17% (cargo segment)",
+      "Q4 FY17": "17% (cargo segment); 5% (passenger segment)",
+      "Q3 FY17": "18% (cargo segment); 6% (passenger segment)"
+    },
+    "Total Vehicle Sales Volume Units": {
+      "Q2 FY18": "12,224 units",
+      "Q1 FY18": "8,974 units",
+      "Q4 FY17": "38,795 units (FY17 full year)",
+      "Q3 FY17": "11,043 units"
+    },
+    "Electric Vehicle Sales (AGPL) Units": {
+      "Q2 FY18": null,
+      "Q1 FY18": null,
+      "Q4 FY17": null,
+      "Q3 FY17": null
+    },
+    "Installed Production Capacity Units per annum": {
+      "Q2 FY18": null,
+      "Q1 FY18": null,
+      "Q4 FY17": null,
+      "Q3 FY17": null
+    }
+  },
+  "extraction_notes": "Several requested metrics (capacity utilization, dealer counts, EV sales units) were discussed qualitatively but without explicit numeric disclosure in the transcripts. Installed capacity of 60,000 units p.a. is mentioned in investor presentations, but not tied explicitly to a specific quarter in transcripts, hence left null to avoid assumption. Market share figures are segment-specific as stated by management."
+}

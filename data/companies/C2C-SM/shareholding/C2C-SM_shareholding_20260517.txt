@@ -1,0 +1,92 @@
+# Shareholding Pattern — C2C Advanced Systems Ltd (C2C-SM)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Dec 2024, Mar 2025, Sep 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Dec 2024 | Mar 2025 | Sep 2025 | Mar 2026 |
+|---|---|---|---|---|
+| Promoters+ | 40.73% | 41.35% | 41.29% | 36.98% |
+| FIIs+ | 4.38% | 2.00% | 1.94% | 3.18% |
+| DIIs+ | 9.49% | 3.73% | 1.87% | 0.10% |
+| Public+ | 45.40% | 52.92% | 54.90% | 59.75% |
+| No. of Shareholders | 3,790 | 2,646 | 2,566 | 5,204 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 36.98%
+- **FIIs+**: 3.18%
+- **DIIs+**: 0.10%
+- **Public+**: 59.75%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Resonance Opportunities Fund | —% | 1.01% | — |
+| Lc Radiance Fund Vcc | 1.37% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Shine Star Build Cap Pvt Ltd | —% | —% | — |
+| J4S Venture Fund-I | —% | —% | — |
+| Bengal Finance And Investment Pvt Ltd | —% | —% | — |
+| Negen Undiscovered Value Fund | —% | —% | — |
+| Venture Capital Funds | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ashish Kacholia | 3.90% | 3.82% | ⬇ |
+| V2k Hospitality | 2.89% | 2.97% | ⬆ |
+| Mukul  Aggarwal | 2.56% | 2.75% | ⬆ |
+| Sanjay  Katkar | 2.00% | 1.96% | ⬇ |
+| Kailash Sahebrao Katkar | 1.86% | 1.82% | ⬇ |
+| Bengal Finance And Investment Pvt Ltd | 1.30% | 1.27% | ⬇ |
+| Sahasrar Capital Private Limited | 1.26% | 1.19% | ⬇ |
+| Kamal Mavji Visaria | 1.11% | 1.06% | ⬇ |
+| Affluence Gems Private Limited | —% | 1.04% | — |
+| Ankush Kedia | 1.00% | —% | — |
+| Spread X Securities Private Limited | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| P V R Multimedia Pvt Ltd | 21.92% | 18.49% | ⬇ |
+| C2c Innovations Private Limited | 12.62% | 12.38% | ⬇ |
+| L S S Narendra | 3.01% | 2.95% | ⬇ |
+| Kuriyedath Ramesh | 3.01% | 2.95% | ⬇ |
+| Maya Chandra | 0.17% | 0.17% | → |
+| Lakshmi Chandra | 0.04% | 0.04% | → |
+| Murtaza Ali Soomar | 0.53% | 0.00% | ⬇ |
+| Erode Ganapathi Iyer Ramachandran | —% | 0.00% | — |
+| Lanka Bhavya | —% | 0.00% | — |
+| Shabbir | —% | 0.00% | — |
+| LSS Jyotiraditya | —% | 0.00% | — |
+| Lanka Annapurna | —% | 0.00% | — |
+| Kuriyedath Rahul | —% | 0.00% | — |
+| Nilofer | —% | 0.00% | — |
+| K C Smitha | —% | 0.00% | — |
+| Lanka Padmaja | —% | 0.00% | — |
+| Savithri Antarjanam | —% | 0.00% | — |
+| Krishna Chandra | —% | 0.00% | — |
+| Realtime Tech Solutions Private Limited | —% | 0.00% | — |
+| Hari Chandra | —% | 0.00% | — |
+| KTI Intelligent Systems Private Limited | —% | 0.00% | — |
+| Zasfa Packaging Private Limited | —% | 0.00% | — |
+| Taamarai Designs Private Limited | —% | 0.00% | — |
+| Mahira | —% | 0.00% | — |
+| RTTS Engineering Private Limited | —% | 0.00% | — |
+
+## Tracked Investor Alerts
+
+- ? **Bengal Finance And Investment Pvt Ltd** — latest:   prev:   trend: UNKNOWN
+- → **Ashish Kacholia** — latest: 3.82  prev: 3.90  trend: STABLE
+- ? **Spread X Securities Private Limited** — latest:   prev:   trend: UNKNOWN
+- → **Bengal Finance And Investment Pvt Ltd** — latest: 1.27  prev: 1.30  trend: STABLE

@@ -1,0 +1,101 @@
+# Shareholding Pattern — Star Cement Ltd (STAR)
+*Fetched: 31 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 28.08% | 27.79% | 27.39% | 25.88% | 25.86% | 25.84% | 26.82% | 28.30% | 28.30% | 27.86% | 27.86% | 27.91% |
+| FIIs+ | 16.72% | 17.25% | 19.45% | 24.57% | 26.71% | 30.08% | 28.48% | 28.32% | 28.02% | 28.51% | 29.52% | 28.68% |
+| DIIs+ | 19.60% | 19.50% | 19.02% | 17.66% | 18.17% | 18.24% | 16.92% | 13.72% | 13.30% | 12.98% | 13.02% | 14.44% |
+| Government+ | 0.40% | 0.40% | 0.39% | 0.39% | 0.39% | 0.01% | 0.01% | 0.01% | 0.01% | 0.01% | 0.01% | 0.01% |
+| Public+ | 35.22% | 35.06% | 33.75% | 31.52% | 28.87% | 25.83% | 27.78% | 29.65% | 30.38% | 30.62% | 29.59% | 28.96% |
+| No. of Shareholders | 1,12,775 | 1,01,638 | 91,182 | 84,695 | 91,917 | 96,009 | 1,14,236 | 95,125 | 92,889 | 91,206 | 85,589 | 86,616 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 27.91%
+- **FIIs+**: 28.68%
+- **DIIs+**: 14.44%
+- **Public+**: 28.96%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Route One Offshore Master Fund, L.P. | 5.05% | 5.05% | → |
+| Abu Dhabi Investment Authority - Monsoon | 1.07% | 1.33% | ⬆ |
+| Ishares Core Msci Emerging Markets Etf | 1.03% | 1.12% | ⬆ |
+| Amansa Holdings Private Limited | —% | —% | — |
+| Morgan Stanley Asia (Singapore) Pte. - Odi | 1.08% | —% | — |
+| Bnp Paribas Financial Markets - Odi | —% | —% | — |
+| Vanguard Total International Stock Index Fund | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Quant Mutual Fund - Quant Multi Cap Fund | 5.40% | 5.40% | → |
+| Sbi Life Insurance Co. Ltd | 2.75% | 4.25% | ⬆ |
+| Bandhan Nifty Total Market Index Fund | —% | 1.66% | — |
+| Oman India Joint Investment Fund Ii | 1.10% | 1.10% | → |
+| Aditya Birla Sunlife Trustee Private Limited A/C | —% | —% | — |
+| Life Insurance Corporation Of India | —% | —% | — |
+| Sbi Long Term Equity Fund | —% | —% | — |
+| Bandhan Bse Healthcare Index Fund | 1.59% | —% | — |
+| Axis Mutual Fund Trustee Ltd A/C Axis Mutual Fund | —% | —% | — |
+| Bandhan Midcap Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Satpal Khattar | 1.60% | 1.60% | → |
+| Authum Investment And Infrastructure Limited | 1.20% | 1.30% | ⬆ |
+| Mukul Mahavir Agrawal | 1.16% | 1.16% | → |
+| Capri Global Holdings Private Limited | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Pronomz Ventures Llp | 19.58% | 19.62% | ⬆ |
+| Karuna Business Solutions Llp | 3.50% | 3.50% | → |
+| Arun Kumar Pillai | 2.24% | 2.02% | ⬇ |
+| K R Ravishankar | 1.36% | 1.36% | → |
+| Agraganya Private Trust (Trustee: Barclay Wealth Trustees (I) Pvt Ltd) | 0.33% | 0.33% | → |
+| Karuna Family Private Trust (Trustee: Barclay Wealth Trustees (I) Pvt Ltd) | 0.00% | 0.23% | ⬆ |
+| Vineetha Mohanakumar Pillai | 0.21% | 0.21% | → |
+| Padmakumar Karunakaran Pillai | 0.20% | 0.20% | → |
+| K R Lakshmi | 0.14% | 0.14% | → |
+| Sajitha Pillai | 0.10% | 0.10% | → |
+| Rajitha Gopalakrishnan | 0.07% | 0.07% | → |
+| Hemalatha Pillai | 0.07% | 0.07% | → |
+| Aditya Arun Kumar | 0.06% | 0.06% | → |
+| Anuradha K R | 0.01% | 0.01% | → |
+| Shasun Enterprises Llp (Formerly, Devendra Estates Llp) | —% | —% | — |
+| Shasun Leasing And Finance (P) Limited | —% | —% | — |
+| Ambemata Securities (Vimalkumar Srisrimal) | —% | —% | — |
+| Usha Rani | 0.00% | 0.00% | → |
+| Agnus Capital Llp | 0.00% | 0.00% | → |
+| Chayadeep Properties Private Ltd | 0.00% | 0.00% | → |
+| Agnus Holdings Pvt Ltd | 0.00% | 0.00% | → |
+| Deepa Arun Kumar | 0.00% | 0.00% | → |
+| Tarini Arun Kumar | 0.00% | 0.00% | → |
+| Rajeswari Amma | 0.00% | 0.00% | → |
+| Triumph Venture Holdings Llp | —% | —% | — |
+| Meghana | 0.00% | 0.00% | → |
+| Krishna Kumar Nair | 0.00% | 0.00% | → |
+| Abusha Investment & Manangement Services Llp | 0.00% | 0.00% | → |
+| K P Nair | 0.00% | 0.00% | → |
+| K R Yashodha | 0.00% | 0.00% | → |
+| Hari Krishna Yalavarthy | 0.00% | 0.00% | → |
+| Srivani G | 0.00% | 0.00% | → |
+| Ananya | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Mukul Mahavir Agrawal** — latest: 1.16  prev: 1.16  trend: STABLE

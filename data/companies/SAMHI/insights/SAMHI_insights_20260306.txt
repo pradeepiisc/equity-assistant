@@ -1,0 +1,14 @@
+# Screener Insights — SAMHI
+**Company:** Samhi Hotels Ltd
+**Source:** https://www.screener.in/company/SAMHI/
+**Fetched:** 20260306
+**Total insights:** 5
+
+## General
+- ℹ️ Number of Keys (Rooms) Number  [values require Screener login]
+- ℹ️ Average Occupancy %  [values require Screener login]
+- ℹ️ Average Room Rate (ARR) INR  [values require Screener login]
+- ℹ️ RevPAR INR  [values require Screener login]
+
+## Valuation
+- ℹ️ Number of Operating Hotels Number  [values require Screener login]

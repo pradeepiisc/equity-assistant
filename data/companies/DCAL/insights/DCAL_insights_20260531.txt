@@ -1,0 +1,23 @@
+# Screener Insights — DCAL
+**Company:** Dishman Carbogen Amcis Ltd
+**Source:** https://www.screener.in/company/DCAL/
+**Fetched:** 20260531
+**Total insights:** 10
+
+## General
+- ℹ️ Global Manufacturing Facilities Number  [values require Screener login]
+- ℹ️ Number of Clients Number  [values require Screener login]
+- ℹ️ Number of Late Phase III Molecules Number  [values require Screener login]
+- ℹ️ Number of Marketable Molecules Commercialised Number  [values require Screener login]
+- ℹ️ R&D Labs and HIPO Labs Number  [values require Screener login]
+- ℹ️ Bavla Site Capacity Utilization %  [values require Screener login]
+
+## Order Book
+- ℹ️ New Product Development Pipeline CHF Million  [values require Screener login]
+- ℹ️ Commercial Pipeline (Carbogen Amcis) CHF Million  [values require Screener login]
+
+## Working Capital
+- ℹ️ Working Capital Cycle Days  [values require Screener login]
+
+## Revenue
+- ℹ️ R&D Expenditure (Percentage of Turnover) %  [values require Screener login]

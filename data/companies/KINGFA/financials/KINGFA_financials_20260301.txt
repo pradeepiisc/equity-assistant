@@ -1,0 +1,80 @@
+## Key Ratios (Current)
+
+Market Cap  ₹ Cr.  
+Current Price  ₹  
+High / Low  ₹ /    
+Stock P/E    
+Book Value  ₹  
+Dividend Yield  %  
+ROCE  %  
+ROE  %  
+Face Value  ₹  
+
+---
+
+## Annual Profit & Loss
+
+Sales +
+Expenses +
+Operating Profit
+OPM %
+Other Income +
+Interest
+Depreciation
+Profit before tax
+Tax %
+Net Profit +
+EPS in Rs
+Dividend Payout %
+
+---
+
+## Quarterly Results
+
+Sales +
+Expenses +
+Operating Profit
+OPM %
+Other Income +
+Interest
+Depreciation
+Profit before tax
+Tax %
+Net Profit +
+EPS in Rs
+Raw PDF
+
+---
+
+## Balance Sheet
+
+Equity Capital
+Reserves
+Borrowings +
+Other Liabilities +
+Total Liabilities
+Fixed Assets +
+CWIP
+Investments
+Other Assets +
+Total Assets
+
+---
+
+## Cash Flow Statement
+
+Cash from Operating Activity +
+Cash from Investing Activity +
+Cash from Financing Activity +
+Net Cash Flow
+
+---
+
+## Historical Key Ratios
+
+Debtor Days
+Inventory Days
+Days Payable
+Cash Conversion Cycle
+Working Capital Days
+ROCE %

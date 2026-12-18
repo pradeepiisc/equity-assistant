@@ -1,0 +1,75 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "H1 FY26",
+    "Q3 FY25",
+    "FY25",
+    "H1 FY25",
+    "FY24",
+    "H1 FY24",
+    "FY23"
+  ],
+  "metrics": {
+    "Order Book Value INR Crores": {
+      "Q3 FY26": "₹1,500 Cr",
+      "H1 FY26": "₹968.69 Cr",
+      "Q3 FY25": null,
+      "FY25": "₹1,000+ Cr",
+      "H1 FY25": "₹270+ Cr",
+      "FY24": "₹733 Cr",
+      "H1 FY24": "₹670 Cr",
+      "FY23": "₹203 Cr"
+    },
+    "xxx.xx": {
+      "Q3 FY26": null,
+      "H1 FY26": null,
+      "Q3 FY25": null,
+      "FY25": null,
+      "H1 FY25": null,
+      "FY24": null,
+      "H1 FY24": null,
+      "FY23": null
+    },
+    "Number of Marine Assets / Vessels Number": {
+      "Q3 FY26": "45 vessels",
+      "H1 FY26": "40 marine assets",
+      "Q3 FY25": null,
+      "FY25": "40 marine assets",
+      "H1 FY25": "40 marine crafts (target stated)",
+      "FY24": "24 vessels",
+      "H1 FY24": "16 vessels",
+      "FY23": null
+    },
+    "Dredged Quantity (Historical Projects) Million Cum": {
+      "Q3 FY26": null,
+      "H1 FY26": "5.289 Mn Cum; 16.73 Mn Cum",
+      "Q3 FY25": null,
+      "FY25": null,
+      "H1 FY25": null,
+      "FY24": "16.73 Mn Cum",
+      "H1 FY24": "16.73 Mn Cum",
+      "FY23": null
+    },
+    "National Waterway Maintenance Coverage Kilometers": {
+      "Q3 FY26": null,
+      "H1 FY26": null,
+      "Q3 FY25": null,
+      "FY25": null,
+      "H1 FY25": "365 km",
+      "FY24": null,
+      "H1 FY24": null,
+      "FY23": null
+    },
+    "Target Market Share in Dredging Business %": {
+      "Q3 FY26": null,
+      "H1 FY26": null,
+      "Q3 FY25": null,
+      "FY25": null,
+      "H1 FY25": null,
+      "FY24": "10%",
+      "H1 FY24": "10%",
+      "FY23": null
+    }
+  },
+  "extraction_notes": "Order book and fleet size are consistently disclosed, but some quarters only provide annual or half-year figures rather than quarter-specific numbers. Dredged quantity figures relate to cumulative historical projects and are repeated across presentations. National Waterway coverage is only explicitly quantified in H1 FY25. The placeholder metric 'xxx.xx' was not defined in any transcript."
+}

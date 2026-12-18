@@ -1,0 +1,14 @@
+# Insights Values — Sunlite Recycling Industries Ltd (SUNLITE)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Capacity and sustainability metrics are clearly disclosed in the H1 FY26 investor presentation. Detailed capacity utilization by product is only explicitly available for FY25 from the HY2 FY25 presentation. Sales volume is reported for H1 FY26 only. The metric labeled 'x,xxx' is not defined or mentioned in any transcript._
+
+| Metric | H1 FY26 | FY25 |
+|--------||---------||---------|
+| Total Installed Capacity - Copper Wire Rods MTPA | 25,000 MTPA | 16,580 MT per annum (Copper Rods) |
+| Capacity Utilization - Copper Rods % | — | 92.89% |
+| Installed Capacity - Copper Wires MTPA | — | 1,900 MT per annum |
+| x,xxx | — | — |
+| Sustainability Rooftop Solar Capacity KW | 995 KW | — |
+| Sales Volume MT | 15,407 MT | — |

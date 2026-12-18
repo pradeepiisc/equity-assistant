@@ -1,0 +1,59 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Combined Assembly Lines Nos": {
+      "Q3 FY26": "39 assembly lines",
+      "Q2 FY26": "39 assembly lines",
+      "Q1 FY26": "39 assembly lines",
+      "Q4 FY25": "39 assembly lines"
+    },
+    "Combined Installed Reactor Capacity KL": {
+      "Q3 FY26": "552 KL",
+      "Q2 FY26": "552 KL",
+      "Q1 FY26": "500 KL",
+      "Q4 FY25": "500 KL"
+    },
+    "Quality Control and QA Employees Nos": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "R&D Employees Nos": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Pharma & Agro Intermediates (PASC) Revenue INR Mn": {
+      "Q3 FY26": "INR 471 million",
+      "Q2 FY26": "INR 324 million",
+      "Q1 FY26": "INR 432 million",
+      "Q4 FY25": "INR 327 million"
+    },
+    "Phase Transfer Catalyst (PTC) Revenue INR Mn": {
+      "Q3 FY26": "INR 279 million",
+      "Q2 FY26": "INR 293 million",
+      "Q1 FY26": "INR 323 million",
+      "Q4 FY25": "INR 389 million"
+    },
+    "Structured Directing Agents (SDA) Revenue INR Mn": {
+      "Q3 FY26": "INR 534 million",
+      "Q2 FY26": "INR 593 million",
+      "Q1 FY26": "INR 394 million",
+      "Q4 FY25": "INR 346 million"
+    },
+    "R&D Expenditure (Percentage of Turnover) %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    }
+  },
+  "extraction_notes": "Operational capacity metrics were disclosed only in investor presentations under 'Tatva Chintan at a Glance'. Employee count (QC/QA, R&D) and R&D spend as % of turnover were not explicitly stated in any provided transcript or presentation. Segment revenues were consistently disclosed in earnings call transcripts."
+}

@@ -1,0 +1,23 @@
+# Screener Insights — IDEA
+**Company:** Vodafone Idea Ltd
+**Source:** https://www.screener.in/company/IDEA/
+**Fetched:** 20260531
+**Total insights:** 10
+
+## General
+- ℹ️ Total Subscriber Base million  [values require Screener login]
+- ℹ️ xxx.xx  [values require Screener login]
+- ℹ️ xx,xxx  [values require Screener login]
+- ℹ️ x.xx  [values require Screener login]
+- ℹ️ Subscriber Market Share %  [values require Screener login]
+- ℹ️ 4G Population Coverage %  [values require Screener login]
+
+## Return Ratios
+- ℹ️ Broadband (4G/5G) Site Count number  [values require Screener login]
+- ℹ️ Broadband (4G/5G) Subscriber Base million  [values require Screener login]
+
+## Revenue
+- ℹ️ Average Revenue Per User (ARPU) INR  [values require Screener login]
+
+## Valuation
+- ℹ️ Data Usage per Subscriber GB/month  [values require Screener login]

@@ -1,0 +1,69 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q2 FY25",
+    "Q1 FY25"
+  ],
+  "metrics": {
+    "Assets Under Management (AUM) - Total INR Crores": {
+      "Q3 FY26": "INR 15,121 Cr",
+      "Q2 FY26": "INR 14,166 Cr",
+      "Q1 FY26": "INR 13,351 Cr",
+      "Q4 FY25": "INR 13,634 Cr",
+      "Q2 FY25": "INR 12,309 Cr",
+      "Q1 FY25": null
+    },
+    "AUM - Direct-to-Customer (D2C) INR Crores": {
+      "Q3 FY26": "INR 8,492 Cr",
+      "Q2 FY26": "INR 7,628 Cr",
+      "Q1 FY26": "53% of INR 13,351 Cr (absolute not explicitly stated)",
+      "Q4 FY25": "INR 7,064 Cr",
+      "Q2 FY25": "52% of INR 12,309 Cr (absolute not explicitly stated)",
+      "Q1 FY25": null
+    },
+    "AUM - Fund Management (AIF) INR Crores": {
+      "Q3 FY26": "INR 3,207 Cr",
+      "Q2 FY26": "INR 3,198 Cr",
+      "Q1 FY26": "INR 3,174 Cr",
+      "Q4 FY25": "INR 3,158 Cr",
+      "Q2 FY25": "INR 2,812 Cr",
+      "Q1 FY25": null
+    },
+    "Number of Branches Absolute": {
+      "Q3 FY26": "278 branches (Rural); total branches not explicitly stated",
+      "Q2 FY26": "372 branches",
+      "Q1 FY26": "369 branches",
+      "Q4 FY25": "360 branches",
+      "Q2 FY25": "370 branches",
+      "Q1 FY25": null
+    },
+    "Number of D2C Customers Lakhs": {
+      "Q3 FY26": null,
+      "Q2 FY26": "22.37 lakh customers",
+      "Q1 FY26": "21.61 lakh customers",
+      "Q4 FY25": "19.88 lakh customers",
+      "Q2 FY25": "19.7 lakh customers",
+      "Q1 FY25": null
+    },
+    "Number of Originator Partners (Cumulative) Absolute": {
+      "Q3 FY26": "357 partners",
+      "Q2 FY26": "357 partners",
+      "Q1 FY26": "353 partners",
+      "Q4 FY25": "350 partners",
+      "Q2 FY25": "341 partners",
+      "Q1 FY25": null
+    },
+    "Gross Transaction Volume INR Crores": {
+      "Q3 FY26": null,
+      "Q2 FY26": "INR 8,787 Cr",
+      "Q1 FY26": "INR 7,411 Cr",
+      "Q4 FY25": "INR 35,058 Cr (FY25 full year)",
+      "Q2 FY25": null,
+      "Q1 FY25": null
+    }
+  },
+  "extraction_notes": "Metrics were extracted only where explicitly stated. In several quarters, D2C AUM was provided as a percentage of total AUM without an absolute INR figure; these are noted accordingly. Q1 FY25 transcript did not disclose most of the requested operational metrics. Branch counts sometimes differed between total and rural-only disclosures; the most explicit total figure per quarter was used."
+}

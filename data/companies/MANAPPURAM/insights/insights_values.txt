@@ -1,0 +1,17 @@
+# Insights Values — Manappuram Finance Ltd (MANAPPURAM)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Gold tonnage, customer base, and OGL share were consistently disclosed in investor presentations. Several operational metrics such as AUM per branch, average ticket size, and Asirvad branch count were not explicitly stated in any transcript or presentation and are marked null. Employee strength figures are approximate as disclosed using '+' notation._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 | Q3 FY25 | Q2 FY25 | Q1 FY25 |
+|--------||---------||---------||---------||---------||---------||---------||---------|
+| Consolidated Gold Holdings Tonnes | 58.96 tonnes | 57.16 tonnes | 56.94 tonnes | 56.36 tonnes | 57.33 tonnes | 59.70 tonnes | 59.59 tonnes |
+| Microfinance Number of Borrowers (Asirvad) Lakh | 14.42 lakh | 16.40 lakh | 19.61 lakh | 24.9 lakh | 30.26 lakh | 38.38 lakh | 33.85 lakh |
+| Microfinance Number of Branches (Asirvad) Nos | — | — | — | — | — | — | — |
+| Consolidated Employee Strength Nos | 40,000+ employees | 45,000+ employees | 50,000+ employees | 50,000+ employees | — | — | — |
+| Gold Loan AUM Per Branch Rs Cr | — | — | — | — | — | — | — |
+| Gold Loan Customer Base Lakh | 26.28 lakh | 26.06 lakh | 25.90 lakh | 25.8 lakh | 25.99 lakh | 26.55 lakh | 26.00 lakh |
+| Number of Gold Loan Branches Nos | 4,044 branches | 4,044 branches | 4,044 branches | 4,044 branches | 4,044 branches | 4,044 branches | 4,044 branches |
+| Average Gold Loan Ticket Size Rs '000 | — | — | — | — | — | — | — |
+| Share of Online Gold Loan (OGL) in Total Gold AUM % | 82% | — | — | 82% | — | 74% | 70% |

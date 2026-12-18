@@ -1,0 +1,21 @@
+# Insights Values — Quadrant Future Tek Ltd (QUADFUTURE)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Installed capacity and TCAS annual capacity figures are taken from manufacturing excellence slides repeated in Q2 and Q3 FY26 presentations. Order book figures differ by quarter and have been mapped to the closest stated period; no explicit capacity utilization, production volumes, tender counts, or R&D team size were disclosed in the provided transcripts._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 |
+|--------||---------||---------||---------|
+| Installed Capacity - Specialty Cables MTPA | 1,900 MT per annum | 1,900 MT per annum | — |
+| Actual Production Volume - Specialty Cables MT | — | — | — |
+| Capacity Utilization - Specialty Cables % | — | — | — |
+| Tenders Awarded - Specialty Cable Division Number | — | — | — |
+| x,xxx.xx | — | — | — |
+| xxx.xx | — | — | — |
+| xx.xx | — | — | — |
+| Estimated Annual Capacity - Locomotive TCAS units Units | ~2,200 locomotives per annum | ~2,200 locomotives per annum | — |
+| Estimated Annual Capacity - Station TCAS units Units | ~4,500 station units per annum | ~4,500 station units per annum | — |
+| R&D Team Size Engineers | — | — | — |
+| Order Book - Train Control and Signaling (KAVACH) INR Mn | ~₹9,190 Mn | — | — |
+| Order Book - Specialty Cables INR Mn | ₹1,097 Mn | ₹1,097 Mn | — |
+| Total Order Book INR Mn | ~₹9,190 Mn | ₹11,564 Mn | — |

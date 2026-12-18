@@ -1,0 +1,15 @@
+# Insights Values — Walchandnagar Industries Ltd (WALCHANNAG)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Only three earnings-call quarters (Q2–Q4 FY2019) explicitly state relevant quantitative metrics. Order book values are clearly disclosed for Q2/Q3 FY2019 (~₹781 Cr as of Nov 1, 2018) and Q4 FY2019 (₹822 Cr as of Mar 31, 2019). Centrifugal machines data is disclosed only as an annual FY2019 figure (145 machines sold), referenced in the Q4 FY2019 call. No transcripts or presentations provided contain explicit numeric disclosures for order inflow, gear cutting cycle time reduction, Akash missile sub-assembly production rate, or GSLV Mk III flight capacity._
+
+| Metric | Q4 FY2019 | Q3 FY2019 | Q2 FY2019 |
+|--------||---------||---------||---------|
+| Order Book INR Crore | ₹822 Cr | ₹781 Cr | ₹781 Cr |
+| Order Inflow INR Crore | — | — | — |
+| Centrifugal Machines Sold/Orders Won Numbers | 145 machines (sold in FY2018–19) | — | — |
+| xxx.xx | — | — | — |
+| Gear Cutting Cycle Time Reduction % | — | — | — |
+| Production Rate - Akash Missile Sub-assemblies Sets per month | — | — | — |
+| Aerospace Production Capacity (GSLV Mk III Flights) Flights per year | — | — | — |

@@ -1,0 +1,72 @@
+# Shareholding Pattern — Raymond Lifestyle Ltd (RAYMONDLSL)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|
+| Promoters+ | 54.67% | 54.67% | 54.67% | 56.13% | 57.14% | 58.22% |
+| FIIs+ | 12.63% | 12.34% | 10.51% | 8.78% | 8.97% | 8.71% |
+| DIIs+ | 7.89% | 7.91% | 7.88% | 7.84% | 7.47% | 6.17% |
+| Public+ | 24.78% | 25.03% | 26.90% | 27.20% | 26.37% | 26.87% |
+| Others+ | 0.03% | 0.03% | 0.03% | 0.03% | 0.03% | 0.03% |
+| No. of Shareholders | 1,54,304 | 1,50,903 | 1,51,117 | 1,48,782 | 1,46,583 | 1,43,574 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 58.22%
+- **FIIs+**: 8.71%
+- **DIIs+**: 6.17%
+- **Public+**: 26.87%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Unico Global Opportunities Fund Limited | 1.19% | 1.19% | → |
+| Ebisu Global Opportunities Fund Limited | 1.01% | 1.01% | → |
+| Abu Dhabi Investment Authority - Monsoon | —% | —% | — |
+| Vespera Fund Limited | —% | —% | — |
+| Aries Opportunities Fund Limited | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Uti Value Fund | 2.00% | 1.92% | ⬇ |
+| Nippon Life India Trustee Ltd-A/C Nippon India Small Cap Fund | 1.63% | 1.54% | ⬇ |
+| Tata Mutual Fund- Tata Equity P/E Fund | —% | —% | — |
+| Tata Mutual Fund- Tata Value Fund | 1.12% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Aditya Birla Sun Life Insurance Company Limited | 1.26% | 1.42% | ⬆ |
+| Mukul Mahavir Agrawal | 1.31% | 1.31% | → |
+| Raymond Lifestyle Limited - Fractional/Suspense Escrow/ Unclaimed Suspense Account | —% | —% | — |
+| Raymond Lifestyle Limited - Suspense Escrow Account | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| J K Investors (Bombay) Limited | 38.02% | 38.02% | → |
+| J K Investo Trade (India) Limited | 10.87% | 10.87% | → |
+| J K Helene Curtis Limited | 4.72% | 4.72% | → |
+| Raymond Limited | 2.47% | 3.55% | ⬆ |
+| Smt Sunitidevi Singhania Hospital Trust | 0.91% | 0.91% | → |
+| Polar Investments Limited | 0.13% | 0.13% | → |
+| Vijaypat Singhania | 0.01% | 0.01% | → |
+| J K Sports Foundation | 0.01% | 0.01% | → |
+| Niharika Gautam Singhania | 0.01% | 0.01% | → |
+| Gautam Hari Singhania | 0.00% | 0.00% | → |
+| Nawaz Singhania | 0.00% | 0.00% | → |
+| Nisa Gautam Singhania | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Mukul Mahavir Agrawal** — latest: 1.31%  prev: 1.31%  trend: STABLE

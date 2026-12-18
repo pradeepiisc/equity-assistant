@@ -1,0 +1,60 @@
+# Shareholding Pattern — Hindustan Rectifiers Ltd (HIRECT)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 44.08% | 44.08% | 44.08% | 44.05% | 44.05% | 44.05% | 43.98% | 43.98% | 43.98% | 43.93% | 43.93% | 43.93% |
+| FIIs+ | 6.26% | 6.26% | 5.72% | 5.76% | 5.82% | 5.97% | 6.28% | 6.03% | 6.30% | 6.64% | 6.21% | 6.38% |
+| DIIs+ | 0.01% | 0.01% | 0.01% | 0.01% | 0.01% | 0.01% | 0.07% | 0.01% | 0.06% | 0.13% | 0.13% | 0.13% |
+| Public+ | 49.64% | 49.65% | 50.18% | 50.16% | 50.13% | 49.95% | 49.64% | 49.96% | 49.63% | 49.31% | 49.73% | 49.55% |
+| No. of Shareholders | 7,983 | 7,580 | 8,403 | 9,936 | 10,997 | 14,319 | 16,593 | 18,241 | 18,496 | 24,038 | 23,276 | 21,700 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 43.93%
+- **FIIs+**: 6.38%
+- **DIIs+**: 0.13%
+- **Public+**: 49.55%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Cassini Partners L.P. Managed By Habrok | 2.94% | 2.94% | → |
+| Habrok India Master Lp | 2.50% | 2.50% | → |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| BTR Industries | 13.97% | 6.98% | ⬇ |
+| Niraj  Bajaj | 1.75% | 1.75% | → |
+| Mukul Mahavir Agrawal | 1.45% | 1.45% | → |
+| Investor Education and Protection Fund (IEPF) | 1.29% | 1.29% | → |
+| Veena K Jagwani | 1.00% | 1.00% | → |
+| Sanjiv  Dhireshbhai  Shah | —% | —% | — |
+| Sunaina Kejriwal | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Saurabh Nevatia | 21.00% | 21.00% | → |
+| Surabhi Golyan | 1.45% | 1.45% | → |
+| Akshada S Nevatia | 0.03% | 0.03% | → |
+| Adiv Nevatia | 0.00% | 0.00% | → |
+| Elventive Tech Private Limited | 0.00% | 0.00% | → |
+| Nurvi Nevatia | 0.00% | 0.00% | → |
+| Caelora Capital FZCO | 0.00% | 0.00% | → |
+| Belink Hirect Sas | 0.00% | 0.00% | → |
+| Force Motion Technology LLP | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Mukul Mahavir Agrawal** — latest: 1.45  prev: 1.45  trend: STABLE

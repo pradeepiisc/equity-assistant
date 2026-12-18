@@ -1,0 +1,18 @@
+# Screener Insights — HCC
+**Company:** Hindustan Construction Company Ltd
+**Source:** https://www.screener.in/company/HCC/
+**Fetched:** 20260531
+**Total insights:** 9
+
+## Order Book
+- ℹ️ Order Book / Backlog INR Crore  [values require Screener login]
+- ℹ️ Order Backlog Share - Hydro Segment %  [values require Screener login]
+- ℹ️ Order Backlog Share - Transport Segment %  [values require Screener login]
+- ℹ️ Order Book to Construction Income Ratio times  [values require Screener login]
+
+## General
+- ℹ️ xx,xxx  [values require Screener login]
+- ℹ️ Share of India's Installed Hydro Power Capacity %  [values require Screener login]
+- ℹ️ Share of India's Installed Nuclear Power Capacity %  [values require Screener login]
+- ℹ️ Cumulative Tunnels Constructed km  [values require Screener login]
+- ℹ️ Cumulative Bridges Constructed Number  [values require Screener login]

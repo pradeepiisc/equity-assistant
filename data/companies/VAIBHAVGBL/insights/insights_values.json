@@ -1,0 +1,71 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Total Sales Volume Million Pieces": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "In-house Brand Sales Mix Percentage": {
+      "Q3 FY26": "48%",
+      "Q2 FY26": "41%",
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "x.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "TV Reach (Million Households)": {
+      "Q3 FY26": "127 million households",
+      "Q2 FY26": "127 million households",
+      "Q1 FY26": "127 million households",
+      "Q4 FY25": "127 million households"
+    },
+    "Average Selling Price (Digital) USD": {
+      "Q3 FY26": "USD 37.2",
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Average Selling Price (TV) USD": {
+      "Q3 FY26": "USD 38.1",
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Unique Customer Base Number (000's)": {
+      "Q3 FY26": "706",
+      "Q2 FY26": "714",
+      "Q1 FY26": "713",
+      "Q4 FY25": "710"
+    },
+    "New Registrations/Acquisitions Number (000's)": {
+      "Q3 FY26": "380",
+      "Q2 FY26": "380",
+      "Q1 FY26": "400",
+      "Q4 FY25": "410"
+    },
+    "Pieces per Customer (Trailing Twelve Months) Pieces": {
+      "Q3 FY26": "22 pieces",
+      "Q2 FY26": "22 pieces",
+      "Q1 FY26": "22 pieces",
+      "Q4 FY25": "22 pieces"
+    },
+    "Retention Rate Percentage": {
+      "Q3 FY26": "40%",
+      "Q2 FY26": "41%",
+      "Q1 FY26": "42%",
+      "Q4 FY25": "44%"
+    }
+  },
+  "extraction_notes": "Sales volume in pieces is disclosed only as separate TV and Digital volumes for Q3 FY26 and not as a consolidated total; no other quarters explicitly report total sales volume or ASPs. Metric 'x.xx' was not defined or mentioned in any transcript or presentation."
+}

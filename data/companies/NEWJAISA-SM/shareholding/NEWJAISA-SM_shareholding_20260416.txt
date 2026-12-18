@@ -1,0 +1,64 @@
+# Shareholding Pattern — Newjaisa Technologies Ltd (NEWJAISA-SM)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2024, Sep 2024, Mar 2025, Sep 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2024 | Sep 2024 | Mar 2025 | Sep 2025 |
+|---|---|---|---|---|
+| Promoters+ | 69.35% | 63.36% | 62.89% | 61.76% |
+| FIIs+ | 1.03% | 0.17% | 0.01% | 0.00% |
+| DIIs+ | 8.44% | 8.88% | 8.35% | 8.02% |
+| Public+ | 21.17% | 27.59% | 28.74% | 30.22% |
+| No. of Shareholders | 795 | 1,099 | 1,099 | 1,087 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Sep 2025*
+
+- **Promoters+**: 61.76%
+- **FIIs+**: 0.00%
+- **DIIs+**: 8.02%
+- **Public+**: 30.22%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Mar 2025 | Sep 2025 | Trend |
+|---|---|---|---|
+| Saint Capital Fund | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Mar 2025 | Sep 2025 | Trend |
+|---|---|---|---|
+| Augmenta Value Trust - Scheme 1 | 3.63% | 4.03% | ⬆ |
+| Csim India Opportunities Fund 1 | 2.89% | 2.86% | ⬇ |
+| Pegasus Growth Fund 1 | 1.35% | 1.01% | ⬇ |
+| Venture Capital Funds | —% | —% | — |
+| Negen Tech Opportunities Angel Fund | —% | —% | — |
+| Negen Undiscovered Value Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Mar 2025 | Sep 2025 | Trend |
+|---|---|---|---|
+| Ajay Kumar Aggarwal | 3.17% | 3.13% | ⬇ |
+| Vineet Kaul | 2.08% | 2.05% | ⬇ |
+| Rishikesh  Parthasarathi | —% | 1.61% | — |
+| Bajoria Financial Services Private Limited | 1.00% | —% | — |
+| Deepak Jugalkishore Chokhani | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Mar 2025 | Sep 2025 | Trend |
+|---|---|---|---|
+| Vishesh Handa | 60.03% | 59.42% | ⬇ |
+| Mukunda Raghavendra | 2.84% | 2.32% | ⬇ |
+| Vijay Kumar Ramteke | 0.02% | 0.02% | → |
+| Arun Handa | 0.00% | 0.00% | → |
+| Kiran Handa | 0.00% | 0.00% | → |
+| Ankita Handa | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- ⬇ **Ajay Kumar Aggarwal** — latest: 3.13%  prev: 3.17%  trend: DOWN

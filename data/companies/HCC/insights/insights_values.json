@@ -1,0 +1,75 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25"
+  ],
+  "metrics": {
+    "Order Book / Backlog INR Crore": {
+      "Q3 FY26": "₹13,148 Cr",
+      "Q2 FY26": "₹13,152 Cr",
+      "Q1 FY26": "₹11,188 Cr",
+      "Q4 FY25": "₹11,852 Cr",
+      "Q3 FY25": "₹9,773 Cr"
+    },
+    "Order Backlog Share - Hydro Segment %": {
+      "Q3 FY26": "25%",
+      "Q2 FY26": "27%",
+      "Q1 FY26": null,
+      "Q4 FY25": "29%",
+      "Q3 FY25": "26%"
+    },
+    "Order Backlog Share - Transport Segment %": {
+      "Q3 FY26": "65%",
+      "Q2 FY26": "63%",
+      "Q1 FY26": null,
+      "Q4 FY25": "53%",
+      "Q3 FY25": "47%"
+    },
+    "Order Book to Construction Income Ratio times": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "xx,xxx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    },
+    "Share of India's Installed Hydro Power Capacity %": {
+      "Q3 FY26": "26%",
+      "Q2 FY26": "26%",
+      "Q1 FY26": "26%",
+      "Q4 FY25": "26%",
+      "Q3 FY25": "26%"
+    },
+    "Share of India's Installed Nuclear Power Capacity %": {
+      "Q3 FY26": "60%",
+      "Q2 FY26": "60%",
+      "Q1 FY26": "60%",
+      "Q4 FY25": "60%",
+      "Q3 FY25": "60%"
+    },
+    "Cumulative Tunnels Constructed km": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "almost 400 km",
+      "Q3 FY25": "almost 400 km"
+    },
+    "Cumulative Bridges Constructed Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null
+    }
+  },
+  "extraction_notes": "Order book values and segment mix percentages are consistently disclosed in presentations; transport and hydro shares are not shown in Q1 FY26 charts. Order book to income ratio and cumulative bridges count are not explicitly stated in any transcript. Hydro and nuclear capacity shares are repeated boilerplate across all quarters. Tunnel length is stated qualitatively (~400 km) without quarter-specific update."
+}

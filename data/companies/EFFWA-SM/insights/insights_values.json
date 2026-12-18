@@ -1,0 +1,55 @@
+{
+  "quarters": [
+    "H1 FY26",
+    "H2 FY25",
+    "H1 FY25"
+  ],
+  "metrics": {
+    "Revenue Contribution - ZLD Systems %": {
+      "H1 FY26": "90.60%",
+      "H2 FY25": "null",
+      "H1 FY25": "85.36%"
+    },
+    "Domestic Revenue Contribution %": {
+      "H1 FY26": "69.0%",
+      "H2 FY25": "89.14%",
+      "H1 FY25": "null"
+    },
+    "Export Revenue Contribution %": {
+      "H1 FY26": "31.0%",
+      "H2 FY25": "10.86%",
+      "H1 FY25": "null"
+    },
+    "Single Project Execution Capacity (Max) MLD": {
+      "H1 FY26": "135 MLD",
+      "H2 FY25": "135 MLD",
+      "H1 FY25": "135 MLD"
+    },
+    "Number of Design Engineers Number": {
+      "H1 FY26": "null",
+      "H2 FY25": "null",
+      "H1 FY25": "null"
+    },
+    "Number of Field Engineers Number": {
+      "H1 FY26": "null",
+      "H2 FY25": "null",
+      "H1 FY25": "null"
+    },
+    "Number of Projects Completed Number": {
+      "H1 FY26": "null",
+      "H2 FY25": "null",
+      "H1 FY25": "null"
+    },
+    "Bidding Pipeline INR Crores": {
+      "H1 FY26": "₹2,600+ Cr",
+      "H2 FY25": "₹2,000+ Cr",
+      "H1 FY25": "₹1,800 Cr"
+    },
+    "Order Book INR Crores": {
+      "H1 FY26": "₹450+ Cr",
+      "H2 FY25": "₹350+ Cr",
+      "H1 FY25": "₹500+ Cr"
+    }
+  },
+  "extraction_notes": "Metrics are primarily disclosed in investor presentations rather than call transcripts. Engineer headcount and total projects completed were not explicitly quantified. Quarter-level granularity is limited, with most disclosures provided on a half-year or full-year basis."
+}

@@ -1,0 +1,53 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Export Share of Revenue Percentage": {
+      "Q3 FY26": "26%",
+      "Q2 FY26": "23%",
+      "Q1 FY26": "25%",
+      "Q4 FY25": "23%"
+    },
+    "ODM Revenue Share Percentage": {
+      "Q3 FY26": null,
+      "Q2 FY26": "38%",
+      "Q1 FY26": "12%",
+      "Q4 FY25": "12%"
+    },
+    "Number of Manufacturing Facilities Count": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Total Employee Strength Count": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Utility Metering Annual Production Million Units": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Order Book Visibility INR Million": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Net Working Capital Cycle Days": {
+      "Q3 FY26": "76 days",
+      "Q2 FY26": "73 days",
+      "Q1 FY26": "69 days",
+      "Q4 FY25": "69 days"
+    }
+  },
+  "extraction_notes": "Export share and NWC days are primarily sourced from investor presentations where explicitly stated as percentages or ratios. ODM revenue share is disclosed only in Q2 FY26, Q1 FY26, and Q4 FY25 transcripts. Metrics such as manufacturing facilities count, employee strength, utility metering production, and order book visibility were not explicitly quantified on a quarterly basis in the provided transcripts or presentations."
+}

@@ -1,0 +1,123 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Number of Brand Retail Stores Number": {
+      "Q3 FY26": "864 stores",
+      "Q2 FY26": "893 stores",
+      "Q1 FY26": "884 stores",
+      "Q4 FY25": "886 stores"
+    },
+    "Number of COCO Retail Stores Number": {
+      "Q3 FY26": "195 stores",
+      "Q2 FY26": "210 stores",
+      "Q1 FY26": "207 stores",
+      "Q4 FY25": "213 stores"
+    },
+    "Number of Franchise Stores Number": {
+      "Q3 FY26": "669 stores",
+      "Q2 FY26": "683 stores",
+      "Q1 FY26": "677 stores",
+      "Q4 FY25": "673 stores"
+    },
+    "Number of Distributors (Distribution Business) Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "781 distributors"
+    },
+    "Average Selling Price (ASP) - Retail COO INR": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Average Selling Price (ASP) - Consolidated INR": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Revenue Contribution from Sub-brands Percentage": {
+      "Q3 FY26": "60%",
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Total Footwear Sales Volume (Continuing Retail Operations) Million Pairs": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Total Footwear Sales Volume (Retail + Distribution) Million Pairs": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    }
+  },
+  "sources": {
+    "Number of Brand Retail Stores Number|Q3 FY26": {
+      "file": "KHADIM_Transcript_Feb2026AISummary.pdf",
+      "excerpt": "As of the end of the quarter, our retail footprint stood at 864 stores comprising 195 company-owned outlets and 669 franchise-operated outlets."
+    },
+    "Number of COCO Retail Stores Number|Q3 FY26": {
+      "file": "KHADIM_Transcript_Feb2026AISummary.pdf",
+      "excerpt": "As of the end of the quarter, our retail footprint stood at 864 stores comprising 195 company-owned outlets and 669 franchise-operated outlets."
+    },
+    "Number of Franchise Stores Number|Q3 FY26": {
+      "file": "KHADIM_Transcript_Feb2026AISummary.pdf",
+      "excerpt": "As of the end of the quarter, our retail footprint stood at 864 stores comprising 195 company-owned outlets and 669 franchise-operated outlets."
+    },
+    "Number of Brand Retail Stores Number|Q2 FY26": {
+      "file": "KHADIM_Transcript_Nov2025AISummary.pdf",
+      "excerpt": "At the end of the quarter, our retail footprint stood at 893 stores comprising 210 company-owned outlets and 683 franchise-operated outlets."
+    },
+    "Number of COCO Retail Stores Number|Q2 FY26": {
+      "file": "KHADIM_Transcript_Nov2025AISummary.pdf",
+      "excerpt": "At the end of the quarter, our retail footprint stood at 893 stores comprising 210 company-owned outlets and 683 franchise-operated outlets."
+    },
+    "Number of Franchise Stores Number|Q2 FY26": {
+      "file": "KHADIM_Transcript_Nov2025AISummary.pdf",
+      "excerpt": "At the end of the quarter, our retail footprint stood at 893 stores comprising 210 company-owned outlets and 683 franchise-operated outlets."
+    },
+    "Number of Brand Retail Stores Number|Q1 FY26": {
+      "file": "KHADIM_Transcript_Aug2025AISummary.pdf",
+      "excerpt": "Our retail footprint at the end of Q1 FY '26 comprised 884 stores, including 207 Company-owned outlets and 677 franchisee stores."
+    },
+    "Number of COCO Retail Stores Number|Q1 FY26": {
+      "file": "KHADIM_Transcript_Aug2025AISummary.pdf",
+      "excerpt": "Our retail footprint at the end of Q1 FY '26 comprised 884 stores, including 207 Company-owned outlets and 677 franchisee stores."
+    },
+    "Number of Franchise Stores Number|Q1 FY26": {
+      "file": "KHADIM_Transcript_Aug2025AISummary.pdf",
+      "excerpt": "Our retail footprint at the end of Q1 FY '26 comprised 884 stores, including 207 Company-owned outlets and 677 franchisee stores."
+    },
+    "Number of Brand Retail Stores Number|Q4 FY25": {
+      "file": "KHADIM_Transcript_May2025AISummary.pdf",
+      "excerpt": "As of FY '25, our retail store network stands at 886 stores. This includes 213 company-owned outlets and 673 franchise stores."
+    },
+    "Number of COCO Retail Stores Number|Q4 FY25": {
+      "file": "KHADIM_Transcript_May2025AISummary.pdf",
+      "excerpt": "As of FY '25, our retail store network stands at 886 stores. This includes 213 company-owned outlets and 673 franchise stores."
+    },
+    "Number of Franchise Stores Number|Q4 FY25": {
+      "file": "KHADIM_Transcript_May2025AISummary.pdf",
+      "excerpt": "As of FY '25, our retail store network stands at 886 stores. This includes 213 company-owned outlets and 673 franchise stores."
+    },
+    "Number of Distributors (Distribution Business) Number|Q4 FY25": {
+      "file": "KHADIM_PPT_May2025Transcript.pdf",
+      "excerpt": "Wide network of 781 distributors selling to MBOs across India (Mar-25)."
+    },
+    "Revenue Contribution from Sub-brands Percentage|Q3 FY26": {
+      "file": "KHADIM_Transcript_Feb2026AISummary.pdf",
+      "excerpt": "So sub-brand would be about 60% and 40% is the mother brand Khadim's."
+    }
+  },
+  "extraction_notes": "ASP and footwear volume metrics were not explicitly disclosed in any of the provided transcripts or presentations. Distributor count was only clearly disclosed in the Q4 FY25 investor presentation. Sub-brand revenue contribution was only stated in the Q3 FY26 earnings call."
+}

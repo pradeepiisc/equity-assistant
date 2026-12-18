@@ -1,0 +1,53 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Aggregate Installed Capacity MVA": {
+      "Q3 FY26": "~40,000 MVA",
+      "Q2 FY26": "~40,000 MVA",
+      "Q1 FY26": "~40,000 MVA",
+      "Q4 FY25": "~40,000 MVA"
+    },
+    "Inquiries under Negotiation INR Crores": {
+      "Q3 FY26": "₹16,500+ Crores",
+      "Q2 FY26": "₹18,700+ Crores",
+      "Q1 FY26": "₹18,000+ Crores",
+      "Q4 FY25": "₹22,000+ Crores"
+    },
+    "Plant Capacity - Changodar MVA": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Plant Capacity - Moraiya MVA": {
+      "Q3 FY26": "22,000 MVA (under construction)",
+      "Q2 FY26": "22,000 MVA (under construction)",
+      "Q1 FY26": "22,000 MVA (construction commenced)",
+      "Q4 FY25": "22,000 MVA (planned EHV expansion)"
+    },
+    "Plant Capacity - Odhav MVA": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Plant Utilization %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Unexecuted Order Book (UEOB) INR Crores": {
+      "Q3 FY26": "₹5,450 Crores",
+      "Q2 FY26": "₹5,472 Crores",
+      "Q1 FY26": "₹5,246 Crores",
+      "Q4 FY25": "₹5,132 Crores"
+    }
+  },
+  "extraction_notes": "Installed capacity (~40,000 MVA) is disclosed consistently in investor presentations rather than call commentary. Moraiya capacity (22,000 MVA) is explicitly stated; no explicit numeric capacity for Changodar or Odhav plants was disclosed in the provided transcripts. Plant utilization percentage was discussed qualitatively but not quantified. UEOB and inquiries under negotiation are clearly stated quarter-wise in presentations."
+}

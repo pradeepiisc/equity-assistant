@@ -1,0 +1,35 @@
+{
+  "quarters": [
+    "Q3 FY25"
+  ],
+  "metrics": {
+    "Revenue Share - Grain Based Distilleries (Ethanol) %": {
+      "Q3 FY25": "30–40%"
+    },
+    "Revenue Share - Rice Processing Mills %": {
+      "Q3 FY25": "60–70%"
+    },
+    "xx,xxx": {
+      "Q3 FY25": null
+    },
+    "Cumulative Turnkey Projects Completed Numbers": {
+      "Q3 FY25": null
+    },
+    "New Manufacturing Facility Size (Planned) Sq. Ft.": {
+      "Q3 FY25": null
+    },
+    "Number of Skilled Professionals Numbers": {
+      "Q3 FY25": "350+ professionals"
+    },
+    "Manufacturing Facility Size Sq. Ft.": {
+      "Q3 FY25": "52,205 sq. ft."
+    },
+    "Slow RPM Whitener Production (Innovation) Boolean": {
+      "Q3 FY25": null
+    },
+    "Processing Capacity - Twin Drum Rotary Sifter TPH": {
+      "Q3 FY25": null
+    }
+  },
+  "extraction_notes": "Data is sourced from the December 2024 investor presentation, corresponding to Q3 FY25. Several requested metrics (turnkey project counts, planned facility size, slow RPM whitener innovation, and twin drum rotary sifter capacity) are not mentioned in the provided transcript and are therefore reported as null. Revenue mix percentages and workforce size are explicitly stated."
+}

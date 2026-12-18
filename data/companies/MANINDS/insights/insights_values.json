@@ -1,0 +1,47 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Total Installed Capacity Million MTPA": {
+      "Q3 FY26": "1.2 Million+ MTPA",
+      "Q2 FY26": "1.2 Million+ MTPA",
+      "Q1 FY26": "1.18 Million+ MTPA",
+      "Q4 FY25": "1.18 Million+ MTPA"
+    },
+    "Annual Production Volume Metric Tons (MT)": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Order Book Value INR Crores": {
+      "Q3 FY26": "₹4,000 crore",
+      "Q2 FY26": "₹4,750 crore",
+      "Q1 FY26": "₹3,200 crore",
+      "Q4 FY25": "₹2,500 crore"
+    },
+    "Order Bid Pipeline INR Crores": {
+      "Q3 FY26": "₹11,500 crore",
+      "Q2 FY26": "₹15,000+ crore",
+      "Q1 FY26": "₹15,000 crore",
+      "Q4 FY25": "₹15,000 crore"
+    },
+    "Export Share of Order Book %": {
+      "Q3 FY26": "83%",
+      "Q2 FY26": "~90%",
+      "Q1 FY26": "~80%",
+      "Q4 FY25": "80%"
+    },
+    "Pipes Supplied Since Inception KM": {
+      "Q3 FY26": "20,000+ KM",
+      "Q2 FY26": "20,000+ KM",
+      "Q1 FY26": "20,000+ KM",
+      "Q4 FY25": "20,000+ KM"
+    }
+  },
+  "extraction_notes": "Annual production volume in MT is not explicitly disclosed in any transcript or presentation. Installed capacity and pipes supplied since inception are taken from investor presentations and are consistent across quarters, with minor capacity updates between FY25 and FY26. Order book, bid pipeline, and export share vary by quarter and are extracted from management commentary using the most definitive stated figures."
+}

@@ -1,0 +1,67 @@
+# Shareholding Pattern — Radiowalla Network Ltd (RADIOWALLA-SM)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|
+| Promoters+ | 41.02% | 41.04% | 41.13% | 41.20% | 41.20% | 41.25% | 41.43% |
+| FIIs+ | 0.57% | 0.57% | 0.57% | 0.57% | 0.57% | 0.57% | 0.57% |
+| DIIs+ | 3.77% | 0.05% | 2.22% | 2.22% | 2.23% | 2.22% | 0.00% |
+| Public+ | 54.64% | 58.34% | 56.07% | 56.00% | 56.00% | 55.96% | 58.00% |
+| No. of Shareholders | 413 | 532 | 507 | 527 | 575 | 555 | 550 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 41.43%
+- **FIIs+**: 0.57%
+- **DIIs+**: 0.00%
+- **Public+**: 58.00%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Bengal Finance And Investment Pvt Ltd | 2.22% | —% | — |
+| NBFCs registered with RBI | 2.22% | —% | — |
+| Rajasthan Global Securities Private Limited | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Hemant Hansraj Kenia | 6.49% | 6.49% | → |
+| Harpreet Singh | 3.50% | 3.53% | ⬆ |
+| Ashish Kacholia | 7.78% | 3.24% | ⬇ |
+| Devendra Agarwal | 2.36% | 2.86% | ⬆ |
+| Gaurav Rakesh Gupta | 2.73% | 2.73% | → |
+| Bengal Finance And Investment Pvt Ltd | —% | 2.22% | — |
+| Llp | —% | 2.07% | — |
+| Huf | —% | 1.87% | — |
+| Dipalee A Desai | 1.73% | 1.73% | → |
+| Vikas  Newatia | 1.60% | 1.60% | → |
+| Vihas Ventures Llp | —% | 1.11% | — |
+| Lucky Banwani | 1.11% | 1.11% | → |
+| Deepali A Desai | —% | —% | — |
+| Strawberry Fields Televentures Private Limited | —% | —% | — |
+| Prasenjit Kumar Paul | —% | —% | — |
+| Market Maker | 0.07% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Anil Srivatsa | 19.80% | 19.85% | ⬆ |
+| Gurneet Kaur Bhatia | 17.73% | 17.73% | → |
+| Harvinderjit Singh Bhatia | 3.61% | 3.75% | ⬆ |
+| Tarvinder Jit Singh Bhatia | 0.06% | 0.06% | → |
+| Rehet Singh Bhatia | 0.05% | 0.05% | → |
+
+## Tracked Investor Alerts
+
+- ⬇ **Ashish Kacholia** — latest: 3.24%  prev: 7.78%  trend: DOWN
+- 🆕 **Bengal Finance And Investment Pvt Ltd** — latest: 2.22%  prev: 0.00%  trend: NEW

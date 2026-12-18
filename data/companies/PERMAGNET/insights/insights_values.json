@@ -1,0 +1,85 @@
+{
+  "quarters": [
+    "Q2 FY26",
+    "Q4 FY25",
+    "Q2 FY25",
+    "Q4 FY24",
+    "Q2 FY24",
+    "Q4 FY23"
+  ],
+  "metrics": {
+    "Number of Permanent Employees Count": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null,
+      "Q4 FY24": null,
+      "Q2 FY24": null,
+      "Q4 FY23": null
+    },
+    "Number of Operational Manufacturing Facilities Count": {
+      "Q2 FY26": "5 operational facilities",
+      "Q4 FY25": "5 operational facilities",
+      "Q2 FY25": null,
+      "Q4 FY24": "5 manufacturing facilities",
+      "Q2 FY24": null,
+      "Q4 FY23": "3 manufacturing facilities"
+    },
+    "Debtors Turnover Ratio Times": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null,
+      "Q4 FY24": null,
+      "Q2 FY24": null,
+      "Q4 FY23": null
+    },
+    "Revenue Mix - Automobiles %": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null,
+      "Q4 FY24": null,
+      "Q2 FY24": null,
+      "Q4 FY23": "32%"
+    },
+    "Revenue Mix - Electricity Meters %": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null,
+      "Q4 FY24": null,
+      "Q2 FY24": null,
+      "Q4 FY23": "45%"
+    },
+    "R&D Expenditure (Percentage of Turnover) %": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null,
+      "Q4 FY24": null,
+      "Q2 FY24": null,
+      "Q4 FY23": null
+    },
+    "Total Employees/Workforce Count": {
+      "Q2 FY26": "626+ employees",
+      "Q4 FY25": "626+ employees",
+      "Q2 FY25": null,
+      "Q4 FY24": "545 employees",
+      "Q2 FY24": null,
+      "Q4 FY23": "467 employees"
+    },
+    "Number of Engineers Count": {
+      "Q2 FY26": "79 engineers",
+      "Q4 FY25": "79 engineers",
+      "Q2 FY25": null,
+      "Q4 FY24": "81 engineers",
+      "Q2 FY24": null,
+      "Q4 FY23": "72 engineers"
+    },
+    "Number of active SKUs Count": {
+      "Q2 FY26": "350+ SKUs",
+      "Q4 FY25": "350+ SKUs",
+      "Q2 FY25": null,
+      "Q4 FY24": "350+ SKUs",
+      "Q2 FY24": null,
+      "Q4 FY23": "350+ SKUs"
+    }
+  },
+  "extraction_notes": "Most operational and workforce metrics are disclosed in investor presentations (not quarter-specific transcripts) and are mapped to the corresponding results quarter. Debtors turnover ratio, R&D expenditure as % of turnover, and permanent employee count were not explicitly disclosed in any provided transcript or presentation. Revenue mix percentages were explicitly stated only for FY23."
+}

@@ -1,0 +1,16 @@
+# Screener Insights — FEDFINA
+**Company:** Fedbank Financial Services Ltd
+**Source:** https://www.screener.in/company/FEDFINA/
+**Fetched:** 20260531
+**Total insights:** 7
+
+## General
+- ℹ️ Number of Branches Number  [values require Screener login]
+- ℹ️ Total Assets Under Management (AUM) Rs. Crore  [values require Screener login]
+- ℹ️ Employee Count Number  [values require Screener login]
+- ℹ️ Gold Tonnage Metric Tons  [values require Screener login]
+
+## Debt
+- ℹ️ Average Origination LTV - Gold Loans Percentage  [values require Screener login]
+- ℹ️ Average Ticket Size - Retail Installment Loans Rs. Lakh  [values require Screener login]
+- ℹ️ AUM Per Branch - Gold Loan Rs. Crore  [values require Screener login]

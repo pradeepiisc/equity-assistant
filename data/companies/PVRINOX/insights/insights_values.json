@@ -1,0 +1,65 @@
+{
+  "quarters": [
+    "Q2 FY26",
+    "Q2 FY25",
+    "Q2 FY24",
+    "Q2 FY23",
+    "Q2 FY22",
+    "Q2 FY21",
+    "Q1 FY21",
+    "Q2 FY20"
+  ],
+  "metrics": {
+    "Admissions Millions": {
+      "Q2 FY26": "44.5 million",
+      "Q2 FY25": "38.8 million",
+      "Q2 FY24": "48.4 million",
+      "Q2 FY23": null,
+      "Q2 FY22": null,
+      "Q2 FY21": null,
+      "Q1 FY21": null,
+      "Q2 FY20": null
+    },
+    "Screen Count Numbers": {
+      "Q2 FY26": "1,761 screens",
+      "Q2 FY25": "1,747 screens",
+      "Q2 FY24": "1,702 screens",
+      "Q2 FY23": null,
+      "Q2 FY22": null,
+      "Q2 FY21": "831 screens (total portfolio, reopening context)",
+      "Q1 FY21": null,
+      "Q2 FY20": "800 screens"
+    },
+    "Average Ticket Price (ATP) INR": {
+      "Q2 FY26": "INR 262",
+      "Q2 FY25": "INR 257",
+      "Q2 FY24": "INR 276",
+      "Q2 FY23": null,
+      "Q2 FY22": null,
+      "Q2 FY21": null,
+      "Q1 FY21": null,
+      "Q2 FY20": null
+    },
+    "Occupancy Percentage %": {
+      "Q2 FY26": "28.7%",
+      "Q2 FY25": null,
+      "Q2 FY24": null,
+      "Q2 FY23": null,
+      "Q2 FY22": null,
+      "Q2 FY21": null,
+      "Q1 FY21": null,
+      "Q2 FY20": null
+    },
+    "Spend Per Head (SPH) INR": {
+      "Q2 FY26": "INR 134",
+      "Q2 FY25": "INR 136",
+      "Q2 FY24": "INR 136",
+      "Q2 FY23": null,
+      "Q2 FY22": null,
+      "Q2 FY21": null,
+      "Q1 FY21": null,
+      "Q2 FY20": null
+    }
+  },
+  "extraction_notes": "Metrics were consistently disclosed in investor presentations and earnings calls from FY24 onward. Earlier pandemic-impacted quarters (FY21–FY22) largely did not report operating KPIs like admissions, ATP, SPH, or occupancy due to cinema shutdowns. Screen count was sometimes mentioned as portfolio context rather than a strict quarter-end KPI; such instances are labeled accordingly."
+}

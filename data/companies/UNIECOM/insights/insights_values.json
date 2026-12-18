@@ -1,0 +1,71 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Number of order items processed (Uniware)": {
+      "Q3 FY26": null,
+      "Q2 FY26": "over 1.1 billion order items annually",
+      "Q1 FY26": "over 1.0 billion order items annually",
+      "Q4 FY25": "982 million order items annually"
+    },
+    "xxx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "x.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "xx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "x,xxx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Total Enterprise Clients (Uniware)": {
+      "Q3 FY26": null,
+      "Q2 FY26": "1,000+ enterprise clients",
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Total SMB Clients (Uniware)": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Marketplace and Webstore Integrations": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Revenue per Employee": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Share of Revenue from Top 10 Clients (Uniware)": {
+      "Q3 FY26": "nearly 12%",
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    }
+  },
+  "extraction_notes": "Order item volumes are reported as annualized run-rates and discontinued after Q3 FY26. Several requested metrics (SMB clients, integrations, revenue per employee) are not disclosed in the provided transcripts or presentations. Placeholder metric names (xxx.xx etc.) do not correspond to identifiable disclosures and are therefore null across all quarters."
+}

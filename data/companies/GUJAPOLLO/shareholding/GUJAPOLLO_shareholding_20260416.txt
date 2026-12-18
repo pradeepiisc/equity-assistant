@@ -1,0 +1,69 @@
+# Shareholding Pattern — Gujarat Apollo Industries Ltd (GUJAPOLLO)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2023, Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 55.70% | 55.70% | 55.70% | 54.86% | 54.79% | 54.64% | 51.99% | 51.99% | 51.99% | 51.99% | 51.99% | 47.30% |
+| FIIs+ | 0.00% | 0.00% | 0.00% | 0.00% | 0.09% | 0.01% | 0.03% | 0.01% | 0.01% | 0.14% | 0.00% | 0.05% |
+| Public+ | 44.30% | 44.31% | 44.30% | 45.14% | 45.11% | 45.34% | 47.98% | 48.00% | 48.01% | 47.88% | 48.02% | 52.64% |
+| No. of Shareholders | 7,159 | 7,099 | 6,787 | 7,138 | 10,698 | 10,259 | 10,246 | 9,945 | 9,779 | 9,193 | 9,885 | 9,533 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 47.30%
+- **FIIs+**: 0.05%
+- **DIIs+**: —
+- **Public+**: 52.64%
+
+## Individual Holder Detail
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Pankaj Prasoon And HUF | —% | 2.66% | — |
+| Sharad Kanayalal Shah | 2.38% | 2.56% | ⬆ |
+| Ashish Kacholia | 1.06% | 2.29% | ⬆ |
+| Dipak Kanayalal Shah | 1.82% | 2.05% | ⬆ |
+| Somabhai H Patel | 2.04% | 1.86% | ⬇ |
+| Sangita Maganbhai Patel | 1.75% | 1.59% | ⬇ |
+| Metasoni Alloys Pvt Ltd | 1.04% | 1.39% | ⬆ |
+| Arvindbhai Tribhovandas Patel Huf | —% | —% | — |
+| Lok Prakashan Ltd | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Asit Anilkumar Patel HUF | 19.07% | 17.35% | ⬇ |
+| Anand A Patel | 8.97% | 8.16% | ⬇ |
+| Shardaben Anilkumar Patel | 7.08% | 6.44% | ⬇ |
+| Manan Manibhai Patel | 3.61% | 3.29% | ⬇ |
+| Patel Anilkumar Tribhovandas Huf | 3.59% | 3.27% | ⬇ |
+| Sonali Anand Patel | 3.01% | 2.74% | ⬇ |
+| Manibhai Virchanddas Patel | 1.93% | 1.76% | ⬇ |
+| Roy Patel | 0.89% | 0.81% | ⬇ |
+| Arjun Asit Patel | 0.89% | 0.81% | ⬇ |
+| Anu Asit Patel | 0.80% | 0.73% | ⬇ |
+| Janardanbhai Jayantilal Raval | 0.76% | 0.69% | ⬇ |
+| Pravinkumar Purshottamdas Patel | 0.42% | 0.39% | ⬇ |
+| Aryan Anand Patel | 0.30% | 0.27% | ⬇ |
+| Amit J Raval | 0.27% | 0.24% | ⬇ |
+| Nayna Asit Patel | 0.23% | 0.21% | ⬇ |
+| Patel Pravin Purshottamdas | 0.05% | 0.05% | → |
+| Asit Patel | 0.04% | 0.04% | → |
+| Kailashben Manibhai Patel | 0.04% | 0.03% | → |
+| Dhruv Ashokbhai Patel | 0.01% | 0.01% | → |
+| Manankumar Manilal Patel | —% | —% | — |
+| Maulikkumar Manilal Patel | 0.00% | 0.00% | → |
+| Parul Pravinbhai Patel | 0.00% | 0.00% | → |
+| Arnav Anand Patel | 0.01% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- ⬆ **Ashish Kacholia** — latest: 2.29%  prev: 1.06%  trend: UP

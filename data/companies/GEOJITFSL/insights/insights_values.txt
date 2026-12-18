@@ -1,0 +1,17 @@
+# Insights Values — Geojit Financial Services Ltd (GEOJITFSL)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Metrics were extracted only where explicitly stated in transcripts or investor presentations. Lending Book data is disclosed only once (Q2 FY24 as Margin Funding Book). NSE Active Retail Client market share was not mentioned in any provided document. Some quarters lack disclosures for employee count and client additions._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 | Q2 FY24 | Q4 FY24 |
+|--------||---------||---------||---------||---------||---------||---------|
+| Lending Book (MTF/LAS) Rs. Crores | — | — | — | — | ₹353 Cr (Margin Funding Book) | — |
+| Mutual Fund AUM Rs. Crores | ₹17,092 Cr | ₹16,751 Cr | — | ₹14,728 Cr | ₹10,227 Cr | ₹12,200 Cr |
+| PMS AUM (Geojit) Rs. Crores | — | — | — | ₹1,262 Cr | — | ₹914 Cr |
+| Customer Assets (AUM and Custody) Rs. Crores | ₹1.07 lakh Cr | ₹1,09,947 Cr | ₹1,11,252 Cr | ₹1,00,000 Cr | — | — |
+| Number of Clients (Cumulative) Lakhs | 16+ lakh clients | 15.89 lakh clients | 15.51 lakh clients | 15.20 lakh clients | — | — |
+| Total Offices/Branches Number | 514 offices | 510 offices | 508 offices | 506 offices | — | — |
+| Number of Employees Number | 3,718 employees | 3,501 employees | — | — | — | — |
+| Clients Added during the period Number | 45,207 clients | — | — | — | — | — |
+| NSE Active Retail Clients Market Share Percentage | — | — | — | — | — | — |

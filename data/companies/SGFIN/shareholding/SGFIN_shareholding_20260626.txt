@@ -1,0 +1,60 @@
+# Shareholding Pattern — SG Finserve Ltd (SGFIN)
+*Fetched: 26 Jun 2026 | Source: Screener.in*
+
+## Quarters Covered
+Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026, Apr 2026
+
+## Full Shareholding Table
+
+| Category | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Apr 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 47.80% | 47.80% | 47.77% | 46.99% | 48.38% | 48.38% | 48.38% | 48.38% | 48.38% | 50.30% | 52.92% | 52.91% |
+| FIIs+ | 0.14% | 0.20% | 0.25% | 0.37% | 0.07% | 0.07% | 0.08% | 0.12% | 0.17% | 0.07% | 0.26% | 0.23% |
+| DIIs+ | 0.73% | 0.81% | 1.38% | 1.62% | 1.83% | 1.92% | 2.30% | 4.44% | 4.03% | 3.46% | 3.28% | 3.25% |
+| Public+ | 51.32% | 51.18% | 50.59% | 51.02% | 49.73% | 49.63% | 49.25% | 47.07% | 47.43% | 46.17% | 43.54% | 43.61% |
+| No. of Shareholders | 8,600 | 9,409 | 11,368 | 12,439 | 14,091 | 14,627 | 17,256 | 30,921 | 31,164 | 30,244 | 26,403 | 26,133 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Apr 2026*
+
+- **Promoters+**: 52.91%
+- **FIIs+**: 0.23%
+- **DIIs+**: 3.25%
+- **Public+**: 43.61%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Mar 2026 | Apr 2026 | Trend |
+|---|---|---|---|
+| Bandhan Large & Mid Cap Fund | 1.43% | 1.42% | → |
+
+### Public Anchor Investors
+| Investor | Mar 2026 | Apr 2026 | Trend |
+|---|---|---|---|
+| Kitara Piin 1103 | 6.28% | 6.22% | ⬇ |
+| Ashish Kacholia | 2.37% | 2.34% | ⬇ |
+| Sameer Gupta | 1.92% | 1.90% | ⬇ |
+| Vinay Gupta | 1.53% | 1.52% | → |
+| Madhusudan Murlidhar Kela . | 1.46% | 1.44% | ⬇ |
+| Sahil Gupta | —% | —% | — |
+| Sixteenth Street Asian Gems Fund | —% | —% | — |
+| Mukul Mahavir Agarwal | —% | —% | — |
+| Meenakshi Gupta | —% | —% | — |
+| Ashok Kumar Gupta | —% | —% | — |
+| Sachin Kasera | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Mar 2026 | Apr 2026 | Trend |
+|---|---|---|---|
+| Rohan Gupta | 22.78% | 23.06% | ⬆ |
+| Rahul Gupta | 15.55% | 15.40% | ⬇ |
+| S Gupta Homes Private Limited | 9.19% | 9.11% | ⬇ |
+| S Gupta Holding Private Limited | 5.40% | 5.35% | ⬇ |
+| Sudesh Business Ventures Pvt. Ltd. | —% | —% | — |
+| Sg Prefab Engineering Private Limited | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- ⬇ **Ashish Kacholia** — latest: 2.34%  prev: 2.37%  trend: DOWN

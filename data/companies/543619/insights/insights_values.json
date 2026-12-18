@@ -1,0 +1,40 @@
+{
+  "quarters": [
+    "Q2 FY26",
+    "Q4 FY25",
+    "Q2 FY25"
+  ],
+  "metrics": {
+    "Debtors Turnover Ratio Ratio": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null
+    },
+    "Lucknow Manufacturing Space Square Meters": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null
+    },
+    "Total Manufacturing Facilities Units": {
+      "Q2 FY26": "4 units",
+      "Q4 FY25": "4 units",
+      "Q2 FY25": "4 units"
+    },
+    "Interest Coverage Ratio Ratio": {
+      "Q2 FY26": null,
+      "Q4 FY25": null,
+      "Q2 FY25": null
+    },
+    "Consolidated Order Book INR Crores": {
+      "Q2 FY26": "₹313.00 Cr (as on 30 Sep 2025)",
+      "Q4 FY25": "₹212.54 Cr (as on 31 Mar 2025)",
+      "Q2 FY25": null
+    },
+    "Total Orders Received INR Crores": {
+      "Q2 FY26": null,
+      "Q4 FY25": "₹141.56 Cr (FY25 total)",
+      "Q2 FY25": null
+    }
+  },
+  "extraction_notes": "Most requested efficiency ratios (Debtors Turnover, Interest Coverage) and Lucknow manufacturing area in square meters are not disclosed in the provided transcripts or presentations. Order book and total orders received are clearly disclosed on a consolidated basis at FY25 end and H1 FY26. Manufacturing facilities count (4 units) is consistently stated across presentations."
+}

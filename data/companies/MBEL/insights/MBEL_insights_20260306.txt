@@ -1,0 +1,25 @@
+# Screener Insights — MBEL
+**Company:** Metal Box (India) Ltd
+**Source:** https://www.screener.in/company/MBEL/
+**Fetched:** 20260306
+**Total insights:** 12
+
+## Order Book
+- ℹ️ Consolidated Order Book INR Crore  [values require Screener login]
+
+## General
+- ℹ️ xxx.xx  [values require Screener login]
+- ℹ️ xx,xxx.xx  [values require Screener login]
+- ℹ️ xx,xxx  [values require Screener login]
+- ℹ️ xx.xx  [values require Screener login]
+- ℹ️ x,xxx,xxx  [values require Screener login]
+- ℹ️ Gross Current Assets (GCA) Days Days  [values require Screener login]
+- ℹ️ Phenix Division Installed Capacity MTPA  [values require Screener login]
+- ℹ️ Proflex Mobile Manufacturing Units Number  [values require Screener login]
+
+## Revenue
+- ℹ️ Phenix Division (PEB) Sales Quantity Metric Tons  [values require Screener login]
+- ℹ️ Proflex Division (Roofing) Sales Quantity Lakh Square Meters  [values require Screener login]
+
+## Valuation
+- ℹ️ Proflex Division Installed Capacity Sq. m. per annum  [values require Screener login]

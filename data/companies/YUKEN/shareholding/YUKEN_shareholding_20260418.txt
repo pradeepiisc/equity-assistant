@@ -1,0 +1,49 @@
+# Shareholding Pattern — Yuken India Ltd (YUKEN)
+*Fetched: 18 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 56.16% | 56.16% | 56.16% | 56.16% | 56.16% | 56.16% | 56.16% | 56.17% | 56.17% | 58.05% | 58.05% | 58.05% |
+| FIIs+ | 0.04% | 0.04% | 0.00% | 0.03% | 0.08% | 0.01% | 0.06% | 0.08% | 0.03% | 0.07% | 0.07% | 0.07% |
+| DIIs+ | 1.43% | 1.43% | 1.15% | 0.51% | 1.38% | 1.56% | 1.58% | 1.66% | 1.65% | 1.35% | 1.22% | 1.21% |
+| Public+ | 42.37% | 42.39% | 42.70% | 43.31% | 42.38% | 42.28% | 42.20% | 42.11% | 42.16% | 40.53% | 40.67% | 40.67% |
+| No. of Shareholders | 5,873 | 6,487 | 6,603 | 7,127 | 9,523 | 12,235 | 12,169 | 12,252 | 11,851 | 11,638 | 11,161 | 10,927 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 58.05%
+- **FIIs+**: 0.07%
+- **DIIs+**: 1.21%
+- **Public+**: 40.67%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Emerging Business Fund | —% | —% | — |
+| Lic Mf Aggressive Hybrid Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Fazal Nabi Shaik | 2.25% | 2.25% | → |
+| Kcp Sugar And Industries Corporation Limited | 1.80% | 1.80% | → |
+| Bengal Finance And Investment Pvt Ltd | 1.46% | 1.46% | → |
+| Anil Bhavanji Shah | 1.42% | 1.42% | → |
+| Sekhar Shyam | 1.18% | 1.18% | → |
+| Narendra Kumar Agarwal | 1.17% | 1.17% | → |
+| Gkk Capital Markets Private Limited | —% | —% | — |
+| Fazal Nabi Maqdoom Mohammad Shaik | —% | —% | — |
+| S.Shyam | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- → **Bengal Finance And Investment Pvt Ltd** — latest: 1.46  prev: 1.46  trend: STABLE

@@ -1,0 +1,57 @@
+# Shareholding Pattern — ADCOUNTY (ADCOUNTY)
+*Fetched: 18 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jul 2024, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jul 2024 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|
+| Promoters+ | 89.16% | 65.52% | 65.52% | 65.52% |
+| FIIs+ | 0.00% | 0.95% | 0.11% | 0.30% |
+| DIIs+ | 0.00% | 3.90% | 2.33% | 1.90% |
+| Public+ | 10.84% | 29.64% | 32.03% | 32.27% |
+| No. of Shareholders | 61 | 616 | 858 | 1,200 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 65.52%
+- **FIIs+**: 0.30%
+- **DIIs+**: 1.90%
+- **Public+**: 32.27%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Aarth Aif Growth Fund | 1.73% | 1.55% | ⬇ |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ashish Kacholia | 2.92% | 2.92% | → |
+| Kumar  Saurav | 2.85% | 2.85% | → |
+| Preeti Garg | 1.01% | 1.01% | → |
+| Akilandeswari Selvamurthy | 1.00% | 1.00% | → |
+| Kiran Navinchandra Asher | 1.20% | —% | — |
+| Avarjit Singh Birghi | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Innovana Thinklabs Limited | 17.79% | 17.79% | → |
+| Aditya Jangid | 12.86% | 12.86% | → |
+| Abbhinav Rajendra Jain | 12.86% | 12.86% | → |
+| Delphin Varghese | 12.85% | 12.85% | → |
+| Chandan Garg | 6.40% | 6.40% | → |
+| Vartika Dangayach | 2.70% | 2.70% | → |
+| Kapil Garg | 0.04% | 0.04% | → |
+| Himanshu Jangid | 0.02% | 0.02% | → |
+
+## Tracked Investor Alerts
+
+- → **Ashish Kacholia** — latest: 2.92  prev: 2.92  trend: STABLE

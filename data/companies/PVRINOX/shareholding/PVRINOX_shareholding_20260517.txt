@@ -1,0 +1,95 @@
+# Shareholding Pattern — PVR Inox Ltd (PVRINOX)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 27.62% | 27.84% | 27.84% | 27.84% | 27.84% | 27.49% | 27.49% | 27.53% | 27.53% | 27.53% | 27.53% | 27.53% |
+| FIIs+ | 26.83% | 23.26% | 21.83% | 16.80% | 18.07% | 20.69% | 19.21% | 20.39% | 19.71% | 21.80% | 21.16% | 17.86% |
+| DIIs+ | 33.15% | 37.19% | 39.22% | 40.21% | 38.78% | 39.85% | 40.03% | 36.30% | 36.52% | 35.35% | 34.51% | 36.43% |
+| Public+ | 12.42% | 11.72% | 11.10% | 15.14% | 15.29% | 11.97% | 13.28% | 15.78% | 16.25% | 15.32% | 16.80% | 18.19% |
+| No. of Shareholders | 2,11,231 | 1,95,705 | 2,02,024 | 2,49,669 | 2,63,443 | 2,34,795 | 2,48,692 | 2,67,019 | 2,64,090 | 2,49,222 | 2,41,371 | 2,38,892 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 27.53%
+- **FIIs+**: 17.86%
+- **DIIs+**: 36.43%
+- **Public+**: 18.19%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Goldman Sachs Funds - Goldman Sachs India Equity Portfolio | 1.57% | 1.57% | → |
+| Bnp Paribas Financial Markets - Odi | 2.02% | 1.30% | ⬇ |
+| Societe Generale - Odi | 1.28% | 1.27% | → |
+| Vanguard Total International Stock Index Fund | 1.04% | 1.05% | → |
+| Kuwait Investment Authority Fund F238 | —% | —% | — |
+| Government Pension Fund Global | —% | —% | — |
+| Eastspring Investments India Equity Open Limited | —% | —% | — |
+| Prudential Hong Kong Limited - Phkl Asia Pacific A | —% | —% | — |
+| Abu Dhabi Investment Authority - Monsoon | —% | —% | — |
+| Income Ins Lp Asia Eq Active Fn | —% | —% | — |
+| Bofa Securities Europe Sa | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Nippon Life India Trustee Ltd-A/C Nippon India Nifty Small Cap 250 Index Fund | 8.19% | 8.19% | → |
+| Hdfc Mutual Fund - Hdfc Dividend Yield Fund | 5.74% | 6.91% | ⬆ |
+| Icici Prudential Technology Fund | —% | 5.86% | — |
+| Kotak Mahindra Trustee Co Ltd A/C Kotak Multi Asset Allocation Fund | —% | 4.35% | — |
+| Icici Prudential Life Insurance Company Limited | 2.51% | 2.65% | ⬆ |
+| Sbi Technology Opportunities Fund | 1.98% | 1.99% | → |
+| Uti Conservative Hybrid Fund | —% | 1.19% | — |
+| Sbi Long Term Advantage Fund - Series Vi | —% | —% | — |
+| Icici Prudential Value Discovery Fund | —% | —% | — |
+| Icici Prudential Equity & Debt Fund | —% | —% | — |
+| Icici Prudential Elss Tax Saver Fund | —% | —% | — |
+| Sbi Multicap Fund | —% | —% | — |
+| Icici Prudential Technology Fund - 2 | —% | —% | — |
+| Icici Prudential Mutual Fund - Icici Prudential Nifty 500 Index Fund | 6.21% | —% | — |
+| Hdfc Value Fund | —% | —% | — |
+| Hdfc Trustee Company Ltd. A/C Hdfc Capital Builder | —% | —% | — |
+| Kotak Small Cap Fund | 4.36% | —% | — |
+| Icici Prudential S&P Bse 500 Etf | —% | —% | — |
+| Canara Robeco Mutual Fund A/C Canara Robeco Balanced Advantage Fund | —% | —% | — |
+| Tata Multicap Fund | —% | —% | — |
+| Tata Balanced Advantage Fund | —% | —% | — |
+| Tata Focused Equity Fund | —% | —% | — |
+| Tata Mutual Fund - Tata India Tax Savings Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Plenty Private Equity Fund I Limited | —% | —% | — |
+| Gaurav Sharma | —% | —% | — |
+| Murlee Manohar Jain | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Gfl Limited | 16.13% | 16.13% | → |
+| Ajay Kumar Bijli | 5.55% | 5.55% | → |
+| Sanjeev Kumar | 4.19% | 4.19% | → |
+| Siddharth Jain | 0.47% | 0.47% | → |
+| Selena Bijli | 0.35% | 0.35% | → |
+| Pavan Kumar Jain | 0.31% | 0.31% | → |
+| Niharika Bijli | 0.19% | 0.19% | → |
+| Nayantara Jain | 0.18% | 0.18% | → |
+| Inox Infrastructure Limited | 0.15% | 0.15% | → |
+| Atc Logistical Solutions Private Limited | 0.01% | 0.01% | → |
+| Nayana Bijli | 0.00% | 0.00% | → |
+| Aamer Krishan Bijli | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+*No tracked investors from your watchlist found in this shareholding data.*

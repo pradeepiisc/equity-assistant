@@ -1,0 +1,47 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26"
+  ],
+  "metrics": {
+    "Gross Sales billed to Customers INR Crore": {
+      "Q3 FY26": null,
+      "Q2 FY26": "₹887.7 crore"
+    },
+    "Annuity Business Revenue INR Crore": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "OEM Partners Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": "111"
+    },
+    "Unique Partners / System Integrators Number": {
+      "Q3 FY26": "500-plus",
+      "Q2 FY26": null
+    },
+    "Net Working Capital Days Days": {
+      "Q3 FY26": null,
+      "Q2 FY26": "46 days"
+    }
+  },
+  "sources": {
+    "Gross Sales billed to Customers INR Crore|Q2 FY26": {
+      "file": "IVALUE_PPT_Nov2025Transcript.pdf",
+      "excerpt": "“Highest ever Gross Sales in Q2 at ₹887.7 crore”"
+    },
+    "OEM Partners Number|Q2 FY26": {
+      "file": "IVALUE_PPT_Nov2025Transcript.pdf",
+      "excerpt": "Key Figures Snapshot (H1FY26, based on Gross Sales)… “OEM Partners 111”"
+    },
+    "Unique Partners / System Integrators Number|Q3 FY26": {
+      "file": "IVALUE_Transcript_Feb2026AISummary.pdf",
+      "excerpt": "“We have done business with 500-plus unique partners in this quarter.”"
+    },
+    "Net Working Capital Days Days|Q2 FY26": {
+      "file": "IVALUE_PPT_Nov2025Transcript.pdf",
+      "excerpt": "Key Figures Snapshot (H1FY26, based on Gross Sales)… “Working Capital Days 46”"
+    }
+  },
+  "extraction_notes": "Several metrics such as Annuity Business Revenue were discussed only in percentage terms and not reported in INR crore, so they are left null. Q3 FY26 absolute gross sales were not explicitly stated; only growth rates were mentioned. Some figures are presented on an H1 or 9M basis; only values clearly attributable to a quarter were extracted."
+}

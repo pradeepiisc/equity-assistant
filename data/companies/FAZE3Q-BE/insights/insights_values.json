@@ -1,0 +1,47 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Number of Manufacturing Facilities Count": {
+      "Q3 FY26": "8 factory locations",
+      "Q2 FY26": "8 factory locations",
+      "Q1 FY26": "8 factory locations",
+      "Q4 FY25": "8 factory locations"
+    },
+    "Total Headcount (Direct & Indirect Employees/Workers) Count": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Installed Rooftop Solar Capacity MW": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Client Concentration (Top 12-15 Customers) %": {
+      "Q3 FY26": "Top 12 customers contribute ~80% of revenue",
+      "Q2 FY26": "Top 12 customers contribute ~80% of revenue",
+      "Q1 FY26": "Top 12 customers contribute ~80% of revenue",
+      "Q4 FY25": "Top 12 customers contribute ~80% of revenue"
+    },
+    "Export Contribution to Revenue %": {
+      "Q3 FY26": "Over 90% of revenue is exports",
+      "Q2 FY26": "Over 90% of revenue is exports",
+      "Q1 FY26": "Over 90% of revenue is exports",
+      "Q4 FY25": "Over 90% of revenue is exports"
+    },
+    "Fixed Asset Turnover Ratio x": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    }
+  },
+  "extraction_notes": "Manufacturing facility count, client concentration, and export contribution are consistently disclosed across all presentations. No explicit disclosures found for headcount, rooftop solar capacity, or fixed asset turnover ratio in any quarter."
+}

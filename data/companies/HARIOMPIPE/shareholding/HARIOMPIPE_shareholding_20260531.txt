@@ -1,0 +1,67 @@
+# Shareholding Pattern — Hariom Pipe Industries Ltd (HARIOMPIPE)
+*Fetched: 31 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 60.91% | 60.91% | 60.91% | 58.28% | 57.16% | 57.15% | 57.27% | 57.27% | 57.27% | 57.27% | 57.27% | 57.27% |
+| FIIs+ | 2.22% | 2.81% | 2.58% | 6.51% | 10.10% | 9.55% | 9.40% | 9.49% | 9.59% | 9.53% | 9.23% | 9.50% |
+| DIIs+ | 0.00% | 0.00% | 0.00% | 0.00% | 0.16% | 0.38% | 0.05% | 0.23% | 0.22% | 0.16% | 0.05% | 0.06% |
+| Public+ | 36.86% | 36.28% | 36.52% | 35.21% | 32.59% | 32.93% | 33.30% | 33.02% | 32.93% | 33.06% | 33.46% | 33.19% |
+| No. of Shareholders | 35,945 | 37,850 | 39,806 | 43,563 | 44,373 | 45,720 | 49,733 | 54,056 | 56,885 | 57,910 | 57,627 | 53,763 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 57.27%
+- **FIIs+**: 9.50%
+- **DIIs+**: 0.06%
+- **Public+**: 33.19%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Malabar India Fund Limited | 9.17% | 9.42% | ⬆ |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Suresh Bhatia Huf | 1.11% | 1.03% | ⬇ |
+| Dha Prime Life Sciences Llp | 1.29% | —% | — |
+| Vanaja Sundar Iyer | —% | —% | — |
+| Si Investments And Broking Private Limited | —% | —% | — |
+| Karthik Sundar | —% | —% | — |
+| Shruthi M | —% | —% | — |
+| Siddharth Sundar Iyer | —% | —% | — |
+| Twentyfirst Century Management Services Ltd | —% | —% | — |
+| Ashok Kumar Lodha | 1.00% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Rupesh Kumar Gupta | 14.45% | 14.45% | → |
+| Sailesh Gupta | 10.39% | 10.39% | → |
+| Rakesh Kumar Gupta | 6.43% | 6.43% | → |
+| Ansh Commerce Private Limited | 6.40% | 6.40% | → |
+| Sunita Gupta | 3.47% | 3.47% | → |
+| Parul Gupta | 2.93% | 2.93% | → |
+| Isha Gupta | 2.08% | 2.08% | → |
+| Ansh Golas | 0.47% | 0.47% | → |
+| Yuvika Gupta | 0.32% | 0.32% | → |
+| Lakshit Gupta | 0.32% | 0.32% | → |
+| Anushka Golas | 0.32% | 0.32% | → |
+| Anvesha Gupta | 0.32% | 0.32% | → |
+| Shailesh Kumar Huf (Sailesh Kumar -Karta) | 0.09% | 0.09% | → |
+| Reo Solutions Private Limited | 0.06% | 0.06% | → |
+
+## Tracked Investor Alerts
+
+- ⬆ **Malabar India Fund Limited** — latest: 9.42  prev: 9.17  trend: INCREASING
+- ? **Vanaja Sundar Iyer** — latest:   prev:   trend: UNKNOWN

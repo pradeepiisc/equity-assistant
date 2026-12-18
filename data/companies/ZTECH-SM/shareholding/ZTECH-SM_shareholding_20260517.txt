@@ -1,0 +1,75 @@
+# Shareholding Pattern — Ztech India Ltd (ZTECH-SM)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 60.75% | 60.75% | 60.75% | 54.25% | 54.25% | 53.18% | 53.54% | 53.54% |
+| FIIs+ | 6.74% | 1.73% | 1.21% | 0.96% | 0.88% | 1.04% | 3.77% | 4.47% |
+| DIIs+ | 7.17% | 0.06% | 0.87% | 1.47% | 1.67% | 1.89% | 0.37% | 0.37% |
+| Public+ | 25.34% | 37.46% | 37.18% | 43.32% | 43.21% | 43.90% | 42.32% | 41.62% |
+| No. of Shareholders | 1,444 | 1,126 | 1,417 | 1,541 | 1,979 | 2,095 | 2,008 | 2,004 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 53.54%
+- **FIIs+**: 4.47%
+- **DIIs+**: 0.37%
+- **Public+**: 41.62%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Nova Global Opportunities Fund Pcc - Touchstone | 2.07% | 2.07% | → |
+| Altitude Investment Fund Pcc- Cell 1 | 1.38% | 1.38% | → |
+| Kingsman Wealth Fund Pcc Kif - Ii | —% | —% | — |
+| Astorne Capital Vcc - Arven | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Sb Opportunities Fund I | —% | —% | — |
+| Niveshaay Hedgehogs Fund | —% | —% | — |
+| Bodies Corporate | —% | —% | — |
+| Nvs Brokers Pvt Ltd - Prop Market Maker | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ashish Kacholia | 3.46% | 3.71% | ⬆ |
+| Suresh Kumar Agarwal | 3.46% | 3.46% | → |
+| Rajat Goyal | 2.22% | 2.06% | ⬇ |
+| Sapan Anil Shah | —% | 1.59% | — |
+| Rba Finance And Investment Company | —% | —% | — |
+| Saurabh Tripathi | —% | —% | — |
+| Sanjay  Kachroo | —% | —% | — |
+| Priya Thakur | —% | —% | — |
+| Abhishek Singh | —% | —% | — |
+| Nikhil Ramesh Jaisinghani | 1.03% | —% | — |
+| Neha Agarwal | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Terramaya Enterprises Private Limited | 52.64% | 52.64% | → |
+| Sandalwood Holding Trust | 0.83% | 0.83% | → |
+| Sanghamitra Borgohain | 0.07% | 0.07% | → |
+| EA WATER PRIVATE LIMITED (formerlly knows as Inacces Geotechnical Solutions India Pvt Ltd) | 0.00% | —% | — |
+| Aamya Resources Llp | 0.00% | 0.00% | → |
+| Rumi Borgohain | 0.00% | 0.00% | → |
+| Late Siddharth Borgohain | 0.00% | 0.00% | → |
+| Priyanshu Borgohain | 0.00% | 0.00% | → |
+| Muhi Borgohain | 0.00% | 0.00% | → |
+| Ea Water Private Limited | —% | 0.00% | — |
+
+## Tracked Investor Alerts
+
+- ⬆ **Ashish Kacholia** — latest: 3.71  prev: 3.46  trend: INCREASING

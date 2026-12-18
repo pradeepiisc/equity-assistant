@@ -1,0 +1,77 @@
+# Shareholding Pattern — Shaily Engineering Plastics Ltd (SHAILY)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 43.81% | 43.81% | 43.81% | 43.81% | 43.81% | 43.81% | 43.72% | 43.72% | 43.72% | 43.72% | 43.39% | 43.39% |
+| FIIs+ | 7.12% | 7.01% | 7.00% | 6.64% | 2.04% | 3.11% | 5.42% | 7.38% | 9.71% | 11.30% | 12.01% | 16.73% |
+| DIIs+ | 13.84% | 13.82% | 12.99% | 7.70% | 9.50% | 12.35% | 11.65% | 13.73% | 14.13% | 13.71% | 13.64% | 10.61% |
+| Public+ | 35.23% | 35.36% | 36.20% | 41.86% | 44.67% | 40.73% | 39.19% | 35.17% | 32.42% | 31.26% | 30.97% | 29.27% |
+| No. of Shareholders | 5,729 | 6,236 | 8,339 | 9,208 | 10,632 | 15,255 | 19,191 | 19,442 | 23,648 | 30,784 | 56,192 | 52,325 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 43.39%
+- **FIIs+**: 16.73%
+- **DIIs+**: 10.61%
+- **Public+**: 29.27%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Smallcap World Fund, Inc | 5.09% | 7.43% | ⬆ |
+| Bofa Securities Europe Sa - Odi | —% | 1.13% | — |
+| Lighthouse India Iii Equity Investors Limited | —% | —% | — |
+| Ashoka India Equity Investment Trust Plc | —% | —% | — |
+| India Acorn Fund Ltd | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Motilal Oswal Special Opportunities Fund | —% | 4.59% | — |
+| Bandhan Small Cap Fund | 1.73% | 1.97% | ⬆ |
+| Motilal Oswal Small Cap Fund | 9.11% | —% | — |
+| Hdfc Small Cap Fund | —% | —% | — |
+| Bandhan Emerging Businesses Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ashish Kacholia | 3.22% | 3.22% | → |
+| Suryavanshi Commotrade Private Limited | 1.99% | 1.99% | → |
+| Anant Jain | 1.46% | 1.22% | ⬇ |
+| Lighthouse India Fund Iii, Limited | —% | —% | — |
+| Suresh Kumar Agarwal | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Tilottama Sanghvi | 14.01% | 14.01% | → |
+| Jayessh Mohanlal Shah | 8.29% | 8.29% | → |
+| Mahendra Bhogilal Sanghvi | 7.25% | 7.25% | → |
+| Laxman Sanghvi | 5.07% | 5.07% | → |
+| Shaily Mahendra Sanghvi | 2.83% | 2.83% | → |
+| Amit Mahendra Sanghvi | 2.62% | 2.62% | → |
+| Lax Nagda | 2.27% | 2.27% | → |
+| Kalpana Laxman Sanghvi | 0.82% | 0.82% | → |
+| Ramesh H Shah | 0.12% | 0.12% | → |
+| Purnima Mohanlal Shah | 0.11% | 0.11% | → |
+| Bharat Bhogilal Sanghvi | —% | —% | — |
+| Vanita L Nagda | 0.00% | 0.00% | → |
+| Rajen Bharat Sanghvi | 0.00% | 0.00% | → |
+| Rashmi Sanghvi | 0.00% | 0.00% | → |
+| Late Bharat Bhogilal Sanghvi | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Ashish Kacholia** — latest: 3.22%  prev: 3.22%  trend: STABLE
+- → **Suryavanshi Commotrade Private Limited** — latest: 1.99%  prev: 1.99%  trend: STABLE

@@ -1,0 +1,40 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "FY25"
+  ],
+  "metrics": {
+    "Installed Capacity MTPA": {
+      "Q3 FY26": "2,86,000 tons (target over next 2 years)",
+      "Q2 FY26": "2,86,000 tons (target over next 2 years)",
+      "Q1 FY26": "2,86,000 tons (target over next 2 years)",
+      "Q4 FY25": "2,32,000 tons",
+      "FY25": "2,32,000 tons"
+    },
+    "Channel Partners / Distributors Numbers": {
+      "Q3 FY26": "1,000+ channel partners",
+      "Q2 FY26": "1,000+ channel partners",
+      "Q1 FY26": "1,000+ channel partners",
+      "Q4 FY25": "1,000+ channel partners",
+      "FY25": "1,000+ channel partners"
+    },
+    "Number of SKUs Numbers": {
+      "Q3 FY26": "3,000+ SKUs",
+      "Q2 FY26": "3,000+ SKUs",
+      "Q1 FY26": "3,000+ SKUs",
+      "Q4 FY25": "2,600+ SKUs",
+      "FY25": "2,600+ SKUs"
+    },
+    "Sales Volume Tons": {
+      "Q3 FY26": "25,386 MT",
+      "Q2 FY26": "21,685 MT",
+      "Q1 FY26": "25,315 MT",
+      "Q4 FY25": "25,991 MT",
+      "FY25": "99,705 MT"
+    }
+  },
+  "extraction_notes": "Installed capacity is often discussed as current vs. target; for FY26 quarters management reiterated a 2,86,000-ton expansion target rather than a commissioned capacity. Channel partners and SKUs are taken from investor presentations as these metrics were not reiterated verbally every quarter. Sales volume figures are consolidated and directly taken from quarterly earnings presentations."
+}

@@ -1,0 +1,17 @@
+# Insights Values — Cyient DLM Ltd (CYIENTDLM)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Operational metrics such as DIO, DSO and Order Book were consistently disclosed in KPI tables in investor presentations. Box Build revenue share was available via revenue mix charts. No explicit quantitative disclosure was found for manufacturing area, SMT lines, workforce strength, customer count, or B2S revenue share percentage; B2S was discussed only qualitatively._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 | Q3 FY25 | Q2 FY25 | Q1 FY25 |
+|--------||---------||---------||---------||---------||---------||---------||---------|
+| Days Inventory Outstanding Days | 73 days | 71 days | 70 days | 77 days | 57 days | 50 days | 129 days |
+| Days Sales Outstanding Days | 76 days | 72 days | 74 days | 76 days | 76 days | 82 days | 92 days |
+| Manufacturing Capacity Area Square Feet | — | — | — | — | — | — | — |
+| Number of SMT Lines Count | — | — | — | — | — | — | — |
+| Total Workforce Strength Count | — | — | — | — | — | — | — |
+| Customer Count Count | — | — | — | — | — | — | — |
+| Box Build Revenue Share % | 31% | 30% | 29% | 26% | 23% | 30% | 29% |
+| Build-to-Spec (B2S) Revenue Share % | — | — | — | — | — | — | — |
+| Order Book / Backlog INR Million | ₹23,494 million | ₹22,911 million | ₹21,318 million | ₹19,061 million | ₹21,267 million | ₹21,429 million | ₹19,790 million |

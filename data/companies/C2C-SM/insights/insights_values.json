@@ -1,0 +1,26 @@
+{
+  "quarters": [
+    "H1 FY26"
+  ],
+  "metrics": {
+    "Employee Count Number": {
+      "H1 FY26": null
+    },
+    "x.xx": {
+      "H1 FY26": null
+    },
+    "Export Share of Revenue %": {
+      "H1 FY26": null
+    },
+    "Days Sales Outstanding Days": {
+      "H1 FY26": null
+    },
+    "Trade Payable Turnover Ratio Times": {
+      "H1 FY26": null
+    },
+    "Order Book / Pipeline (Estimates) INR Crore": {
+      "H1 FY26": null
+    }
+  },
+  "extraction_notes": "The provided H1 FY26 earnings call transcript and accompanying presentation do not explicitly disclose any of the requested quantitative metrics. Management discussion is qualitative and strategic in nature. No employee count, export revenue share, working capital ratios, or order book/pipeline figures are stated."
+}

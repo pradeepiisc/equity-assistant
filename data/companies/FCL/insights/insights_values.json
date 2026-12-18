@@ -1,0 +1,53 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Employee Count": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "x,xxx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Market Reach (Countries)": {
+      "Q3 FY26": "~70 countries",
+      "Q2 FY26": "~70 countries",
+      "Q1 FY26": "~70 countries",
+      "Q4 FY25": "~70 countries"
+    },
+    "Installed Production Capacity": {
+      "Q3 FY26": "2,00,000 MTPA",
+      "Q2 FY26": "1,20,000 MTPA",
+      "Q1 FY26": "1,20,000 MTPA",
+      "Q4 FY25": "1,20,000 MTPA"
+    },
+    "Total SKUs": {
+      "Q3 FY26": "1,600+ SKUs",
+      "Q2 FY26": "1,500+ SKUs",
+      "Q1 FY26": "1,500+ SKUs",
+      "Q4 FY25": "1,500+ SKUs"
+    },
+    "Number of Dealers/Distributors": {
+      "Q3 FY26": "103+ dealers",
+      "Q2 FY26": "105+ dealers",
+      "Q1 FY26": "103+ dealers",
+      "Q4 FY25": "100+ dealers"
+    },
+    "Sales Volume": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    }
+  },
+  "extraction_notes": "Employee count and absolute sales volume in MT were not explicitly stated in any transcript or presentation. Installed capacity increased over time due to the Ambernath expansion and the CCT acquisition, with the highest consolidated figure (2,00,000 MTPA) disclosed in the Q3 FY26 investor presentation. Market reach, SKUs, and dealer counts were sourced primarily from investor presentations rather than spoken transcript commentary."
+}

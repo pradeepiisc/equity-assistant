@@ -1,0 +1,77 @@
+# Shareholding Pattern — Atul Auto Ltd (ATULAUTO)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2023, Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 49.49% | 46.46% | 42.74% | 42.74% | 42.74% | 42.74% | 42.74% | 42.74% | 42.74% | 42.74% | 42.70% | 42.70% |
+| FIIs+ | 0.44% | 0.43% | 0.46% | 0.49% | 0.48% | 0.59% | 0.58% | 0.63% | 0.69% | 0.37% | 0.01% | 0.38% |
+| DIIs+ | 1.23% | 0.76% | 0.41% | 0.41% | 0.41% | 0.41% | 0.31% | 0.13% | 0.13% | 0.13% | 0.10% | 0.10% |
+| Public+ | 48.86% | 52.35% | 56.40% | 56.39% | 56.39% | 56.28% | 56.39% | 56.52% | 56.44% | 56.76% | 57.19% | 56.83% |
+| No. of Shareholders | 40,819 | 44,433 | 46,849 | 49,414 | 49,815 | 49,228 | 57,803 | 58,649 | 59,882 | 60,504 | 63,289 | 61,382 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 42.70%
+- **FIIs+**: 0.38%
+- **DIIs+**: 0.10%
+- **Public+**: 56.83%
+
+## Individual Holder Detail
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Vijay Kedia | 18.20% | 18.20% | → |
+| Kedia Securities Private Limited | 2.71% | 2.71% | → |
+| Manohar  Devabhaktuni | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Chandra Mahesh | 7.10% | 7.10% | → |
+| Jayantibhai Jagjivandas Chandra | 5.23% | 5.23% | → |
+| Dharmendrabhai Jagjivandas Chandra | 4.57% | 4.57% | → |
+| Harishkumar Jagjivan Chandra | 3.82% | 3.82% | → |
+| Bharatbhai Jagjivandas Chandra | 3.52% | 3.52% | → |
+| Manishaben Atulkumar Chandra | 3.10% | 3.10% | → |
+| Khushbu Auto Private Limited | 2.33% | 2.33% | → |
+| Mahendrakumar Jamnadas Patel | 1.00% | 1.00% | → |
+| Rekhaben Maheshbhai Chandra | 0.92% | 0.92% | → |
+| Vasantrai Kurjibhai Patel | 0.82% | 0.82% | → |
+| Chetankumar Vasantrai Patel | 0.79% | 0.79% | → |
+| Harshaben Harishbhai Chandra | 0.76% | 0.76% | → |
+| Krunal J. Chandra | 0.73% | 0.73% | → |
+| Manjulaben Vasantrai Patel | 0.69% | 0.69% | → |
+| Ramaben Dayalal Patel | 0.57% | 0.57% | → |
+| Hetal Chandra | 0.55% | 0.55% | → |
+| Alpesh Bharatbhai Chandra | 0.53% | 0.53% | → |
+| Kapilaben Bharatbhai Chandra | 0.51% | 0.51% | → |
+| Hiren Vasantrai Patel | 0.50% | 0.50% | → |
+| Ashokkumar Jamnadas Patel | 0.49% | 0.49% | → |
+| Anita Nirajbhai Chandra | 0.47% | 0.47% | → |
+| Krishnaben Chetankumar Patel | 0.46% | 0.46% | → |
+| Ushaben Dharmendrabhai Chandra | 0.45% | 0.45% | → |
+| Manishaben Mahendrakumar Patel | 0.44% | 0.44% | → |
+| Minaben Ashokkumar Patel | 0.44% | 0.44% | → |
+| Niraj Jayantibhai Chandra | 0.38% | 0.38% | → |
+| Prafulaben Jayantilal Chandra | 0.38% | 0.38% | → |
+| Shivam Mahendra Patel | 0.28% | 0.28% | → |
+| Patel Mahendrakumar Jamnadas Huf | 0.28% | 0.28% | → |
+| Vivek Ashokkumar Patel | 0.28% | 0.28% | → |
+| Patel Ashokkumar Jamnadas Huf | 0.28% | 0.28% | → |
+| Maheshbhai Jagjivandas Chandra | —% | —% | — |
+| Harishbhai Jagjivandas Chandra | —% | —% | — |
+| Ramaben Jamnadas Patel | —% | —% | — |
+| Prafullaben Jayantibhai Chandra | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- → **Vijay Kedia** — latest: 18.20%  prev: 18.20%  trend: STABLE
+- → **Kedia Securities Private Limited** — latest: 2.71%  prev: 2.71%  trend: STABLE

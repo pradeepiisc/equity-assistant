@@ -1,0 +1,55 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26"
+  ],
+  "metrics": {
+    "Assets Under Management (AUM) ₹ Million": {
+      "Q3 FY26": "₹14,510 million",
+      "Q2 FY26": "₹13,864.9 million",
+      "Q1 FY26": null
+    },
+    "xxx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    },
+    "Number of Branches Count": {
+      "Q3 FY26": "170 branches",
+      "Q2 FY26": "164 branches",
+      "Q1 FY26": "159 branches"
+    },
+    "Active Customer Base Count": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    },
+    "Collection Efficiency %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    },
+    "Gross NPA Ratio %": {
+      "Q3 FY26": "2.4%",
+      "Q2 FY26": "1.59%",
+      "Q1 FY26": null
+    },
+    "Total Disbursements ₹ Million": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    },
+    "AUM per Branch ₹ Million": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    },
+    "AUM per Employee ₹ Million": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    }
+  },
+  "extraction_notes": "AUM figures were reported in ₹ crore and converted to ₹ million (1 crore = 10 million). Q3 FY26 data is based on the Feb 2026 investor knowledge session (AUM ₹1,451 crore, 170 branches, GNPA 2.4%). Q2 FY26 data is from the Nov 2025 earnings call (AUM ₹1,386.49 crore, 164 branches, GNPA 1.59%). Q1 FY26 only disclosed branch count (159). Several requested metrics—active customers, collection efficiency, disbursements, AUM per branch/employee—were not explicitly stated in any transcript or presentation."
+}

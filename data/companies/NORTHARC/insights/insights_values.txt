@@ -1,0 +1,15 @@
+# Insights Values — Northern Arc Capital Ltd (NORTHARC)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Metrics were extracted only where explicitly stated. In several quarters, D2C AUM was provided as a percentage of total AUM without an absolute INR figure; these are noted accordingly. Q1 FY25 transcript did not disclose most of the requested operational metrics. Branch counts sometimes differed between total and rural-only disclosures; the most explicit total figure per quarter was used._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 | Q2 FY25 | Q1 FY25 |
+|--------||---------||---------||---------||---------||---------||---------|
+| Assets Under Management (AUM) - Total INR Crores | INR 15,121 Cr | INR 14,166 Cr | INR 13,351 Cr | INR 13,634 Cr | INR 12,309 Cr | — |
+| AUM - Direct-to-Customer (D2C) INR Crores | INR 8,492 Cr | INR 7,628 Cr | 53% of INR 13,351 Cr (absolute not explicitly stated) | INR 7,064 Cr | 52% of INR 12,309 Cr (absolute not explicitly stated) | — |
+| AUM - Fund Management (AIF) INR Crores | INR 3,207 Cr | INR 3,198 Cr | INR 3,174 Cr | INR 3,158 Cr | INR 2,812 Cr | — |
+| Number of Branches Absolute | 278 branches (Rural); total branches not explicitly stated | 372 branches | 369 branches | 360 branches | 370 branches | — |
+| Number of D2C Customers Lakhs | — | 22.37 lakh customers | 21.61 lakh customers | 19.88 lakh customers | 19.7 lakh customers | — |
+| Number of Originator Partners (Cumulative) Absolute | 357 partners | 357 partners | 353 partners | 350 partners | 341 partners | — |
+| Gross Transaction Volume INR Crores | — | INR 8,787 Cr | INR 7,411 Cr | INR 35,058 Cr (FY25 full year) | — | — |

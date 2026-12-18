@@ -1,0 +1,71 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Nitric Acid Installed Capacity (DNA + CNA) KTPA": {
+      "Q3 FY26": "1,116 KTPA (DNA 885 + CNA 231)",
+      "Q2 FY26": "1,116 KTPA (DNA 885 + CNA 231)",
+      "Q1 FY26": "1,116 KTPA (DNA 885 + CNA 231)",
+      "Q4 FY25": "1,116 KTPA (DNA 885 + CNA 231)"
+    },
+    "Technical Ammonium Nitrate (TAN) Installed Capacity KTPA": {
+      "Q3 FY26": "587 KTPA",
+      "Q2 FY26": "587 KTPA",
+      "Q1 FY26": "587 KTPA",
+      "Q4 FY25": "587 KTPA"
+    },
+    "Iso Propyl Alcohol (IPA) Installed Capacity KTPA": {
+      "Q3 FY26": "70 KTPA",
+      "Q2 FY26": "70 KTPA",
+      "Q1 FY26": "70 KTPA",
+      "Q4 FY25": "70 KTPA"
+    },
+    "NPK Fertiliser Installed Capacity KTPA": {
+      "Q3 FY26": "800 KTPA",
+      "Q2 FY26": "800 KTPA",
+      "Q1 FY26": "800 KTPA",
+      "Q4 FY25": "800 KTPA"
+    },
+    "TAN Domestic Market Share %": {
+      "Q3 FY26": "~40%",
+      "Q2 FY26": "~40%",
+      "Q1 FY26": "41%",
+      "Q4 FY25": "40%"
+    },
+    "B2C Revenue Share in Mining Chemicals (TAN) %": {
+      "Q3 FY26": "16% (YTD Dec FY26)",
+      "Q2 FY26": "14%",
+      "Q1 FY26": "16%",
+      "Q4 FY25": "18%"
+    },
+    "Crop Nutrition (CNB) Total Sales Volume KMT": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Iso Propyl Alcohol (IPA) Sales Volume KMT": {
+      "Q3 FY26": "13 KMT",
+      "Q2 FY26": null,
+      "Q1 FY26": "18 KMT",
+      "Q4 FY25": "17 KMT"
+    },
+    "Technical Ammonium Nitrate (TAN) Sales Volume KMT": {
+      "Q3 FY26": "129 KMT",
+      "Q2 FY26": null,
+      "Q1 FY26": "125 KMT",
+      "Q4 FY25": "151 KMT"
+    },
+    "Specialty + Croptek Share in CNB Revenue %": {
+      "Q3 FY26": "33% (YTD Dec FY26)",
+      "Q2 FY26": null,
+      "Q1 FY26": "45%",
+      "Q4 FY25": null
+    }
+  },
+  "extraction_notes": "Installed capacities and market share metrics are taken from management presentations and are largely static across quarters. Several volume metrics (notably CNB total sales volume) are not explicitly stated on a quarterly basis in the transcripts and hence marked null. Where YTD figures were provided (e.g., Q3 FY26), they are clearly labeled as such."
+}

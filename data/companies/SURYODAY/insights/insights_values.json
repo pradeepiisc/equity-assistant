@@ -1,0 +1,53 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Gross Advances (AUM)": {
+      "Q3 FY26": "₹11,885 Cr",
+      "Q2 FY26": "₹11,124 Cr",
+      "Q1 FY26": "₹10,846 Cr",
+      "Q4 FY25": "₹10,251 Cr"
+    },
+    "Number of Banking Outlets / Branches": {
+      "Q3 FY26": "712 branches",
+      "Q2 FY26": "712 branches",
+      "Q1 FY26": "710 branches",
+      "Q4 FY25": "710 branches"
+    },
+    "Employee Count": {
+      "Q3 FY26": "8,759 employees",
+      "Q2 FY26": "8,828 employees",
+      "Q1 FY26": "8,633 employees",
+      "Q4 FY25": "8,649 employees"
+    },
+    "Number of Customers": {
+      "Q3 FY26": "3.8 million",
+      "Q2 FY26": "3.6 million",
+      "Q1 FY26": "3.5 million",
+      "Q4 FY25": "3.4 million"
+    },
+    "CASA Ratio": {
+      "Q3 FY26": "21.2%",
+      "Q2 FY26": "20.7%",
+      "Q1 FY26": "17.7%",
+      "Q4 FY25": "20.9%"
+    },
+    "Portfolio Mix - Inclusive Finance (IF)": {
+      "Q3 FY26": "45.1%",
+      "Q2 FY26": "45.1%",
+      "Q1 FY26": "48.0%",
+      "Q4 FY25": "49.6%"
+    },
+    "Collection Efficiency (Current Bucket)": {
+      "Q3 FY26": "99.0%",
+      "Q2 FY26": "98.6%",
+      "Q1 FY26": "98.3%",
+      "Q4 FY25": "null"
+    }
+  },
+  "extraction_notes": "Metrics were consistently available from management commentary and investor presentation summary tables for FY26 and FY25 quarters. Collection Efficiency (Current Bucket) was not explicitly stated for Q4 FY25 in the provided transcripts/presentations, hence marked null. Inclusive Finance mix is taken as the IF share of total advances as reported in asset mix tables."
+}

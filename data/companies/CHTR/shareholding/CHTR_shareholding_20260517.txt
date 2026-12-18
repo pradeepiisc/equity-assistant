@@ -1,0 +1,57 @@
+# Shareholding Pattern — Chatterbox Technologies Ltd (CHTR)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Dec 2025 | Mar 2026 |
+|---|---|---|
+| Promoters+ | 60.39% | 60.39% |
+| FIIs+ | 2.49% | 2.43% |
+| DIIs+ | 7.20% | 6.71% |
+| Public+ | 29.94% | 30.47% |
+| No. of Shareholders | 676 | 631 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 60.39%
+- **FIIs+**: 2.43%
+- **DIIs+**: 6.71%
+- **Public+**: 30.47%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Meru Investment Fund Pcc-Cell 1 | 1.84% | 1.79% | ⬇ |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Aarth Aif Growth Fund | 3.81% | 3.87% | ⬆ |
+| Sanshi Fund-I | 1.45% | 1.19% | ⬇ |
+| Tattvam Aif Trust - Aanjay Ageless Aif Fund | —% | 1.08% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Virtuous Capital Limited | 4.26% | 3.59% | ⬇ |
+| Haryana Refractories Private Limited | 2.57% | 2.57% | → |
+| Prashant D Pawar | 1.62% | 1.62% | → |
+| Vinayak Gopalkrishna Kudva | —% | 1.21% | — |
+| Archit Binaikia | —% | 1.00% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Qyou Media Inc | 50.37% | 50.37% | → |
+| Rajnandan Mishra | 10.02% | 10.02% | → |
+
+## Tracked Investor Alerts
+
+- ⬇ **Sanshi Fund-I** — latest: 1.19  prev: 1.45  trend: DECREASING

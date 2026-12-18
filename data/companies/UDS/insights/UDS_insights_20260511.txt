@@ -1,0 +1,18 @@
+# Screener Insights — UDS
+**Company:** Updater Services Ltd
+**Source:** https://www.screener.in/company/UDS
+**Fetched:** 20260511
+**Total insights:** 11
+
+## General
+- ℹ️ Headcount Number  [values require Screener login]
+- ℹ️ xx,xxx  [values require Screener login]
+- ℹ️ x,xxx  [values require Screener login]
+- ℹ️ xx.xx  [values require Screener login]
+- ℹ️ Number of Customers Number  [values require Screener login]
+- ℹ️ Gross Attrition Rate %  [values require Screener login]
+- ℹ️ Customer Locations Number  [values require Screener login]
+- ℹ️ Managed Space Million Sq. Ft.  [values require Screener login]
+- ℹ️ Points of Presence Number  [values require Screener login]
+- ℹ️ Customer Retention Rate (5-year window) %  [values require Screener login]
+- ℹ️ Outsourced IFM Market Share Rank Rank  [values require Screener login]

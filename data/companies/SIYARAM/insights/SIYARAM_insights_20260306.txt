@@ -1,0 +1,17 @@
+# Screener Insights — SIYARAM
+**Company:** Siyaram Silk Mills Ltd
+**Source:** https://www.screener.in/company/544047/
+**Fetched:** 20260306
+**Total insights:** 6
+
+## General
+- ℹ️ Gross Current Assets (GCA) Days Days  [values require Screener login]
+- ℹ️ xx.xx  [values require Screener login]
+- ℹ️ Bank Limit Utilization (Average) %  [values require Screener login]
+- ℹ️ Installed Solar Power Capacity KW  [values require Screener login]
+
+## Working Capital
+- ℹ️ Receivables Days Days  [values require Screener login]
+
+## Order Book
+- ℹ️ Brass Billet Order Volume (Specific Orders) Tons  [values require Screener login]

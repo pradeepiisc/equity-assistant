@@ -1,0 +1,53 @@
+# Shareholding Pattern — Chennai Petroleum Corporation Ltd (CHENNPETRO)
+*Fetched: 31 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 67.29% | 67.29% | 67.29% | 67.29% | 67.29% | 67.29% | 67.29% | 67.29% | 67.29% | 67.29% | 67.29% | 67.29% |
+| FIIs+ | 8.49% | 11.37% | 14.70% | 15.86% | 15.77% | 16.17% | 11.08% | 10.58% | 8.78% | 8.80% | 12.87% | 12.59% |
+| DIIs+ | 1.97% | 1.76% | 1.24% | 0.75% | 0.79% | 0.30% | 1.81% | 2.24% | 2.48% | 2.60% | 1.02% | 2.11% |
+| Public+ | 22.25% | 19.59% | 16.78% | 16.11% | 16.14% | 16.25% | 19.83% | 19.89% | 21.44% | 21.31% | 18.82% | 18.00% |
+| No. of Shareholders | 98,284 | 1,01,030 | 99,496 | 1,06,619 | 1,17,204 | 1,42,073 | 1,85,505 | 2,06,734 | 2,01,668 | 1,77,682 | 1,64,969 | 1,54,303 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 67.29%
+- **FIIs+**: 12.59%
+- **DIIs+**: 2.11%
+- **Public+**: 18.00%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Polunin Emerging Markets Small Cap Fund Llc | —% | —% | — |
+| City Of New York Group Trust | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Icici Prudential Smallcap Fund | —% | 1.16% | — |
+| Lic Gratuity Plus Non Unit Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Dolly Khanna | —% | 1.30% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Indian Oil Corporation Limited | 51.89% | 51.89% | → |
+| Naftiran Inter Trade Company Ltd | 15.40% | 15.40% | → |
+
+## Tracked Investor Alerts
+
+- ? **Dolly Khanna** — latest: 1.30  prev:   trend: UNKNOWN

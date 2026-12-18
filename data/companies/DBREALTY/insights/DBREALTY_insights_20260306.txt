@@ -1,0 +1,18 @@
+# Screener Insights — DBREALTY
+**Company:** D B Realty Ltd
+**Source:** https://www.screener.in/company/DBREALTY/
+**Fetched:** 20260306
+**Total insights:** 7
+
+## Valuation
+- ℹ️ Number of Hotel Keys (Operational) Keys  [values require Screener login]
+
+## General
+- ℹ️ Average Room Rate (ARR) INR  [values require Screener login]
+- ℹ️ Hotel Occupancy Rate %  [values require Screener login]
+- ℹ️ Total Commercial Leasable Area Mn sq. ft.  [values require Screener login]
+- ℹ️ Total Owned Land Bank Acres  [values require Screener login]
+- ℹ️ Total Real Estate Saleable Area (Ongoing + Forthcoming) Mn sq. ft.  [values require Screener login]
+
+## Revenue
+- ℹ️ Revenue Per Available Room (RevPAR) INR  [values require Screener login]

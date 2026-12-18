@@ -1,0 +1,24 @@
+# Screener Insights — BHEL
+**Company:** Bharat Heavy Electricals Ltd
+**Source:** https://www.screener.in/company/BHEL/
+**Fetched:** 20260531
+**Total insights:** 11
+
+## Order Book
+- ℹ️ Order Book Outstanding Rs. Crore  [values require Screener login]
+- ℹ️ Order Inflow Rs. Crore  [values require Screener login]
+
+## General
+- ℹ️ xxx,xxx  [values require Screener login]
+- ℹ️ xx,xxx  [values require Screener login]
+- ℹ️ Power Capacity Added/Commissioned MW  [values require Screener login]
+- ℹ️ Intellectual Capital (IPRs filed) Number  [values require Screener login]
+- ℹ️ Domestic Market Share in Hydro Power %  [values require Screener login]
+- ℹ️ Domestic Market Share in Nuclear Power %  [values require Screener login]
+
+## Valuation
+- ℹ️ R&D Expenditure Rs. Crore  [values require Screener login]
+
+## Revenue
+- ℹ️ R&D Expenditure as percentage of Revenue %  [values require Screener login]
+- ℹ️ R&D Expenditure (Percentage of Turnover) %  [values require Screener login]

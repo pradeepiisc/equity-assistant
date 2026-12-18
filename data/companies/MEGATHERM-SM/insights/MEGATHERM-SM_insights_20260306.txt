@@ -1,0 +1,25 @@
+# Screener Insights — MEGATHERM-SM
+**Company:** Megatherm Induction Ltd
+**Source:** https://www.screener.in/company/MEGATHERM/
+**Fetched:** 20260306
+**Total insights:** 12
+
+## Valuation
+- ℹ️ Annual Production Capacity (Induction Equipment) Units per year  [values require Screener login]
+
+## General
+- ℹ️ xx.xx  [values require Screener login]
+- ℹ️ Global Presence (Number of Countries) Count  [values require Screener login]
+- ℹ️ Capacity Utilization Rate %  [values require Screener login]
+- ℹ️ Cumulative Installations Count  [values require Screener login]
+- ℹ️ Employee Retention Ratio (>10 Years Tenure) %  [values require Screener login]
+- ℹ️ Number of Engineers Count  [values require Screener login]
+- ℹ️ Transformer Manufacturing Capacity MVA  [values require Screener login]
+- ℹ️ Transformer Manufacturing Capacity INR Crores  [values require Screener login]
+
+## Revenue
+- ℹ️ Revenue Mix - Domestic %  [values require Screener login]
+- ℹ️ Revenue Mix - Exports %  [values require Screener login]
+
+## Order Book
+- ℹ️ Order Book INR Crores  [values require Screener login]

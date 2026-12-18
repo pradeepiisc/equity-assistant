@@ -1,0 +1,30 @@
+# Screener Insights — WENDT
+**Company:** Wendt India Ltd
+**Source:** https://www.screener.in/company/WENDT/
+**Fetched:** 20260531
+**Total insights:** 17
+
+## Revenue
+- ℹ️ Net Sales (Standalone) ₹ lakhs  [values require Screener login]
+- ℹ️ Export Sales Share (Standalone) %  [values require Screener login]
+- ℹ️ Sales per employee ₹ lakhs  [values require Screener login]
+- ℹ️ Net Sales (Consolidated) ₹ lakhs  [values require Screener login]
+- ℹ️ R&D Expenditure (Percentage of Turnover) %  [values require Screener login]
+
+## General
+- ℹ️ x,xxx  [values require Screener login]
+- ℹ️ x.xx  [values require Screener login]
+- ℹ️ Capacity utilization - EP (Electroplated) %  [values require Screener login]
+- ℹ️ Capacity utilization - Metal Bond %  [values require Screener login]
+- ℹ️ Capacity utilization - Resin Bond %  [values require Screener login]
+- ℹ️ Capacity utilization - Rotary %  [values require Screener login]
+- ℹ️ Capacity utilization - Vitrification %  [values require Screener login]
+- ℹ️ Number of Dealers count  [values require Screener login]
+- ℹ️ Global Agents count  [values require Screener login]
+- ℹ️ Number of Stockists count  [values require Screener login]
+
+## Valuation
+- ℹ️ Number of Permanent Employees count  [values require Screener login]
+
+## Working Capital
+- ℹ️ Net Working Capital Days days  [values require Screener login]

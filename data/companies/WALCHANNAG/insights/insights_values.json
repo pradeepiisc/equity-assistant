@@ -1,0 +1,45 @@
+{
+  "quarters": [
+    "Q4 FY2019",
+    "Q3 FY2019",
+    "Q2 FY2019"
+  ],
+  "metrics": {
+    "Order Book INR Crore": {
+      "Q4 FY2019": "₹822 Cr",
+      "Q3 FY2019": "₹781 Cr",
+      "Q2 FY2019": "₹781 Cr"
+    },
+    "Order Inflow INR Crore": {
+      "Q4 FY2019": null,
+      "Q3 FY2019": null,
+      "Q2 FY2019": null
+    },
+    "Centrifugal Machines Sold/Orders Won Numbers": {
+      "Q4 FY2019": "145 machines (sold in FY2018–19)",
+      "Q3 FY2019": null,
+      "Q2 FY2019": null
+    },
+    "xxx.xx": {
+      "Q4 FY2019": null,
+      "Q3 FY2019": null,
+      "Q2 FY2019": null
+    },
+    "Gear Cutting Cycle Time Reduction %": {
+      "Q4 FY2019": null,
+      "Q3 FY2019": null,
+      "Q2 FY2019": null
+    },
+    "Production Rate - Akash Missile Sub-assemblies Sets per month": {
+      "Q4 FY2019": null,
+      "Q3 FY2019": null,
+      "Q2 FY2019": null
+    },
+    "Aerospace Production Capacity (GSLV Mk III Flights) Flights per year": {
+      "Q4 FY2019": null,
+      "Q3 FY2019": null,
+      "Q2 FY2019": null
+    }
+  },
+  "extraction_notes": "Only three earnings-call quarters (Q2–Q4 FY2019) explicitly state relevant quantitative metrics. Order book values are clearly disclosed for Q2/Q3 FY2019 (~₹781 Cr as of Nov 1, 2018) and Q4 FY2019 (₹822 Cr as of Mar 31, 2019). Centrifugal machines data is disclosed only as an annual FY2019 figure (145 machines sold), referenced in the Q4 FY2019 call. No transcripts or presentations provided contain explicit numeric disclosures for order inflow, gear cutting cycle time reduction, Akash missile sub-assembly production rate, or GSLV Mk III flight capacity."
+}

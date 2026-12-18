@@ -1,0 +1,72 @@
+# Shareholding Pattern — XPRO India Ltd (XPROINDIA)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2023, Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 51.37% | 51.37% | 45.26% | 45.26% | 42.46% | 42.46% | 42.46% | 42.24% | 42.42% | 42.42% | 40.32% | 40.32% |
+| FIIs+ | 0.04% | 0.08% | 11.99% | 12.04% | 14.97% | 15.04% | 14.92% | 14.31% | 14.01% | 13.76% | 14.44% | 14.63% |
+| DIIs+ | 0.70% | 0.77% | 0.67% | 0.52% | 3.09% | 3.10% | 2.90% | 2.99% | 2.99% | 3.01% | 3.40% | 3.13% |
+| Government+ | 0.04% | 0.04% | 0.04% | 0.04% | 0.04% | 0.04% | 0.04% | 0.04% | 0.03% | 0.03% | 0.03% | 0.03% |
+| Public+ | 47.84% | 47.73% | 42.05% | 42.13% | 39.45% | 39.34% | 39.69% | 40.41% | 40.52% | 40.76% | 41.80% | 41.89% |
+| No. of Shareholders | 29,896 | 28,922 | 28,769 | 29,179 | 28,186 | 27,797 | 27,137 | 28,255 | 28,276 | 28,580 | 28,455 | 28,189 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 40.32%
+- **FIIs+**: 14.63%
+- **DIIs+**: 3.13%
+- **Public+**: 41.89%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Malabar India Fund Limited | 11.33% | 11.33% | → |
+| Neuberger Berman Emerging Markets Equity Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Ashish Kacholia | 3.91% | 3.91% | → |
+| Investor Education And Protection Fund Authority Ministry Of Corporate Affairs | 2.61% | 2.60% | → |
+| Urjita J Master | 1.50% | 1.50% | → |
+| Meenakshi Apoorva Bajaj | 1.07% | 1.07% | → |
+| Vanaja Sundar Iyer | 1.02% | 1.02% | → |
+| Karthik Sundar | —% | —% | — |
+| Nirmala Devi Jammar | —% | —% | — |
+| Sundar Iyer | —% | —% | — |
+| Vijay Mohan Karnani | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Ipro Capital Limited | 18.79% | 18.79% | → |
+| Intellipro Finance Pvt Ltd | 14.73% | 14.73% | → |
+| Central India General Agents Ltd | 3.75% | 3.75% | → |
+| Birla Holdings Limited | 1.07% | 1.07% | → |
+| Sidharth Kumar Birla | 0.65% | 0.65% | → |
+| Madhushree Birla | 0.64% | 0.64% | → |
+| Janardhan Trading Company Limited | 0.55% | 0.55% | → |
+| Birla Eastern Ltd | 0.12% | 0.12% | → |
+| Sumangala Birla | 0.01% | 0.01% | → |
+| Smt. Madhushree Birla | —% | —% | — |
+| Smt. Sumangala Devi Birla | —% | —% | — |
+| Nathdwara Investment Co Ltd | 0.00% | 0.00% | → |
+| Sudarshan Kumar Birla | 0.00% | 0.00% | → |
+| Sudarshan Kumar Birla (HUF) | 0.00% | 0.00% | → |
+| Morchana Oriental Limited (Formerly, Intellipro Aviatech Limited) | 0.00% | 0.00% | → |
+| Xpro Global Limited | —% | 0.00% | — |
+
+## Tracked Investor Alerts
+
+- → **Malabar India Fund Limited** — latest: 11.33%  prev: 11.33%  trend: STABLE
+- → **Ashish Kacholia** — latest: 3.91%  prev: 3.91%  trend: STABLE
+- → **Vanaja Sundar Iyer** — latest: 1.02%  prev: 1.02%  trend: STABLE

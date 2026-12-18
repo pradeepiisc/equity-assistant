@@ -1,0 +1,53 @@
+{
+  "quarters": [
+    "H1 FY26",
+    "FY25",
+    "H2 FY25",
+    "H1 FY25"
+  ],
+  "metrics": {
+    "Dealer Network Number": {
+      "H1 FY26": "1,200+ dealers",
+      "FY25": "950+ dealers",
+      "H2 FY25": null,
+      "H1 FY25": "950+ dealers"
+    },
+    "Number of Manufacturing Facilities Number": {
+      "H1 FY26": "2 facilities",
+      "FY25": "2 facilities",
+      "H2 FY25": "2 facilities",
+      "H1 FY25": "2 facilities"
+    },
+    "Geographic Presence (States) Number": {
+      "H1 FY26": "21 states",
+      "FY25": "19 states",
+      "H2 FY25": null,
+      "H1 FY25": "19 states"
+    },
+    "Number of Employees Number": {
+      "H1 FY26": "800+ employees",
+      "FY25": null,
+      "H2 FY25": null,
+      "H1 FY25": "800+ employees"
+    },
+    "Production Capacity Km": {
+      "H1 FY26": "169,020 km",
+      "FY25": "169,020 km",
+      "H2 FY25": "169,020 km",
+      "H1 FY25": "169,020 km"
+    },
+    "Debtors Turnover Ratio Times": {
+      "H1 FY26": null,
+      "FY25": null,
+      "H2 FY25": null,
+      "H1 FY25": null
+    },
+    "Order Book Rs. Crore": {
+      "H1 FY26": null,
+      "FY25": null,
+      "H2 FY25": null,
+      "H1 FY25": null
+    }
+  },
+  "extraction_notes": "Data is sourced from investor presentation 'About' and highlights slides. Metrics are mostly disclosed at half-year or full-year level rather than individual quarters. No explicit disclosure found for Debtors Turnover Ratio or Order Book across all provided transcripts."
+}

@@ -1,0 +1,92 @@
+# Shareholding Pattern — BANDHANBNK (BANDHANBNK)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 39.99% | 39.98% | 39.98% | 39.98% | 39.98% | 39.98% | 39.98% | 39.98% | 40.92% | 40.29% | 39.74% | 38.98% |
+| FIIs+ | 33.53% | 32.78% | 34.75% | 31.20% | 28.25% | 26.73% | 23.23% | 22.73% | 24.34% | 23.44% | 22.32% | 22.07% |
+| DIIs+ | 12.40% | 17.45% | 14.79% | 12.42% | 15.06% | 16.33% | 15.41% | 16.36% | 16.52% | 17.82% | 18.76% | 22.33% |
+| Government+ | 0.07% | 0.07% | 0.07% | 0.07% | 0.07% | 0.07% | 0.07% | 0.07% | 0.07% | 0.07% | 0.07% | 0.07% |
+| Public+ | 14.02% | 9.73% | 10.42% | 16.32% | 16.63% | 16.89% | 21.32% | 20.86% | 18.14% | 18.39% | 19.11% | 16.55% |
+| No. of Shareholders | 4,87,855 | 5,32,157 | 5,50,138 | 7,24,153 | 7,58,715 | 7,49,315 | 8,61,228 | 8,59,472 | 7,88,123 | 7,69,192 | 7,67,136 | 7,11,284 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 38.98%
+- **FIIs+**: 22.07%
+- **DIIs+**: 22.33%
+- **Public+**: 16.55%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Caladium Investment Pte. Ltd. | 2.46% | 2.15% | ⬇ |
+| Government Pension Fund Global | 2.00% | 1.95% | ⬇ |
+| Vontobel Fund - Mtx Sustainable Emerging Markets Leaders | 1.57% | 1.61% | ⬆ |
+| Blackrock Strategic Funds - Blackrock Emerging Markets Equity Strategies Fund | 1.46% | 1.43% | ⬇ |
+| Bnp Paribas Financial Markets | —% | —% | — |
+| Fidelity Investment Trust Fidelity Series Emerging | —% | —% | — |
+| VONTOBEL FUND - A/c | —% | —% | — |
+| Bnp Paribas Arbitrage | —% | —% | — |
+| Kuwait Investment Authority Fund 222 | —% | —% | — |
+| Kotak Funds - India Midcap Fund | —% | —% | — |
+| Matthews Emerging Markets Small Companies Fund | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Sbi Balanced Advantage Fund | 3.45% | 4.26% | ⬆ |
+| Life Insurance Corporation Of India | 3.69% | 3.69% | → |
+| Kotak Mahindra Trustee Co Ltd A/C Kotak Multicap Fund | —% | 3.12% | — |
+| Icici Prudential Equity & Debt Fund | —% | 1.91% | — |
+| Hdfc Large And Mid Cap Fund | 1.69% | 1.61% | ⬇ |
+| Pi Opportunities Aif V Llp | 1.17% | 1.17% | → |
+| Hdfc Bank Limited | —% | —% | — |
+| Sbi Contra Fund | —% | —% | — |
+| Icici Prudential Banking And Financial Services Fund | 1.67% | —% | — |
+| Aditya Birla Sun Life Trustee Private Limited A/C | —% | —% | — |
+| Sbi Arbitrage Opportunities Fund | —% | —% | — |
+| Nippon Life India Trustee Ltd-A/C | —% | —% | — |
+| Tata Aia Life Insurance Company Limited A/C | —% | —% | — |
+| Tata Flexi Cap Fund | —% | —% | — |
+| Kotak Equity Arbitrage Fund | —% | —% | — |
+| Axis Max Life Insurance Limited A/C | —% | —% | — |
+| Tata Arbitrage Fund | —% | —% | — |
+| Hdfc Mutual Fund - Hdfc S&P Bse 500 Etf | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Housing Development Finance Corporation Limited | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Bandhan Financial Holdings Limited | 39.07% | 38.86% | ⬇ |
+| BANDHAN MUTUAL FUND (Trustee: Bandhan Mutual Fund Trustee Limited) | 0.67% | 0.13% | ⬇ |
+| Bandhan Konnagar | 0.00% | 0.00% | → |
+| NORTH EAST FINANCIAL INCLUSION TRUST (Trustees: Amit Hazra, Jayanta Choudhury, Pradip Dutta Gupta) | 0.00% | 0.00% | → |
+| Bandhan Investment Managers (Mauritius) Limited | 0.00% | 0.00% | → |
+| FINANCIAL INCLUSION TRUST (Trustees: Sanjit Kumar Mallick, Arindam Banik and Soumendu Sengupta) | 0.00% | 0.00% | → |
+| Bandhan Amc Limited | 0.00% | 0.00% | → |
+| Quadra Medical Research & Foundation Private Limited | 0.00% | 0.00% | → |
+| Gamma Spect - Imaging & Diagnostic Centre Private Limited | 0.00% | 0.00% | → |
+| Quadra Hospital And Medical Services Private Limited | 0.00% | 0.00% | → |
+| Bandhan Life Insurance Limited | 0.00% | 0.00% | → |
+| BANDHAN TECHNOLOGIES PRIVATE LIMITED {Previously known as Genisys Information Systems (India) Private Limited} | 0.00% | 0.00% | → |
+| Bandhan Technologies Ltd. (Uk) (Formerly, Genisys Software Limited, Uk) | 0.00% | 0.00% | → |
+| NOVUS GLOBAL HORIZON PRIVATE LIMITED (Previously known as Unnayan Enterprises Private Limited) | 0.00% | 0.00% | → |
+| Bandhan Technologies Llc, Dubai | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+*No tracked investors from your watchlist found in this shareholding data.*

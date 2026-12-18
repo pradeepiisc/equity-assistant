@@ -1,0 +1,89 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Garment Sales Volume Million Pieces": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Fabric Sales Volume Million Meters": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Export Contribution to Turnover %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "9% (FY25 export contribution mentioned in Q1 FY26 call)"
+    },
+    "Revenue Mix - Fabric %": {
+      "Q3 FY26": "78%",
+      "Q2 FY26": "77%",
+      "Q1 FY26": "76%",
+      "Q4 FY25": "81%"
+    },
+    "Revenue Mix - Garments %": {
+      "Q3 FY26": "15%",
+      "Q2 FY26": "15%",
+      "Q1 FY26": "13%",
+      "Q4 FY25": "13%"
+    },
+    "x.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "xx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Number of Distributors/Dealers Numbers": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Total Number of Retail Stores (Siyaram's Exclusive) Numbers": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Fabric In-house Capacity Million Meters": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Fabric Volume Growth %": {
+      "Q3 FY26": null,
+      "Q2 FY26": "approximately 15% (management comment on traditional fabric/apparel growth)",
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Garment In-house Capacity Million Pieces": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Garment Volume Growth %": {
+      "Q3 FY26": null,
+      "Q2 FY26": "approximately 15% (management comment on traditional fabric and apparel growth)",
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    }
+  },
+  "extraction_notes": "Most operational metrics such as volumes, capacities, dealer counts, and Siyaram-exclusive store counts were not explicitly disclosed in the transcripts or presentations. Revenue mix percentages are consistently reported. Export contribution (9%) is mentioned only at FY25 level during the Q1 FY26 call, not quarter-specific. Volume growth is discussed qualitatively (~15%) without precise segmentation or measurement units."
+}

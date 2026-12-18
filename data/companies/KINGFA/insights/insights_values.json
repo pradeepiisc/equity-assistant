@@ -1,0 +1,45 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Fixed Asset Turnover times": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q4 FY25": null
+    },
+    "Working Capital Turnover times": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q4 FY25": null
+    },
+    "Sales Volume MT": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q4 FY25": null
+    },
+    "R&D Expenditure (Percentage of Turnover) %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q4 FY25": null
+    },
+    "x.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q4 FY25": null
+    },
+    "Total Installed Capacity MTPA": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q4 FY25": null
+    },
+    "Number of Dedicated R&D Lines units": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q4 FY25": null
+    }
+  },
+  "extraction_notes": "Reviewed all provided Q3 FY26 performance update, related announcements, and monitoring agency report. None of the requested operational efficiency, capacity, R&D intensity, sales volume, or R&D infrastructure metrics were explicitly disclosed in the transcripts or presentations. Financial statements reference Q2 FY26 and FY25 figures but without the requested metrics."
+}

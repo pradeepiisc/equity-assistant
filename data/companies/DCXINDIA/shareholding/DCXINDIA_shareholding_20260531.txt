@@ -1,0 +1,58 @@
+# Shareholding Pattern — DCX Systems Ltd (DCXINDIA)
+*Fetched: 31 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 71.72% | 71.72% | 71.72% | 62.30% | 59.78% | 57.13% | 56.86% | 56.86% | 52.17% | 52.17% | 52.17% | 52.17% |
+| FIIs+ | 0.69% | 0.07% | 0.35% | 2.30% | 1.28% | 0.77% | 1.01% | 1.17% | 0.71% | 1.48% | 1.06% | 0.83% |
+| DIIs+ | 9.29% | 8.21% | 7.02% | 11.19% | 8.89% | 7.88% | 5.39% | 4.04% | 4.56% | 3.22% | 3.64% | 2.91% |
+| Public+ | 18.29% | 20.00% | 20.90% | 24.24% | 30.05% | 34.24% | 36.75% | 37.96% | 42.56% | 43.14% | 43.15% | 44.09% |
+| No. of Shareholders | 71,592 | 70,807 | 70,963 | 86,690 | 1,11,746 | 1,48,125 | 1,42,618 | 1,42,536 | 1,55,406 | 1,61,887 | 1,61,592 | 1,63,978 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 52.17%
+- **FIIs+**: 0.83%
+- **DIIs+**: 2.91%
+- **Public+**: 44.09%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Bofa Securities Europe Sa - Odi | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Hdfc Large And Mid Cap Fund | 2.55% | 2.55% | → |
+| Volrado Venture Partners Fund - Iii - Volrado Venture Partners Fund Iii - Beta | —% | —% | — |
+| Bandhan Focused Equity Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Ajay  Upadhyaya | 1.35% | 1.35% | → |
+| Barclays Wealth Trustees India Private Limited | 1.35% | 1.35% | → |
+| Neomile Corporate Advisory Limited | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Raneal Technologies Private  Limited | 28.63% | 28.63% | → |
+| Ncbg Holdings Inc | 20.12% | 20.12% | → |
+| H S Raghavendra Rao | 3.42% | 3.42% | → |
+| VNG Technology Private Limited | —% | —% | — |
+| Raghavendra Rao Hosakote Shamarao | —% | —% | — |
+
+## Tracked Investor Alerts
+
+*No tracked investors from your watchlist found in this shareholding data.*

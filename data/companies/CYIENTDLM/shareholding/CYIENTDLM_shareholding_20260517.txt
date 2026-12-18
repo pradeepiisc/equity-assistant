@@ -1,0 +1,63 @@
+# Shareholding Pattern — Cyient DLM Ltd (CYIENTDLM)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 66.66% | 66.66% | 66.66% | 66.66% | 66.66% | 52.16% | 52.16% | 52.16% | 52.12% | 52.12% | 52.12% | 52.12% |
+| FIIs+ | 7.17% | 6.23% | 6.32% | 7.04% | 5.14% | 7.76% | 3.64% | 2.38% | 2.48% | 2.19% | 0.47% | 0.79% |
+| DIIs+ | 12.18% | 12.28% | 11.22% | 12.56% | 17.44% | 27.77% | 29.41% | 28.64% | 28.16% | 28.74% | 28.81% | 26.67% |
+| Public+ | 13.99% | 14.82% | 15.80% | 13.73% | 10.75% | 12.31% | 14.78% | 16.81% | 17.23% | 16.94% | 18.59% | 20.40% |
+| No. of Shareholders | 44,791 | 47,883 | 59,711 | 57,978 | 77,906 | 93,934 | 1,05,489 | 1,08,911 | 1,10,618 | 1,06,970 | 1,03,765 | 1,04,644 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 52.12%
+- **FIIs+**: 0.79%
+- **DIIs+**: 26.67%
+- **Public+**: 20.40%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Amansa Holdings Private Limited | —% | —% | — |
+| Morgan Stanley Asia (Singapore) Pte. | —% | —% | — |
+| Bnp Paribas Arbitrage | —% | —% | — |
+| Bnp Paribas Financial Markets - Odi | —% | —% | — |
+| Citigroup Global Markets Mauritius Private Limited | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Hdfc Mutual Fund | 9.72% | 9.72% | → |
+| Nippon Life India Trustee Ltd | 7.27% | 5.74% | ⬇ |
+| Aditya Birla Sun Life Trustee | 4.54% | 4.40% | ⬇ |
+| Abakkus Flexi Cap Fund | —% | 1.95% | — |
+| Franklin India Multi Cap Fund | 1.22% | 1.95% | ⬆ |
+| Icici Prudential Multi-Asset Fund | 1.78% | 1.30% | ⬇ |
+| Dsp India T.I.G.E.R Fund | 1.17% | —% | — |
+| Dsp Multicap Fund | —% | —% | — |
+| Motilal Oswal Nifty Microcap 250 Index Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Amansa Investments Ltd | —% | —% | — |
+| Catamaran Ventures Llp | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Cyient Limited | 52.12% | 52.12% | → |
+
+## Tracked Investor Alerts
+
+*No tracked investors from your watchlist found in this shareholding data.*

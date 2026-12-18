@@ -1,0 +1,15 @@
+# Insights Values — Shalimar Paints Ltd (SHALPAINTS)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Most operational metrics are disclosed in investor presentations rather than verbatim earnings call transcripts. Sales volume figures are available only for select quarters (Q1 FY24, Q4 FY23, FY21). R&D spend as a percentage of turnover is discussed qualitatively but never quantified. Dealer and painter metrics are often expressed as growth percentages rather than absolute counts, limiting extractability._
+
+| Metric | Q1 FY24 | Q4 FY23 | Q3 FY23 | Q2 FY23 | Q1 FY23 | Q4 FY22 | Q1 FY21 |
+|--------||---------||---------||---------||---------||---------||---------||---------|
+| Sales Volume KL | 11,310 KL | 11,835 KL | — | — | — | — | 2,814 KL |
+| R&D Expenditure (Percentage of Turnover) % | — | — | — | — | — | — | — |
+| x,xxx | — | — | — | — | — | — | — |
+| Dealer Network Size Number | — | — | — | — | — | 3,000+ dealers | 5,300+ dealers |
+| Registered Painters in Loyalty Program Number | — | — | — | — | — | — | — |
+| Total Installed Capacity KLPA | 78,000 KLPA | 78,000 KLPA | — | — | — | — | 69,000 KLPA |
+| Number of Tinting Machines Added Number | — | 250+ machines | — | — | — | — | — |

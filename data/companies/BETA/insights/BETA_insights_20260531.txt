@@ -1,0 +1,19 @@
+# Screener Insights — BETA
+**Company:** Beta Drugs Ltd
+**Source:** https://www.screener.in/company/BETA/
+**Fetched:** 20260531
+**Total insights:** 8
+
+## General
+- ℹ️ API Backward Integration (%) %  [values require Screener login]
+- ℹ️ International Presence (Number of Countries) Countries  [values require Screener login]
+- ℹ️ Total Active International Registrations Registrations  [values require Screener login]
+- ℹ️ Number of Prescribers (Cosmeceuticals) Prescribers  [values require Screener login]
+- ℹ️ Gross Current Assets (GCA) Days Days  [values require Screener login]
+- ℹ️ Number of SKUs (Dermatology) SKUs  [values require Screener login]
+
+## Order Book
+- ℹ️ Pipeline Registrations Dossiers  [values require Screener login]
+
+## Revenue
+- ℹ️ Major Brands with Revenue > Rs 5 Cr Brands  [values require Screener login]

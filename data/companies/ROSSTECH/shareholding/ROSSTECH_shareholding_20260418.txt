@@ -1,0 +1,48 @@
+# Shareholding Pattern — Rossari Biotech Ltd (ROSSTECH)
+*Fetched: 18 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 68.44% | 68.35% | 68.34% | 68.32% | 68.32% | 68.27% | 68.19% | 68.18% | 68.18% | 68.18% | 68.15% | 68.15% |
+| FIIs+ | 6.12% | 5.74% | 4.14% | 4.02% | 3.83% | 3.74% | 3.74% | 3.98% | 3.48% | 2.70% | 2.32% | 2.18% |
+| DIIs+ | 17.71% | 17.68% | 18.06% | 17.74% | 16.87% | 17.34% | 17.47% | 17.59% | 17.84% | 18.18% | 18.25% | 18.21% |
+| Public+ | 7.73% | 8.23% | 9.45% | 9.90% | 10.98% | 10.64% | 10.60% | 10.24% | 10.50% | 10.95% | 11.25% | 11.46% |
+| No. of Shareholders | 95,371 | 95,200 | 1,00,423 | 98,859 | 1,00,475 | 97,188 | 95,735 | 92,852 | 91,791 | 91,387 | 89,249 | 86,972 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 68.15%
+- **FIIs+**: 2.18%
+- **DIIs+**: 18.21%
+- **Public+**: 11.46%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Taiyo Greater India Fund Ltd | —% | —% | — |
+| Goldman Sachs Funds - Goldman Sachs India Equity Portfolio | —% | —% | — |
+| Uti India Dynamic Equity Fund | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Uti-Flexi Cap Fund | 6.36% | 6.36% | → |
+| Life Insurance Corporation Of India | 4.01% | 4.01% | → |
+| Sbi Small Cap Fund | 3.64% | 3.54% | ⬇ |
+| Canara Robeco Mutual Fund A/C Canara Robeco Small Cap Fund | 1.93% | 1.93% | → |
+| Motilal Oswal Small Cap Fund | 1.55% | 1.55% | → |
+| Bandhan Focused Equity Fund | —% | —% | — |
+| Icici Lombard General Insurance Company Ltd | —% | —% | — |
+
+## Tracked Investor Alerts
+
+*No tracked investors from your watchlist found in this shareholding data.*

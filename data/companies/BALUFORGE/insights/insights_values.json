@@ -1,0 +1,53 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q3 FY25"
+  ],
+  "metrics": {
+    "Number of Countries Exported To Units": {
+      "Q3 FY26": "80+ countries",
+      "Q2 FY26": "80+ countries",
+      "Q1 FY26": "80+ countries",
+      "Q3 FY25": "80+ countries"
+    },
+    "x.xx": {
+      "Q3 FY26": "0.02x Net Debt / Equity",
+      "Q2 FY26": "0.02x Net Debt / Equity",
+      "Q1 FY26": null,
+      "Q3 FY25": null
+    },
+    "Total Machining Capacity MTPA": {
+      "Q3 FY26": "80,000 MTPA",
+      "Q2 FY26": "80,000 MTPA",
+      "Q1 FY26": "45,000 MTPA (will increase to 80,000 MTPA)",
+      "Q3 FY25": "32,000 TPA"
+    },
+    "Number of Global OEMs Served Units": {
+      "Q3 FY26": "25 global OEMs",
+      "Q2 FY26": "25 global OEMs",
+      "Q1 FY26": "25 OEM customers globally",
+      "Q3 FY25": "25 OEMs globally"
+    },
+    "Total Forging Capacity MTPA": {
+      "Q3 FY26": "150,000 MTPA",
+      "Q2 FY26": "150,000 MTPA",
+      "Q1 FY26": "100,000 MTPA (will increase to 150,000 MTPA)",
+      "Q3 FY25": "72,000 TPA"
+    },
+    "Number of Products Approved (Defence Sector) Units": {
+      "Q3 FY26": "180+ products approved",
+      "Q2 FY26": "180+ products approved",
+      "Q1 FY26": null,
+      "Q3 FY25": null
+    },
+    "Working Capital Cycle Days": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q3 FY25": null
+    }
+  },
+  "extraction_notes": "Working capital cycle days were not disclosed in any transcript. Net Debt/Equity interpreted as the 'x.xx' metric based on explicit ratios stated. Capacity figures reflect management-stated current or fully operational capacities per quarter."
+}

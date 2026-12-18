@@ -1,0 +1,49 @@
+{
+  "quarters": [
+    "H2 FY25",
+    "FY24-25"
+  ],
+  "metrics": {
+    "Number of Laboratories Count": {
+      "H2 FY25": "15+ laboratories",
+      "FY24-25": "15+ laboratories"
+    },
+    "Total Employee Headcount Count": {
+      "H2 FY25": "1000+ employees",
+      "FY24-25": "1000+ employees"
+    },
+    "Annual Testing Volume Million Tests": {
+      "H2 FY25": "4 million+ tests per year",
+      "FY24-25": "4 million+ tests per year"
+    },
+    "Collection Centers Count": {
+      "H2 FY25": "340+ collection centers",
+      "FY24-25": "340+ collection centers"
+    },
+    "Customer Base Count": {
+      "H2 FY25": "5000+ customers",
+      "FY24-25": "5000+ customers"
+    },
+    "Drinking Water Samples (AMRUT Yojna) Count": {
+      "H2 FY25": "1.47 lacs samples",
+      "FY24-25": "1.47 lacs samples"
+    },
+    "National & International Accreditations Count": {
+      "H2 FY25": "9 accreditations & approvals",
+      "FY24-25": "9 accreditations & approvals"
+    },
+    "Number of PPP and Collaboration Labs Count": {
+      "H2 FY25": "6 PPP labs and 15 collaboration labs",
+      "FY24-25": "6 PPP labs and 15 collaboration labs"
+    },
+    "Number of Scientists Count": {
+      "H2 FY25": "450 scientists",
+      "FY24-25": "450 scientists"
+    },
+    "Water Samples Tested (Jal Shakti Project) Lacs": {
+      "H2 FY25": "0.25 lacs samples",
+      "FY24-25": "0.25 lacs samples"
+    }
+  },
+  "extraction_notes": "Only one investor presentation (H2 FY25 & FY24-25) was provided; no separate quarterly call transcripts were available. Most operational metrics are from the Company Overview section and appear to be current as of FY24-25/H2 FY25. AMRUT and Jal Shakti sample counts were taken from the Milestones section; wording overlaps but the most explicit figures were used."
+}

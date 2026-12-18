@@ -1,0 +1,17 @@
+# Insights Values — Kirloskar Ferrous Industries Ltd (KIRLFER)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Only volumes and capacities explicitly stated in management commentary were extracted. Several quarters did not disclose absolute sales volumes or installed capacities, especially for castings, pig iron capacity, and machined casting mix, hence marked null. Capacity figures for seamless tubes were discussed qualitatively in FY25 calls and captured where explicitly stated._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 | Q3 FY25 | Q2 FY25 |
+|--------||---------||---------||---------||---------||---------||---------|
+| Casting Sales Volume MT | — | 36,673 MT | — | 32,200 MT | — | — |
+| Pig Iron Sales Volume MT | — | 131,508 MT | — | 135,727 MT | — | — |
+| Machined Casting % of Sales % | — | — | — | — | — | — |
+| Seamless Tubes Sales Volume MT | — | 49,588 MT | — | 51,555 MT | — | — |
+| xx,xxx | — | — | — | — | — | — |
+| xxx,xxx | — | — | — | — | — | — |
+| Pig Iron Installed Capacity MTPA | — | — | — | — | — | — |
+| Casting Installed Capacity MTPA | — | — | — | — | — | — |
+| Seamless Tube Capacity MTPA | — | — | — | 200,000 MTPA (annual run-rate mentioned; Baramati 150,000 MT salable) | — | — |

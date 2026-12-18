@@ -1,0 +1,33 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26"
+  ],
+  "metrics": {
+    "Client Base - Institutional Clients Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "xx,xxx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "Research Coverage - Number of Stocks Covered Number": {
+      "Q3 FY26": "200+ companies",
+      "Q2 FY26": "200+ companies"
+    },
+    "Wealth Management Assets (including Wealth Assets under Advice/Management) INR Mn": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "Distribution Network - Number of Branches Number": {
+      "Q3 FY26": "19 branches",
+      "Q2 FY26": "19 branches"
+    },
+    "PMS & AIF Assets Under Management (AUM) INR Mn": {
+      "Q3 FY26": null,
+      "Q2 FY26": "₹15,627 million"
+    }
+  },
+  "extraction_notes": "Institutional client count and wealth management AUM were not explicitly disclosed in the transcripts. PMS & AIF AUM was clearly stated only in Q2 FY26; Q3 FY26 disclosures referred to individual strategies rather than total PMS & AIF AUM. Research coverage and branch count were taken from investor presentation snapshots corresponding to the respective periods."
+}

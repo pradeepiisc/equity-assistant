@@ -1,0 +1,17 @@
+# Screener Insights — HPL
+**Company:** HPL Electric & Power Ltd
+**Source:** https://www.screener.in/company/HPL/
+**Fetched:** 20260306
+**Total insights:** 8
+
+## General
+- ℹ️ Installed Capacity - Electronic Meters million units  [values require Screener login]
+- ℹ️ Installed Capacity - Lighting Equipment million units  [values require Screener login]
+- ℹ️ Installed Capacity - Switchgear million units  [values require Screener login]
+- ℹ️ Installed Capacity - Wires and Cables million meters  [values require Screener login]
+- ℹ️ Number of Authorized Dealers count  [values require Screener login]
+- ℹ️ Number of Retailers count  [values require Screener login]
+- ℹ️ Market Share - Domestic Electric Meters %  [values require Screener login]
+
+## Order Book
+- ℹ️ Order Book INR crore  [values require Screener login]

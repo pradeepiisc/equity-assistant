@@ -1,0 +1,22 @@
+# Screener Insights — 544531
+**Company:** True Colors Ltd
+**Source:** https://www.screener.in/company/544531/
+**Fetched:** 20260531
+**Total insights:** 11
+
+## Revenue
+- ℹ️ Machine Sales Volume Units  [values require Screener login]
+- ℹ️ Active Machine Base for Recurring Revenue Units  [values require Screener login]
+
+## General
+- ℹ️ Cotton Printing Installed Capacity Meters  [values require Screener login]
+- ℹ️ Digital Printing Capacity Utilization %  [values require Screener login]
+- ℹ️ Polyester Printing Installed Capacity Meters  [values require Screener login]
+- ℹ️ Energy Self-Generation Ratio %  [values require Screener login]
+- ℹ️ Solar Power Generation Units/Day  [values require Screener login]
+- ℹ️ Total Installed Base of Machines Units  [values require Screener login]
+
+## Valuation
+- ℹ️ Sublimation Paper Capacity Utilization %  [values require Screener login]
+- ℹ️ Sublimation Paper Installed Capacity (Monthly) Meters  [values require Screener login]
+- ℹ️ Estimated Digital Printing Market Penetration in India Meters (Crore)  [values require Screener login]

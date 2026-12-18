@@ -1,0 +1,85 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25",
+    "Q3 FY25",
+    "Q2 FY25"
+  ],
+  "metrics": {
+    "Casting Sales Volume MT": {
+      "Q3 FY26": null,
+      "Q2 FY26": "36,673 MT",
+      "Q1 FY26": null,
+      "Q4 FY25": "32,200 MT",
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Pig Iron Sales Volume MT": {
+      "Q3 FY26": null,
+      "Q2 FY26": "131,508 MT",
+      "Q1 FY26": null,
+      "Q4 FY25": "135,727 MT",
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Machined Casting % of Sales %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Seamless Tubes Sales Volume MT": {
+      "Q3 FY26": null,
+      "Q2 FY26": "49,588 MT",
+      "Q1 FY26": null,
+      "Q4 FY25": "51,555 MT",
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "xx,xxx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "xxx,xxx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Pig Iron Installed Capacity MTPA": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Casting Installed Capacity MTPA": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null,
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    },
+    "Seamless Tube Capacity MTPA": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": "200,000 MTPA (annual run-rate mentioned; Baramati 150,000 MT salable)",
+      "Q3 FY25": null,
+      "Q2 FY25": null
+    }
+  },
+  "extraction_notes": "Only volumes and capacities explicitly stated in management commentary were extracted. Several quarters did not disclose absolute sales volumes or installed capacities, especially for castings, pig iron capacity, and machined casting mix, hence marked null. Capacity figures for seamless tubes were discussed qualitatively in FY25 calls and captured where explicitly stated."
+}

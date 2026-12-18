@@ -1,0 +1,19 @@
+# Screener Insights — KAYNES
+**Company:** Kaynes Technology India Ltd
+**Source:** https://www.screener.in/company/KAYNES/
+**Fetched:** 20260306
+**Total insights:** 8
+
+## General
+- ℹ️ Employee Strength Number  [values require Screener login]
+- ℹ️ x,xxx  [values require Screener login]
+- ℹ️ Number of SMT Lines Number  [values require Screener login]
+- ℹ️ Number of Manufacturing Facilities Number  [values require Screener login]
+- ℹ️ Smart Meter Manufacturing Capacity Million Units/Year  [values require Screener login]
+- ℹ️ Smart Meters Production Volume Million Units  [values require Screener login]
+
+## Order Book
+- ℹ️ Order Book INR Million  [values require Screener login]
+
+## Working Capital
+- ℹ️ Net Working Capital Days Days  [values require Screener login]

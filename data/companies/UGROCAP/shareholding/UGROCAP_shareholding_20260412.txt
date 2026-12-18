@@ -1,0 +1,65 @@
+# Shareholding Pattern — Ugro Capital Ltd (UGROCAP)
+*Fetched: 12 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2023, Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 2.87% | 2.19% | 2.24% | 2.24% | 2.23% | 2.23% | 2.23% | 2.23% | 2.23% | 2.25% | 2.24% | 1.70% |
+| FIIs+ | 6.95% | 21.99% | 19.20% | 19.77% | 19.76% | 20.27% | 20.44% | 24.70% | 27.25% | 29.32% | 28.99% | 22.83% |
+| DIIs+ | 2.02% | 5.46% | 5.81% | 4.46% | 3.76% | 2.55% | 2.76% | 2.40% | 1.85% | 1.62% | 1.59% | 1.38% |
+| Public+ | 86.40% | 69.02% | 71.40% | 72.19% | 72.91% | 73.61% | 73.25% | 69.35% | 67.34% | 64.69% | 65.07% | 72.49% |
+| Others+ | 1.75% | 1.34% | 1.34% | 1.34% | 1.33% | 1.33% | 1.33% | 1.33% | 1.33% | 2.12% | 2.12% | 1.60% |
+| No. of Shareholders | 12,010 | 14,376 | 19,677 | 22,478 | 28,773 | 40,872 | 38,997 | 39,182 | 39,622 | 42,370 | 42,189 | 39,150 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 1.70%
+- **FIIs+**: 22.83%
+- **DIIs+**: 1.38%
+- **Public+**: 72.49%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Danish Sustainable Development Goals Investment Fund K S | 20.97% | 15.83% | ⬇ |
+| Samena Special Situations Mauritius Iii | 5.97% | 4.51% | ⬇ |
+| Societe Generale - Odi | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| PNB Metlife India Insurance Company Limited | —% | —% | — |
+| SBI Life Insurance Co. Ltd | —% | —% | — |
+| Go Digit General Insurance Limited | 1.22% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Newquest Asia Investments Iii Limited | 12.94% | 9.77% | ⬇ |
+| Clearsky Investment Holdings Pte Limited | 12.94% | 9.77% | ⬇ |
+| Samena Green Ltd | —% | 8.43% | — |
+| Acm Global Fund Vcc | —% | 6.90% | — |
+| Rishikesh  Parthasarathi | 2.04% | 1.72% | ⬇ |
+| Samena Fidem Holdings | —% | —% | — |
+| DBZ (Cyprus) Limited | —% | —% | — |
+| Purshottam Investofin Ltd | —% | —% | — |
+| Suryavanshi Commotrade Private Limited | —% | —% | — |
+| Suresh Kumar Agarwal | —% | —% | — |
+| Badrikedar Commercials Private Limited | —% | —% | — |
+| Rishi Ajitsinh Khimji | —% | —% | — |
+| Gkk Capital Markets Private Limited | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Poshika Advisory Services Llp | 1.74% | 1.31% | ⬇ |
+| Poshika Financial Ecosystem Private Limited | 0.46% | 0.35% | ⬇ |
+| Shachindra Nath | 0.05% | 0.04% | → |

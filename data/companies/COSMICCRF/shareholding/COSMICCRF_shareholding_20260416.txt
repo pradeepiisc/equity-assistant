@@ -1,0 +1,62 @@
+# Shareholding Pattern — Cosmic CRF Ltd (COSMICCRF)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Mar 2024, Sep 2024, Mar 2025, Sep 2025
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Mar 2024 | Sep 2024 | Mar 2025 | Sep 2025 |
+|---|---|---|---|---|---|---|
+| Promoters+ | 98.43% | 72.54% | 61.25% | 61.25% | 54.75% | 54.75% |
+| FIIs+ | 0.00% | 0.00% | 6.54% | 0.00% | 0.09% | 0.20% |
+| DIIs+ | 0.00% | 0.00% | 0.00% | 6.65% | 10.32% | 10.41% |
+| Public+ | 1.58% | 27.46% | 32.21% | 32.11% | 34.82% | 34.63% |
+| No. of Shareholders | 43 | 2,199 | 1,384 | 1,724 | 3,123 | 3,534 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Sep 2025*
+
+- **Promoters+**: 54.75%
+- **FIIs+**: 0.20%
+- **DIIs+**: 10.41%
+- **Public+**: 34.63%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Mar 2025 | Sep 2025 | Trend |
+|---|---|---|---|
+| Everest Finance & Investment Company | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Mar 2025 | Sep 2025 | Trend |
+|---|---|---|---|
+| Alchemy Long Term Ventures Fund | 1.01% | 1.01% | → |
+| Ashish Agarwal | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Mar 2025 | Sep 2025 | Trend |
+|---|---|---|---|
+| Dar'S Business Finance Pvt Ltd | 5.82% | 5.82% | → |
+| Ashish Kacholia | 3.37% | 3.37% | → |
+| Hansa Shah | 1.35% | 1.35% | → |
+| Alchemy Capital Management Pvt Ltd | 1.01% | 1.01% | → |
+| Avarjit Singh Birghi Huf | —% | —% | — |
+| Hari Prasad Periwal | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Mar 2025 | Sep 2025 | Trend |
+|---|---|---|---|
+| Aditya Vikram Birla | 35.53% | 35.53% | → |
+| Prilika  Enterprises Private Limited | 9.90% | 9.90% | → |
+| Purvi Birla | 8.16% | 8.16% | → |
+| Avb Entech Private Limited | 1.09% | 1.09% | → |
+| Aditya Vikram Birla Huf | 0.05% | 0.05% | → |
+| Gayatri Birla Agrawal | 0.01% | 0.01% | → |
+
+## Tracked Investor Alerts
+
+- → **Dar'S Business Finance Pvt Ltd** — latest: 5.82%  prev: 5.82%  trend: STABLE
+- → **Ashish Kacholia** — latest: 3.37%  prev: 3.37%  trend: STABLE

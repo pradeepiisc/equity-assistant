@@ -1,0 +1,59 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Order Book Size Rs. Crore": {
+      "Q3 FY26": "₹4,358 Cr (including taxes, proportionate JV share)",
+      "Q2 FY26": "₹1,600 Cr",
+      "Q1 FY26": "₹4,500 Cr",
+      "Q4 FY25": "₹3,000 Cr"
+    },
+    "Water Pipeline Laid (Cumulative) Kilometers": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "New Order Inflow (Actual) Rs. Crore": {
+      "Q3 FY26": "₹4,324 Cr",
+      "Q2 FY26": "₹3,772 Cr",
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "L1 Status Orders (Near Conversion) Rs. Crore": {
+      "Q3 FY26": null,
+      "Q2 FY26": "₹1,125 Cr",
+      "Q1 FY26": "₹2,200 Cr",
+      "Q4 FY25": "₹2,571 Cr"
+    },
+    "x,xxx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "xxx,xxx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Rural Power Connections (Cumulative) Numbers": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "BESS Manufacturing Capacity Phase 2 (Targeted FY28) GWh": {
+      "Q3 FY26": "5 GWh",
+      "Q2 FY26": null,
+      "Q1 FY26": "5 GWh",
+      "Q4 FY25": null
+    }
+  },
+  "extraction_notes": "Order book, order inflow and L1 values are clearly disclosed in management remarks and investor presentations. BESS Phase 2 capacity is stated as 5 GW/GWh by FY28; unit interpreted as GWh in line with metric definition. No transcripts explicitly mention cumulative water pipeline length, rural power connection numbers, or placeholder metrics (x,xxx / xxx,xxx), hence marked null."
+}

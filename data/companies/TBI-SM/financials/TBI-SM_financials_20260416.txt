@@ -1,0 +1,87 @@
+## Key Ratios (Current)
+
+Market Cap ₹ 130 Cr.
+Current Price ₹ 71.4
+High / Low ₹ 138 / 55.0
+Stock P/E 7.93
+Book Value ₹ 61.5
+Dividend Yield 0.00 %
+ROCE 18.6 %
+ROE 18.9 %
+Face Value ₹ 10.0
+
+---
+
+## Annual Profit & Loss
+
+| Mar 2024 | Mar 2025 | TTM
+Sales + | 158 | 211 | 254
+Expenses + | 140 | 187 | 225
+Operating Profit | 18 | 24 | 29
+OPM % | 11% | 11% | 11%
+Other Income + | 1 | 2 | 2
+Interest | 4 | 5 | 6
+Depreciation | 1 | 2 | 3
+Profit before tax | 14 | 18 | 22
+Tax % | 26% | 25% | 
+Net Profit + | 10 | 14 | 16
+EPS in Rs | 7.55 | 7.51 | 9.01
+Dividend Payout % | 0% | 0% |
+
+---
+
+## Quarterly Results
+
+| Sep 2024 | Mar 2025 | Sep 2025
+Sales + | 94 | 118 | 137
+Expenses + | 81 | 107 | 118
+Operating Profit | 13 | 11 | 18
+OPM % | 14% | 9% | 13%
+Other Income + | 1 | 1 | 1
+Interest | 3 | 3 | 3
+Depreciation | 1 | 1 | 2
+Profit before tax | 10 | 8 | 14
+Tax % | 26% | 25% | 25%
+Net Profit + | 8 | 6 | 10
+EPS in Rs | 4.14 | 3.37 | 5.64
+Raw PDF |  |  |
+
+---
+
+## Balance Sheet
+
+| Mar 2024 | Mar 2025 | Sep 2025
+Equity Capital | 13 | 18 | 18
+Reserves | 29 | 83 | 94
+Borrowings + | 46 | 65 | 87
+Other Liabilities + | 13 | 14 | 5
+Total Liabilities | 102 | 180 | 204
+Fixed Assets + | 8 | 17 | 18
+CWIP | 6 | 7 | 7
+Investments | 0 | 0 | 0
+Other Assets + | 88 | 156 | 178
+Total Assets | 102 | 180 | 204
+
+---
+
+## Cash Flow Statement
+
+| Mar 2024 | Mar 2025
+Cash from Operating Activity + | -3 | -30
+Cash from Investing Activity + | -8 | -12
+Cash from Financing Activity + | 11 | 42
+Net Cash Flow | 0 | -0
+Free Cash Flow | -11 | -42
+CFO/OP | 4% | -105%
+
+---
+
+## Historical Key Ratios
+
+| Mar 2024 | Mar 2025
+Debtor Days | 72 | 79
+Inventory Days |  | 
+Days Payable |  | 
+Cash Conversion Cycle | 72 | 79
+Working Capital Days | 86 | 143
+ROCE % |  | 19%

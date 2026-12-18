@@ -1,0 +1,40 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26"
+  ],
+  "metrics": {
+    "Pre-sales (Booking Value) INR Crores": {
+      "Q3 FY26": "INR 376 Cr",
+      "Q2 FY26": "INR 257 Cr",
+      "Q1 FY26": null
+    },
+    "Collections INR Crores": {
+      "Q3 FY26": "INR 119 Cr",
+      "Q2 FY26": "INR 106 Cr",
+      "Q1 FY26": null
+    },
+    "Cumulative Area Delivered (Historical) Sq. ft.": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null
+    },
+    "Number of Ongoing Residential Projects Number": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": "5 projects"
+    },
+    "Saleable Area (Ongoing & Upcoming) Sq. ft.": {
+      "Q3 FY26": "~3.2 million sq. ft.",
+      "Q2 FY26": "~2.1 million sq. ft.",
+      "Q1 FY26": "~2.3 million sq. ft."
+    },
+    "Average Selling Price (ASP) INR per sq. ft.": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": "INR ~61,000 per sq. ft."
+    }
+  },
+  "extraction_notes": "Quarterly pre-sales and collections are clearly disclosed for Q2 and Q3 FY26; Q1 FY26 presales/collections were not explicitly stated. Saleable area and ongoing project count are portfolio-level disclosures tied to specific quarters/presentations. Cumulative area delivered was not disclosed in any transcript. ASP is mentioned only as FY25 level (~INR 61,000/sq.ft.) and mapped to Q1 FY26 as the nearest reporting context."
+}

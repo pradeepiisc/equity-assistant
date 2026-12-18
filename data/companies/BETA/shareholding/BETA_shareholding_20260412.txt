@@ -1,0 +1,57 @@
+# Shareholding Pattern — Beta Drugs Ltd (BETA)
+*Fetched: 12 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 66.73% | 66.73% | 66.73% | 66.73% | 66.73% | 66.73% | 66.73% | 66.73% | 66.73% | 66.73% | 64.90% | 64.63% |
+| FIIs+ | 0.29% | 0.32% | 0.32% | 0.32% | 0.90% | 1.16% | 1.15% | 0.90% | 0.90% | 0.90% | 1.14% | 1.16% |
+| DIIs+ | 0.04% | 0.02% | 0.02% | 0.06% | 0.12% | 0.16% | 0.17% | 0.17% | 0.26% | 0.29% | 1.90% | 2.15% |
+| Public+ | 32.93% | 32.93% | 32.92% | 32.87% | 32.25% | 31.95% | 31.95% | 32.20% | 32.11% | 32.07% | 32.07% | 32.06% |
+| No. of Shareholders | 1,451 | 1,722 | 1,928 | 2,116 | 2,323 | 2,567 | 2,882 | 3,054 | 3,139 | 3,184 | 3,694 | 4,736 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 64.63%
+- **FIIs+**: 1.16%
+- **DIIs+**: 2.15%
+- **Public+**: 32.06%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Airavat Capital Trust - Airavat Capital Trust Ii | 1.54% | 1.68% | ⬆ |
+| NBFCs registered with RBI | 0.01% | 0.01% | → |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Suryavanshi Commotrade Private Limited | 6.74% | 6.71% | ⬇ |
+| Ashish Kacholia | 5.78% | 5.76% | ⬇ |
+| Bsas Infotech Limited  . | 1.27% | 1.31% | ⬆ |
+| Onkar Singh | 1.06% | 1.06% | → |
+| Surendra Kumar Jain | —% | 1.02% | — |
+| Llp | —% | —% | — |
+| Unclaimed or Suspense or Escrow Account | 0.00% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Neeraj Batra | 64.13% | 63.86% | ⬇ |
+| Rahul Batra | 0.41% | 0.41% | → |
+| Varun Batra | 0.35% | 0.34% | → |
+| Heena Batra | 0.01% | 0.01% | → |
+| Aditi Batra | 0.01% | 0.01% | → |
+
+## Tracked Investor Alerts
+
+- ⬇ **Suryavanshi Commotrade Private Limited** — latest: 6.71%  prev: 6.74%  trend: DOWN
+- ⬇ **Ashish Kacholia** — latest: 5.76%  prev: 5.78%  trend: DOWN

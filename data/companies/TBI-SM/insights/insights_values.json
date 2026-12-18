@@ -1,0 +1,26 @@
+{
+  "quarters": [
+    "H1 FY26 (ended Sep 30, 2025)"
+  ],
+  "metrics": {
+    "Capacity Utilization %": {
+      "H1 FY26 (ended Sep 30, 2025)": null
+    },
+    "xx,xxx": {
+      "H1 FY26 (ended Sep 30, 2025)": null
+    },
+    "Direct Raw Material Sourcing Share %": {
+      "H1 FY26 (ended Sep 30, 2025)": null
+    },
+    "Revenue Contribution - Export %": {
+      "H1 FY26 (ended Sep 30, 2025)": null
+    },
+    "Sales Volume Tons": {
+      "H1 FY26 (ended Sep 30, 2025)": null
+    },
+    "Installed Production Capacity TPD (Tons Per Day)": {
+      "H1 FY26 (ended Sep 30, 2025)": "350 TPD (installed); 40 TPD additional capacity being added"
+    }
+  },
+  "extraction_notes": "Only one source provided: December 2025 Investor Presentation covering results up to Sep 30, 2025. No explicit quarterly operational metrics such as utilization, sales volume, export share, or sourcing percentages were disclosed. Installed capacity of 350 TPD is explicitly stated, with an additional 40 TPD under expansion."
+}

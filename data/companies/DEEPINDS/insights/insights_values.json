@@ -1,0 +1,47 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Number of Workover Rigs Units": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Number of Drilling Rigs Units": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Order Book INR Crore": {
+      "Q3 FY26": "₹2,967 crore",
+      "Q2 FY26": "₹3,050 crore",
+      "Q1 FY26": "₹3,051 crore",
+      "Q4 FY25": "₹2,960 crore"
+    },
+    "Asset Deployment Rate - Gas Compression Percentage": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Asset Deployment Rate - Rigs Percentage": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Operational Uptime Percentage": {
+      "Q3 FY26": "99.4%",
+      "Q2 FY26": "99.4%",
+      "Q1 FY26": "99.4%",
+      "Q4 FY25": "99.4%"
+    }
+  },
+  "extraction_notes": "Order book values are consistently disclosed across calls and presentations and are quarter-specific. Operational uptime of 99.4% is stated as a general operational metric in multiple investor presentations and applies broadly rather than being quarter-specific. No explicit numeric disclosures were found for number of workover rigs, drilling rigs, or asset deployment rates for gas compression or rigs in the provided transcripts or presentations."
+}

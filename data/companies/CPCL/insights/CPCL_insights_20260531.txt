@@ -1,0 +1,20 @@
+# Screener Insights — CPCL
+**Company:** Chennai Petroleum Corp Ltd
+**Source:** https://www.screener.in/company/CHENNPETRO/
+**Fetched:** 20260531
+**Total insights:** 7
+
+## General
+- ℹ️ Crude Throughput MMT  [values require Screener login]
+- ℹ️ xx.xx  [values require Screener login]
+- ℹ️ x.xx  [values require Screener login]
+- ℹ️ Fuel and Loss wt %  [values require Screener login]
+
+## Profitability
+- ℹ️ Gross Refining Margin (GRM) $/bbl  [values require Screener login]
+
+## Capital Allocation
+- ℹ️ Distillate Yield %  [values require Screener login]
+
+## Valuation
+- ℹ️ Specific Energy Consumption (MBN) MBTU/BBL/NRGF  [values require Screener login]

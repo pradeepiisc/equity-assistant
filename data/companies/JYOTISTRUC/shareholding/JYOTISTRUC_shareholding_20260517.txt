@@ -1,0 +1,57 @@
+# Shareholding Pattern — Jyoti Structures Ltd (JYOTISTRUC)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| FIIs+ | 0.12% | 0.04% | 0.12% | 0.32% | 0.62% | 1.41% | 1.10% | 1.53% | 1.54% | 1.04% | 1.41% | 1.36% |
+| DIIs+ | 12.72% | 7.15% | 3.90% | 3.92% | 2.83% | 1.86% | 1.62% | 0.51% | 0.45% | 0.45% | 0.14% | 0.13% |
+| Public+ | 87.16% | 92.81% | 95.99% | 95.76% | 96.55% | 96.75% | 97.28% | 97.97% | 98.02% | 98.51% | 98.44% | 98.51% |
+| No. of Shareholders | 49,134 | 54,910 | 60,714 | 82,899 | 1,02,932 | 1,17,393 | 1,81,090 | 2,05,896 | 2,05,270 | 2,07,067 | 2,06,526 | 2,02,824 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **FIIs+**: 1.36%
+- **DIIs+**: 0.13%
+- **Public+**: 98.51%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| State Bank Of India | —% | —% | — |
+| India Housing Fund - Series 3 | —% | —% | — |
+| Idbi Bank Ltd. | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Sharad Shyam Sanghi | 2.51% | 2.51% | → |
+| Anil Kumar Agarwal | —% | 1.89% | — |
+| Ullal Ravindra Bhat | 1.55% | 1.55% | → |
+| Sun N Sand Hotels Pvt Ltd | 1.34% | 1.34% | → |
+| Shyam Bihari Sanghi | 1.55% | 1.19% | ⬇ |
+| Aion Jyoti Llc | —% | —% | — |
+| Follis Advisory Llp | —% | —% | — |
+| Niranjan Lakhumal Hiranandani | —% | —% | — |
+| Apollo Jyoti Llc | —% | —% | — |
+| Bengal Finance And Investment Pvt Ltd | —% | —% | — |
+| Ashish Kacholia | —% | —% | — |
+| Memg Family Office Llp | —% | —% | — |
+| Elimath Advisors Private Limited | —% | —% | — |
+| Prashant Raghunath Deshpande | —% | —% | — |
+| Renu Lachman Hingorani | —% | —% | — |
+| Rishi  Sehdev | —% | —% | — |
+| Nse Clearing Limited | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- ? **Bengal Finance And Investment Pvt Ltd** — latest:   prev:   trend: UNKNOWN
+- ? **Ashish Kacholia** — latest:   prev:   trend: UNKNOWN

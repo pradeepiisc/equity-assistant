@@ -1,0 +1,59 @@
+# Shareholding Pattern — Fredun Pharmaceuticals Ltd (FREDUN)
+*Fetched: 03 Dec 2026 | Source: Screener.in*
+
+## Quarters Covered
+Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026, Jun 2026, Sep 2026
+
+## Full Shareholding Table
+
+| Category | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Jun 2026 | Sep 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 49.16% | 49.17% | 49.17% | 48.93% | 48.93% | 48.93% | 48.93% | 48.93% | 43.06% | 44.17% | 44.57% | 43.62% |
+| FIIs+ | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.01% | 0.46% | 1.06% | 1.06% | 0.69% |
+| DIIs+ | 1.60% | 1.60% | 1.60% | 1.59% | 1.59% | 1.59% | 1.59% | 1.61% | 3.48% | 2.83% | 2.94% | 3.43% |
+| Public+ | 49.24% | 49.24% | 49.23% | 49.47% | 49.47% | 49.47% | 49.49% | 49.46% | 53.00% | 51.94% | 51.45% | 52.25% |
+| No. of Shareholders | 6,837 | 7,507 | 7,511 | 8,018 | 8,121 | 7,976 | 7,906 | 8,120 | 8,765 | 8,338 | 8,903 | 13,502 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Sep 2026*
+
+- **Promoters+**: 43.62%
+- **FIIs+**: 0.69%
+- **DIIs+**: 3.43%
+- **Public+**: 52.25%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Nav Capital Vcc - Nav Capital Emerging Star Fund | 1.02% | —% | — |
+
+### DIIs (Individual)
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Alchemy Long Term Ventures Fund, Series 2 | —% | 1.42% | — |
+| Bank Of India | 1.36% | 1.33% | ⬇ |
+| NAV Capital VCC-NAV Capital Emerging Star Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Nikhil Kishorchandra Vora | —% | 5.28% | — |
+| Ajay Kumar Aggarwal | —% | 1.42% | — |
+| Arun Kumar Mukherjee | —% | 1.31% | — |
+| Alchemy Capital Management Pvt Ltd | —% | 1.07% | — |
+| Capri Global Ventures Private Limited | —% | 1.01% | — |
+| Harsha Venkatesh | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Daulat Nariman Medhora | 39.37% | 38.53% | ⬇ |
+| Fredun Nariman Medhora | 5.19% | 5.08% | ⬇ |
+| Nariman Bamansha Medhora | 0.01% | 0.01% | → |
+
+## Tracked Investor Alerts
+
+- ? **Ajay Kumar Aggarwal** — latest: 1.42  prev:   trend: UNKNOWN

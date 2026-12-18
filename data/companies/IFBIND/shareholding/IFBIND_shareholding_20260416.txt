@@ -1,0 +1,71 @@
+# Shareholding Pattern — IFB Industries Ltd (IFBIND)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2023, Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 74.96% | 74.96% | 74.96% | 74.96% | 74.96% | 74.96% | 74.96% | 74.96% | 74.96% | 74.96% | 74.96% | 74.96% |
+| FIIs+ | 0.63% | 1.84% | 0.65% | 0.70% | 0.75% | 0.83% | 1.11% | 0.91% | 1.06% | 0.76% | 0.92% | 0.96% |
+| DIIs+ | 4.18% | 4.18% | 4.43% | 3.57% | 6.59% | 6.74% | 6.70% | 6.80% | 6.41% | 6.26% | 6.22% | 6.03% |
+| Public+ | 20.22% | 19.02% | 19.96% | 20.77% | 17.71% | 17.46% | 17.22% | 17.33% | 17.57% | 18.02% | 17.89% | 18.04% |
+| No. of Shareholders | 25,875 | 26,825 | 26,991 | 26,731 | 26,080 | 28,240 | 30,842 | 31,350 | 35,673 | 33,469 | 31,348 | 31,477 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 74.96%
+- **FIIs+**: 0.96%
+- **DIIs+**: 6.03%
+- **Public+**: 18.04%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Societe General | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Dsp Small Cap Fund | 4.66% | 4.66% | → |
+| Dsp -Through Its Various Fund Scheme | —% | —% | — |
+| NIPPON LIFE INDIA TRUSTEE LTD- Through its various Fund Scheme | —% | —% | — |
+| Uti-Through Its Various Fund Scheme | —% | —% | — |
+| Nippon Life India Trustee Ltd-A/C Nippon India Focused Equity Fund | —% | —% | — |
+| Uti-Mid Cap Fund | 1.05% | —% | — |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Chatterjee Management Services Private Limited | 1.68% | 1.68% | → |
+| Mukul Mahavir Agrawal | 1.23% | 1.23% | → |
+| Plutus Wealth Management LLP | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| IFB Automotive Private Limited | 46.54% | 46.54% | → |
+| Nurpur Gases Private Limited | 14.83% | 14.83% | → |
+| Asansol Bottling & Packaging Company Private Limited | 8.31% | 8.31% | → |
+| Mac Consultants Private Limited | 1.74% | 1.74% | → |
+| CPL Projects Limited | 1.29% | 1.29% | → |
+| Preombada Nag | 0.72% | 0.72% | → |
+| Shubh Engineering Limited | 0.64% | 0.64% | → |
+| IFB Agro Industries Limited | 0.43% | 0.43% | → |
+| CPL Industries Limited | 0.18% | 0.18% | → |
+| Lupin Agencies Private Limited | 0.09% | 0.09% | → |
+| Zim Properties Private Limited | 0.08% | 0.08% | → |
+| Windsor Marketiers Private Limited | 0.05% | 0.05% | → |
+| Special Drinks Private Limited | 0.04% | 0.04% | → |
+| Bikramjit Nag | 0.01% | 0.01% | → |
+| Bijon Bhusan Nag | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- → **Mukul Mahavir Agrawal** — latest: 1.23%  prev: 1.23%  trend: STABLE

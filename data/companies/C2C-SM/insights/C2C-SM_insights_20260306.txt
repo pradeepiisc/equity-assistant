@@ -1,0 +1,17 @@
+# Screener Insights — C2C-SM
+**Company:** C2C Advanced Systems Ltd
+**Source:** https://www.screener.in/company/C2C/
+**Fetched:** 20260306
+**Total insights:** 6
+
+## General
+- ℹ️ Employee Count Number  [values require Screener login]
+- ℹ️ x.xx  [values require Screener login]
+
+## Revenue
+- ℹ️ Export Share of Revenue %  [values require Screener login]
+- ℹ️ Days Sales Outstanding Days  [values require Screener login]
+- ℹ️ Trade Payable Turnover Ratio Times  [values require Screener login]
+
+## Order Book
+- ℹ️ Order Book / Pipeline (Estimates) INR Crore  [values require Screener login]

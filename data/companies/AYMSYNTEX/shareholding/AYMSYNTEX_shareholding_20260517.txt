@@ -1,0 +1,69 @@
+# Shareholding Pattern — AYM Syntex Ltd (AYMSYNTEX)
+*Fetched: 17 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 73.86% | 73.59% | 73.59% | 73.54% | 73.40% | 73.40% | 66.00% | 65.99% | 65.90% | 65.90% | 65.90% | 65.86% |
+| FIIs+ | 0.09% | 0.09% | 0.09% | 0.10% | 0.11% | 0.03% | 3.47% | 3.76% | 3.81% | 3.28% | 3.16% | 3.42% |
+| DIIs+ | 0.15% | 0.15% | 0.15% | 0.13% | 0.07% | 0.05% | 0.40% | 0.03% | 0.02% | 0.41% | 0.41% | 0.46% |
+| Public+ | 25.90% | 26.18% | 26.18% | 26.25% | 26.42% | 26.52% | 30.15% | 30.21% | 30.28% | 30.42% | 30.53% | 30.27% |
+| No. of Shareholders | 11,210 | 10,864 | 10,928 | 11,208 | 10,765 | 8,657 | 9,067 | 9,560 | 9,144 | 9,028 | 8,781 | 8,433 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 65.86%
+- **FIIs+**: 3.42%
+- **DIIs+**: 0.46%
+- **Public+**: 30.27%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| University Of Notre Dame Du Lac | 1.32% | 1.41% | ⬆ |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Mukul Mahavir Agrawal | 3.93% | 3.93% | → |
+| MGN Agro Properties Private Limited | 2.77% | 2.77% | → |
+| Sadhna Mehrotra | 2.17% | 2.17% | → |
+| Nisarg Vakharia | 1.54% | 1.92% | ⬆ |
+| Nimit Jateen Tanna | 1.08% | 1.08% | → |
+| Utpal H Sheth | 1.01% | 1.00% | → |
+| Sanjeev  Rajendraprasad  Bharadia | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Mandawewala Enterprises Limited | 62.71% | 62.67% | ⬇ |
+| RRM Family Trust 
+(Rajesh Mandawewala,Trustee) | 2.02% | 2.02% | → |
+| RRM Enterprises Private Limited | 1.17% | 1.17% | → |
+| Pratima Mandawewala | 0.00% | 0.00% | → |
+| Abhishek Mandawewala | 0.00% | 0.00% | → |
+| Yash Mandawewala | 0.00% | 0.00% | → |
+| Rajesh Mandawewala HUF | 0.00% | 0.00% | → |
+| Yura Realties Private Limited | 0.00% | 0.00% | → |
+| YRM Estates Private Limited | 0.00% | 0.00% | → |
+| Giant Realty Private Limited | 0.00% | 0.00% | → |
+| Connective Infrasructure Private Limited | 0.00% | 0.00% | → |
+| Totsol Commercial Private Limited | 0.00% | 0.00% | → |
+| Angel Power and Steel Private Limited | 0.00% | 0.00% | → |
+| AYM Textiles Private Limited | 0.00% | 0.00% | → |
+| Mertz Estates Limited | 0.00% | 0.00% | → |
+| Rameshkumar Mandawewala | 0.00% | 0.00% | → |
+| Sitadevi Mandawewala | 0.00% | 0.00% | → |
+| Innovative Yarns LLC | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Mukul Mahavir Agrawal** — latest: 3.93  prev: 3.93  trend: STABLE

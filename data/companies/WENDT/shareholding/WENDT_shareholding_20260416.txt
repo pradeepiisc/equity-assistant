@@ -1,0 +1,53 @@
+# Shareholding Pattern — Wendt India Ltd (WENDT)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2023, Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 75.00% | 75.00% | 75.00% | 75.00% | 75.00% | 75.00% | 75.00% | 75.00% | 75.00% | 37.50% | 37.50% | 37.50% |
+| FIIs+ | 0.01% | 0.03% | 0.01% | 0.02% | 0.05% | 0.04% | 0.04% | 0.04% | 0.09% | 2.35% | 1.81% | 1.13% |
+| DIIs+ | 6.79% | 6.86% | 6.82% | 6.82% | 6.78% | 6.78% | 6.73% | 6.72% | 6.71% | 9.17% | 9.63% | 9.83% |
+| Public+ | 18.20% | 18.10% | 18.17% | 18.15% | 18.17% | 18.16% | 18.23% | 18.24% | 18.19% | 51.00% | 51.06% | 51.55% |
+| No. of Shareholders | 7,949 | 7,967 | 8,815 | 9,216 | 9,323 | 9,404 | 9,589 | 9,625 | 9,645 | 23,040 | 27,578 | 28,999 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 37.50%
+- **FIIs+**: 1.13%
+- **DIIs+**: 9.83%
+- **Public+**: 51.55%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Quadrature Capital Vector Sp Limited | 1.11% | —% | — |
+
+### DIIs (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Sbi Contra Fund | 5.82% | 5.82% | → |
+| Mirae Asset Small Cap Fund | 2.06% | 2.26% | ⬆ |
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Mukul Mahavir Agrawal | 2.50% | 2.50% | → |
+| Siddharth Iyer | 1.50% | —% | — |
+
+### Promoters (Individual)
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Carborundum Universal Limited | 37.50% | 37.50% | → |
+| Wendt GmbH | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- → **Mukul Mahavir Agrawal** — latest: 2.50%  prev: 2.50%  trend: STABLE

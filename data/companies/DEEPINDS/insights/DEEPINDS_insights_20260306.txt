@@ -1,0 +1,17 @@
+# Screener Insights — DEEPINDS
+**Company:** Deep Industries Ltd
+**Source:** https://www.screener.in/company/DEEPINDS/
+**Fetched:** 20260306
+**Total insights:** 6
+
+## General
+- ℹ️ Number of Workover Rigs Units  [values require Screener login]
+- ℹ️ Number of Drilling Rigs Units  [values require Screener login]
+
+## Order Book
+- ℹ️ Order Book INR Crore  [values require Screener login]
+
+## Valuation
+- ℹ️ Asset Deployment Rate - Gas Compression Percentage  [values require Screener login]
+- ℹ️ Asset Deployment Rate - Rigs Percentage  [values require Screener login]
+- ℹ️ Operational Uptime Percentage  [values require Screener login]

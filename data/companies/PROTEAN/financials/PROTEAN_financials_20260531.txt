@@ -1,0 +1,104 @@
+## Key Ratios (Current)
+
+Market Cap ₹ 2,520 Cr.
+Current Price ₹ 620
+High / Low ₹ 1,009 / 444
+Stock P/E 24.2
+Book Value ₹ 265
+Dividend Yield 1.61 %
+ROCE 12.7 %
+ROE 10.0 %
+Face Value ₹ 10.0
+Debt to equity 0.08
+Debt 3Years back ₹ 7.92 Cr.
+Debt 5Years back ₹ 6.19 Cr.
+Pledged percentage 0.00 %
+Sales growth 5Years 10.6 %
+Profit Var 3Yrs -0.99 %
+Profit Var 5Yrs 3.25 %
+Sales growth 3Years 10.4 %
+ROE 5Yr 11.5 %
+ROE 3Yr 10.1 %
+Current ratio 2.00
+EVEBITDA 12.8
+Int Coverage 21.2
+Qtr Sales Var 38.4 %
+PEG Ratio -24.5
+Return on assets 7.47 %
+Enterprise Value ₹ 2,421 Cr.
+
+---
+
+## Annual Profit & Loss
+
+| Mar 2019 | Mar 2020 | Mar 2021 | Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025 | Mar 2026
+Sales + | 755 | 716 | 603 | 691 | 741 | 882 | 841 | 998
+Expenses + | 578 | 568 | 518 | 567 | 623 | 792 | 760 | 882
+Operating Profit | 177 | 148 | 85 | 124 | 118 | 89 | 80 | 116
+OPM % | 23% | 21% | 14% | 18% | 16% | 10% | 10% | 12%
+Other Income + | 33 | 38 | 49 | 79 | 42 | 68 | 68 | 68
+Interest | 2 | 2 | 1 | 0 | 1 | 2 | 2 | 7
+Depreciation | 28 | 27 | 17 | 17 | 18 | 27 | 28 | 47
+Profit before tax | 180 | 157 | 116 | 186 | 140 | 128 | 118 | 130
+Tax % | 32% | 23% | 20% | 22% | 24% | 24% | 22% | 23%
+Net Profit + | 124 | 121 | 92 | 144 | 107 | 97 | 92 | 101
+EPS in Rs | 30.90 | 30.31 | 22.99 | 35.75 | 26.47 | 24.05 | 22.80 | 24.77
+Dividend Payout % | 0% | 0% | 0% | 126% | 38% | 42% | 44% | 40%
+
+---
+
+## Quarterly Results
+
+| Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026
+Sales + | 232 | 220 | 236 | 204 | 222 | 197 | 220 | 202 | 222 | 211 | 250 | 229 | 308
+Expenses + | 197 | 186 | 199 | 207 | 200 | 181 | 188 | 187 | 204 | 194 | 221 | 197 | 270
+Operating Profit | 35 | 34 | 36 | -3 | 22 | 15 | 32 | 16 | 18 | 16 | 29 | 32 | 38
+OPM % | 15% | 15% | 15% | -2% | 10% | 8% | 14% | 8% | 8% | 8% | 12% | 14% | 12%
+Other Income + | 11 | 13 | 13 | 29 | 13 | 19 | 14 | 19 | 17 | 29 | 15 | 10 | 15
+Interest | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 1 | 2 | 2 | 2 | 2
+Depreciation | 5 | 5 | 5 | 6 | 11 | 7 | 7 | 6 | 8 | 11 | 10 | 11 | 14
+Profit before tax | 41 | 42 | 43 | 19 | 24 | 27 | 38 | 29 | 25 | 32 | 32 | 29 | 36
+Tax % | 23% | 23% | 24% | 21% | 18% | 22% | 25% | 20% | 19% | 26% | 26% | 24% | 17%
+Net Profit + | 32 | 32 | 33 | 15 | 19 | 21 | 28 | 23 | 20 | 24 | 24 | 22 | 30
+EPS in Rs | 7.82 | 7.96 | 8.10 | 3.77 | 4.77 | 5.21 | 6.92 | 5.66 | 5.03 | 5.88 | 5.88 | 5.54 | 7.48
+Raw PDF |  |  |  |  |  |  |  |  |  |  |  |  |
+
+---
+
+## Balance Sheet
+
+| Mar 2019 | Mar 2020 | Mar 2021 | Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025 | Mar 2026
+Equity Capital | 40 | 40 | 40 | 40 | 40 | 40 | 41 | 41
+Reserves | 626 | 714 | 628 | 748 | 817 | 886 | 958 | 1,037
+Borrowings + | 20 | 14 | 6 | 12 | 8 | 21 | 69 | 87
+Other Liabilities + | 184 | 172 | 189 | 188 | 239 | 238 | 239 | 309
+Total Liabilities | 870 | 940 | 863 | 988 | 1,104 | 1,185 | 1,307 | 1,474
+Fixed Assets + | 157 | 64 | 57 | 65 | 63 | 86 | 153 | 184
+CWIP | 5 | 5 | 1 | 4 | 11 | 13 | 11 | 2
+Investments | 373 | 406 | 285 | 364 | 529 | 550 | 661 | 638
+Other Assets + | 335 | 465 | 519 | 555 | 501 | 536 | 482 | 650
+Total Assets | 870 | 940 | 863 | 988 | 1,104 | 1,185 | 1,307 | 1,474
+
+---
+
+## Cash Flow Statement
+
+| Mar 2019 | Mar 2020 | Mar 2021 | Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025 | Mar 2026
+Cash from Operating Activity + | 136 | 54 | 100 | 11 | -8 | 58 | 193 | 78
+Cash from Investing Activity + | -104 | -13 | 116 | -139 | 12 | 19 | -159 | -14
+Cash from Financing Activity + | -39 | -39 | -183 | -1 | -1 | -47 | -42 | -54
+Net Cash Flow | -7 | 2 | 32 | -129 | 2 | 29 | -8 | 10
+Free Cash Flow | 109 | 42 | 91 | 4 | -16 | 26 | 145 | 12
+CFO/OP | 110% | 70% | 156% | 18% | -0% | 104% | 271% | 82%
+
+---
+
+## Historical Key Ratios
+
+| Mar 2019 | Mar 2020 | Mar 2021 | Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025 | Mar 2026
+Debtor Days | 88 | 107 | 120 | 106 | 103 | 78 | 63 | 75
+Inventory Days |  |  |  |  |  |  |  | 
+Days Payable |  |  |  |  |  |  |  | 
+Cash Conversion Cycle | 88 | 107 | 120 | 106 | 103 | 78 | 63 | 75
+Working Capital Days | 25 | 99 | 100 | 41 | 18 | 20 | -24 | 43
+ROCE % |  | 22% | 15% | 19% | 17% | 14% | 12% | 13%

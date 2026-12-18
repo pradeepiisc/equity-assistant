@@ -1,0 +1,15 @@
+# Insights Values — Transformers and Rectifiers (India) Ltd (TARIL)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Installed capacity (~40,000 MVA) is disclosed consistently in investor presentations rather than call commentary. Moraiya capacity (22,000 MVA) is explicitly stated; no explicit numeric capacity for Changodar or Odhav plants was disclosed in the provided transcripts. Plant utilization percentage was discussed qualitatively but not quantified. UEOB and inquiries under negotiation are clearly stated quarter-wise in presentations._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 |
+|--------||---------||---------||---------||---------|
+| Aggregate Installed Capacity MVA | ~40,000 MVA | ~40,000 MVA | ~40,000 MVA | ~40,000 MVA |
+| Inquiries under Negotiation INR Crores | ₹16,500+ Crores | ₹18,700+ Crores | ₹18,000+ Crores | ₹22,000+ Crores |
+| Plant Capacity - Changodar MVA | — | — | — | — |
+| Plant Capacity - Moraiya MVA | 22,000 MVA (under construction) | 22,000 MVA (under construction) | 22,000 MVA (construction commenced) | 22,000 MVA (planned EHV expansion) |
+| Plant Capacity - Odhav MVA | — | — | — | — |
+| Plant Utilization % | — | — | — | — |
+| Unexecuted Order Book (UEOB) INR Crores | ₹5,450 Crores | ₹5,472 Crores | ₹5,246 Crores | ₹5,132 Crores |

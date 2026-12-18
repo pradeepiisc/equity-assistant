@@ -1,0 +1,75 @@
+# Shareholding Pattern — Arman Financial Services Ltd (ARMANFIN)
+*Fetched: 31 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 27.26% | 26.58% | 23.65% | 22.09% | 22.09% | 22.07% | 22.07% | 22.06% | 22.05% | 22.00% | 22.00% | 22.00% |
+| FIIs+ | 4.86% | 3.89% | 6.64% | 10.20% | 5.18% | 4.90% | 1.97% | 1.19% | 1.42% | 1.80% | 1.69% | 2.61% |
+| DIIs+ | 0.81% | 0.77% | 7.66% | 6.29% | 6.16% | 5.03% | 4.51% | 4.91% | 5.08% | 4.83% | 5.03% | 4.18% |
+| Public+ | 67.05% | 68.76% | 62.05% | 61.41% | 66.56% | 68.01% | 71.44% | 71.82% | 71.45% | 71.37% | 71.29% | 71.20% |
+| No. of Shareholders | 12,185 | 13,758 | 15,688 | 19,745 | 21,676 | 36,339 | 42,629 | 41,400 | 37,608 | 36,531 | 34,930 | 33,752 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 22.00%
+- **FIIs+**: 2.61%
+- **DIIs+**: 4.18%
+- **Public+**: 71.20%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Sixteenth Street Asian Gems Fund | —% | —% | — |
+| Highwest Global Master Fund, Lp | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Airavat Capital Trust - Airavat Capital Trust Ii | 1.79% | 1.79% | → |
+| Uti-Banking And Financial Services Fund | 1.13% | —% | — |
+| Uti Small Cap Fund | —% | —% | — |
+| Kotak Mahindra Life Insurance Company Ltd. | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Elevation Capital V Limited | 10.13% | 8.36% | ⬇ |
+| Mukul Mahavir Agrawal | 3.80% | 3.80% | → |
+| Investor Education And Protection Fund Authority Ministry Of Corporate Affairs | 1.85% | 1.84% | → |
+| Abhishek Pradeepkumar Bansal | 1.10% | 1.10% | → |
+| Dumt Tradevest | 1.04% | 1.04% | → |
+| Sixteenth Street Asian Gems Fund | —% | —% | — |
+| Sandeep Kapadia | —% | —% | — |
+| Debashish  Neogi | —% | —% | — |
+| Amrav Dugar | —% | —% | — |
+| Neighbourhood Investment Private Limited | —% | —% | — |
+| Vinod Kumar Dugar | —% | —% | — |
+| Vinay Jaiprakash Ambekar | —% | —% | — |
+| Avinash Parsram Wadhwa | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Namra Holdings And Consultancy Services Llp | 9.02% | 9.02% | → |
+| Ritaben Jayendrabhai Patel | 4.15% | 4.15% | → |
+| Jayendrabhai Bhailalbhai Patel | 4.07% | 4.07% | → |
+| Aalok Jayendrabhai Patel | 2.36% | 2.36% | → |
+| Jayendra Bhailal Patel Huf | 1.86% | 1.86% | → |
+| Sajni Aalok Patel | 0.39% | 0.39% | → |
+| Amit Rajnikant Manakiwala | 0.09% | 0.09% | → |
+| Himani Amit Manakiwala | 0.05% | 0.05% | → |
+| Maulik Amit Manakiwala | 0.01% | 0.01% | → |
+| Akash Jayendra Patel | 0.00% | 0.00% | → |
+
+## Tracked Investor Alerts
+
+- → **Mukul Mahavir Agrawal** — latest: 3.80  prev: 3.80  trend: STABLE

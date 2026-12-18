@@ -1,0 +1,17 @@
+# Insights Values — Advait Infrastructure Ltd (ADVAIT)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Only explicitly stated numeric metrics were extracted. Several requested metrics (carbon credits managed, ERS market share %, ACS/OPGW capacity) were discussed qualitatively but without quantified values, hence marked null. Order book values vary by reference date; the most definitive figures per quarter were used (e.g., ₹1,070 Cr as of 30 Sep 2025 for Q2 FY26). Solar EPC data was explicitly quantified only in Q3 FY25._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 | Q3 FY25 |
+|--------||---------||---------||---------||---------||---------|
+| Order Book INR Crore | ₹1,000 Cr | ₹1,070 Cr | — | ₹800 Cr | — |
+| Solar EPC Project Pipeline/Execution MW | — | — | — | — | 200 MW pipeline (30 MW under execution/completed) |
+| xx.xx | — | — | — | — | — |
+| Verified Carbon Credits Managed Million | — | — | — | — | — |
+| Green Hydrogen Electrolyser Manufacturing Capacity (Planned/Under Development) MW | 300 MW per annum | 300 MW per annum | — | 300 MW per annum | 300 MW per annum |
+| Target Market Share in India ERS Market % | — | — | — | — | — |
+| ACS Wires Manufacturing Capacity MT per annum | — | — | — | — | — |
+| OPGW Cables Manufacturing Capacity KM per annum | — | — | — | — | — |
+| Number of Shareholders Count | — | 32,500 shareholders | — | — | — |

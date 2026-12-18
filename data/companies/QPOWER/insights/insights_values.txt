@@ -1,0 +1,14 @@
+# Insights Values — Quality Power Electrical Equipments Ltd (QPOWER)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Several requested metrics, including Sangli coil capacity utilization and installed capacity in MVAR, are not explicitly disclosed in the transcripts or presentations. Operating facilities count changes over time due to acquisitions; Q3 FY26 and Q2 FY26 presentations list six facilities, while FY25-era presentations list three. International revenue percentage is disclosed only in the March 2025 (Q3 FY25) presentation. Order book figures are consistently disclosed and extracted per quarter from management commentary or operational highlights._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 | Q3 FY25 |
+|--------||---------||---------||---------||---------||---------|
+| Coil Products Capacity Utilization (Sangli) Percentage | — | — | — | — | — |
+| Number of Operating Facilities Count | 6 facilities | 6 facilities | — | 3 facilities | 3 facilities |
+| Coil Products Installed Capacity (Sangli) MVAR | — | — | — | — | — |
+| Number of Customers Count | 200+ customers | 200+ customers | — | 200+ customers | 200+ customers |
+| Revenue from International Markets Percentage | — | — | — | — | 81% |
+| Order Book INR Million | 8,950 million | 8,300 million | — | 7,500 million | 5,170 million |

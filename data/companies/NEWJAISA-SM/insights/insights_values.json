@@ -1,0 +1,30 @@
+{
+  "quarters": [
+    "H1 FY26",
+    "H2 FY25",
+    "H1 FY25"
+  ],
+  "metrics": {
+    "Headcount (Number of Employees)": {
+      "H1 FY26": "around 250 employees",
+      "H2 FY25": "around 400 employees",
+      "H1 FY25": "around 400 employees"
+    },
+    "Total Units Sold": {
+      "H1 FY26": "15,115 units",
+      "H2 FY25": "approximately 50,000 units",
+      "H1 FY25": null
+    },
+    "Pincodes Covered (Reach)": {
+      "H1 FY26": null,
+      "H2 FY25": null,
+      "H1 FY25": "more than 19,000 pin codes"
+    },
+    "NewB2B Enterprise Clients Added": {
+      "H1 FY26": null,
+      "H2 FY25": "88 new B2B clients",
+      "H1 FY25": null
+    }
+  },
+  "extraction_notes": "Headcount figures are directional and based on management commentary (e.g., reductions from ~400 to ~250). Total units sold are explicitly stated for FY25 full year and H1 FY26. Pincode reach is taken from investor presentations (19k–20k range); most conservative explicit figure used. New B2B client additions (88) are from H2 FY25 presentation; no other quarters disclosed explicit counts."
+}

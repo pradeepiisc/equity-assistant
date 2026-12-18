@@ -1,0 +1,87 @@
+## Key Ratios (Current)
+
+Market Cap ₹ 380 Cr.
+Current Price ₹ 166
+High / Low ₹ 192 / 134
+Stock P/E 24.6
+Book Value ₹
+Dividend Yield 0.00 %
+ROCE 47.7 %
+ROE 74.5 %
+Face Value ₹ 10.0
+
+---
+
+## Annual Profit & Loss
+
+| Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025
+Sales + | 1 | 7 | 28 | 139
+Expenses + | 1 | 6 | 23 | 115
+Operating Profit | 0 | 1 | 5 | 23
+OPM % | 14% | 17% | 18% | 17%
+Other Income + | -0 | -0 | 0 | 0
+Interest | 0 | 0 | 1 | 4
+Depreciation | 0 | 0 | 0 | 1
+Profit before tax | 0 | 1 | 4 | 19
+Tax % | 100% | 29% | 19% | 19%
+Net Profit + | -0 | 0 | 3 | 15
+EPS in Rs | -0.00 | 7.08 | 41.04 | 9.25
+Dividend Payout % |  | -0% | -0% | -0%
+
+---
+
+## Quarterly Results
+
+| Sep 2025 | Dec 2025
+Sales + | 75 | 101
+Expenses + | 62 | 85
+Operating Profit | 13 | 16
+OPM % | 18% | 16%
+Other Income + | 0 | 0
+Interest | 2 | 1
+Depreciation | 0 | 0
+Profit before tax | 11 | 15
+Tax % | 18% | 17%
+Net Profit + | 9 | 12
+EPS in Rs | 5.40 | 7.25
+Raw PDF |  |
+
+---
+
+## Balance Sheet
+
+| Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025
+Equity Capital | 0.65 | 0.65 | 0.73 | 17
+Reserves | -0 | 1 | 5 | 19
+Borrowings + | 0 | 10 | 18 | 36
+Other Liabilities + | 5 | 2 | 13 | 28
+Total Liabilities | 5 | 14 | 36 | 100
+Fixed Assets + | 2 | 5 | 7 | 16
+CWIP | -0 | -0 | 0 | 8
+Investments | -0 | -0 | -0 | -0
+Other Assets + | 3 | 8 | 29 | 76
+Total Assets | 5 | 14 | 36 | 100
+
+---
+
+## Cash Flow Statement
+
+| Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025
+Cash from Operating Activity + |  | -3 | -6 | -14
+Cash from Investing Activity + |  | -3 | -2 | -17
+Cash from Financing Activity + |  | 6 | 8 | 31
+Net Cash Flow |  | -1 | 0 | 0
+Free Cash Flow |  | -6 | -8 | -31
+CFO/OP |  | -231% | -93% | -45%
+
+---
+
+## Historical Key Ratios
+
+| Mar 2022 | Mar 2023 | Mar 2024 | Mar 2025
+Debtor Days | 391 | 70 | 112 | 124
+Inventory Days | 197 | 423 | 326 | 62
+Days Payable | 86 | 137 | 230 | 72
+Cash Conversion Cycle | 502 | 356 | 208 | 114
+Working Capital Days | 1,185 | -26 | 20 | 34
+ROCE % |  | 17% | 27% | 48%

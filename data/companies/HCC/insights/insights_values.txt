@@ -1,0 +1,17 @@
+# Insights Values — Hindustan Construction Company Ltd (HCC)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Order book values and segment mix percentages are consistently disclosed in presentations; transport and hydro shares are not shown in Q1 FY26 charts. Order book to income ratio and cumulative bridges count are not explicitly stated in any transcript. Hydro and nuclear capacity shares are repeated boilerplate across all quarters. Tunnel length is stated qualitatively (~400 km) without quarter-specific update._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 | Q3 FY25 |
+|--------||---------||---------||---------||---------||---------|
+| Order Book / Backlog INR Crore | ₹13,148 Cr | ₹13,152 Cr | ₹11,188 Cr | ₹11,852 Cr | ₹9,773 Cr |
+| Order Backlog Share - Hydro Segment % | 25% | 27% | — | 29% | 26% |
+| Order Backlog Share - Transport Segment % | 65% | 63% | — | 53% | 47% |
+| Order Book to Construction Income Ratio times | — | — | — | — | — |
+| xx,xxx | — | — | — | — | — |
+| Share of India's Installed Hydro Power Capacity % | 26% | 26% | 26% | 26% | 26% |
+| Share of India's Installed Nuclear Power Capacity % | 60% | 60% | 60% | 60% | 60% |
+| Cumulative Tunnels Constructed km | — | — | — | almost 400 km | almost 400 km |
+| Cumulative Bridges Constructed Number | — | — | — | — | — |

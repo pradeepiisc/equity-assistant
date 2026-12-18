@@ -1,0 +1,17 @@
+# Screener Insights — QLL
+**Company:** Quess Corp Ltd
+**Source:** https://www.screener.in/company/544091/
+**Fetched:** 20260306
+**Total insights:** 10
+
+## General
+- ℹ️ Number of Laboratories Count  [values require Screener login]
+- ℹ️ Total Employee Headcount Count  [values require Screener login]
+- ℹ️ Annual Testing Volume Million Tests  [values require Screener login]
+- ℹ️ Collection Centers Count  [values require Screener login]
+- ℹ️ Customer Base Count  [values require Screener login]
+- ℹ️ Drinking Water Samples (AMRUT Yojna) Count  [values require Screener login]
+- ℹ️ National & International Accreditations Count  [values require Screener login]
+- ℹ️ Number of PPP and Collaboration Labs Count  [values require Screener login]
+- ℹ️ Number of Scientists Count  [values require Screener login]
+- ℹ️ Water Samples Tested (Jal Shakti Project) Lacs  [values require Screener login]

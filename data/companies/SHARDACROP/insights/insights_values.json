@@ -1,0 +1,143 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Total Product Registrations (Cumulative)": {
+      "Q3 FY26": "3,004",
+      "Q2 FY26": "2,994",
+      "Q1 FY26": "2,981",
+      "Q4 FY25": "2,964"
+    },
+    "Number of Distributors": {
+      "Q3 FY26": null,
+      "Q2 FY26": "525",
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Agrochemical Volume Growth (Y-o-Y)": {
+      "Q3 FY26": "15%",
+      "Q2 FY26": "36%",
+      "Q1 FY26": "11%",
+      "Q4 FY25": "48%"
+    },
+    "Annual Capital Expenditure (primarily for registrations)": {
+      "Q3 FY26": "₹500 Cr (planned)",
+      "Q2 FY26": "₹450–500 Cr (planned)",
+      "Q1 FY26": "₹400–450 Cr (planned)",
+      "Q4 FY25": "₹420 Cr"
+    },
+    "Pending Registration Applications": {
+      "Q3 FY26": "1,076",
+      "Q2 FY26": "1,068",
+      "Q1 FY26": "1,021",
+      "Q4 FY25": "1,014"
+    },
+    "Working Capital Cycle Days": {
+      "Q3 FY26": "70 days",
+      "Q2 FY26": "84 days",
+      "Q1 FY26": "100 days",
+      "Q4 FY25": "118 days"
+    },
+    "Sales Force Strength": {
+      "Q3 FY26": null,
+      "Q2 FY26": "500+",
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    }
+  },
+  "sources": {
+    "Total Product Registrations (Cumulative)|Q3 FY26": {
+      "file": "SHARDACROP_Transcript_Feb2026AISummary.pdf",
+      "excerpt": "As of 31st December 2025, our total product registration stood at 3,004."
+    },
+    "Total Product Registrations (Cumulative)|Q2 FY26": {
+      "file": "SHARDACROP_Transcript_Nov2025AISummary.pdf",
+      "excerpt": "Our total product registrations stood at 2,994 as on 30 September 2025."
+    },
+    "Total Product Registrations (Cumulative)|Q1 FY26": {
+      "file": "SHARDACROP_Transcript_Jul2025AISummary.pdf",
+      "excerpt": "Our total product registration stood at 2,981 as on 30th June, 2025."
+    },
+    "Total Product Registrations (Cumulative)|Q4 FY25": {
+      "file": "SHARDACROP_Transcript_May2025AISummary.pdf",
+      "excerpt": "Our total product registration stood at 2,964 as on 31st March 2025."
+    },
+    "Number of Distributors|Q2 FY26": {
+      "file": "SHARDACROP_PPT_Nov2025Transcript.pdf",
+      "excerpt": "Presence in the entire agrochemical value chain with 525 third party distributors and 500+ sales force"
+    },
+    "Agrochemical Volume Growth (Y-o-Y)|Q3 FY26": {
+      "file": "SHARDACROP_Transcript_Feb2026AISummary.pdf",
+      "excerpt": "Volumes from Agrochemical segment grew by approximately 15%."
+    },
+    "Agrochemical Volume Growth (Y-o-Y)|Q2 FY26": {
+      "file": "SHARDACROP_Transcript_Nov2025AISummary.pdf",
+      "excerpt": "Volumes from agrochemical segment grew by 36%."
+    },
+    "Agrochemical Volume Growth (Y-o-Y)|Q1 FY26": {
+      "file": "SHARDACROP_Transcript_Jul2025AISummary.pdf",
+      "excerpt": "Volume from Agrochemical segment grew by 11%."
+    },
+    "Agrochemical Volume Growth (Y-o-Y)|Q4 FY25": {
+      "file": "SHARDACROP_Transcript_May2025AISummary.pdf",
+      "excerpt": "Volumes from agrochemical segment grew by 48% year-on-year."
+    },
+    "Annual Capital Expenditure (primarily for registrations)|Q3 FY26": {
+      "file": "SHARDACROP_Transcript_Feb2026AISummary.pdf",
+      "excerpt": "For FY '26, our planned capital expenditure stands at INR500 crores."
+    },
+    "Annual Capital Expenditure (primarily for registrations)|Q2 FY26": {
+      "file": "SHARDACROP_Transcript_Nov2025AISummary.pdf",
+      "excerpt": "we aim to increase the product registrations with a planned capex of INR450 crores to INR500 crores"
+    },
+    "Annual Capital Expenditure (primarily for registrations)|Q1 FY26": {
+      "file": "SHARDACROP_Transcript_Jul2025AISummary.pdf",
+      "excerpt": "planned CAPEX of Rs. 400-Rs. 450 crores"
+    },
+    "Annual Capital Expenditure (primarily for registrations)|Q4 FY25": {
+      "file": "SHARDACROP_Transcript_May2025AISummary.pdf",
+      "excerpt": "The capex for FY stood at INR420 crores"
+    },
+    "Pending Registration Applications|Q3 FY26": {
+      "file": "SHARDACROP_Transcript_Feb2026AISummary.pdf",
+      "excerpt": "Additionally, 1,076 applications for product registrations globally are in the approval stage."
+    },
+    "Pending Registration Applications|Q2 FY26": {
+      "file": "SHARDACROP_Transcript_Nov2025AISummary.pdf",
+      "excerpt": "Additionally, 1,068 applications of the product registrations globally are at the approval stage."
+    },
+    "Pending Registration Applications|Q1 FY26": {
+      "file": "SHARDACROP_Transcript_Jul2025AISummary.pdf",
+      "excerpt": "Additionally, 1,021 applications for product registrations are at the approval stage."
+    },
+    "Pending Registration Applications|Q4 FY25": {
+      "file": "SHARDACROP_Transcript_May2025AISummary.pdf",
+      "excerpt": "Additionally, 1,014 applications of the product registrations globally are in process."
+    },
+    "Working Capital Cycle Days|Q3 FY26": {
+      "file": "SHARDACROP_Transcript_Feb2026AISummary.pdf",
+      "excerpt": "Working capital days stood at 70 days as on 31st December 2025."
+    },
+    "Working Capital Cycle Days|Q2 FY26": {
+      "file": "SHARDACROP_Transcript_Nov2025AISummary.pdf",
+      "excerpt": "Working capital days stood at 84 days as on 30 September 2025"
+    },
+    "Working Capital Cycle Days|Q1 FY26": {
+      "file": "SHARDACROP_Transcript_Jul2025AISummary.pdf",
+      "excerpt": "Working capital day stood at 100 days as on 30th June 2025"
+    },
+    "Working Capital Cycle Days|Q4 FY25": {
+      "file": "SHARDACROP_Transcript_May2025AISummary.pdf",
+      "excerpt": "The working capital days stands at 118 days as on 31st March 2025"
+    },
+    "Sales Force Strength|Q2 FY26": {
+      "file": "SHARDACROP_PPT_Nov2025Transcript.pdf",
+      "excerpt": "525 third party distributors and 500+ sales force"
+    }
+  },
+  "extraction_notes": "Sales force strength and distributor count are disclosed only in investor presentations, not consistently in transcripts. Q3 FY26 distributor/sales force data not explicitly mentioned in transcript."
+}

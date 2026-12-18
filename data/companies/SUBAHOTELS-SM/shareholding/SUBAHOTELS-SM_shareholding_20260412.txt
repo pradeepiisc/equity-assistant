@@ -1,0 +1,84 @@
+# Shareholding Pattern — Suba Hotels Ltd (SUBAHOTELS-SM)
+*Fetched: 12 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Sep 2025, Oct 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Sep 2025 | Oct 2025 | Mar 2026 |
+|---|---|---|---|
+| Promoters+ | 84.69% | 60.93% | 60.93% |
+| FIIs+ | 0.00% | 3.45% | 0.00% |
+| DIIs+ | 0.00% | 7.25% | 4.62% |
+| Public+ | 15.31% | 28.36% | 34.44% |
+| No. of Shareholders | 8 | 1,258 | 1,346 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 60.93%
+- **FIIs+**: 0.00%
+- **DIIs+**: 4.62%
+- **Public+**: 34.44%
+
+## Individual Holder Detail
+
+### DIIs (Individual)
+| Investor | Oct 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Sanshi Fund-I | 1.24% | 1.31% | ⬆ |
+| Bharat Venture Opportunities Fund | 1.24% | 1.24% | → |
+| Avora Sme Fund 1 | —% | 1.15% | — |
+| NBFCs registered with RBI | —% | 0.38% | — |
+| Rajasthan Global Securities Private Limited | 1.27% | —% | — |
+
+### Public Anchor Investors
+| Investor | Oct 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Unclaimed or Suspense or Escrow Account | —% | 8.01% | — |
+| Munshi Holding Co | 11.02% | 3.01% | ⬇ |
+| Bengal Finance And Investment Pvt Ltd | 1.24% | 1.24% | → |
+| Nnm Securities Private Limite-Prop | 1.41% | —% | — |
+
+### Promoters (Individual)
+| Investor | Oct 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Click Hotels Private Limited | 30.47% | 30.47% | → |
+| Mansur Abubaker Mehta | 28.18% | 28.18% | → |
+| Mubeen Mansur Mehta | 1.14% | 1.14% | → |
+| Shabnam Mansur Mehta | 1.14% | 1.14% | → |
+| Rahima Mansur Mehta | 0.00% | 0.00% | → |
+| Hajra Mubeen Mehta | 0.00% | 0.00% | → |
+| Late.Abubekar Mehta | 0.00% | —% | — |
+| Coldrush Logistics private Limited | 0.00% | —% | — |
+| Suba holding pte Limited | 0.00% | —% | — |
+| Hamidaboo Mehta | 0.00% | —% | — |
+| Rapid transport agency (Partnership agency) | 0.00% | —% | — |
+| Rapid Transport corporation (Partnership concern) | 0.00% | —% | — |
+| Mehta Roadlines (Partnership concern) | 0.00% | —% | — |
+| 1589 Hotels private limited | 0.00% | —% | — |
+| Shabana Patel | 0.00% | —% | — |
+| Rapid transportation corporation private limited | 0.00% | —% | — |
+| Patel Logistics private Limited | 0.00% | —% | — |
+| Rashida Mojawala | 0.00% | —% | — |
+| Suba Reality private Limited | 0.00% | —% | — |
+| Suba Hospitality private Limited | 0.00% | —% | — |
+| Hotel Suba palace private Limited | 0.00% | —% | — |
+| Razia Patel | 0.00% | —% | — |
+| Tabrez Sopariwala | 0.00% | —% | — |
+| Rizwana Sopariwala | 0.00% | —% | — |
+| Parvez Sopariwala | 0.00% | —% | — |
+| Hamza Mehta | 0.00% | —% | — |
+| Hamdaan Mehta | 0.00% | —% | — |
+| Kausar Aghadi | 0.00% | —% | — |
+| Naseem Bashah | 0.00% | —% | — |
+| Imran Patel | 0.00% | —% | — |
+| Mehrunnisa Patel | 0.00% | —% | — |
+| Late Zuber Patel | 0.00% | —% | — |
+
+## Tracked Investor Alerts
+
+- ⬆ **Sanshi Fund-I** — latest: 1.31%  prev: 1.24%  trend: UP
+- → **Bengal Finance And Investment Pvt Ltd** — latest: 1.24%  prev: 1.24%  trend: STABLE

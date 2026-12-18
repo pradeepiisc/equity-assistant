@@ -1,0 +1,17 @@
+# Screener Insights — APEX
+**Company:** Apex Frozen Foods Ltd
+**Source:** https://www.screener.in/company/APEX/
+**Fetched:** 20260306
+**Total insights:** 6
+
+## Revenue
+- ℹ️ Total Shrimp Sales Volume MT  [values require Screener login]
+- ℹ️ Average Shrimp Sales Realization Rs/Kg  [values require Screener login]
+
+## General
+- ℹ️ x,xxx  [values require Screener login]
+- ℹ️ USA Export Mix Share %  [values require Screener login]
+- ℹ️ Hatchery Seed Capacity Billion Seeds  [values require Screener login]
+
+## Return Ratios
+- ℹ️ Total Processing Capacity MTPA  [values require Screener login]

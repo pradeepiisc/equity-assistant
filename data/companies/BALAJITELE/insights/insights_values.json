@@ -1,0 +1,61 @@
+{
+  "quarters": [
+    "Q2 FY26",
+    "Q1 FY21",
+    "Q2 FY21",
+    "Q2 FY20",
+    "Q2 FY19",
+    "Q4 FY19"
+  ],
+  "metrics": {
+    "Revenue per Hour (Television) Rs Lacs": {
+      "Q2 FY26": null,
+      "Q1 FY21": null,
+      "Q2 FY21": null,
+      "Q2 FY20": "₹36 lakhs per hour",
+      "Q2 FY19": "₹40 lakhs per hour",
+      "Q4 FY19": "₹38 lakhs per hour"
+    },
+    "Television Programming Hours Hours": {
+      "Q2 FY26": "131 hours",
+      "Q1 FY21": "0 hours",
+      "Q2 FY21": "176.5 hours",
+      "Q2 FY20": "210.5 hours",
+      "Q2 FY19": "193 hours",
+      "Q4 FY19": "200+ hours (quarter), 763 hours (FY19)"
+    },
+    "Movies Produced/Released Count": {
+      "Q2 FY26": null,
+      "Q1 FY21": "1 movie (digital rights recognized – Dolly Kitty Aur Woh Chamakte Sitare)",
+      "Q2 FY21": "0 movies released",
+      "Q2 FY20": "3 movies released (Judgementall Hai Kya, Jabariya Jodi, Dream Girl)",
+      "Q2 FY19": "1 movie released (Laila Majnu)",
+      "Q4 FY19": "2 movies released in FY19 (Veere Di Wedding, Laila Majnu)"
+    },
+    "Digital Originals Content Library Shows": {
+      "Q2 FY26": "93 shows live on Kutingg",
+      "Q1 FY21": null,
+      "Q2 FY21": "65 shows",
+      "Q2 FY20": "48 shows",
+      "Q2 FY19": "24 shows",
+      "Q4 FY19": "38 shows"
+    },
+    "Active TV Shows On-Air Count": {
+      "Q2 FY26": "4 shows",
+      "Q1 FY21": "6 shows under production",
+      "Q2 FY21": "6 shows on air",
+      "Q2 FY20": "8 shows on air",
+      "Q2 FY19": "8 shows on air",
+      "Q4 FY19": "6 shows on air"
+    },
+    "Digital Active Subscribers Million": {
+      "Q2 FY26": "11 million",
+      "Q1 FY21": "1.5 million",
+      "Q2 FY21": null,
+      "Q2 FY20": "1 million",
+      "Q2 FY19": null,
+      "Q4 FY19": "23.5 million (ever-subscribed base)"
+    }
+  },
+  "extraction_notes": "Metrics were extracted only where explicitly stated in transcripts or presentations. Several quarters do not disclose revenue per hour or subscriber numbers. Some movie counts refer to releases recognized in revenue rather than production start. Digital subscriber figures vary between active and cumulative as clarified by management."
+}

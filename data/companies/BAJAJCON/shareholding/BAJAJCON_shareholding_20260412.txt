@@ -1,0 +1,45 @@
+# Shareholding Pattern — Bajaj Consumer Care Ltd (BAJAJCON)
+*Fetched: 12 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 39.35% | 39.35% | 39.35% | 39.30% | 39.30% | 40.95% | 40.95% | 40.95% | 40.95% | 40.95% | 42.97% | 42.97% |
+| FIIs+ | 12.75% | 14.76% | 14.41% | 14.10% | 14.15% | 10.85% | 10.54% | 10.59% | 10.95% | 10.12% | 9.70% | 16.59% |
+| DIIs+ | 16.97% | 17.42% | 17.17% | 17.47% | 17.50% | 20.71% | 20.23% | 18.54% | 16.82% | 15.27% | 15.75% | 14.27% |
+| Public+ | 30.95% | 28.47% | 29.06% | 29.12% | 29.05% | 27.49% | 28.28% | 29.92% | 31.28% | 33.68% | 31.59% | 26.17% |
+| No. of Shareholders | 1,55,457 | 1,39,194 | 1,40,511 | 1,37,158 | 1,44,641 | 1,36,161 | 1,39,957 | 1,42,076 | 1,40,577 | 1,32,449 | 1,23,698 | 1,18,576 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 42.97%
+- **FIIs+**: 16.59%
+- **DIIs+**: 14.27%
+- **Public+**: 26.17%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Hill Fort India Fund Lp | —% | 2.96% | — |
+| Jupiter India Fund | 1.17% | 1.17% | → |
+| Bnp Paribas Financial Markets - Odi | —% | 1.11% | — |
+| Acadian Emerging Markets Small Cap Equity Fund, Llc | 1.01% | 1.01% | → |
+| Goldman Sachs Funds - Goldman Sachs India Equity Portfolio | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Hdfc Small Cap Fund | 7.16% | 6.85% | ⬇ |
+| Nippon Life India Trustee Ltd-A/C Nippon India Small Cap Fund | 5.97% | 5.89% | ⬇ |
+| Hdfc Mutual Fund - Hdfc Multi Cap Fun | —% | —% | — |
+| Hdfc Mutual Fund - Hdfc Multi Cap Fund | —% | —% | — |
+| Nippon Life India Trustee Ltd | —% | —% | — |
+| Quant Mutual Fund - Quant Value Fund | 1.90% | —% | — |

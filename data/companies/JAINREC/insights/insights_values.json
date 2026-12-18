@@ -1,0 +1,37 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26"
+  ],
+  "metrics": {
+    "Copper Recycling Capacity MTPA": {
+      "Q3 FY26": "72,000 MT per annum processing capacity (JV plant); ~25,000 MT per annum output of processed copper and copper ingots",
+      "Q2 FY26": null
+    },
+    "Lead Recycling Capacity MTPA": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "Aluminium Recycling Capacity MTPA": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "Consolidated Production Volume MT": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "Consolidated Production Volume MTPA": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    },
+    "Number of Countries Sourcing RM Count": {
+      "Q3 FY26": "120 plus countries",
+      "Q2 FY26": null
+    },
+    "Asset Turnover Ratio - Fixed Assets x": {
+      "Q3 FY26": null,
+      "Q2 FY26": null
+    }
+  },
+  "extraction_notes": "Most capacity and production metrics (lead, aluminium, consolidated volumes, asset turnover) are not explicitly disclosed in the transcripts or presentations. Copper capacity is only mentioned for the Ahmedabad JV plant in Q3 FY26. Sourcing footprint (120+ countries) is stated in Q3 FY26 call only."
+}

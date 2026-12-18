@@ -1,0 +1,23 @@
+# Screener Insights — IRMENERGY
+**Company:** IRM Energy Ltd
+**Source:** https://www.screener.in/company/IRMENERGY/
+**Fetched:** 20260531
+**Total insights:** 10
+
+## Revenue
+- ℹ️ Total Gas Sales Volume mmscm  [values require Screener login]
+- ℹ️ CNG Sales Volume mmscm  [values require Screener login]
+- ℹ️ PNG Industrial Sales Volume mmscm  [values require Screener login]
+
+## General
+- ℹ️ xx.xx  [values require Screener login]
+- ℹ️ Number of CNG Stations Numbers  [values require Screener login]
+- ℹ️ Number of Commercial Customers Numbers  [values require Screener login]
+- ℹ️ Number of Domestic PNG Connections Numbers  [values require Screener login]
+- ℹ️ Number of Industrial Customers Numbers  [values require Screener login]
+
+## Profitability
+- ℹ️ EBITDA per SCM Rs/scm  [values require Screener login]
+
+## Order Book
+- ℹ️ Pipeline Network - Steel & MDPE Inch KM  [values require Screener login]

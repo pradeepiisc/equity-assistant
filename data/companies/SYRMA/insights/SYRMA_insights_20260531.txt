@@ -1,0 +1,20 @@
+# Screener Insights — SYRMA
+**Company:** Syrma SGS Technology Ltd
+**Source:** https://www.screener.in/company/SYRMA/
+**Fetched:** 20260531
+**Total insights:** 7
+
+## Revenue
+- ℹ️ Export Share of Revenue Percentage  [values require Screener login]
+- ℹ️ ODM Revenue Share Percentage  [values require Screener login]
+
+## General
+- ℹ️ Number of Manufacturing Facilities Count  [values require Screener login]
+- ℹ️ Total Employee Strength Count  [values require Screener login]
+- ℹ️ Utility Metering Annual Production Million Units  [values require Screener login]
+
+## Order Book
+- ℹ️ Order Book Visibility INR Million  [values require Screener login]
+
+## Working Capital
+- ℹ️ Net Working Capital Cycle Days  [values require Screener login]

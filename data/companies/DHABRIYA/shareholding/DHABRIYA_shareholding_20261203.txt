@@ -1,0 +1,59 @@
+# Shareholding Pattern — Dhabriya Polywood Ltd (DHABRIYA)
+*Fetched: 03 Dec 2026 | Source: Screener.in*
+
+## Quarters Covered
+Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026, Jun 2026, Sep 2026
+
+## Full Shareholding Table
+
+| Category | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Jun 2026 | Sep 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 67.75% | 67.75% | 67.75% | 67.75% | 67.75% | 67.75% | 67.75% | 67.75% | 67.75% | 67.75% | 67.75% | 67.75% |
+| FIIs+ | 0.00% | 0.05% | 0.00% | 0.00% | 0.00% | 1.47% | 1.51% | 1.51% | 1.51% | 1.51% | 1.51% | 1.51% |
+| DIIs+ | 0.63% | 0.63% | 0.52% | 0.00% | 0.00% | 0.37% | 0.37% | 0.37% | 0.37% | 0.37% | 0.45% | 6.00% |
+| Public+ | 31.62% | 31.57% | 31.71% | 32.24% | 32.24% | 30.40% | 30.37% | 30.38% | 30.37% | 30.37% | 30.29% | 24.73% |
+| No. of Shareholders | 4,235 | 4,733 | 5,574 | 7,385 | 7,770 | 7,353 | 7,486 | 7,547 | 7,417 | 7,235 | 7,032 | 7,270 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Sep 2026*
+
+- **Promoters+**: 67.75%
+- **FIIs+**: 1.51%
+- **DIIs+**: 6.00%
+- **Public+**: 24.73%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Meru Investment Fund Pcc-Cell 1 | 1.51% | 1.51% | → |
+
+### DIIs (Individual)
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Abakkus Venture Opportunities Fund | —% | 5.56% | — |
+
+### Public Anchor Investors
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Gaurav Jain | 1.24% | 1.23% | → |
+| Prateek Jain | 1.02% | 1.02% | → |
+| Ashish Kacholia | 5.32% | —% | — |
+| Mukul Mahavir Agrawal | —% | —% | — |
+| Hem Chand Jain | —% | —% | — |
+
+### Promoters (Individual)
+| Investor | Jun 2026 | Sep 2026 | Trend |
+|---|---|---|---|
+| Digvijay Dhabriya | 59.98% | 59.98% | → |
+| Anita Dhabriya | 4.34% | 4.34% | → |
+| Sandhya Hiran | 0.30% | 0.30% | → |
+| Usha Jain | 0.08% | 0.08% | → |
+
+## Tracked Investor Alerts
+
+- ? **Abakkus Venture Opportunities Fund** — latest: 5.56  prev:   trend: UNKNOWN
+- ? **Ashish Kacholia** — latest:   prev: 5.32  trend: UNKNOWN
+- ? **Mukul Mahavir Agrawal** — latest:   prev:   trend: UNKNOWN

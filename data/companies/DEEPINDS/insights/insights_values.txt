@@ -1,0 +1,14 @@
+# Insights Values — Deep Industries Ltd (DEEPINDS)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Order book values are consistently disclosed across calls and presentations and are quarter-specific. Operational uptime of 99.4% is stated as a general operational metric in multiple investor presentations and applies broadly rather than being quarter-specific. No explicit numeric disclosures were found for number of workover rigs, drilling rigs, or asset deployment rates for gas compression or rigs in the provided transcripts or presentations._
+
+| Metric | Q3 FY26 | Q2 FY26 | Q1 FY26 | Q4 FY25 |
+|--------||---------||---------||---------||---------|
+| Number of Workover Rigs Units | — | — | — | — |
+| Number of Drilling Rigs Units | — | — | — | — |
+| Order Book INR Crore | ₹2,967 crore | ₹3,050 crore | ₹3,051 crore | ₹2,960 crore |
+| Asset Deployment Rate - Gas Compression Percentage | — | — | — | — |
+| Asset Deployment Rate - Rigs Percentage | — | — | — | — |
+| Operational Uptime Percentage | 99.4% | 99.4% | 99.4% | 99.4% |

@@ -1,0 +1,59 @@
+# Shareholding Pattern — Jammu and Kashmir Bank Ltd (J&KBANK)
+*Fetched: 16 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 63.41% | 63.41% | 59.40% | 59.40% | 59.40% | 59.40% | 59.40% | 59.40% | 59.40% | 59.40% | 59.40% | 59.40% |
+| FIIs+ | 2.19% | 2.61% | 5.80% | 6.99% | 7.16% | 6.47% | 7.07% | 7.64% | 8.01% | 7.85% | 8.14% | 8.35% |
+| DIIs+ | 2.43% | 4.92% | 7.81% | 7.90% | 6.74% | 6.41% | 6.82% | 6.69% | 5.87% | 5.76% | 5.84% | 6.00% |
+| Public+ | 31.96% | 29.06% | 26.98% | 25.71% | 26.70% | 27.72% | 26.70% | 26.26% | 26.72% | 26.98% | 26.62% | 26.26% |
+| No. of Shareholders | 1,72,171 | 1,88,609 | 2,04,193 | 2,15,294 | 2,54,645 | 2,78,050 | 2,82,743 | 2,80,187 | 2,65,968 | 2,61,978 | 2,54,219 | 2,40,539 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 59.40%
+- **FIIs+**: 8.35%
+- **DIIs+**: 6.00%
+- **Public+**: 26.26%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Bowhead India Fund | 1.84% | 1.95% | ⬆ |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Kotak Mahindra Trustee Co Ltd A/C Kotak Special Opportunities Fund | —% | 3.27% | — |
+| Life Insurance Corporation Of India | 1.33% | 1.13% | ⬇ |
+| Kotak Mahindra Trustee Co Ltd A/C Kotak Special Op | —% | —% | — |
+| Kotak Mahindra Trustee Co Ltd A/C Kotak Multicap F | 3.27% | —% | — |
+| Kotak India Eq Contra Fund | —% | —% | — |
+| Kotak Mahindra Trustee Co Ltd A/C Kotak Banking | —% | —% | — |
+| Quant Mutual Fund - Quant Small Cap Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Mukul Mahavir Agrawal | 1.27% | 1.50% | ⬆ |
+| Sanjeev Arora . | 1.22% | 1.22% | → |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Chief Secretary Jammu And Kashmir Govt | 51.89% | 51.89% | → |
+| Finance Secretary Ut Ladakh | 4.16% | 4.16% | → |
+| Secretary Finance Deptt Jammu And Kashmir Govt | 3.35% | 3.35% | → |
+
+## Tracked Investor Alerts
+
+- ⬆ **Mukul Mahavir Agrawal** — latest: 1.50%  prev: 1.27%  trend: UP

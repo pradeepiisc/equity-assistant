@@ -1,0 +1,17 @@
+# Insights Values — Sona Machinery Ltd (SONAMAC-SM)
+
+Extracted from earnings call transcripts and investor presentations.
+
+_Note: Data is sourced from the December 2024 investor presentation, corresponding to Q3 FY25. Several requested metrics (turnkey project counts, planned facility size, slow RPM whitener innovation, and twin drum rotary sifter capacity) are not mentioned in the provided transcript and are therefore reported as null. Revenue mix percentages and workforce size are explicitly stated._
+
+| Metric | Q3 FY25 |
+|--------||---------|
+| Revenue Share - Grain Based Distilleries (Ethanol) % | 30–40% |
+| Revenue Share - Rice Processing Mills % | 60–70% |
+| xx,xxx | — |
+| Cumulative Turnkey Projects Completed Numbers | — |
+| New Manufacturing Facility Size (Planned) Sq. Ft. | — |
+| Number of Skilled Professionals Numbers | 350+ professionals |
+| Manufacturing Facility Size Sq. Ft. | 52,205 sq. ft. |
+| Slow RPM Whitener Production (Innovation) Boolean | — |
+| Processing Capacity - Twin Drum Rotary Sifter TPH | — |

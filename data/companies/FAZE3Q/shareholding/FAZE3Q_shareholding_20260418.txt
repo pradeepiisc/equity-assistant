@@ -1,0 +1,40 @@
+# Shareholding Pattern — Faze Three Ltd (FAZE3Q)
+*Fetched: 18 Apr 2026 | Source: Screener.in*
+
+## Quarters Covered
+Mar 2023, Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025
+
+## Full Shareholding Table
+
+| Category | Mar 2023 | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 56.16% | 56.16% | 56.16% | 56.16% | 56.16% | 56.16% | 56.16% | 57.95% | 57.95% | 57.95% | 57.95% | 57.95% |
+| FIIs+ | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.02% | 0.00% | 0.00% | 0.02% | 0.10% | 0.01% | 0.00% |
+| DIIs+ | 0.00% | 0.12% | 0.36% | 0.47% | 0.44% | 0.47% | 0.29% | 0.26% | 0.26% | 1.13% | 0.97% | 0.78% |
+| Public+ | 43.84% | 43.72% | 43.47% | 43.38% | 43.40% | 43.35% | 43.56% | 41.80% | 41.65% | 40.70% | 40.85% | 41.06% |
+| Others+ | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.00% | 0.12% | 0.12% | 0.20% | 0.20% |
+| No. of Shareholders | 7,264 | 8,277 | 11,131 | 13,600 | 12,606 | 11,924 | 12,635 | 12,765 | 12,323 | 11,232 | 12,322 | 11,836 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Dec 2025*
+
+- **Promoters+**: 57.95%
+- **FIIs+**: 0.00%
+- **DIIs+**: 0.78%
+- **Public+**: 41.06%
+
+## Individual Holder Detail
+
+### Public Anchor Investors
+| Investor | Sep 2025 | Dec 2025 | Trend |
+|---|---|---|---|
+| Ajay Shrikrishan Jindal | 11.56% | 11.56% | → |
+| Salim Pyarli Govani | 5.68% | 5.68% | → |
+| Ashish Kacholia | 5.42% | 5.42% | → |
+| Neerav Hans | —% | —% | — |
+| Viral Amal Parikh | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- → **Ashish Kacholia** — latest: 5.42  prev: 5.42  trend: STABLE

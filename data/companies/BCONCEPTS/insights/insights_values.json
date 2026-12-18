@@ -1,0 +1,65 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Bagline Stores Count": {
+      "Q3 FY26": null,
+      "Q2 FY26": "5 new stores opened (quarterly additions)",
+      "Q1 FY26": "45 stores",
+      "Q4 FY25": "44 stores"
+    },
+    "xx.xx": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Tommy Hilfiger Travel Gear (THTG) Stores Count": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": "4 stores",
+      "Q4 FY25": "4 stores"
+    },
+    "Hard Luggage Annual Manufacturing Capacity Units": {
+      "Q3 FY26": "3.5 lakh units per annum",
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Total Exclusive Brand Outlets (EBOs) Count": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": "49 stores",
+      "Q4 FY25": "48 stores"
+    },
+    "Warehouse Storage Capacity Units": {
+      "Q3 FY26": "up to 12 lakh units (scalable capacity)",
+      "Q2 FY26": null,
+      "Q1 FY26": "up to 12 lakh units (scalable capacity)",
+      "Q4 FY25": "up to 12 lakh units (scalable capacity)"
+    },
+    "Channel Contribution: Online Percentage": {
+      "Q3 FY26": "42%",
+      "Q2 FY26": null,
+      "Q1 FY26": "48%",
+      "Q4 FY25": "45.5%"
+    },
+    "Channel Contribution: Modern Trade Percentage": {
+      "Q3 FY26": "28%",
+      "Q2 FY26": null,
+      "Q1 FY26": "23%",
+      "Q4 FY25": "29.1%"
+    },
+    "Portfolio Mix: Travel Gear Percentage": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    }
+  },
+  "extraction_notes": "Store counts and channel mix percentages are primarily sourced from investor presentations rather than call transcripts. Several metrics (e.g., portfolio mix travel gear %) were not explicitly disclosed in any quarter. Q2 FY26 data often referenced additions rather than total counts."
+}

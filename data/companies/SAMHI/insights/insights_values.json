@@ -1,0 +1,41 @@
+{
+  "quarters": [
+    "Q3 FY26",
+    "Q2 FY26",
+    "Q1 FY26",
+    "Q4 FY25"
+  ],
+  "metrics": {
+    "Number of Keys (Rooms)": {
+      "Q3 FY26": "4,900 rooms operational (also stated as 4,904 rooms in investor presentation)",
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Average Occupancy %": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "Average Room Rate (ARR) INR": {
+      "Q3 FY26": null,
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    },
+    "RevPAR INR": {
+      "Q3 FY26": "INR 5,643 (same-store RevPAR)",
+      "Q2 FY26": "INR 5,026 (same-store RevPAR)",
+      "Q1 FY26": "INR 4,760 (same-store RevPAR)",
+      "Q4 FY25": null
+    },
+    "Number of Operating Hotels": {
+      "Q3 FY26": "31 operating hotels",
+      "Q2 FY26": null,
+      "Q1 FY26": null,
+      "Q4 FY25": null
+    }
+  },
+  "extraction_notes": "RevPAR is consistently disclosed on a same-store basis across FY26 quarters. Portfolio-level average occupancy % and ARR are not explicitly stated for any quarter; only segment-wise occupancy/ARR figures are provided in Q3 FY26, which were not aggregated to an average. Number of operating hotels and rooms are explicitly disclosed only for Q3 FY26 (31 hotels, ~4,900 rooms). Other quarters do not provide definitive operating hotel or room counts."
+}

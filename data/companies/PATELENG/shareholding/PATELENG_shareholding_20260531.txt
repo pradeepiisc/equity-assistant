@@ -1,0 +1,61 @@
+# Shareholding Pattern — Patel Engineering Ltd (PATELENG)
+*Fetched: 31 May 2026 | Source: Screener.in*
+
+## Quarters Covered
+Jun 2023, Sep 2023, Dec 2023, Mar 2024, Jun 2024, Sep 2024, Dec 2024, Mar 2025, Jun 2025, Sep 2025, Dec 2025, Mar 2026
+
+## Full Shareholding Table
+
+| Category | Jun 2023 | Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Promoters+ | 39.42% | 39.42% | 39.42% | 39.42% | 36.11% | 36.11% | 36.11% | 36.11% | 36.11% | 36.11% | 31.48% | 31.48% |
+| FIIs+ | 2.38% | 2.36% | 2.83% | 3.37% | 3.68% | 3.09% | 4.74% | 5.01% | 2.71% | 2.53% | 2.52% | 2.86% |
+| DIIs+ | 9.25% | 6.25% | 5.59% | 4.48% | 6.22% | 4.45% | 4.51% | 4.70% | 4.91% | 4.75% | 5.81% | 6.17% |
+| Public+ | 44.15% | 47.18% | 47.37% | 47.93% | 49.59% | 51.96% | 50.23% | 49.80% | 51.88% | 52.21% | 56.43% | 55.74% |
+| Others+ | 4.79% | 4.79% | 4.79% | 4.79% | 4.39% | 4.39% | 4.39% | 4.39% | 4.39% | 4.39% | 3.74% | 3.74% |
+| No. of Shareholders | 1,37,056 | 2,00,941 | 2,18,582 | 2,59,605 | 3,40,851 | 4,32,445 | 4,40,768 | 4,46,112 | 4,47,535 | 4,41,763 | 4,57,741 | 4,62,930 |
+
+## Key Holdings Summary (Most Recent Quarter)
+
+*Quarter: Mar 2026*
+
+- **Promoters+**: 31.48%
+- **FIIs+**: 2.86%
+- **DIIs+**: 6.17%
+- **Public+**: 55.74%
+
+## Individual Holder Detail
+
+### FIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Afrin Dia | —% | —% | — |
+
+### DIIs (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Neomile Growth Fund - Series I | 1.41% | 1.78% | ⬆ |
+| Bank Of Baroda | 1.01% | 1.01% | → |
+| Jm Financial Mutual Fund - Jm Flexicap Fund | —% | —% | — |
+
+### Public Anchor Investors
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Kedia Securities Private Limited - 2 | 1.01% | 1.01% | → |
+| Anil Vishanji Dedhia | —% | —% | — |
+| Neomile Corporate Advisory Limited | 1.39% | —% | — |
+
+### Promoters (Individual)
+| Investor | Dec 2025 | Mar 2026 | Trend |
+|---|---|---|---|
+| Raahitya Constructions Private Limited | 24.17% | 24.17% | → |
+| Praham India LLP | 4.05% | 4.05% | → |
+| Janky Rupen Patel | 2.97% | 3.11% | ⬆ |
+| Alina Rupen Patel | 0.13% | 0.13% | → |
+| Ryan Rupen Patel | 0.01% | 0.02% | → |
+| Late Patel Rupen Pravin - 2 | 0.14% | —% | — |
+| Patel Chandrika Pravin | —% | —% | — |
+
+## Tracked Investor Alerts
+
+- → **Kedia Securities Private Limited - 2** — latest: 1.01  prev: 1.01  trend: STABLE
