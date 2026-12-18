@@ -24,7 +24,7 @@ pd.set_option("display.max_columns", 30)
 
 
 def universe() -> list[str]:
-    return json.loads((ROOT / "data" / "swing" / "universe50.json").read_text())
+    return json.loads((ROOT / "data" / "swing" / "universe100.json").read_text())
 
 
 def broad_universe(p) -> list[str]:

@@ -1,7 +1,7 @@
 """
 The evening swing plan — the live side of the back-tested rule in swing/engine.py (chosen in swing/research.py):
 
-  candidate : RSI(2) < 10 and close above its 200 DMA (main-board EQ, ₹3 cr+/day), stocks in data/swing/universe50.json
+  candidate : RSI(2) < 10 and close above its 200 DMA (main-board EQ, ₹3 cr+/day), stocks in data/swing/universe100.json
   buy       : the next session, a GTT with trigger = limit = close − 1×ATR(14), one slot's quantity (book ÷ slots)
   sell      : from the session after the buy, a limit sell at min(entry +4%, average of the last 4 closes), never
               below entry +0.5%; still unsold on day 5 → sell at market before the close
@@ -35,7 +35,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from swing import data, engine as E  # noqa: E402
+from swing import chart_target as CT, data, engine as E  # noqa: E402
 
 IST = ZoneInfo("Asia/Kolkata")
 LIVE = ROOT / "data" / "swing" / "live"
@@ -45,7 +45,8 @@ LAST_RUN = LIVE / "last_run.json"
 PAPER = LIVE / "paper.json"        # the rule followed exactly (paper_book) — read by tracker/review.py, not in plan.md
 MD = ROOT / "portfolio" / "swing" / "plan.md"
 HISTORY = ROOT / "portfolio" / "swing" / "history"
-UNIVERSE = ROOT / "data" / "swing" / "universe50.json"
+UNIVERSE = ROOT / "data" / "swing" / "universe100.json"
+TOP = 10                           # candidates shown (and recorded for evaluation), best RSI-2 first
 SETUP, EXIT = "dip_up200_rsi10_lim1.0", "5d tp4% trig>=0.5%"
 PUBLISHED_AFTER = (18, 0)          # NSE's bhavcopy is out by ~18:00–19:00 IST
 CMD = ".venv/bin/python -m swing.live"
@@ -267,6 +268,7 @@ def make_plan(book: dict, st: dict) -> dict:
     slots, equity, cash = book["slots"], float(res["equity_end"]), float(res["cash_next"])
     slot_value = equity / slots
 
+    P = CT.prep(ind)
     sells = []
     for p in res["open"]:
         j, entry = col[p["sym"]], float(p["entry"])
@@ -275,9 +277,10 @@ def make_plan(book: dict, st: dict) -> dict:
         lim = max(min(entry * (1 + ex.tp), trig), entry * (1 + ex.trig_floor))
         why = ("+4% target" if lim >= entry * (1 + ex.tp) - 1e-9 else
                "+0.5% floor" if lim <= entry * (1 + ex.trig_floor) + 1e-9 else "back above its 5 DMA")
-        sells.append({"sym": p["sym"], "qty": int(p["qty"]), "entry": round(entry, 2), "bought": p["buy"],
+        ct, level = CT.chart_limit(P, t, j, entry, up(lim))
+        sells.append({"chart_target": ct, "chart_level": level, "sym": p["sym"], "qty": int(p["qty"]), "entry": round(entry, 2), "bought": p["buy"],
                       "src": p["src"], "day": day_no, "limit": up(lim), "why": why, "close": round(float(C[t, j]), 2),
-                      "last_day": day_no >= ex.hold, "overdue": bool(p["held_on"]) or day_no > ex.hold})
+                      "last_day": day_no >= ex.hold, "overdue": day_no > ex.hold})
 
     held = {p["sym"] for p in res["open"]}
     s = S[SETUP]
@@ -287,6 +290,8 @@ def make_plan(book: dict, st: dict) -> dict:
     free = max(0, slots - len(res["open"]))
     buys, budget = [], cash
     for rank, x in enumerate(cands if free else []):
+        if len(buys) >= TOP:
+            break
         z = down(float(zone_t[x]))
         if book["execution"] == "orders":
             need = min(slot_value, budget)
@@ -300,6 +305,16 @@ def make_plan(book: dict, st: dict) -> dict:
         buys.append({"sym": x, "trigger": z, "qty": qty, "value": round(qty * z), "close": round(c, 2),
                      "rsi2": round(float(ind["rsi2"].iat[t, col[x]]), 1), "below": round(z / c - 1, 4),
                      "target": up(z * (1 + ex.tp)), "first": rank < free})
+
+    # the next in line, to fill the list up to TOP: NOT buys (no GTT, not in the ledger) — shown and saved so a later
+    # evaluation can see how far from the line the stocks that did well started
+    chosen = {b["sym"] for b in buys}
+    ok_t, sma200_t, rsi_t = ind["ok"].iloc[t], ind["sma200"].iloc[t], ind["rsi2"].iloc[t]
+    near = sorted((x for x in syms if x not in held and x not in chosen and bool(ok_t[x]) and not np.isnan(rsi_t[x])
+                   and C[t, col[x]] > sma200_t[x]), key=lambda x: rsi_t[x])[:max(0, TOP - len(buys))] if free else []
+    watch = [{"sym": x, "rsi2": round(float(rsi_t[x]), 1), "close": round(float(C[t, col[x]]), 2),
+              "above200": round(float(C[t, col[x]] / sma200_t[x] - 1), 3),
+              "would_buy": down(float(zone_t[x])) if not np.isnan(zone_t[x]) else None} for x in near]
 
     # yesterday's GTTs that the day's prices say would have triggered — NOT positions until you record the buy
     maybe = []
@@ -334,13 +349,26 @@ def make_plan(book: dict, st: dict) -> dict:
         {"sym": r["sym"], "buy": r["buy"].strftime("%d %b"), "sell": r["sell"].strftime("%d %b"),
          "pnl": round(float(r["pnl"])), "ret": round(float(r["ret"]), 4), "why": r["why"]}
         for r in tr.to_dict("records")]
+    # every fill since the book started, so earlier days stay on the page (not only the latest day)
+    earlier: dict[str, list[str]] = {}
+    for q in res["open"]:
+        if q["buy"] != last_s:
+            earlier.setdefault(q["buy"], []).append(f"Bought **{q['sym']}** {q['qty']} @ {float(q['entry']):.2f}")
+    for r in ([] if tr.empty else tr.to_dict("records")):
+        bd, sd = r["buy"].strftime("%Y-%m-%d"), r["sell"].strftime("%Y-%m-%d")
+        if bd != last_s:
+            earlier.setdefault(bd, []).append(f"Bought **{r['sym']}** {int(r['qty'])} @ {float(r['entry']):.2f}")
+        if sd != last_s:
+            earlier.setdefault(sd, []).append(f"Sold **{r['sym']}** {int(r['qty'])} @ {float(r['exit']):.2f} "
+                                              f"({r['why']}): {inr(float(r['pnl']))} ({float(r['ret']):+.1%})")
     eq = res["equity"]
     return {
+        "earlier": [{"day": d, "lines": earlier[d]} for d in sorted(earlier, reverse=True)],
         "plan_for": nxt, "data_day": last_s, "made_at": now().isoformat(timespec="minutes"),
         "book": {"capital": book["capital"], "slots": slots, "start": book["start"], "execution": book["execution"],
                  "equity": round(equity), "cash_next": round(cash), "free": free,
                  "max_dd": round(float((eq["equity"] / eq["equity"].cummax() - 1).min()), 4) if len(eq) else 0.0},
-        "sells": sells, "buys": buys, "delete_gtts": delete,
+        "sells": sells, "buys": buys, "watch": watch, "delete_gtts": delete,
         "maybe_filled": maybe, "confirm_fills": bool(book.get("confirm_fills", True)),
         "bought_today": [{**p, "entry": round(float(p["entry"]), 2), "cost": round(float(p["cost"]), 2)}
                          for p in res["open"] if p["buy"] == last_s],
@@ -378,16 +406,20 @@ def render(plan: dict) -> str:
          "",
          "A buy counts only once you record it (`bought`) — until then the book holds nothing and every slot is free.",
          ""]
-    L += ["## 1. Sell — place before 9:15 (CNC limit sell, good for the day)", ""]
+    L += ["## 1. Sell — limit orders at the target (place before the 9:15 open so they are live all session; "
+         "the price is the target, not the time)", ""]
     if plan["sells"]:
-        L += ["| Stock | Qty | Bought | Day | Limit sell | Why this level | If still unsold |",
-              "|---|---:|---|---|---:|---|---|"]
+        L += ["| Stock | Qty | Bought | Day | Limit sell (rule) | Why this level | Chart target (for comparison) "
+              "| If still unsold |", "|---|---:|---|---|---:|---|---|---|"]
         for x in plan["sells"]:
             tail = ("**overdue — sell at market**" if x["overdue"] else
                     "**sell at market by 3:20 pm**" if x["last_day"] else "keep; new level tomorrow")
             L.append(f"| {x['sym']} | {x['qty']} | {_d(x['bought'])} @ {x['entry']:g}"
                      f"{'' if x['src'] == 'real' else ' (plan)'} | {x['day']} of 5 | {x['limit']:g} "
-                     f"({x['limit'] / x['entry'] - 1:+.1%}) | {x['why']} | {tail} |")
+                     f"({x['limit'] / x['entry'] - 1:+.1%}) | {x['why']} | "
+                     + (f"{x['chart_target']:g} ({x['chart_target'] / x['entry'] - 1:+.1%}) — under its {x['chart_level']}"
+                        if x["chart_level"] != "rule" else "no level above — same as rule")
+                     + f" | {tail} |")
     else:
         L.append("Nothing to sell — no open positions.")
     L += ["", f"## 2. Buy — GTTs (trigger = limit price, quantity as shown)", ""]
@@ -406,6 +438,13 @@ def render(plan: dict) -> str:
         if b["execution"] == "gtt" and len(plan["buys"]) > b["free"]:
             L += ["", f"More candidates than free slots: once {b['free']} have filled, the cash is used and later "
                       "triggers are rejected — that's intended (it needs an account holding only this book)."]
+    if plan.get("watch"):
+        L += ["", f"**Next in line — NOT recommendations.** The rule buys only when RSI-2 is below 10; these have RSI-2 of "
+                  f"{min(w['rsi2'] for w in plan['watch']):g} or more, so they don't qualify and no GTT is placed. They are listed "
+                  f"only so the top {TOP} is complete for later evaluation.", "",
+              "| Stock | RSI-2 (needs < 10) | Close | Above 200 DMA | Would-be GTT if it qualified |", "|---|---:|---:|---:|---:|"]
+        L += [f"| {w['sym']} | {w['rsi2']:g} | {w['close']:g} | {w['above200']:+.1%} | "
+              f"{'–' if w['would_buy'] is None else format(w['would_buy'], 'g')} |" for w in plan["watch"]]
     if plan["delete_gtts"]:
         L += ["", "Delete these buy GTTs from the last plan: " + ", ".join(plan["delete_gtts"]) + "."]
     L += ["", f"## 3. What happened on {_d(plan['data_day'])} (from the day's prices)", ""]
@@ -422,6 +461,8 @@ def render(plan: dict) -> str:
                     f"({x['ret']:+.1%})" + ("" if x["src"] == "real" else
                     f" — if your sell didn't fill: `{CMD} holding {x['sym']}`"))
     L += news or ["- No fills."]
+    for e in plan.get("earlier", []):
+        L += ["", f"**{_d(e['day'])}**", ""] + [f"- {x}" for x in e["lines"]]
     c = plan["closed"]
     wins = sum(1 for x in c if x["ret"] > 0)
     L += ["", f"## 4. Book since {_d(b['start'])}", "",
@@ -444,8 +485,8 @@ def render(plan: dict) -> str:
           f"    {CMD} holding SYM     # a sale above that didn't happen",
           f"    {CMD} undo            # forget the last correction",
           "",
-          "Rule (back-tested Nov 2024–Nov 2026 on your 50: ₹1 lakh in 3 slots +38%, ₹5 lakh in 5 slots of ₹1 lakh "
-          "+24%; worst drawdown −7% / −6%; ~84% winners): RSI-2 < 10 and "
+          "Rule (back-tested Nov 2024–Nov 2026 on your 100: ₹1 lakh in 3 slots +66%, ₹5 lakh in 5 slots of ₹1 lakh "
+          "+40%; worst drawdown −10% / −6%; ~84% winners; on the first 50 alone +38% / +24%): RSI-2 < 10 and "
           "above the 200 DMA → buy 1 ATR below the close; sell at the lower of +4% and the 5-DMA level, never below "
           "+0.5%; day 5 → sell at market. Tick sizes: ₹0.01 below ₹250, ₹0.05 to ₹1,000, ₹0.10 to ₹5,000."]
     return "\n".join(L) + "\n"
@@ -512,6 +553,8 @@ def paper_book(book: dict, st: dict) -> dict:
             "trades": trades,
             "open": [{"sym": p["sym"], "buy": p["buy"], "qty": int(p["qty"]), "entry": round(float(p["entry"]), 2),
                       "cost": round(float(p["cost"]), 2)} for p in res["open"]],
+            "chart_vs_rule": CT.history_compare(ind, A, S[SETUP], ex, "2024-11-01", book["start"]),
+            "target_checks": CT.check_plans(PLANS, ind),
             "index_ret": base, "costs": "Zerodha delivery charges included; STCG not"}
 
 
