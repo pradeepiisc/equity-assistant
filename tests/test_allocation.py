@@ -23,13 +23,15 @@ P = {k: C[k] for k in al.SIGNAL_KEYS}
 def feat(close=110.0, hi=100.0, lo=50.0, vr=1.0, sessions=300, **kw):
     f = {"close": close, "sessions": sessions, "vol_ratio": vr, "cloc": 0.8, "sma50": 95.0, "sma200": 80.0,
          "hi60": hi, "hi120": hi, "hi250": hi, "lo60": lo, "lo120": lo, "lo250": lo, "hi_all": hi, "lo_all": lo}
+    f.setdefault("hi20", None)
+    f.setdefault("lo20", None)
     f.update(kw)
     return f
 
 
 def pos(held=True, weight=1.0, nav=1e7, sme=False, thesis="intact", **kw):
     p = {"held": held, "value": weight / 100 * nav, "weight": weight, "sme": sme, "thesis": thesis, "pending": False,
-         "sessions_since_add": None, "exit_value": None, "lot_inr": None}
+         "sessions_since_add": None, "exit_value": None, "lot_inr": None, "devs": {}, "eps_rev": None}
     p.update(kw)
     return p
 
@@ -48,10 +50,32 @@ class Rules(unittest.TestCase):
         r = al.rule(feat(), pos(weight=5.2), CTX, P, C)
         self.assertEqual(r["action"], "skip")
 
-    def test_blowoff_skipped(self):
+    def test_spike_half_step_or_news(self):
         r = al.rule(feat(vr=3.5), pos(), CTX, P, C)
-        self.assertEqual(r["action"], "skip")
-        self.assertIn("blow-off", r["reason"])
+        self.assertEqual((r["rule"], r["action"], r["inr"]), ("A3", "buy", 50000))          # no known development
+        dv = {"pos": ["2026-11-20 market share 6%"], "neg": [], "n_pos": 1, "n_neg": 0, "capital_90d": False}
+        r = al.rule(feat(vr=3.5), pos(devs=dv), CTX, P, C)
+        self.assertEqual((r["rule"], r["inr"]), ("A2", 100000))
+        self.assertIn("market share", r["reason"])
+
+    def test_outlook_blocks(self):
+        neg = {"pos": [], "neg": ["promoter sold ₹5 Cr"], "n_pos": 0, "n_neg": 1, "capital_90d": False}
+        self.assertIn("selling", al.rule(feat(), pos(devs=neg), CTX, P, C)["reason"])
+        self.assertEqual(al.rule(feat(), pos(eps_rev=-0.15), CTX, P, C)["action"], "skip")
+        self.assertEqual(al.rule(feat(), pos(eps_rev=-0.05), CTX, P, C)["action"], "buy")
+
+    def test_revision_led_add(self):
+        f = feat(close=95.0, hi=120.0, hi20=90.0, sma50=92.0)                            # under the 52-week high
+        r = al.rule(f, pos(eps_rev=0.32), CTX, P, C)
+        self.assertEqual((r["rule"], r["action"], r["inr"]), ("A4", "buy", 50000))
+        self.assertIsNone(al.rule(f, pos(eps_rev=0.05), CTX, P, C))
+        self.assertIsNone(al.rule(feat(close=95.0, hi=120.0, hi20=96.0, sma50=92.0), pos(eps_rev=0.32), CTX, P, C))
+
+    def test_fund_raise_trims_not_exits(self):
+        cap = {"pos": [], "neg": [], "n_pos": 0, "n_neg": 0, "capital_90d": True}
+        r = al.rule(feat(close=45.0, vr=0.8), pos(weight=2.0, thesis="broken", devs=cap), CTX, P, C)
+        self.assertEqual(r["rule"], "T1")
+        self.assertIn("raised", r["reason"])
 
     def test_broken_thesis_no_add(self):
         self.assertEqual(al.rule(feat(), pos(thesis="broken"), CTX, P, C)["action"], "skip")

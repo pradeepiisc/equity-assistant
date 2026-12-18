@@ -64,7 +64,8 @@ from .util import now_ist
 
 AGENT = "alloc"
 OUT_DIR = TRACKER_DIR / "alloc"
-SIGNAL_KEYS = ("bo_window", "bd_window", "bo_vol_max", "bd_vol_max", "step_pct", "cooldown", "reentry_frac")
+SIGNAL_KEYS = ("bo_window", "bd_window", "bo_vol_max", "bd_vol_max", "step_pct", "cooldown", "reentry_frac",
+               "spike_step_pct", "rev_step_pct", "rev_min")
 DEFAULTS = {
     "enabled": True,
     "mode": "shadow",
@@ -73,6 +74,9 @@ DEFAULTS = {
     # signal parameters — a checkpoint may change these in the paper book
     "bo_window": 250, "bd_window": 250, "bo_vol_max": 3.0, "bd_vol_max": 1.2, "step_pct": 1.0, "cooldown": 5,
     "reentry_frac": 1 / 3,
+    "spike_step_pct": 0.5,             # A3: a volume-spike breakout with no known development (the user's "insiders know")
+    "rev_step_pct": 0.5,               # A4: an add led by an estimate upgrade, price confirming
+    "rev_min": 0.10,                   # A4 / the block: next-FY EPS revised 10%+ between memos ~4 weeks apart
     # fixed
     "min_history": 60, "wait_vol": 2.0, "r2_window": 60, "r2_vol": 1.5, "reentry_days": 730,
     "cost": 0.003, "sme_lot_inr": 200000, "horizon": 20,
@@ -80,8 +84,9 @@ DEFAULTS = {
     "adopt_min_pp": 1.0,               # the back-test must gain this much over the live set …
     "adopt_beat_slack": 2.0,           # … without beating fewer books by more than this …
 }
-WINDOWS = (60, 120, 250)
-SIDE = {"A1": "add", "T1": "reduce", "X1": "exit", "W1": "hold", "R1": "buy", "R2": "buy"}
+WINDOWS = (20, 60, 120, 250)
+SIDE = {"A1": "add", "A2": "add", "A3": "add", "A4": "add", "T1": "reduce", "X1": "exit", "W1": "hold", "R1": "buy", "R2": "buy"}
+RULES = ("A1", "A2", "A3", "A4", "T1", "X1", "W1", "R1", "R2")
 
 DDL = [
     """CREATE TABLE IF NOT EXISTS alloc_daily (
@@ -124,6 +129,10 @@ def ensure(conn: sqlite3.Connection) -> None:
         return
     for q in DDL:
         conn.execute(q)
+    have = {r[1] for r in conn.execute("PRAGMA table_info(alloc_daily)")}
+    for col, typ in (("hi20", "REAL"), ("lo20", "REAL"), ("devs", "TEXT"), ("eps_rev", "REAL")):
+        if col not in have:
+            conn.execute(f"ALTER TABLE alloc_daily ADD COLUMN {col} {typ}")
     _READY.add(key)
 
 
@@ -212,37 +221,33 @@ def rule(f: dict, pos: dict, ctx: dict, p: dict, c: dict) -> dict | None:
         return None
     if pos["held"]:
         w = pos["weight"]
+        dv = pos.get("devs") or {}
+        rev = pos.get("eps_rev")
         if sig == "bo":
             why = f"close ₹{f['close']:,.2f} above its {label} ₹{level:,.2f}, {vtxt}"
-            if p.get("bo_vol_max") and vr is not None and vr >= float(p["bo_vol_max"]):
-                return {"rule": "A1", "action": "skip", "inr": 0, "reason": why + " — a blow-off, left to the zones"}
-            if broken:
-                return {"rule": "A1", "action": "skip", "inr": 0, "reason": why + " — thesis broken"}
-            ssa = pos.get("sessions_since_add")
-            if ssa is not None and ssa < int(p["cooldown"]):
-                return {"rule": "A1", "action": "skip", "inr": 0, "reason": why + f" — added {ssa} sessions ago"}
-            if pos["sme"]:
-                lot = pos.get("lot_inr") or c["sme_lot_inr"]
-                if w + lot / ctx["nav"] * 100 > c["sme_cap_pct"]:
-                    return {"rule": "A1", "action": "skip", "inr": 0,
-                            "reason": why + f" — SME at {w:.2f}%, a lot would pass the {c['sme_cap_pct']:g}% SME cap"}
-                if ctx["sme_pct"] + lot / ctx["nav"] * 100 > c["sme_total_pct"]:
-                    return {"rule": "A1", "action": "skip", "inr": 0,
-                            "reason": why + f" — SMEs are {ctx['sme_pct']:.1f}% of the book, limit {c['sme_total_pct']:g}%"}
-                return {"rule": "A1", "action": "buy", "inr": round(lot), "reason": why + " — one lot"}
-            room = (c["cap_pct"] - w) / 100 * ctx["nav"]
-            if room <= 0.0005 * ctx["nav"]:
-                return {"rule": "A1", "action": "skip", "inr": 0, "reason": why + f" — at {w:.2f}%, cap {c['cap_pct']:g}%"}
-            inr = min(room, float(p["step_pct"]) / 100 * ctx["nav"])
-            return {"rule": "A1", "action": "buy", "inr": round(inr),
-                    "reason": why + f" — {w:.2f}% → {w + inr / ctx['nav'] * 100:.2f}% of the book"}
+            spike = bool(p.get("bo_vol_max") and vr is not None and vr >= float(p["bo_vol_max"]))
+            if spike and dv.get("n_pos"):
+                return _add_call("A2", why + " on news: " + dv["pos"][0], float(p["step_pct"]), pos, ctx, p, c)
+            if spike:
+                return _add_call("A3", why + " with no known development — a half step (tested)", float(p["spike_step_pct"]),
+                                 pos, ctx, p, c)
+            return _add_call("A1", why + (f"; recent: {dv['pos'][0]}" if dv.get("n_pos") else ""), float(p["step_pct"]),
+                             pos, ctx, p, c)
+        hi20 = f.get("hi20")
+        if (rev is not None and rev >= float(p["rev_min"]) and hi20 is not None and f["close"] > hi20
+                and f.get("sma50") and f["close"] > f["sma50"]):
+            why = (f"next-FY EPS revised {rev:+.0%} between memos, close ₹{f['close']:,.2f} over its 20-session high "
+                   f"₹{hi20:,.2f} and its 50-day line")
+            return _add_call("A4", why, float(p["rev_step_pct"]), pos, ctx, p, c)
         if sig == "bd":
             why = f"close ₹{f['close']:,.2f} under its {label} ₹{level:,.2f}, {vtxt}, thesis {th}"
             if vr is not None and vr >= float(c["wait_vol"]):
                 return {"rule": "W1", "action": "hold", "inr": 0, "reason": why + " — a panic low, no sale on it"}
             if p.get("bd_vol_max") and (vr is None or vr >= float(p["bd_vol_max"])):
                 return None                                   # between quiet and panic: no call
-            if broken:
+            if broken and (pos.get("devs") or {}).get("capital_90d"):
+                why += " — but money was raised in the last 90 days (temporary, the user's rule): trim, not exit"
+            elif broken:
                 return {"rule": "X1", "action": "exit", "inr": round(pos["value"]), "reason": why + " — exit in full"}
             if w <= c["floor_pct"] + 1e-9:
                 return {"rule": "T1", "action": "skip", "inr": 0, "reason": why + f" — already {w:.2f}%"}
@@ -274,6 +279,36 @@ def rule(f: dict, pos: dict, ctx: dict, p: dict, c: dict) -> dict | None:
     inr = min(float(p["reentry_frac"]) * pos["exit_value"], c["cap_pct"] / 100 * ctx["nav"])
     return {"rule": r[0], "action": "buy", "inr": round(inr),
             "reason": r[1] + f" — back with a third of the old ₹{pos['exit_value']:,.0f}"}
+
+
+def _add_call(rl: str, why: str, step_pct: float, pos: dict, ctx: dict, p: dict, c: dict) -> dict:
+    """The checks every add passes (thesis, insider selling, an estimate cut, cooldown, SME limits, the cap) and its size."""
+    w = pos["weight"]
+    dv = pos.get("devs") or {}
+    rev = pos.get("eps_rev")
+    skip = lambda r: {"rule": rl, "action": "skip", "inr": 0, "reason": why + " — " + r}      # noqa: E731
+    if (pos.get("thesis") or "unknown") == "broken":
+        return skip("thesis broken")
+    if dv.get("n_neg"):
+        return skip("recent selling: " + dv["neg"][0])
+    if rev is not None and rev <= -float(p["rev_min"]):
+        return skip(f"next-FY EPS cut {rev:+.0%} between memos")
+    ssa = pos.get("sessions_since_add")
+    if ssa is not None and ssa < int(p["cooldown"]):
+        return skip(f"added {ssa} sessions ago")
+    if pos["sme"]:
+        lot = pos.get("lot_inr") or c["sme_lot_inr"]
+        if w + lot / ctx["nav"] * 100 > c["sme_cap_pct"]:
+            return skip(f"SME at {w:.2f}%, a lot would pass the {c['sme_cap_pct']:g}% SME cap")
+        if ctx["sme_pct"] + lot / ctx["nav"] * 100 > c["sme_total_pct"]:
+            return skip(f"SMEs are {ctx['sme_pct']:.1f}% of the book, limit {c['sme_total_pct']:g}%")
+        return {"rule": rl, "action": "buy", "inr": round(lot), "reason": why + " — one lot"}
+    room = (c["cap_pct"] - w) / 100 * ctx["nav"]
+    if room <= 0.0005 * ctx["nav"]:
+        return skip(f"at {w:.2f}%, cap {c['cap_pct']:g}%")
+    inr = min(room, step_pct / 100 * ctx["nav"])
+    return {"rule": rl, "action": "buy", "inr": round(inr),
+            "reason": why + f" — {w:.2f}% → {w + inr / ctx['nav'] * 100:.2f}% of the book"}
 
 
 # ── data ────────────────────────────────────────────────────────────────────
@@ -494,7 +529,8 @@ def _real_exit_value(conn, sid: str) -> float | None:
 
 
 def decide(conn, bars: Bars, D: str, c: dict, version: int, p: dict, at: str) -> list[dict]:
-    from . import ledger
+    from . import developments as _dev, ledger
+    _dev.ensure(conn)
     book = _book(conn, "agent")
     held = {s: b for s, b in book.items() if b["state"] == "held" and b["value"] > 0}
     nav = sum(b["value"] for b in held.values()) or 1.0
@@ -520,6 +556,9 @@ def decide(conn, bars: Bars, D: str, c: dict, version: int, p: dict, at: str) ->
         if sme[sid]:
             lot, _src = lot_size(conn, st, f["close"], c)
             pos["lot_inr"] = lot * f["close"] if lot else None
+        pos["devs"] = _dev.summary(conn, sid, D)
+        er = _dev.eps_revision(conn, sid, D)
+        pos["eps_rev"] = er["rev"] if er and er["memo_now"] >= (date.fromisoformat(D) - timedelta(days=28)).isoformat() else None
         r = rule(f, pos, ctx, p, c)
         sig = signal(f, p, c)[0]
         pid = None
@@ -527,6 +566,7 @@ def decide(conn, bars: Bars, D: str, c: dict, version: int, p: dict, at: str) ->
             side = SIDE[r["rule"]]
             ev = {"rule": r["rule"], "reason": r["reason"], "mode": c["mode"], "params_version": version,
                   "weight": round(pos["weight"], 3), "inr": r["inr"], "thesis": pos["thesis"], "sme": sme[sid],
+                  "devs": pos["devs"], "eps_rev": pos["eps_rev"],
                   "features": {k: (round(v, 3) if isinstance(v, float) else v) for k, v in f.items()}}
             if ledger.record(conn, sid=sid, agent=AGENT, side=side, d=D, ref_price=f["close"], setup=f"alloc_{r['rule']}",
                              held=is_held, horizon_days=int(c["horizon"]), evidence=ev):
@@ -546,6 +586,8 @@ def decide(conn, bars: Bars, D: str, c: dict, version: int, p: dict, at: str) ->
              _px1510(conn, sid, D), pos["thesis"], round(pos["weight"], 4), round(pos["value"], 2), sig,
              r["rule"] if r else None, r["action"] if r else None, r["inr"] if r else None, r["reason"] if r else None,
              pid, version))
+        conn.execute("UPDATE alloc_daily SET hi20=?, lo20=?, devs=?, eps_rev=? WHERE sid=? AND d=?",
+                     (f["hi20"], f["lo20"], json.dumps(pos["devs"], ensure_ascii=False), pos["eps_rev"], sid, D))
         if r:
             out.append({"sid": sid, "name": st["name"], **r, "weight": pos["weight"], "sme": sme[sid], "thesis": pos["thesis"]})
     return out
@@ -606,7 +648,7 @@ def write_day(conn, D: str, calls: list[dict], nav: dict, n: int, version: int, 
          "Orders fill at the next session's close. Nothing is placed for real.", ""]
     acts = [x for x in calls if x["action"] not in ("skip",)]
     skips = [x for x in calls if x["action"] == "skip"]
-    order = {"X1": 0, "T1": 1, "A1": 2, "R1": 3, "R2": 4, "W1": 5}
+    order = {"X1": 0, "T1": 1, "A2": 2, "A1": 3, "A4": 4, "A3": 5, "R1": 6, "R2": 7, "W1": 8}
     L += ["## Calls", ""] + ([f"- **{x['rule']} {x['action']}** {x['name']} ({x['sid']})"
                               + (f" {_inr(x['inr'])}" if x["inr"] else "") + f": {x['reason']}"
                               for x in sorted(acts, key=lambda x: (order.get(x['rule'], 9), x['sid']))] or ["- none"])
@@ -669,13 +711,14 @@ def replay(conn, p: dict, c: dict, days: list[str]) -> dict:
         sme_pct = sum(v for s, v in val.items() if today.get(s, {}).get("sme")) / nav * 100
         ctx = {"nav": nav, "sme_pct": sme_pct}
         for s, r in today.items():
-            f = {k: r[k] for k in ("close", "sessions", "vol_ratio", "cloc", "sma50", "sma200", "hi60", "hi120", "hi250",
-                                   "lo60", "lo120", "lo250", "hi_all", "lo_all")}
+            f = {k: r[k] for k in ("close", "sessions", "vol_ratio", "cloc", "sma50", "sma200", "hi20", "hi60", "hi120",
+                                   "hi250", "lo20", "lo60", "lo120", "lo250", "hi_all", "lo_all")}
             held = s in val and val[s] > 0
             pos = {"held": held, "value": val.get(s, 0.0), "weight": val.get(s, 0.0) / nav * 100, "sme": bool(r["sme"]),
                    "thesis": r["thesis"], "pending": s in pending,
                    "sessions_since_add": (i - last_add[s]) if s in last_add else None,
-                   "exit_value": exit_v.get(s), "lot_inr": None}
+                   "exit_value": exit_v.get(s), "lot_inr": None, "devs": json.loads(r["devs"]) if r["devs"] else {},
+                   "eps_rev": r["eps_rev"]}
             x = rule(f, pos, ctx, p, c)
             if x and x["action"] in ("buy", "trim", "exit"):
                 pending[s] = x
@@ -693,7 +736,8 @@ def candidates(p: dict) -> list[tuple[str, dict]]:
     """One change at a time from the live set."""
     out = []
     for k, vals in (("step_pct", (0.5, 2.0)), ("cooldown", (0, 20)), ("bo_window", (120,)), ("bd_window", (120,)),
-                    ("bo_vol_max", (2.0, 5.0)), ("bd_vol_max", (2.0, None))):
+                    ("bo_vol_max", (2.0, 5.0)), ("bd_vol_max", (2.0, None)), ("spike_step_pct", (0.0, 1.0)),
+                    ("rev_step_pct", (0.0, 1.0)), ("rev_min", (0.2,))):
         for v in vals:
             if p.get(k) != v:
                 out.append((f"{k}={v}", p | {k: v}))
@@ -769,7 +813,7 @@ def calls_summary(conn, days: list[str]) -> list[str]:
          "| rule | calls | scored at 5 | median vs market +5 | scored at 20 | median vs market +20 | right at 20 |",
          "|---|---:|---:|---:|---:|---:|---:|"]
     import statistics as stt
-    for rl in ("A1", "T1", "X1", "W1", "R1", "R2"):
+    for rl in RULES:
         ps = conn.execute("SELECT id, side FROM proposals WHERE agent=? AND setup=? AND d>=? AND d<=?",
                           (AGENT, f"alloc_{rl}", days[0], days[-1])).fetchall()
         o5 = [r[0] for r in conn.execute(

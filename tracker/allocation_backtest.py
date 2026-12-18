@@ -1,6 +1,7 @@
 """
 Back-test for the allocation agent (allocation.py): random 150-name small-cap books held from Jan 2025, buy-and-hold vs
-the agent's rules — add on a new 52-week high up to the cap, trim to the floor on a quiet 52-week low, exit (thesis proxy:
+the agent's rules — add on a new 52-week high up to the cap (half a step on a 3×+ volume spike: the panel has no
+news, so every spike counts as one with no known development), trim to the floor on a quiet 52-week low, exit (thesis proxy:
 under the 200-day line after a death cross), re-enter at a third of the old size on a later 52-week high.
 
 NSE main board (data/swing/panel.pkl, split / bonus adjusted), Nifty 100 + Midcap 150 left out, ₹20 lakh+ a day,
@@ -73,6 +74,7 @@ def sim(pn: Panel, idx: np.ndarray, p: dict) -> tuple[float, float, int]:
     bo_hi, bd_lo = pn.hi[int(p.get("bo_window", 250))], pn.lo[int(p.get("bd_window", 250))]
     bo_vmax, bd_vmax = p.get("bo_vol_max"), p.get("bd_vol_max")
     cool, refrac = int(p.get("cooldown", 5)), float(p.get("reentry_frac", 1 / 3))
+    spike_step = float(p.get("spike_step_pct", 0.0) or 0.0) / 100
     for t in range(t0, nd):
         k = t - t0
         if k > 0:
@@ -85,8 +87,7 @@ def sim(pn: Panel, idx: np.ndarray, p: dict) -> tuple[float, float, int]:
         ci, v = pn.c[s, idx], pn.vr[s, idx]
         with np.errstate(invalid="ignore"):
             bo = ci > bo_hi[s, idx]
-            if bo_vmax:
-                bo &= ~(v >= bo_vmax)
+            spike = bo & (v >= bo_vmax) if bo_vmax else np.zeros(n, bool)     # A3: no news in the panel, so every spike
             bd = ci < bd_lo[s, idx]
             if bd_vmax:
                 bd &= v < bd_vmax
@@ -103,9 +104,11 @@ def sim(pn: Panel, idx: np.ndarray, p: dict) -> tuple[float, float, int]:
             if t - last_add[j] < cool:
                 continue
             if exited[j]:
+                if spike[j]:
+                    continue                           # re-entry is never on a spike
                 buy = min(refrac * exit_val[j], cap * nav, cash)
             else:
-                buy = min(cap * nav - val[j], step * nav, cash)
+                buy = min(cap * nav - val[j], (spike_step if spike[j] else step) * nav, cash)
             if buy <= 0.0005 * nav:
                 continue
             val[j] += buy * (1 - COST)
@@ -142,7 +145,7 @@ def run() -> dict:
                 base | {"step_pct": 2.0}, base | {"step_pct": 0.5}, base | {"cooldown": 0}, base | {"cooldown": 20},
                 base | {"bo_window": 120}, base | {"bd_window": 120}, base | {"bo_vol_max": None},
                 base | {"bd_vol_max": None}, base | {"bd_vol_max": 2.0}, base | {"cap_pct": 2.0},
-                base | {"step_pct": 0.0}]
+                base | {"step_pct": 0.0}, base | {"spike_step_pct": 0.0}, base | {"spike_step_pct": 1.0}]
     pn = Panel()
     rows = grid(variants, pn)
     res = {"asof": date.today().isoformat(), "panel": f"{pn.index[pn.t0].date()} – {pn.index[-1].date()}",

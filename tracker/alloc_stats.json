@@ -24,14 +24,17 @@
     "step_pct": 1.0,
     "cooldown": 5,
     "reentry_frac": 0.3333333333333333,
+    "spike_step_pct": 0.5,
+    "rev_step_pct": 0.5,
+    "rev_min": 0.1,
     "cap_pct": 5.0,
     "floor_pct": 0.5
    },
-   "ret_med": 0.2,
-   "excess_med": 4.42,
-   "beat_pct": 81.3,
-   "dd_med": -25.13,
-   "trades_med": 124
+   "ret_med": -0.53,
+   "excess_med": 3.39,
+   "beat_pct": 72.0,
+   "dd_med": -26.31,
+   "trades_med": 153
   },
   {
    "params": {
@@ -42,14 +45,17 @@
     "step_pct": 2.0,
     "cooldown": 5,
     "reentry_frac": 0.3333333333333333,
+    "spike_step_pct": 0.5,
+    "rev_step_pct": 0.5,
+    "rev_min": 0.1,
     "cap_pct": 5.0,
     "floor_pct": 0.5
    },
-   "ret_med": 1.24,
-   "excess_med": 5.04,
-   "beat_pct": 80.7,
-   "dd_med": -25.48,
-   "trades_med": 105
+   "ret_med": 0.32,
+   "excess_med": 4.33,
+   "beat_pct": 72.7,
+   "dd_med": -25.94,
+   "trades_med": 135
   },
   {
    "params": {
@@ -60,14 +66,17 @@
     "step_pct": 0.5,
     "cooldown": 5,
     "reentry_frac": 0.3333333333333333,
+    "spike_step_pct": 0.5,
+    "rev_step_pct": 0.5,
+    "rev_min": 0.1,
     "cap_pct": 5.0,
     "floor_pct": 0.5
    },
-   "ret_med": -1.74,
-   "excess_med": 2.77,
-   "beat_pct": 72.0,
-   "dd_med": -23.89,
-   "trades_med": 158
+   "ret_med": -1.29,
+   "excess_med": 2.41,
+   "beat_pct": 69.3,
+   "dd_med": -26.42,
+   "trades_med": 173
   },
   {
    "params": {
@@ -78,14 +87,17 @@
     "step_pct": 1.0,
     "cooldown": 0,
     "reentry_frac": 0.3333333333333333,
+    "spike_step_pct": 0.5,
+    "rev_step_pct": 0.5,
+    "rev_min": 0.1,
     "cap_pct": 5.0,
     "floor_pct": 0.5
    },
-   "ret_med": 0.78,
-   "excess_med": 5.0,
-   "beat_pct": 79.3,
-   "dd_med": -25.56,
-   "trades_med": 126
+   "ret_med": 1.19,
+   "excess_med": 4.61,
+   "beat_pct": 74.7,
+   "dd_med": -25.74,
+   "trades_med": 153
   },
   {
    "params": {
@@ -96,14 +108,17 @@
     "step_pct": 1.0,
     "cooldown": 20,
     "reentry_frac": 0.3333333333333333,
+    "spike_step_pct": 0.5,
+    "rev_step_pct": 0.5,
+    "rev_min": 0.1,
     "cap_pct": 5.0,
     "floor_pct": 0.5
    },
-   "ret_med": -0.81,
-   "excess_med": 3.95,
-   "beat_pct": 74.7,
-   "dd_med": -24.75,
-   "trades_med": 124
+   "ret_med": -0.42,
+   "excess_med": 3.09,
+   "beat_pct": 73.3,
+   "dd_med": -25.79,
+   "trades_med": 153
   },
   {
    "params": {
@@ -114,14 +129,17 @@
     "step_pct": 1.0,
     "cooldown": 5,
     "reentry_frac": 0.3333333333333333,
+    "spike_step_pct": 0.5,
+    "rev_step_pct": 0.5,
+    "rev_min": 0.1,
     "cap_pct": 5.0,
     "floor_pct": 0.5
    },
-   "ret_med": -1.2,
-   "excess_med": 2.17,
-   "beat_pct": 68.0,
-   "dd_med": -26.28,
-   "trades_med": 132
+   "ret_med": -1.07,
+   "excess_med": 1.7,
+   "beat_pct": 68.7,
+   "dd_med": -26.09,
+   "trades_med": 158
   },
   {
    "params": {
@@ -132,14 +150,17 @@
     "step_pct": 1.0,
     "cooldown": 5,
     "reentry_frac": 0.3333333333333333,
+    "spike_step_pct": 0.5,
+    "rev_step_pct": 0.5,
+    "rev_min": 0.1,
     "cap_pct": 5.0,
     "floor_pct": 0.5
    },
-   "ret_med": -2.06,
-   "excess_med": 2.22,
-   "beat_pct": 68.7,
-   "dd_med": -21.05,
-   "trades_med": 220
+   "ret_med": -1.48,
+   "excess_med": 2.27,
+   "beat_pct": 66.0,
+   "dd_med": -23.58,
+   "trades_med": 284
   },
   {
    "params": {
@@ -150,6 +171,9 @@
     "step_pct": 1.0,
     "cooldown": 5,
     "reentry_frac": 0.3333333333333333,
+    "spike_step_pct": 0.5,
+    "rev_step_pct": 0.5,
+    "rev_min": 0.1,
     "cap_pct": 5.0,
     "floor_pct": 0.5
    },
@@ -168,14 +192,17 @@
     "step_pct": 1.0,
     "cooldown": 5,
     "reentry_frac": 0.3333333333333333,
+    "spike_step_pct": 0.5,
+    "rev_step_pct": 0.5,
+    "rev_min": 0.1,
     "cap_pct": 5.0,
     "floor_pct": 0.5
    },
-   "ret_med": -0.38,
-   "excess_med": 4.14,
-   "beat_pct": 70.0,
-   "dd_med": -21.25,
-   "trades_med": 195
+   "ret_med": -0.25,
+   "excess_med": 3.9,
+   "beat_pct": 69.3,
+   "dd_med": -23.77,
+   "trades_med": 243
   },
   {
    "params": {
@@ -186,14 +213,17 @@
     "step_pct": 1.0,
     "cooldown": 5,
     "reentry_frac": 0.3333333333333333,
+    "spike_step_pct": 0.5,
+    "rev_step_pct": 0.5,
+    "rev_min": 0.1,
     "cap_pct": 5.0,
     "floor_pct": 0.5
    },
-   "ret_med": 0.04,
-   "excess_med": 4.69,
-   "beat_pct": 70.7,
-   "dd_med": -22.51,
-   "trades_med": 175
+   "ret_med": 0.28,
+   "excess_med": 4.76,
+   "beat_pct": 72.0,
+   "dd_med": -25.01,
+   "trades_med": 216
   },
   {
    "params": {
@@ -204,14 +234,17 @@
     "step_pct": 1.0,
     "cooldown": 5,
     "reentry_frac": 0.3333333333333333,
+    "spike_step_pct": 0.5,
+    "rev_step_pct": 0.5,
+    "rev_min": 0.1,
     "cap_pct": 2.0,
     "floor_pct": 0.5
    },
-   "ret_med": -2.44,
-   "excess_med": 1.84,
-   "beat_pct": 68.7,
-   "dd_med": -23.78,
-   "trades_med": 124
+   "ret_med": -2.19,
+   "excess_med": 2.09,
+   "beat_pct": 70.7,
+   "dd_med": -25.74,
+   "trades_med": 165
   },
   {
    "params": {
@@ -222,14 +255,59 @@
     "step_pct": 0.0,
     "cooldown": 5,
     "reentry_frac": 0.3333333333333333,
+    "spike_step_pct": 0.5,
+    "rev_step_pct": 0.5,
+    "rev_min": 0.1,
     "cap_pct": 5.0,
     "floor_pct": 0.5
    },
-   "ret_med": -6.12,
-   "excess_med": -2.54,
-   "beat_pct": 14.7,
-   "dd_med": -22.06,
-   "trades_med": 81
+   "ret_med": -2.18,
+   "excess_med": 1.68,
+   "beat_pct": 62.7,
+   "dd_med": -26.74,
+   "trades_med": 170
+  },
+  {
+   "params": {
+    "bo_window": 250,
+    "bd_window": 250,
+    "bo_vol_max": 3.0,
+    "bd_vol_max": 1.2,
+    "step_pct": 1.0,
+    "cooldown": 5,
+    "reentry_frac": 0.3333333333333333,
+    "spike_step_pct": 0.0,
+    "rev_step_pct": 0.5,
+    "rev_min": 0.1,
+    "cap_pct": 5.0,
+    "floor_pct": 0.5
+   },
+   "ret_med": 0.2,
+   "excess_med": 4.42,
+   "beat_pct": 81.3,
+   "dd_med": -25.13,
+   "trades_med": 124
+  },
+  {
+   "params": {
+    "bo_window": 250,
+    "bd_window": 250,
+    "bo_vol_max": 3.0,
+    "bd_vol_max": 1.2,
+    "step_pct": 1.0,
+    "cooldown": 5,
+    "reentry_frac": 0.3333333333333333,
+    "spike_step_pct": 1.0,
+    "rev_step_pct": 0.5,
+    "rev_min": 0.1,
+    "cap_pct": 5.0,
+    "floor_pct": 0.5
+   },
+   "ret_med": -0.22,
+   "excess_med": 3.42,
+   "beat_pct": 71.3,
+   "dd_med": -25.82,
+   "trades_med": 129
   }
  ]
 }
