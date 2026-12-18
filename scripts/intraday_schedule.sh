@@ -13,7 +13,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 LABEL="com.equity-assistant.intraday"
 PLIST="$HOME/Library/LaunchAgents/$LABEL.plist"
 DOMAIN="gui/$(id -u)"
-PY="${TRACKER_PYTHON:-/Users/pradeep.bansal1/miniconda3/envs/equity-assistant/bin/python}"
+PY="${TRACKER_PYTHON:-$HOME/miniconda3/envs/equity-assistant/bin/python}"
 LOG="data/tracker/logs/intraday_reader.log"
 
 case "${1:-status}" in

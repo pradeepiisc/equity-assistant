@@ -11,7 +11,7 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 DOMAIN="gui/$(id -u)"
-PY="${TRACKER_PYTHON:-/Users/pradeep.bansal1/miniconda3/envs/equity-assistant/bin/python}"
+PY="${TRACKER_PYTHON:-$HOME/miniconda3/envs/equity-assistant/bin/python}"
 JOBS="com.equity-assistant.video-notes-evening:evening:21:00
 com.equity-assistant.video-notes-morning:morning:09:00"
 

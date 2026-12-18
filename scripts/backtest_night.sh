@@ -9,7 +9,7 @@ for i in $(seq 1 90); do                       # the 29 GB q8_0 pull, retried un
   sleep 120
 done
 
-cd /Users/pradeep.bansal1/Documents/learning/equity-assistant || exit 1
-PY=/Users/pradeep.bansal1/miniconda3/envs/equity-assistant/bin/python
+cd $HOME/Documents/learning/equity-assistant || exit 1
+PY=$HOME/miniconda3/envs/equity-assistant/bin/python
 $PY -m tracker backtest all --models qwen3.8:27b --arms s1,s1r,think,q8 --subset errors \
     >> data/tracker/evals/backtest-config.log 2>&1

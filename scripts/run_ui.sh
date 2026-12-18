@@ -5,7 +5,7 @@
 set -e
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$(dirname "$SCRIPT_DIR")"
-PYTHON="/Users/pradeep.bansal1/miniconda3/envs/equity-assistant/bin/python"
+PYTHON="$HOME/miniconda3/envs/equity-assistant/bin/python"
 PORT="${1:-7777}"
 
 cd "$ROOT"

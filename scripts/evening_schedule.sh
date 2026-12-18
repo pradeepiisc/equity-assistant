@@ -15,7 +15,7 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 DOMAIN="gui/$(id -u)"
-PY="${TRACKER_PYTHON:-/Users/pradeep.bansal1/miniconda3/envs/equity-assistant/bin/python}"
+PY="${TRACKER_PYTHON:-$HOME/miniconda3/envs/equity-assistant/bin/python}"
 # label:command:days:hh:mm:log  (days: weekdays | daily)
 JOBS="com.equity-assistant.llm-eval:eval-nightly:weekdays:17:00:llm_eval
 com.equity-assistant.priority:priority:daily:21:00:priority

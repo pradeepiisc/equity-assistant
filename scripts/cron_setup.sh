@@ -22,7 +22,7 @@
 
 set -e
 
-PROJECT_DIR="/Users/pradeep.bansal1/Documents/learning/equity-assistant"
+PROJECT_DIR="$HOME/Documents/learning/equity-assistant"
 DAILY_SCRIPT="$PROJECT_DIR/scripts/run_daily_cron.sh"
 SEASON_SCRIPT="$PROJECT_DIR/scripts/run_earnings_season.sh"
 LOG_DIR="$PROJECT_DIR/logs"

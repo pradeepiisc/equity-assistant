@@ -29,4 +29,4 @@ if [ -z "$1" ]; then
     exit 1
 fi
 
-/Users/pradeep.bansal1/miniconda3/envs/equity-assistant/bin/python -m skills.valuation_agent "$@"
+$HOME/miniconda3/envs/equity-assistant/bin/python -m skills.valuation_agent "$@"

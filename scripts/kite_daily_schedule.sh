@@ -15,7 +15,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 LABEL="com.equity-assistant.kite-daily"
 PLIST="$HOME/Library/LaunchAgents/$LABEL.plist"
 DOMAIN="gui/$(id -u)"
-PY="${TRACKER_PYTHON:-/Users/pradeep.bansal1/miniconda3/envs/equity-assistant/bin/python}"
+PY="${TRACKER_PYTHON:-$HOME/miniconda3/envs/equity-assistant/bin/python}"
 
 case "${1:-status}" in
   install)

@@ -16,4 +16,4 @@ if [ -z "$1" ]; then
     exit 1
 fi
 
-/Users/pradeep.bansal1/miniconda3/envs/equity-assistant/bin/python -m workflows.full_company_analysis "$@"
+$HOME/miniconda3/envs/equity-assistant/bin/python -m workflows.full_company_analysis "$@"

@@ -3,7 +3,7 @@
 # Keeps data/tracker/logs/tick.log under ~2 MB.
 set -uo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-PY="${TRACKER_PYTHON:-/Users/pradeep.bansal1/miniconda3/envs/equity-assistant/bin/python}"
+PY="${TRACKER_PYTHON:-$HOME/miniconda3/envs/equity-assistant/bin/python}"
 LOG_DIR="$ROOT/data/tracker/logs"
 LOG="$LOG_DIR/tick.log"
 mkdir -p "$LOG_DIR"

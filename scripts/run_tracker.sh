@@ -3,6 +3,6 @@
 # Usage: bash scripts/run_tracker.sh [port]
 set -e
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-PY="${TRACKER_PYTHON:-/Users/pradeep.bansal1/miniconda3/envs/equity-assistant/bin/python}"
+PY="${TRACKER_PYTHON:-$HOME/miniconda3/envs/equity-assistant/bin/python}"
 cd "$ROOT"
 exec "$PY" -m tracker serve ${1:+--port "$1"}

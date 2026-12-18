@@ -21,7 +21,7 @@
 set -e
 cd "$(dirname "$0")/.."
 
-PYTHON="/Users/pradeep.bansal1/miniconda3/envs/equity-assistant/bin/python"
+PYTHON="$HOME/miniconda3/envs/equity-assistant/bin/python"
 LOG_DIR="$(pwd)/logs"
 mkdir -p "$LOG_DIR"
 DATE=$(date +%Y-%m-%d)

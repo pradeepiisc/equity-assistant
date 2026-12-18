@@ -8,4 +8,4 @@
 set -e
 cd "$(dirname "$0")/.."
 
-/Users/pradeep.bansal1/miniconda3/envs/equity-assistant/bin/python -m workflows.watchlist_alerts "$@"
+$HOME/miniconda3/envs/equity-assistant/bin/python -m workflows.watchlist_alerts "$@"

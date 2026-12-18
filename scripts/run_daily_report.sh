@@ -9,4 +9,4 @@
 set -e
 cd "$(dirname "$0")/.."
 
-/Users/pradeep.bansal1/miniconda3/envs/equity-assistant/bin/python -m workflows.portfolio_daily_report "$@"
+$HOME/miniconda3/envs/equity-assistant/bin/python -m workflows.portfolio_daily_report "$@"
