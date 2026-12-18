@@ -43,3 +43,11 @@ data/swing/corp_actions/
 data/swing/panel.*
 data/swing/live/
 data/swing/logs/
+data/ff-notes/cookies.txt
+
+# Regenerated / bulky artefacts: keep local, copy between machines with scripts/migrate_data_from_old_mac.sh
+data/companies/**/*.pdf
+portfolio/*/charts/
+data/ff-notes/raw/
+tracker/tracker.db
+.claude/
