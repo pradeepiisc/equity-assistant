@@ -4,6 +4,11 @@ The whole system (tracker, swing book, daily Kite save, priority list, local mod
 from the working setup on 2026-11-29; the last full install check was 2026-11-04 on an M4 Pro with 48 GB. Architecture:
 [ARCHITECTURE.md](ARCHITECTURE.md). What each page shows: [README.md](README.md). Jobs: [../BACKGROUND_JOBS.md](../BACKGROUND_JOBS.md).
 
+**Automated:** `bash scripts/setup_new_mac.sh` does §2–§9 and §8 below end to end (Homebrew, Miniconda, packages, ollama, model, LaunchAgents) and
+stops at the steps only you can do (keys, data copy, Kite login). `scripts/migrate_data_from_old_mac.sh` does §7 over SSH.
+This runbook is the manual version of the same steps. The scripts use `$HOME/miniconda3/...`, so the path trap in §2 and §10 only bites if the
+environment is somewhere else (then set `TRACKER_PYTHON`).
+
 Commands run from the repo root (`~/Documents/learning/equity-assistant` on the current Mac; any path works, see §10).
 
 ## 1. Before you start
