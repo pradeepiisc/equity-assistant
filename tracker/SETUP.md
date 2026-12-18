@@ -5,7 +5,9 @@ from the working setup on 2026-11-29; the last full install check was 2026-11-04
 [ARCHITECTURE.md](ARCHITECTURE.md). What each page shows: [README.md](README.md). Jobs: [../BACKGROUND_JOBS.md](../BACKGROUND_JOBS.md).
 
 **Automated:** `bash scripts/setup_new_mac.sh` does §2–§9 and §8 below end to end (Homebrew, Miniconda, packages, ollama, model, LaunchAgents) and
-stops at the steps only you can do (keys, data copy, Kite login). `scripts/migrate_data_from_old_mac.sh` does §7 over SSH.
+stops at the steps only you can do (keys, data copy, Kite login). The data (database, reads, tradebooks, swing book) comes from the GitHub branch `data-snapshot`: `scripts/make_data_snapshot.sh` on the old
+Mac publishes it, `scripts/restore_data_snapshot.sh` on the new one unpacks it (no Mac-to-Mac copy). `scripts/migrate_data_from_old_mac.sh`
+(rsync over SSH) is an optional alternative to §7.
 This runbook is the manual version of the same steps. The scripts use `$HOME/miniconda3/...`, so the path trap in §2 and §10 only bites if the
 environment is somewhere else (then set `TRACKER_PYTHON`).
 
@@ -103,9 +105,12 @@ ollama list
 | Tag | Size | Used for | Needed on the new Mac? |
 |---|---|---|---|
 | `qwen3.8:27b` | 18 GB | `tracker.yaml` → `llm.local_model`: company profiles, policy matching, movers' reasons, and the local second read of filings (thinking mode, decided 2026-11-27) | **Yes** |
-| `qwen3.8:27b-q8_0` | 29 GB | the q8_0 arm of `tracker/backtest.py`; the 2026-11-27 back-test rejected q8_0 for the tracker | No — only to re-run that back-test (`scripts/backtest_night.sh`) |
-| `gemma4:26b-a4b` | 16 GB | second model of the 5–13 Nov comparison (`llm_eval.models`) | No — the comparison is finished |
-| `qwen2.5:7b-instruct` | 4.7 GB | not referenced in the code | No |
+| `qwen3.8:27b-q8_0` | 29 GB | the q8_0 arm of `tracker/backtest.py`; the 2026-11-27 back-test rejected q8_0 for the tracker | Optional for the tracker (only the back-test, `scripts/backtest_night.sh`); `setup_new_mac.sh` pulls it anyway for other work |
+| `gemma4:26b-a4b` | 16 GB | second model of the 5–13 Nov comparison (`llm_eval.models`) | Optional (comparison finished); pulled anyway |
+| `qwen2.5:7b-instruct` | 4.7 GB | not referenced in the code | Optional (unused here); pulled anyway for other work |
+
+`setup_new_mac.sh` pulls all four (`PULL_MODELS=core` pulls only qwen3.8:27b) and also downloads the Hugging Face faster-whisper models
+(tiny, base, small, large-v3-turbo) used for other work; nothing in this repo calls them.
 
 Shortcut: copy the model folder from the old Mac instead of downloading again (same ollama version or newer):
 `~/.ollama/models/` (its `blobs/` holds the weights, `manifests/` the names). Then confirm with `ollama list` that the

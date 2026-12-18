@@ -21,9 +21,11 @@
 #   7. Python packages from requirements.lock.txt into the conda env; a repo .venv (Python 3.11 + pandas 2.3.3 + yt-dlp)
 #      for the swing book and the YouTube-notes tool
 #   8. .env from .env.example (chmod 600)                                                 <- MANUAL: paste the keys (see §.env below)
-#   9. Ollama service with the same settings as the old Mac, and the local model qwen3.8:27b (18 GB download)
-#  10. Data: the database and data folders are NOT in git. Either run scripts/migrate_data_from_old_mac.sh
-#      (rsync from the old Mac) or start fresh.                                          <- MANUAL: your choice
+#   9. Ollama service with the same settings as the old Mac, and ALL the local models the old Mac had (qwen3.8:27b,
+#     qwen3.8:27b-q8_0, gemma4:26b-a4b, qwen2.5:7b-instruct: ~68 GB) plus the Hugging Face faster-whisper models (~2 GB)
+#  10. Data: the database etc. are on the GitHub branch `data-snapshot` (published from the old Mac by
+#      scripts/make_data_snapshot.sh); scripts/restore_data_snapshot.sh pulls it with a plain git clone. No Mac-to-Mac copy.
+#      (scripts/migrate_data_from_old_mac.sh, an rsync over SSH, is only an optional alternative.)
 #  11. First run (python -m tracker init) and the background jobs (LaunchAgents)
 #  12. Checks, and a list of what is still manual (Kite login, macOS permission prompts, gh login)
 #
@@ -31,8 +33,9 @@
 #   REPO_DIR=...       where to clone (default ~/Documents/learning/equity-assistant)
 #   BRANCH=...         branch to check out (default tracker-phase3-agentic)
 #   INSTALL_IDE=0      skip the Chrome / VS Code / Devin Desktop casks
-#   PULL_MODEL=0       skip the 18 GB model download (e.g. you will copy ~/.ollama from the old Mac instead)
-#   LOCAL_MODEL=...    model tag (default: the one in tracker.yaml / tracker/config.py = qwen3.8:27b)
+#   PULL_MODELS=all    which Ollama models to download: all (default, ~68 GB) | core (only qwen3.8:27b, 18 GB, what the tracker
+#                      needs day to day) | none
+#   HF_MODELS=0        skip the Hugging Face faster-whisper models (~2 GB; no code in this repo uses them yet)
 #   INSTALL_AGENTS=0   do not install the LaunchAgents (background jobs)
 #   FRESH_START=1      no old data to copy: create an empty database and go on without asking
 # ──────────────────────────────────────────────────────────────────────────────────────────────────
@@ -42,7 +45,8 @@ REPO_URL="https://github.com/pradeepiisc/equity-assistant.git"   # public; cloni
 BRANCH="${BRANCH:-tracker-phase3-agentic}"
 REPO_DIR="${REPO_DIR:-$HOME/Documents/learning/equity-assistant}"
 INSTALL_IDE="${INSTALL_IDE:-1}"
-PULL_MODEL="${PULL_MODEL:-1}"
+PULL_MODELS="${PULL_MODELS:-all}"
+HF_MODELS="${HF_MODELS:-1}"
 INSTALL_AGENTS="${INSTALL_AGENTS:-1}"
 FRESH_START="${FRESH_START:-0}"
 CONDA_ROOT="$HOME/miniconda3"            # the repo's scripts look here (scripts/*.sh use $HOME/miniconda3/envs/equity-assistant)
@@ -65,8 +69,8 @@ ARCH="$(uname -m)"; [ "$ARCH" = arm64 ] || warn "Intel Mac detected: the 27B loc
 RAM_GB=$(( $(sysctl -n hw.memsize) / 1073741824 ))
 FREE_GB=$(df -g "$HOME" | awk 'NR==2{print $4}')
 ok "RAM ${RAM_GB} GB, free disk ${FREE_GB} GB, arch $ARCH"
-[ "$RAM_GB" -ge 48 ] || warn "qwen3.8:27b needs ~28 GB while loaded (the old Mac has 48 GB). With less RAM use LOCAL_MODEL=gemma4:26b-a4b and set llm.local_model in tracker.yaml."
-[ "$FREE_GB" -ge 60 ] || warn "Under 60 GB free: model 18 GB + data about 11 GB (+ 8.5 GB of filing PDFs if you copy data/companies)."
+[ "$RAM_GB" -ge 48 ] || warn "qwen3.8:27b needs ~28 GB while loaded (the old Mac has 48 GB). With less RAM set llm.local_model: gemma4:26b-a4b in tracker.yaml (it is pulled with the other models)."
+[ "$FREE_GB" -ge 120 ] || warn "Under 120 GB free: all models ~70 GB + data ~1 GB + filing PDFs the tick re-downloads (8.5 GB). Use PULL_MODELS=core to need ~50 GB."
 curl -fsS -m 10 -o /dev/null https://github.com || die "No internet (cannot reach github.com)."
 # Keep the Mac awake until this script exits (downloads are long); -w ties caffeinate to this shell's PID.
 caffeinate -dimsu -w $$ &
@@ -96,8 +100,9 @@ ok "$(brew --version | head -1)"
 say "4/12 Brew packages"
 brew update
 # git: repo; gh: GitHub login for pushing; sqlite: consistent DB backups (.backup); tesseract: OCR of scanned
-# results PDFs (tracker/layout.py looks in /opt/homebrew/bin); ollama: local LLM; jq: handy for the checks below.
-for f in git gh sqlite tesseract ollama jq; do
+# results PDFs (tracker/layout.py looks in /opt/homebrew/bin); ollama: local LLM; jq: handy for the checks below;
+# zstd: unpacks the data snapshot.
+for f in git gh sqlite tesseract ollama jq zstd; do
   brew list --formula "$f" >/dev/null 2>&1 && ok "$f present" || brew install "$f"
 done
 if [ "$INSTALL_IDE" = 1 ]; then
@@ -209,15 +214,31 @@ EOF
 fi
 for _ in $(seq 1 30); do curl -fsS -m 2 http://127.0.0.1:11434/api/tags >/dev/null 2>&1 && break; sleep 2; done
 curl -fsS -m 2 http://127.0.0.1:11434/api/tags >/dev/null 2>&1 && ok "ollama is serving on :11434" || warn "ollama not answering yet; check $(brew --prefix)/var/log/ollama.log"
-LOCAL_MODEL="${LOCAL_MODEL:-$("$PY" -c 'import sys; sys.path.insert(0,"."); from tracker.config import DEFAULTS as d; print(d["llm"]["local_model"])' 2>/dev/null || echo qwen3.8:27b)}"
-if [ "$PULL_MODEL" = 1 ]; then
-  if ollama list 2>/dev/null | awk '{print $1}' | grep -qx "$LOCAL_MODEL"; then ok "$LOCAL_MODEL already pulled"
-  else
-    echo "    pulling $LOCAL_MODEL from the Ollama library (18 GB; resumes if interrupted) ..."
-    ollama pull "$LOCAL_MODEL" || MANUAL_TODO+=("ollama pull $LOCAL_MODEL   (the download failed; re-run it)")
+# Models of the old Mac (ollama list). qwen3.8:27b is the one tracker.yaml / tracker/config.py use; the others serve the
+# back-test (q8_0), the finished model comparison (gemma4) and other projects / experiments on this machine.
+CORE_MODELS="qwen3.8:27b"
+ALL_MODELS="qwen3.8:27b qwen3.8:27b-q8_0 gemma4:26b-a4b qwen2.5:7b-instruct"
+case "$PULL_MODELS" in all) MODELS="$ALL_MODELS";; core) MODELS="$CORE_MODELS";; *) MODELS="";; esac
+for m in $MODELS; do
+  if ollama list 2>/dev/null | awk '{print $1}' | grep -qx "$m"; then ok "$m already pulled"; else
+    echo "    pulling $m from the Ollama library (resumes if interrupted) ..."
+    ollama pull "$m" || MANUAL_TODO+=("ollama pull $m   (the download failed; re-run it)")
   fi
-else warn "PULL_MODEL=0: remember 'ollama pull $LOCAL_MODEL' or copy ~/.ollama/models from the old Mac"; fi
-# Not needed: qwen3.8:27b-q8_0 (29 GB, back-test only), gemma4:26b-a4b (comparison finished), qwen2.5:7b-instruct (unused).
+done
+[ -n "$MODELS" ] || warn "PULL_MODELS=none: remember to 'ollama pull qwen3.8:27b' before the evening jobs run"
+
+# Hugging Face models (public, downloaded by huggingface_hub into ~/.cache/huggingface): the faster-whisper speech models
+# the old Mac has (tiny, base, small, large-v3-turbo). No code in this repo calls them today; they are for other work
+# (e.g. transcribing videos that have no captions). Installs faster-whisper into the repo .venv only.
+if [ "$HF_MODELS" = 1 ]; then
+  .venv/bin/python -m pip install faster-whisper
+  .venv/bin/python - <<'PYEND' || MANUAL_TODO+=("Hugging Face model download failed; re-run: bash scripts/setup_new_mac.sh")
+from huggingface_hub import snapshot_download
+for repo in ("Systran/faster-whisper-tiny", "Systran/faster-whisper-base", "Systran/faster-whisper-small",
+             "mobiuslabsgmbh/faster-whisper-large-v3-turbo"):
+    print("    hf:", snapshot_download(repo))
+PYEND
+fi
 
 # ── 10. Data (not in git) ────────────────────────────────────────────────────────────────────────
 say "10/12 Database and data folders"
@@ -225,19 +246,12 @@ mkdir -p data/tracker data/companies data/swing
 if [ -f data/tracker/tracker.db ] && [ "$(stat -f%z data/tracker/tracker.db)" -gt 1000000 ]; then ok "data/tracker/tracker.db is present ($(du -h data/tracker/tracker.db | cut -f1))"
 elif [ "$FRESH_START" = 1 ]; then warn "FRESH_START=1: starting with an empty database (old reads, notes, scenario history are NOT carried over)"
 else
-  manual "The tracker database (257 MB), the paid LLM reads, filing PDFs (8.5 GB), swing book and tradebooks are NOT in git."
-  cat <<EOF
-    Option A (recommended): copy them from the old Mac over your network, now. On the OLD Mac enable
-      System Settings > General > Sharing > Remote Login. Then in another Terminal on THIS Mac:
-          bash $ROOT/scripts/migrate_data_from_old_mac.sh <old-mac-user>@<old-mac-hostname-or-ip>
-      (add --dry-run first to see what would be copied). An external drive works too: see tracker/SETUP.md §7.4.
-    Option B: start fresh (history, notes and paid reads are lost; the LLM budget is spent again as filings are re-read):
-          FRESH_START=1 bash $ROOT/scripts/setup_new_mac.sh
-EOF
-  if [ -t 0 ]; then pause; fi
-  if [ ! -f data/tracker/tracker.db ] || [ "$(stat -f%z data/tracker/tracker.db)" -lt 1000000 ]; then
-    warn "still no database: stopping here so an empty one is not created over your future copy. Re-run this script after copying (or with FRESH_START=1)."
-    printf '\nDone so far: tools, Python, repo, .env, Ollama. Re-run: bash %s/scripts/setup_new_mac.sh\n' "$ROOT"; exit 0
+  # The old Mac published its database, paid LLM reads, evals, intraday readings, tradebooks and swing book to the GitHub
+  # branch `data-snapshot` (scripts/make_data_snapshot.sh). Public repo: no login needed.
+  if bash scripts/restore_data_snapshot.sh; then ok "data snapshot restored"; else
+    warn "could not restore the snapshot (branch missing or deleted?)"
+    manual "Without the snapshot: (a) copy from the old Mac: bash scripts/migrate_data_from_old_mac.sh <user>@<host> (needs SSH between the Macs), (b) external drive: tracker/SETUP.md section 7.4, or (c) start fresh: FRESH_START=1 bash scripts/setup_new_mac.sh"
+    printf '\nStopping here so an empty database is not created. Re-run when the data is in place.\n'; exit 0
   fi
 fi
 
