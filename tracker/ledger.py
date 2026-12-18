@@ -15,6 +15,10 @@ outcomes   one row per (proposal, horizon 1 / 5 / 20 sessions): return from the 
     python -m tracker.ledger run          # read the swing plans, score what is due
     python -m tracker.ledger scorecard    # hit rate, mean return and vs-market per agent, setup and side
     python -m tracker.ledger list [N]     # the latest N proposals with their outcomes
+        both take --source live|backtest|all (default live)
+
+`source` is 'live' for everything the system called as it happened and 'backtest' for the replay of the back-tests
+(tracker/ledger_backfill.py); a replay never touches, and is never scored with, the live rows.
 
 Horizon h counts sessions after the call's day: +1 is the next close; for a swing call, sessions after the fill day.
 """
@@ -55,6 +59,7 @@ DDL = [
     "vs_universe_pct REAL, trade_ret_pct REAL, trade_why TEXT, PRIMARY KEY (proposal_id, horizon))",
     "CREATE INDEX IF NOT EXISTS ix_proposals_status ON proposals(status, d)",
 ]
+SOURCES = ("live", "backtest")
 _READY: set[str] = set()
 
 
@@ -65,6 +70,9 @@ def ensure(conn: sqlite3.Connection) -> None:
     for q in DDL:
         conn.execute(q)
     _versions.ensure_columns(conn, "proposals")       # rule / prompt version, code sha, model
+    if not any(r[1] == "source" for r in conn.execute("PRAGMA table_info(proposals)")):
+        conn.execute("ALTER TABLE proposals ADD COLUMN source TEXT DEFAULT 'live'")      # old rows read 'live'
+    conn.execute("CREATE INDEX IF NOT EXISTS ix_proposals_source ON proposals(source, status, d)")
     _READY.add(key)
 
 
@@ -73,16 +81,16 @@ def ensure(conn: sqlite3.Connection) -> None:
 def record(conn: sqlite3.Connection, *, sid: str, agent: str, side: str, d: str, ref_price: float | None,
            setup: str | None = None, held: bool = False, entry: float | None = None, target: float | None = None,
            stop: float | None = None, horizon_days: int | None = None, evidence: dict | None = None,
-           expected: dict | None = None, update: bool = False) -> bool:
+           expected: dict | None = None, update: bool = False, source: str = "live") -> bool:
     """Insert a proposal; an existing one for the same (stock, day, agent, side) is kept — the first call stands —
     unless `update` (a swing plan re-made the same evening, before anything is scored)."""
     ensure(conn)
     row = (now_ist().isoformat(timespec="seconds"), d, sid, agent, setup, side, int(held), ref_price, entry, target,
            stop, horizon_days, json.dumps(evidence, default=str) if evidence else None,
-           json.dumps(expected, default=str) if expected else None)
+           json.dumps(expected, default=str) if expected else None, source)
     cur = conn.execute(
         "INSERT OR IGNORE INTO proposals(created_at, d, sid, agent, setup, side, held, ref_price, entry, target, stop, "
-        "horizon_days, evidence, expected) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)", row)
+        "horizon_days, evidence, expected, source) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", row)
     if cur.rowcount:
         _versions.stamp(conn, "proposals", cur.lastrowid, agent, evidence)
     if cur.rowcount or not update:
@@ -152,7 +160,7 @@ def ingest_swing(conn: sqlite3.Connection) -> int:
                                   "data_day": plan["data_day"], "made_at": plan["made_at"]},
                         expected=SWING_EXPECTED)
     buys = _book_buys()
-    for p in conn.execute("SELECT id, d, evidence, acted FROM proposals WHERE agent='swing'").fetchall():
+    for p in conn.execute("SELECT id, d, evidence, acted FROM proposals WHERE agent='swing' AND source='live'").fetchall():
         sym = (json.loads(p["evidence"] or "{}")).get("sym")
         lo = date.fromisoformat(p["d"])
         got = next((buys[(sym, (lo + timedelta(days=k)).isoformat())] for k in range(0, 8)
@@ -274,10 +282,11 @@ def _score_one(conn, px: _Prices, p: sqlite3.Row, done: set[int]) -> int:
     return wrote
 
 
-def score(conn: sqlite3.Connection) -> int:
+def score(conn: sqlite3.Connection, px: _Prices | None = None, source: str = "live") -> int:
+    """Score the open proposals of one source. `px` is the bars provider (the tracker's prices by default)."""
     ensure(conn)
-    px, wrote = _Prices(conn), 0
-    for p in conn.execute("SELECT * FROM proposals WHERE status='open' ORDER BY d").fetchall():
+    px, wrote = px or _Prices(conn), 0
+    for p in conn.execute("SELECT * FROM proposals WHERE status='open' AND source=? ORDER BY d", (source,)).fetchall():
         done = {r[0] for r in conn.execute("SELECT horizon FROM outcomes WHERE proposal_id=?", (p["id"],))}
         wrote += _score_one(conn, px, p, done)
     return wrote
@@ -298,17 +307,29 @@ def run(conn: sqlite3.Connection, force: bool = False) -> dict:
 
 # ── reading it back ─────────────────────────────────────────────────────────
 
-def scorecard(conn: sqlite3.Connection) -> list[dict]:
+def _src(source: str) -> tuple[str, tuple]:
+    """A WHERE fragment on proposals.source ('all' = no filter)."""
+    if source == "all":
+        return "source IN ('live', 'backtest')", ()
+    if source not in SOURCES:
+        raise ValueError(f"source must be live, backtest or all, not {source!r}")
+    return "source = ?", (source,)
+
+
+def scorecard(conn: sqlite3.Connection, source: str = "live") -> list[dict]:
     ensure(conn)
+    cond, args = _src(source)
     rows = conn.execute(
         "SELECT p.agent, p.setup, p.side, p.acted, p.expected, o.horizon, o.filled, o.ret_pct, o.hit, o.vs_universe_pct, "
-        "o.trade_ret_pct FROM proposals p JOIN outcomes o ON o.proposal_id = p.id").fetchall()
+        f"o.trade_ret_pct FROM proposals p JOIN outcomes o ON o.proposal_id = p.id WHERE p.{cond}", args).fetchall()
     groups: dict[tuple, list] = {}
     for r in rows:
         groups.setdefault((r["agent"], r["setup"] if r["setup"] == SWING_SETUP else "all", r["side"], r["horizon"]), []).append(r)
     total = {(r["agent"], r["setup"] if r["setup"] == SWING_SETUP else "all", r["side"]): 0 for r in rows}
-    for r in conn.execute("SELECT agent, setup, side, COUNT(*) n FROM proposals WHERE status != 'withdrawn' GROUP BY 1,2,3"):
-        total[(r["agent"], r["setup"] if r["setup"] == SWING_SETUP else "all", r["side"])] = r["n"]
+    for r in conn.execute(f"SELECT agent, setup, side, COUNT(*) n FROM proposals WHERE status != 'withdrawn' AND {cond} "
+                          "GROUP BY 1,2,3", args):
+        k = (r["agent"], r["setup"] if r["setup"] == SWING_SETUP else "all", r["side"])
+        total[k] = total.get(k, 0) + r["n"]                 # zone calls come in several situations: add them up
     out = []
     for (agent, setup, side, h), rs in sorted(groups.items()):
         f = [r for r in rs if r["filled"]]
@@ -325,13 +346,15 @@ def scorecard(conn: sqlite3.Connection) -> list[dict]:
     return out
 
 
-def _print_scorecard(conn) -> None:
-    sc = scorecard(conn)
+def _print_scorecard(conn, source: str = "live") -> None:
+    sc = scorecard(conn, source)
     if not sc:
-        print("nothing scored yet — proposals are scored after their first session's prices are in")
-        n = conn.execute("SELECT agent, COUNT(*) FROM proposals GROUP BY 1").fetchall()
+        cond, args = _src(source)
+        print(f"nothing scored yet in source '{source}' — proposals are scored after their first session's prices are in")
+        n = conn.execute(f"SELECT agent, COUNT(*) FROM proposals WHERE {cond} GROUP BY 1", args).fetchall()
         print("proposals so far:", ", ".join(f"{a} {c}" for a, c in n) or "none")
         return
+    print(f"source: {source}")
     print(f"{'agent':6} {'side':7} {'+h':>3} {'prop':>5} {'scored':>6} {'filled':>6} {'hit':>5} {'ret%':>6} {'vs mkt%':>8} "
           f"{'plan exit%':>10} {'acted':>5}  expected")
     for r in sc:
@@ -341,8 +364,9 @@ def _print_scorecard(conn) -> None:
               f"{f(r['plan_exit_mean_pct'], 10)} {r['acted']:>5}  {r['expected'] if r['expected'] is not None else ''}")
 
 
-def _print_list(conn, n: int) -> None:
-    for p in conn.execute("SELECT * FROM proposals ORDER BY d DESC, id DESC LIMIT ?", (n,)).fetchall():
+def _print_list(conn, n: int, source: str = "live") -> None:
+    cond, args = _src(source)
+    for p in conn.execute(f"SELECT * FROM proposals WHERE {cond} ORDER BY d DESC, id DESC LIMIT ?", (*args, n)).fetchall():
         oc = conn.execute("SELECT horizon, filled, ret_pct, hit FROM outcomes WHERE proposal_id=? ORDER BY horizon",
                           (p["id"],)).fetchall()
         res = "  ".join(("+%d: %s" % (o["horizon"], "not filled" if not o["filled"] else
@@ -354,13 +378,18 @@ def _print_list(conn, n: int) -> None:
 def main(argv: list[str] | None = None) -> None:
     from .db import session
     a = list(sys.argv[1:] if argv is None else argv) or ["scorecard"]
+    source = "live"
+    if "--source" in a:
+        i = a.index("--source")
+        source = a[i + 1] if i + 1 < len(a) else sys.exit(__doc__)
+        del a[i:i + 2]
     with session() as conn:
         if a[0] == "run":
             print(run(conn, force=True))
         elif a[0] == "scorecard":
-            _print_scorecard(conn)
+            _print_scorecard(conn, source)
         elif a[0] == "list":
-            _print_list(conn, int(a[1]) if len(a) > 1 else 20)
+            _print_list(conn, int(a[1]) if len(a) > 1 else 20, source)
         else:
             sys.exit(__doc__)
 
