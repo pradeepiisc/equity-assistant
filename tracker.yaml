@@ -76,6 +76,7 @@ llm:
 #   per_tick: 5                       # reasons filled per tick (local model)
 
 screener_fallback:                    # BSE-only stocks, through the Chrome debug session only
+  enabled: false                      # paused by Devin on 2026-12-04 at user request (Chrome focus stealing); re-enable when done
   # enabled: true
   # daily_pages: 300                 # Screener page loads per day
   # per_tick: 2                       # companies per 3-minute tick
@@ -115,3 +116,7 @@ score:                                # Add / Hold / Trim / Exit / Watch — rul
 
 # dashboard:
 #   port: 7788
+
+llm_eval:                               # local-model jobs (movers / policy / profiles) — moved out of the
+  window: ["23:00", "23:59"]            # working evening at user request 2026-12-10; a 20:00 reminder
+                                        # notification (launchd com.equity-assistant.llm-reminder) announces it

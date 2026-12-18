@@ -71,14 +71,6 @@ stocks:
   sector: ''
   screener_url: https://www.screener.in/company/SARDAEN/
   watch_reason: ''
-- symbol: RAYMONDLSL
-  name: Raymond Lifestyle Limited
-  exchange: NSE
-  kite_symbol: RAYMONDLSL
-  bse_code: '544240'
-  sector: ''
-  screener_url: https://www.screener.in/company/RAYMONDLSL/
-  watch_reason: ''
 - symbol: IFBIND
   name: IFB Industries Limited
   exchange: NSE
