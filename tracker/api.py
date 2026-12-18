@@ -114,6 +114,28 @@ def summary():
         conn.close()
 
 
+@router.get("/market")
+def market():
+    from . import breadth
+    conn = _db()
+    try:
+        latest = technicals.latest_trading_day(conn)
+        return breadth.get(conn, latest.isoformat() if latest else None)
+    finally:
+        conn.close()
+
+
+@router.get("/breakouts")
+def breakouts_card():
+    from . import breakouts
+    conn = _db()
+    try:
+        latest = technicals.latest_trading_day(conn)
+        return breakouts.get(conn, latest.isoformat() if latest else None)
+    finally:
+        conn.close()
+
+
 @router.get("/stocks")
 def stocks(scope: str = Query("all")):
     conn = _db()

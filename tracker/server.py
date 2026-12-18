@@ -22,6 +22,7 @@ from .api_companies import router as companies_router
 from .api_zones import router as zones_router
 from .api_tomorrow import router as tomorrow_router
 from .api_sectors import router as sectors_router
+from .api_concall import router as concall_router
 from .config import WEB_DIR, load_settings
 from .scheduler import poller
 
@@ -43,6 +44,7 @@ app.include_router(companies_router, prefix="/api/t")
 app.include_router(zones_router, prefix="/api/t")
 app.include_router(tomorrow_router, prefix="/api/t")
 app.include_router(sectors_router, prefix="/api/t")
+app.include_router(concall_router, prefix="/api/t")
 app.mount("/static", StaticFiles(directory=WEB_DIR), name="static")
 
 

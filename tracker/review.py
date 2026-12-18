@@ -736,6 +736,7 @@ def swing_books(as_of: str, live_dir: Path | None = None) -> dict:
         add("paper_book_later", f"the paper book is from {paper['data_day']}, after this review's {as_of}: shown as of its own day")
     elif real and paper.get("data_day", "") < real["data_day"]:
         add("paper_book_stale", f"the paper book is from {paper['data_day']}, your book from {real['data_day']}")
+    out["chart"] = {"vs_rule": paper.get("chart_vs_rule"), "checks": paper.get("target_checks") or []}
     out["paper"] = {**_book_line(paper.get("trades") or [], len(paper.get("open") or []), paper["equity"], paper["capital"],
                                  paper.get("max_dd")),
                     "start": paper["start"], "data_day": paper["data_day"], "index_ret": paper.get("index_ret"),
@@ -773,6 +774,23 @@ def _books_md(sb: dict) -> list[str]:
         if p["closed"] < 20:
             L.append(f"n = {p['closed']} closed paper trades: too few to judge the rule (H8 waits for 20); these are facts, "
                      "not a verdict.")
+    ch = sb.get("chart") or {}
+    cv, chk = ch.get("vs_rule"), ch.get("checks") or []
+    if cv and cv["rule"].get("n"):
+        f = lambda x: f"{x['n']} trades · {x['win%']:g}% won · avg {x['avg%']:+.2f}% · {x['days']:g} days"   # noqa: E731
+        L += ["", "Chart-based sell target (swing/chart_target.py; shown beside the rule's limit, NOT what the plan uses), "
+                  f"exit of every signal since {cv['from']}, net of charges:",
+              f"- rule's limit: {f(cv['rule'])}", f"- chart target: {f(cv['chart'])}"]
+        ss = cv.get("since_start")
+        if ss and ss["rule"].get("n"):
+            L.append(f"- since the book began ({ss['from']}): rule {f(ss['rule'])}; chart {f(ss['chart'])}")
+    if chk:
+        L += ["", "What each plan suggested vs the session (did the day trade up to it):", "",
+              "| session | stock | rule limit | hit | chart target | hit | day's high |", "|---|---|---|---|---|---|---|"]
+        L += [f"| {c['plan_for']} | {c['sym']} | {c['rule']:g} | {'yes' if c['rule_hit'] else 'no'} | {c['chart']:g} | "
+              f"{'yes' if c['chart_hit'] else 'no'} | {c['high']:g} |" for c in chk[-20:]]
+        L.append(f"Chart target reached {sum(c['chart_hit'] for c in chk)} of {len(chk)} times, the rule's limit "
+                 f"{sum(c['rule_hit'] for c in chk)} of {len(chk)}.")
     if len(sb.get("weeks") or []) > 1:
         L += ["", "| week to | paper equity | your equity |", "|---|---|---|"]
         L += [f"| {w['week_to']} | {rs(w['paper'])} | {rs(w['real'])} |" for w in sb["weeks"]]

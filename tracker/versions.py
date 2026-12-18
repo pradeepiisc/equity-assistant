@@ -29,7 +29,7 @@ AGENTS: dict[str, dict] = {
                "config": "thesis", "model": True},
     "conviction": {"RULE_VERSION": "conviction-r1", "PROMPT_VERSION": None, "files": ("tracker/conviction.py",),
                    "config": "conviction", "model": False},
-    "alloc": {"RULE_VERSION": "alloc-r1", "PROMPT_VERSION": None, "files": ("tracker/allocation.py",),
+    "alloc": {"RULE_VERSION": "alloc-r2", "PROMPT_VERSION": None, "files": ("tracker/allocation.py", "tracker/developments.py"),
               "config": "allocation", "model": False},
     "manual": {"RULE_VERSION": "manual-r1", "PROMPT_VERSION": None, "files": ("tracker/conviction.py",),
                "config": None, "model": False},

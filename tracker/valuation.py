@@ -148,7 +148,7 @@ def context(conn: sqlite3.Connection, s, settings: dict) -> tuple[dict, str]:
             parts.append(f"P/E SCORECARD (the tracker's rule; P/E on {sc.get('fy')} EPS)\n"
                          f"- kind of business: {ty['label']} — band {ty['band'][0]} · {ty['band'][1]} · {ty['band'][2]} ({ty['source']})\n"
                          f"- base {sc['base']['pe']}× (scorecard {b['scorecard']}×): "
-                         + "; ".join(f"{x['why']} {x['pct']:+d}%" for x in b["premiums"]["base"]) + "\n"
+                         + "; ".join(f"{x['why']} {x['pct']:+d}%" for x in b["premiums"]) + "\n"
                          f"- bear {sc['bear']['pe']}× · bull {sc['bull']['pe']}× · today's trailing P/E {b.get('today')}× · "
                          f"{b.get('forward')}× on the tracker's {sc.get('fy')} EPS\n- rule: {b['rule']}")
     facts = conn.execute("SELECT section, metric, period, value, unit, text, quote FROM doc_facts WHERE sid=? AND verified >= 0.5 "
@@ -163,6 +163,13 @@ def context(conn: sqlite3.Connection, s, settings: dict) -> tuple[dict, str]:
         parts.append("GUIDANCE (latest per metric)\n" + "\n".join(
             f"- {k}: {g.get('period') or ''} {g.get('low')}–{g.get('high')} {g.get('unit') or ''} — “{(g.get('quote') or '')[:160]}”"
             for k, g in guid.items()))
+    try:                                   # promoter / investor moves, capital raised, operating updates (developments.py)
+        from . import developments as _dev
+        dev_block = _dev.for_valuation(conn, s["sid"])
+    except Exception:
+        dev_block = ""
+    if dev_block:
+        parts.append(dev_block)
     view = conn.execute("SELECT view FROM company_view WHERE sid=?", (s["sid"],)).fetchone()
     if view:
         v = json.loads(view["view"] or "{}")
@@ -232,21 +239,35 @@ def write_memo(conn: sqlite3.Connection, s, settings: dict) -> dict | None:
     fallback = settings.get("valuation", {}).get("fallback_client")
     # gpt-4.1 sometimes loops on this long JSON (one object's keys over and over until max_tokens): retry with a
     # frequency penalty, then hand it to the fallback model, which hasn't looped on it
+    # A reply without projections (it sometimes renames keys: "__projections__", "_valuation") is retried the same way
+    # — at most 2 retries, each under its own cache file; after that the replies are repaired (_fill_memo).
     attempts = [(client, 0, 0, 7000), (client, 0.4, 0.3, 7000)] + ([(fallback, 0, 0, 12000)] if fallback else [])
+    replies: list[tuple[str, dict]] = []
     for i, (name, temp, fp, max_tokens) in enumerate(attempts):
         try:
-            out = extract.llm_json(conn, {**settings, "llm": {**settings["llm"], "client": name}}, prompt,
+            got = extract.llm_json(conn, {**settings, "llm": {**settings["llm"], "client": name}}, prompt,
                                    purpose="valuation", sid=s["sid"], max_tokens=max_tokens,
-                                   cache_name=f"valuation_{s['sid']}_{key}" + ("" if name == client else f"_{name}"),
+                                   cache_name=f"valuation_{s['sid']}_{key}" + (f"_{name}" if name != client
+                                                                              else f"_r{i}" if i else ""),
                                    system="You are a senior equity research analyst. Output strict, complete JSON only; "
                                           "keep each list to at most 5 short items.",
                                    temperature=temp, frequency_penalty=fp)
-            client = name
-            break
         except json.JSONDecodeError:
-            if i == len(attempts) - 1:
+            if i == len(attempts) - 1 and not replies:
                 raise
+            continue
+        if isinstance(got, dict):
+            replies.append((name, got))
+            if got.get("projections"):
+                out, client = got, name
+                break
+    if out is None and replies:
+        client, out = replies[0][0], _fill_memo([r for _, r in replies])
+        if out.get("projections"):
+            print(f"valuation {s['sid']}: repaired after {len(replies)} replies without projections")
     if not isinstance(out, dict) or not out.get("projections"):
+        keys = ", ".join(list(replies[-1][1])[:8]) if replies else "no reply"
+        print(f"valuation {s['sid']}: no projections after {len(replies)} replies and repair (last keys: {keys})")
         return None
     m = re.search(r"- base ([\d.]+)× \(scorecard [\d.]+×\)", prompt)      # the base the memo was shown
     out["_pe_scorecard"] = float(m.group(1)) if m else None
@@ -254,6 +275,40 @@ def write_memo(conn: sqlite3.Connection, s, settings: dict) -> dict | None:
                  (s["sid"], now_ist().isoformat(timespec="seconds"), client, key,
                   json.dumps(out, ensure_ascii=False)))
     conn.execute("DELETE FROM kv WHERE k=?", (f"valuation_stale:{s['sid']}",))
+    return out
+
+
+MEMO_KEYS = ("one_line", "pipeline", "macro", "projections", "valuation", "risks")
+
+
+def _unmangle(v):
+    """Keys the model decorated with underscores ("__projections__", "_risks_") back to their names, at every level;
+    flattened "projections_periods" / "projections_years" go back under "projections"."""
+    if isinstance(v, list):
+        return [_unmangle(x) for x in v]
+    if not isinstance(v, dict):
+        return v
+    out: dict = {}
+    for k, x in v.items():
+        k2 = k.strip("_") if isinstance(k, str) else k
+        if k2 and (k2 not in out or out[k2] in (None, "", [], {})):
+            out[k2] = _unmangle(x)
+    for k in [k for k in out if isinstance(k, str) and k.startswith("projections_") and k[12:] in ("periods", "years", "assumptions")]:
+        proj = out.get("projections") if isinstance(out.get("projections"), dict) else {}
+        proj.setdefault(k[12:], out.pop(k))
+        out["projections"] = proj
+    return out
+
+
+def _fill_memo(replies: list[dict]) -> dict:
+    """One memo from replies that came back without projections: each repaired, the first as the base and every memo
+    section still empty filled from the next reply that has it."""
+    fixed = [_unmangle(r) for r in replies]
+    out = dict(fixed[0])
+    for k in MEMO_KEYS:
+        if out.get(k) in (None, "", [], {}):
+            out[k] = next((r[k] for r in fixed[1:] if r.get(k) not in (None, "", [], {})), out.get(k))
+    out["_repaired"] = True
     return out
 
 
@@ -313,6 +368,7 @@ def apply(memo: dict, est: dict, h: dict) -> dict:
     out["periods"] = [lay(p, by_p[p["label"]]) if p["label"] in by_p else p for p in est["periods"]]
     by_y = {str(m.get("fy")).upper().rstrip("E"): m for m in proj.get("years") or [] if isinstance(m, dict)}
     out["years"] = [lay(y, by_y[y["label"].rstrip("E")]) if y["label"].rstrip("E") in by_y else y for y in est["years"]]
+    reconcile_years(out, est, h)
     prev = {a["fy"]: a for a in h["annual"]}
     for i, y in enumerate(out["years"]):
         base = out["years"][i - 1] if i else prev.get(y["fy"] - 1)
@@ -327,6 +383,42 @@ def apply(memo: dict, est: dict, h: dict) -> dict:
                         + "; rule-based figures kept where the memo is silent, out of scale"
                         + (" or ahead of the order book's billing pace" if paced else ""))
     return out
+
+
+def reconcile_years(out: dict, est: dict, h: dict) -> None:
+    """A memo's year total must agree with the periods it is made of: when every period of the year is known (reported
+    or estimated), the year is their sum; a total below what the known periods already add up to is dropped for the rule's
+    year. (QLL, 2026-12-03: the memo's FY27 revenue ₹101 Cr against H1 ₹72 Cr reported + H2 ₹56 Cr = ₹128 Cr — shown as
+    −19% growth for a company growing 55%.)"""
+    per = h["per_year"]
+    sh = est.get("shares_cr")
+    acts = {(p["fy"], p["idx"]): p for p in h["periods"] if p.get("sales") is not None}
+    est_p = {(p["fy"], p["idx"]): p for p in out["periods"] if p.get("sales") is not None}
+    rule = {y["fy"]: y for y in est["years"]}
+    for i, y in enumerate(out["years"]):
+        if y.get("source") != "memo" or not y.get("sales"):
+            continue
+        cells = [est_p.get((y["fy"], k)) or acts.get((y["fy"], k)) for k in range(1, per + 1)]
+        known = [c for c in cells if c]
+        total = sum(c["sales"] for c in known)
+        if any(c.get("est") and c.get("source") != "memo" for c in known):
+            continue      # some of the year's periods are the rule's, not the memo's: the memo's total is its own view
+        if len(known) == per and abs(y["sales"] / total - 1) > 0.05:
+            old = y["sales"]
+            ebitda = sum(c["ebitda"] for c in known) if all(c.get("ebitda") is not None for c in known) else None
+            pat = sum(c["pat"] for c in known) if all(c.get("pat") is not None for c in known) else None
+            y.update(sales=round(total, 1), ebitda=round(ebitda, 1) if ebitda is not None else y.get("ebitda"),
+                     opm=round(ebitda / total * 100, 1) if ebitda is not None and total else y.get("opm"),
+                     pat=round(pat, 1) if pat is not None else y.get("pat"))
+            if y.get("pat") is not None and sh:
+                y["eps"] = round(y["pat"] / sh, 2)
+            out["notes"].append(f"{y['label']}: the memo's year total (₹{old:,.0f} Cr) did not match its own periods — "
+                                f"used their sum, ₹{total:,.0f} Cr")
+        elif known and len(known) < per and y["sales"] < total * 0.98 and rule.get(y["fy"]):
+            old = y["sales"]
+            out["years"][i] = rule[y["fy"]] | {"check": f"memo year ₹{old:,.0f} Cr is below its periods so far (₹{total:,.0f} Cr)"}
+            out["notes"].append(f"{y['label']}: the memo's year total (₹{old:,.0f} Cr) was below its periods already known "
+                                f"(₹{total:,.0f} Cr) — kept the rule's year")
 
 
 def _pct(a, b):
@@ -380,7 +472,11 @@ def stale(conn: sqlite3.Connection, sid: str, settings: dict) -> str | None:
                 return why
         except sqlite3.OperationalError:
             continue
-    return None
+    try:                                   # a material development: a week after the memo at most, 10 memos a day
+        from . import developments as _dev
+        return _dev.rewrite_due(conn, sid, at)
+    except Exception:
+        return None
 
 
 def refresh(conn: sqlite3.Connection, settings: dict, deadline=lambda: True, limit: int = 2, sids: list[str] | None = None) -> dict:

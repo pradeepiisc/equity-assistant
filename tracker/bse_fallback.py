@@ -199,6 +199,12 @@ def _page(conn: sqlite3.Connection, url: str, cfg: dict) -> str:
 
     _gap(conn, cfg)
     html = cdp_helper.fetch_page_html(url)
+    # Screener sometimes takes 10 s+ to render (2026-12-03: every BSE-only stock came back as an empty <body> after the
+    # default 3.5 s wait and was logged as "no page", so BPLPHARMA's June and September quarters were never read)
+    for wait in (15.0, 25.0):
+        if html and 'id="quarters"' not in html and 'id="shareholding"' not in html and len(html) < 20000 \
+                and not BLOCK_RX.search(html[:20000]):
+            html = cdp_helper.fetch_page_html(url, wait=wait) or html
     if not html:
         raise ChromeHiccup("Chrome returned nothing")
     if BLOCK_RX.search(html[:20000]) and 'id="quarters"' not in html:
@@ -332,6 +338,15 @@ def fetch_one(conn: sqlite3.Connection, s: sqlite3.Row, settings: dict) -> dict:
     url = _screener_url(s)
     html = _page(conn, url, cfg)
     requests = 1
+    if "/consolidated" not in url and "/standalone" not in url:
+        # Screener's default page is the standalone one; a company with subsidiaries has the group's figures at
+        # /consolidated/ (BPLPHARMA Sep 2026: sales ₹78.55 Cr standalone vs ₹136 Cr consolidated), as financial_fetcher does
+        try:
+            html = _page(conn, url.rstrip("/") + "/consolidated/", cfg)
+            url = url.rstrip("/") + "/consolidated/"
+            requests += 1
+        except NoPage:
+            pass                                   # no consolidated view: the default page is the company's only one
     folder = _ensure_folder(conn, s)
     soup = BeautifulSoup(html, "lxml")
     out: dict = {"sid": s["sid"]}

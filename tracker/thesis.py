@@ -337,6 +337,16 @@ def derive(conn: sqlite3.Connection, s, prev: dict | None, price: dict | None, c
         if cv and (cv["updated_at"] or "") > at and any(isinstance(t, dict) and str(t.get("status") or "").lower() in VIEW_DONE
                                                         for t in (view or {}).get("triggers") or []):
             repair.append("repair: a company-view trigger done")
+        try:                               # good developments count too (the user, 4 Dec 2026)
+            for kind, line in (("insider", "promoter / director buying since the break"),
+                               ("kpi", "an operating update since the break")):
+                d = conn.execute("SELECT text FROM developments WHERE sid=? AND kind=? AND material=1 AND direction>=? "
+                                 "AND known_at>? ORDER BY known_at DESC LIMIT 1",
+                                 (sid, kind, 1 if kind == "insider" else 0, at)).fetchone()
+                if d:
+                    repair.append(f"repair: {line} — {d[0][:100]}")
+        except sqlite3.OperationalError:
+            pass
 
     has_data = bool(lv) or bool(rvs and (rvs[0]["period_end"] or "") >= (today - timedelta(days=int(c["unknown_days"]))).isoformat())
     if not has_data:

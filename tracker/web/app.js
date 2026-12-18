@@ -5,6 +5,8 @@ import { api, post, useApi, fmt, Phase, Delta, Tile, EventList, Empty, toast, go
 import { StockPage } from './stock.js';
 import { StatusPage } from './status.js';
 import { IntradayPage, IntradayCard } from './intraday.js';
+import { MarketCard } from './market.js';
+import { BreakoutCard } from './breakouts.js';
 import { OrderBooksPage, OrdersPage } from './orders.js';
 import { PrioritiesPage } from './priorities.js';
 import { CompanyNotesPage } from './notes.js';
@@ -12,6 +14,7 @@ import { CompaniesPage } from './companies.js';
 import { ZonesPage } from './zones.js';
 import { TomorrowPage } from './tomorrow.js';
 import { SectorsPage } from './sectors.js';
+import { ConcallPage } from './concall.js';
 
 // ── router ───────────────────────────────────────────────────────────────
 function parseHash() {
@@ -36,8 +39,8 @@ const setParams = (page, params) => {
 };
 
 // ── shell ────────────────────────────────────────────────────────────────
-// Companies replaces Stocks, Priorities and the per-company notes list; Orders holds order books and orders.
-const NAV = [['today', 'Today'], ['tomorrow', 'Tomorrow'], ['zones', 'Zones'], ['sectors', 'Sectors'], ['companies', 'Companies'], ['orders', 'Orders'], ['events', 'Events'], ['deals', 'Deals'],
+// Companies replaces Stocks, Priorities and the per-company notes list; Concall is the guidance board; Orders holds order books and orders.
+const NAV = [['today', 'Today'], ['tomorrow', 'Tomorrow'], ['zones', 'Zones'], ['sectors', 'Sectors'], ['companies', 'Companies'], ['concall', 'Concall'], ['orders', 'Orders'], ['events', 'Events'], ['deals', 'Deals'],
              ['notes', 'Notes'], ['status', 'Status']];
 const NAV_OF = { stock: 'companies', stocks: 'companies', priorities: 'companies', orderbooks: 'orders' };
 
@@ -76,6 +79,7 @@ function App() {
   const page = {
     today: html`<${Today} summary=${summary} version=${v} />`,
     companies: html`<${CompaniesPage} params=${route.params} version=${v} />`,
+    concall: html`<${ConcallPage} params=${route.params} version=${v} />`,
     zones: html`<${ZonesPage} params=${route.params} version=${v} />`,
     tomorrow: html`<${TomorrowPage} params=${route.params} version=${v} />`,
     sectors: html`<${SectorsPage} arg=${route.arg} key=${route.arg || ''} params=${route.params} version=${v} />`,
@@ -179,6 +183,8 @@ function Today({ summary, version }) {
       </div>
       <div class="stack">
         <${IntradayCard} card=${s.intraday} />
+        <${BreakoutCard} version=${version} />
+        <${MarketCard} version=${version} />
         <div class="card"><h2>Trend phases <span class="muted">price vs DMA40 vs DMA100</span></h2>
           ${['portfolio', 'watchlist', 'notes'].filter(k => Object.keys(s.phases[k] || {}).length).map(k => html`
             <div style="margin-bottom:10px"><div class="small ink2" style="text-transform:capitalize;font-weight:600">${k}</div>

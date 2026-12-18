@@ -183,9 +183,16 @@ def factors_for(conn: sqlite3.Connection, nse_symbol: str | None) -> list[tuple[
     if not nse_symbol:
         return []
     ensure_schema(conn)
-    return [(r[0], r[1], r[2]) for r in conn.execute(
-        "SELECT ex_date, factor, purpose FROM corp_actions WHERE exch='NSE' AND code=? AND factor IS NOT NULL "
-        "ORDER BY ex_date", (nse_symbol,))]
+    out: list[tuple[str, float, str]] = []
+    for r in conn.execute(
+            "SELECT ex_date, factor, purpose FROM corp_actions WHERE exch='NSE' AND code=? AND factor IS NOT NULL "
+            "ORDER BY ex_date", (nse_symbol,)):
+        # one action filed twice (AJMERA's 1:5 split: ex 14 Jan from one NSE file, 15 Jan from another) counts once
+        if out and out[-1][2] == r[2] and out[-1][1] == r[1] and \
+                (date.fromisoformat(r[0]) - date.fromisoformat(out[-1][0])).days <= 7:
+            continue
+        out.append((r[0], r[1], r[2]))
+    return out
 
 
 def infer(prev_close: float, open_: float | None, close: float) -> float | None:
