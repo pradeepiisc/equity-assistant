@@ -15,7 +15,7 @@
 #   1. Pre-flight checks (Apple silicon, RAM, disk, internet) and keeps the Mac awake while it runs (caffeinate)
 #   2. Xcode Command Line Tools   (git, compilers)                                       <- MANUAL: click "Install" in the dialog
 #   3. Homebrew                   (official installer from github.com/Homebrew)           <- MANUAL: Mac login password once
-#   4. Brew packages: git gh sqlite tesseract ollama jq; casks: Google Chrome, VS Code, Devin Desktop (IDE)
+#   4. Brew packages: git gh sqlite tesseract ollama jq; casks: Google Chrome, VS Code, Devin Desktop (IDE), Claude app, Claude Code
 #   5. Miniconda (official repo.anaconda.com installer) -> ~/miniconda3, env "equity-assistant" = Python 3.11
 #   6. Clones the repo (public GitHub) to ~/Documents/learning/equity-assistant, branch tracker-phase3-agentic
 #   7. Python packages from requirements.lock.txt into the conda env; a repo .venv (Python 3.11 + pandas 2.3.3 + yt-dlp)
@@ -107,8 +107,9 @@ for f in git gh sqlite tesseract ollama jq zstd; do
 done
 if [ "$INSTALL_IDE" = 1 ]; then
   # google-chrome: Screener fallback for BSE-only stocks (tracker/bse_fallback.py launches it with a debug profile);
-  # visual-studio-code and devin-desktop: editors / the AI IDE you use to work on this repo.
-  for c in google-chrome visual-studio-code devin-desktop; do
+  # visual-studio-code and devin-desktop: editors / the AI IDE you use to work on this repo; claude: the Claude desktop app;
+  # claude-code: Claude Code CLI (data/ff-notes/CLAUDE_CODE_PROMPT.md runs the FF bulk job in it). Sign in to each by hand.
+  for c in google-chrome visual-studio-code devin-desktop claude claude-code; do
     if brew list --cask "$c" >/dev/null 2>&1 || { [ "$c" = google-chrome ] && [ -d "/Applications/Google Chrome.app" ]; }; then ok "$c present"
     else brew install --cask "$c" || warn "cask $c failed (IDE/browser is optional; install it by hand later)"; fi
   done
