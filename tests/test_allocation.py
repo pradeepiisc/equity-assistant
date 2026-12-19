@@ -2,7 +2,9 @@
 The allocation agent on a scratch database: each rule (add on a 52-week high, blow-off / cap / cooldown / SME skips,
 trim to the floor, exit on a broken thesis, the panic-low wait, re-entry at a third or one lot), the young-listing
 level, and two sessions end to end (order → fill at the next close → book, cash and edge), the once-a-day guard and
-the replay agreeing with the live run. No network, no model.
+the replay agreeing with the live run. Run 2: the exit of a broken name without support (X2) and the hold with it (H2),
+the trim of a reversing run (T2), adds near the high (A5), new names (E1) and the breadth gate, the company review's
+follow / reduce / skip (model stubbed) and the agent and rules books filling apart. No network, no model.
 
     python -m unittest tests.test_allocation -v
 """
@@ -130,6 +132,81 @@ class Rules(unittest.TestCase):
         self.assertIsNone(al.rule(f, pos(), CTX, P, C))
 
 
+NOSUP = {"promoter": None, "results": None, "any": False}
+SUP = {"promoter": "2026-12-01 Promoter X bought 1,00,000 shares", "results": None, "any": True}
+
+
+def v2(close=100.0, hi=200.0, **kw):
+    """Run-2 features: no breakout or breakdown (inside the 52-week range), a month's moves set by kw."""
+    base = dict(lo=40.0, r20=0.0, run=0.0, hi10=close, sma10=close, up20=0.05, sma50=close / 1.05, to20=50e5)
+    return feat(close=close, hi=hi, **{**base, **kw})
+
+
+class RulesRun2(unittest.TestCase):
+    def test_broken_without_support_exits_and_with_support_holds(self):
+        r = al.rule(v2(close=100, hi=200, up20=0.3), pos(support=NOSUP), CTX, P, C)
+        self.assertEqual((r["rule"], r["action"]), ("X2", "exit"))
+        self.assertIn("sell into the bounce", r["reason"])
+        r = al.rule(v2(close=100, hi=200), pos(support=SUP), CTX, P, C)
+        self.assertEqual((r["rule"], r["action"]), ("H2", "hold"))
+        self.assertIn("Promoter X", r["reason"])
+
+    def test_replays_without_support_keep_run2_off(self):
+        self.assertIsNone(al.rule(v2(close=100, hi=200), pos(), CTX, P, C))
+
+    def test_reversing_run_trims_a_third_running_one_is_left(self):
+        rev = dict(close=100, hi=130, run=0.40, hi10=120, sma10=110)
+        r = al.rule(v2(**rev), pos(support=NOSUP, weight=2.0), CTX, P, C)
+        self.assertEqual((r["rule"], r["action"], r["frac"]), ("T2", "trim", C["trim_frac"]))
+        self.assertAlmostEqual(r["inr"], 2e5 / 3, delta=1)
+        self.assertEqual(al.rule(v2(**rev), pos(support=SUP), CTX, P, C)["rule"], "H2")
+        running = dict(close=119, hi=125, run=0.40, hi10=120, sma10=110, r20=0.30)
+        self.assertIsNone(al.rule(v2(**running), pos(support=NOSUP), CTX, P, C))
+
+    def test_add_near_the_high_not_after_a_spike_unless_supported(self):
+        r = al.rule(v2(close=100, hi=105, r20=0.08), pos(support=NOSUP), CTX, P, C)
+        self.assertEqual((r["rule"], r["action"], r["inr"]), ("A5", "buy", 50000))
+        self.assertIsNone(al.rule(v2(close=100, hi=105, r20=0.30), pos(support=NOSUP), CTX, P, C))
+        self.assertEqual(al.rule(v2(close=100, hi=105, r20=0.30), pos(support=SUP), CTX, P, C)["rule"], "A5")
+
+    def test_new_name_and_the_breadth_gate(self):
+        new = dict(held=False, weight=0.0, candidate=True, support=NOSUP)
+        r = al.rule(v2(close=100, hi=105, r20=0.08), pos(**new), CTX, P, C)
+        self.assertEqual((r["rule"], r["action"], r["inr"]), ("E1", "buy", 100000))
+        r = al.rule(v2(close=100, hi=105, r20=0.08), pos(**new, regime=-1), CTX, P, C)
+        self.assertEqual((r["rule"], r["action"]), ("E1", "skip"))
+        self.assertIsNone(al.rule(v2(close=100, hi=105, r20=0.08, to20=1e5), pos(**new), CTX, P, C))
+
+    def test_caps(self):
+        rows = [{"r": {"rule": "X2", "action": "exit", "inr": 1, "reason": "x", "depth": d}} for d in (-0.4, -0.7, -0.5)]
+        al._caps(rows, C)
+        self.assertEqual([x["r"]["action"] for x in rows], ["skip", "exit", "exit"])
+
+
+class Review(unittest.TestCase):
+    def call(self, decision, r, held=True, sme=False):
+        from unittest import mock
+        conn = sqlite3.connect(":memory:")
+        conn.row_factory = sqlite3.Row
+        conn.executescript(db.SCHEMA)
+        al.ensure(conn)
+        st = {"sid": "AAA", "name": "AAA Ltd", "is_sme": int(sme)}
+        with mock.patch("tracker.extract.llm_json", return_value={"decision": decision, "confidence": 4, "reason": "because"}):
+            return al.review(conn, {"llm": {"client": "x"}}, C, st, v2(), pos(held=held, sme=sme, support=NOSUP), r,
+                             "2026-12-18", type("B", (), {"get": lambda self, s: None})())
+
+    def test_mapping(self):
+        ex = {"rule": "X2", "action": "exit", "inr": 300000, "reason": "deep"}
+        self.assertEqual(self.call("follow", ex)["action"], "exit")
+        x = self.call("reduce", ex)
+        self.assertEqual((x["action"], round(x["frac"], 3)), ("trim", 0.333))
+        self.assertEqual(self.call("skip", ex)["action"], "hold")
+        buy = {"rule": "A5", "action": "buy", "inr": 50000, "reason": "near the high"}
+        self.assertEqual(self.call("reduce", buy)["inr"], 25000)
+        self.assertEqual(self.call("skip", buy)["action"], "skip")
+        self.assertEqual(self.call("nonsense", buy)["review"]["decision"], "follow")
+
+
 def sessions(n: int, end: date) -> list[str]:
     out, d = [], end
     while len(out) < n:
@@ -202,6 +279,30 @@ class EndToEnd(unittest.TestCase):
         rp = al.replay(self.conn, P, C, al.counted(self.conn))
         self.assertEqual(rp["trades"], 2)
         self.assertTrue((al.OUT_DIR / f"day-{self.days[-1]}.md").exists())
+
+    def test_review_splits_the_books(self):
+        from unittest import mock
+        ans = lambda conn, settings, prompt, **kw: {"decision": "reduce" if "BBB" in prompt else "follow", "reason": "r"}  # noqa: E731
+        with mock.patch("tracker.extract.llm_json", side_effect=ans):
+            al.run(self.conn, {"llm": {"client": "x"}})
+        self.bar("AAA", self.days[-1], 121.0, 1000)
+        self.bar("BBB", self.days[-1], 80.0, 500)
+        self.bar("FIL", self.days[-1], 100.0, 1000)
+        al.run(self.conn, {})
+        b = {(r["book"], r["sid"]): r["value"] for r in self.conn.execute("SELECT book, sid, value FROM alloc_book")}
+        self.assertAlmostEqual(b[("agent", "BBB")], 80000 * 2 / 3, delta=1)        # the review: a third only
+        self.assertLess(b[("rules", "BBB")], 60000)                                # the rule: down to 0.5% of the book
+        self.assertAlmostEqual(b[("frozen", "BBB")], 80000, delta=1)
+        nav = {r["book"]: r for r in self.conn.execute("SELECT * FROM alloc_nav WHERE d=?", (self.days[-1],))}
+        self.assertEqual(set(nav), {"agent", "rules", "frozen"})
+
+    def test_feedback_and_milestone(self):
+        al.run(self.conn, {})
+        al.add_feedback(self.conn, "don't trim names with promoter buying")
+        out = al.milestone(self.conn, 1, {}, notify=False)
+        text = Path(out["report"]).read_text()
+        self.assertIn("promoter buying", text)
+        self.assertIn("Agent (rules + review) vs frozen", text)
 
 
 if __name__ == "__main__":
