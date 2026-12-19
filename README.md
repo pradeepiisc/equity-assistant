@@ -45,7 +45,7 @@ The repo is a code and configuration repo. It is not a data store.
 | Docs and prompts (`prompts/`, READMEs, `SETUP.md`) | `data/tracker/` other than small text (filings 1.7 GB, raw and text caches ~200 MB, backups 640 MB) |
 | Config templates: `tracker.yaml`, `config.yaml`, `.env.example`, `requirements.txt`, `requirements.lock.txt` | `data/companies/` (about 8 GB of PDFs, transcripts, extracts) |
 | Reference data that changes rarely: `sector_map.yaml`, `watchlist.yaml`, `notes/` | `data/swing/` live book, logs, `panel.pkl` (116 MB) and NSE caches (45 MB) |
-| | `.env` (secrets), `.venv/` (rebuild it), the ollama model store (`~/.ollama`, 18–29 GB per model) |
+| | `.env` (secrets), the conda env (recreate it, §2 of SETUP.md), the ollama model store (`~/.ollama`, 18–29 GB per model) |
 
 Rules that keep the code push clean:
 
@@ -86,8 +86,8 @@ Most of it runs without you (see [BACKGROUND_JOBS.md](BACKGROUND_JOBS.md)).
 `swing/` holds the swing book: a backtested RSI-2 bounce rule, the ₹ book replay (`engine.py`, `live.py`), NSE data
 fetchers (`fetch_history.py`, `fetch_corpactions.py`) and research helpers. The live state is `data/swing/live/`
 (`book.json`, `plans/`) and is not in git. Copying that folder keeps the book. An empty folder starts a new book.
-Run it with the same Python 3.11 environment as the tracker. `SWING_PYTHON` overrides the default `.venv/bin/python`,
-which is the wrong interpreter (see Repo hygiene).
+Run it with the same Python 3.11 conda environment as the tracker (`scripts/swing_schedule.sh` defaults to it;
+`SWING_PYTHON` overrides).
 
 ## Research workflows (per company)
 
@@ -114,7 +114,8 @@ Screener URL, BSE code, peers), then create its folder with `mkdir -p data/compa
 
 ## Repo hygiene
 
-- `.venv/` in this checkout is Python 3.9 (Command Line Tools). Do not use it for the tracker. Rebuild it on 3.11.
+- The conda env `equity-assistant` (Python 3.11) is the only interpreter the repo needs (tracker, swing, yt-dlp).
+  An old `.venv/` (Python 3.9, Command Line Tools) may still exist as a leftover — ignore it; do not create one.
 - `requirements.txt` lists the minimum versions. `requirements.lock.txt` is the exact set from the working 3.11
   environment (`pip freeze`, 2026-11-29). Install from the lock file on a new machine.
 - Loose files at the top level (`append_estimates.py`, `build_exit_estimates.py`, `extract_top5.py`,

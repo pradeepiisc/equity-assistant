@@ -33,7 +33,14 @@ FF_DIR = ROOT / "data" / "ff-notes"
 OTHER_DIR = ROOT / "data" / "video-notes"
 STATE = ROOT / "data" / "tracker" / "video_prompt.json"
 LOG = ROOT / "data" / "tracker" / "logs" / "video_notes.log"
-YTDLP = ROOT / ".venv" / "bin" / "yt-dlp"
+def _ytdlp() -> Path:
+    for p in (Path(sys.executable).parent / "yt-dlp", ROOT / ".venv" / "bin" / "yt-dlp"):
+        if p.exists():
+            return p
+    return Path(shutil.which("yt-dlp") or "yt-dlp")
+
+
+YTDLP = _ytdlp()
 COOKIES = FF_DIR / "cookies.txt"
 TRANSLATE_MODEL = "gemma4:26b-a4b"
 URL_RE = re.compile(r"https?://(?:www\.|m\.)?(?:youtube\.com/(?:watch\?v=|live/|shorts/)|youtu\.be/)([\w-]{11})[^\s,]*")

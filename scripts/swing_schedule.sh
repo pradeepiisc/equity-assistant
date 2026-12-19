@@ -20,7 +20,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 LABEL="com.equity-assistant.swing"
 PLIST="$HOME/Library/LaunchAgents/$LABEL.plist"
 DOMAIN="gui/$(id -u)"
-PY="${SWING_PYTHON:-$ROOT/.venv/bin/python}"     # the interpreter the back-test was verified with (pandas 2.3)
+PY="${SWING_PYTHON:-${TRACKER_PYTHON:-$HOME/miniconda3/envs/equity-assistant/bin/python}}"
 LOG="data/swing/logs/evening.log"
 CATCHUP_MIN="${SWING_CATCHUP_MIN:-20}"           # catch-up cadence outside the evening slots
 

@@ -36,7 +36,7 @@ What moves and how:
 | `data/tracker/tracker.db` and data folders | external drive | §7 says what each part keeps. Backups and lab folders can stay behind. |
 | `~/.ollama/models` (weights) | `ollama pull`, or copy the folder | §5 |
 | LaunchAgents | **reinstalled**, never copied | The plists hold absolute paths. |
-| Python environment | **recreated** (§2) | `.venv/` in the repo is Python 3.9; do not copy it. |
+| Python environment | **recreated** (§2) | The conda env is the only one needed (yt-dlp included). The old repo `.venv/` (Python 3.9) is a leftover — do not copy or recreate it. |
 
 ## 2. Python 3.11 — the one interpreter
 
@@ -44,7 +44,7 @@ What moves and how:
 conda create -n equity-assistant python=3.11 -y
 conda activate equity-assistant
 cd ~/Documents/learning/equity-assistant
-pip install -r requirements.lock.txt      # exact versions of the working environment (2026-11-29)
+pip install -r requirements.lock.txt yt-dlp   # exact versions of the working environment (2026-11-29) + yt-dlp
 python -c "import sys; print(sys.version)"   # must say 3.11.x
 ```
 
@@ -58,9 +58,10 @@ in each script before installing the agents. `TRACKER_PYTHON` does not help the 
 interpreter into their plist at install time, so `SWING_PYTHON=/path/to/python bash scripts/swing_schedule.sh install`
 works for them.
 
-Other interpreters on this Mac to avoid: `python3` on the PATH (3.13 in the base install) and `.venv/bin/python`
-(3.9, from Command Line Tools). The swing LaunchAgent on this Mac still points at `.venv/bin/python`; on the new Mac
-install it with `SWING_PYTHON` set to the 3.11 environment.
+Other interpreters on this Mac to avoid: `python3` on the PATH (3.13 in the base install) and any repo
+`.venv/bin/python` (the old one was 3.9, from Command Line Tools). Everything — tracker, swing plan
+(`scripts/swing_schedule.sh` defaults to the conda env), yt-dlp (`pip install yt-dlp` into the conda env,
+`tracker/videonotes.py` resolves it dynamically) — runs on the 3.11 conda environment.
 
 ## 3. Secrets (never committed, never synced)
 

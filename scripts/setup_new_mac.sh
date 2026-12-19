@@ -22,8 +22,7 @@
 #      and the other projects' repos from EXTRA_REPOS (atterns, studio)
 #   7. .env from .env.example (chmod 600)                                                 <- MANUAL: paste the keys (see notes in step 7)
 #      (all questions for you come first, steps 2, 3 and 7; everything after is long but unattended)
-#   8. Python packages from requirements.lock.txt into the conda env; a repo .venv (Python 3.11 + pandas 2.3.3 + yt-dlp)
-#      for the swing book and the YouTube-notes tool
+#   8. Python packages from requirements.lock.txt + yt-dlp into the conda env (the only Python the repo needs)
 #   9. Ollama service with the same settings as the old Mac, and ALL the local models the old Mac had (qwen3.8:27b,
 #      qwen3.8:27b-q8_0, gemma4:26b-a4b, qwen2.5:7b-instruct: ~68 GB) plus the Hugging Face faster-whisper models (~2 GB);
 #      then (9b) Atterns Studio's own ./setup.sh (its .venv, uses the models just pulled)
@@ -75,7 +74,7 @@ EXTRA_OLLAMA_MODELS=(       # ollama pull <tag>        e.g. llama3.1:8b
 EXTRA_HF_MODELS=(           # Hugging Face repo id, downloaded into ~/.cache/huggingface   e.g. BAAI/bge-small-en-v1.5
   # studio: none needed - its recommended Whisper profile (small + large-v3-turbo) is already downloaded above.
 )
-EXTRA_PIP=(                 # pip packages for the repo .venv (Python 3.11)   e.g. sentence-transformers
+EXTRA_PIP=(                 # extra pip packages for the conda env   e.g. sentence-transformers
   # studio: installs its own pinned requirements.txt into its own .venv (its ./setup.sh, run in the block near the end).
 )
 EXTRA_REPOS=(               # "git-url|destination-dir"  cloned if the directory is missing   e.g. "https://github.com/me/atterns.git|$HOME/Documents/learning/atterns"
@@ -224,14 +223,12 @@ say "8/12 Python packages"
 import fastapi, uvicorn, pandas, numpy, yaml, openai, kiteconnect, pdfplumber, matplotlib, yfinance, requests
 print("    ok  imports fine: pandas", pandas.__version__, "fastapi", fastapi.__version__)
 EOF
-# .venv: the swing book (scripts/swing_schedule.sh defaults to .venv/bin/python, verified with pandas 2.3) and the
-# YouTube-notes tool (tracker/videonotes.py runs .venv/bin/yt-dlp). Built from the 3.11 conda Python.
-if [ ! -x .venv/bin/python ]; then "$PY" -m venv .venv; fi
-.venv/bin/python -m pip install --upgrade pip
-.venv/bin/python -m pip install -r requirements.lock.txt "pandas==2.3.3" yt-dlp
-ok ".venv ready: $(.venv/bin/yt-dlp --version) (yt-dlp)"
+# Extras are installed with -c requirements.lock.txt so they can never change the pinned versions of the working env.
+# yt-dlp: the YouTube-notes tool (tracker/videonotes.py resolves it next to the interpreter, then on PATH).
+"$PY" -m pip install -c requirements.lock.txt yt-dlp
+ok "yt-dlp $("$PY" -c "import yt_dlp; print(yt_dlp.version.__version__)") in the conda env"
 
-for pkg in "${EXTRA_PIP[@]:-}"; do [ -n "$pkg" ] && .venv/bin/python -m pip install "$pkg"; done
+for pkg in "${EXTRA_PIP[@]:-}"; do [ -n "$pkg" ] && "$PY" -m pip install -c requirements.lock.txt "$pkg"; done
 
 # ── 9. Ollama + local model ──────────────────────────────────────────────────────────────────────
 say "9/12 Ollama (local model)"
@@ -276,10 +273,10 @@ done
 
 # Hugging Face models (public, downloaded by huggingface_hub into ~/.cache/huggingface): the faster-whisper speech models
 # the old Mac has (tiny, base, small, large-v3-turbo). No code in this repo calls them today; they are for other work
-# (e.g. transcribing videos that have no captions). Installs faster-whisper into the repo .venv only.
+# (e.g. transcribing videos that have no captions). Installs faster-whisper into the conda env.
 if [ "$HF_MODELS" = 1 ]; then
-  .venv/bin/python -m pip install faster-whisper
-  .venv/bin/python - <<'PYEND' || MANUAL_TODO+=("Hugging Face model download failed; re-run: bash scripts/setup_new_mac.sh")
+  "$PY" -m pip install -c requirements.lock.txt faster-whisper
+  "$PY" - <<'PYEND' || MANUAL_TODO+=("Hugging Face model download failed; re-run: bash scripts/setup_new_mac.sh")
 from huggingface_hub import snapshot_download
 for repo in ("Systran/faster-whisper-tiny", "Systran/faster-whisper-base", "Systran/faster-whisper-small",
              "mobiuslabsgmbh/faster-whisper-large-v3-turbo"):
@@ -289,7 +286,7 @@ fi
 
 for m in "${EXTRA_OLLAMA_MODELS[@]:-}"; do [ -n "$m" ] && { ollama pull "$m" || MANUAL_TODO+=("ollama pull $m"); }; done
 for m in "${EXTRA_HF_MODELS[@]:-}"; do
-  [ -n "$m" ] && { .venv/bin/python -m pip install -q huggingface_hub && .venv/bin/python -c "from huggingface_hub import snapshot_download as d; print('    hf:', d('$m'))" || MANUAL_TODO+=("Hugging Face model $m failed to download"); }
+  [ -n "$m" ] && { "$PY" -m pip install -q -c requirements.lock.txt huggingface_hub && "$PY" -c "from huggingface_hub import snapshot_download as d; print('    hf:', d('$m'))" || MANUAL_TODO+=("Hugging Face model $m failed to download"); }
 done
 
 # ── 9b. Atterns Studio (other project; needs its own venv, so it gets its own step; after Ollama/HF so its models exist) ───────────────────
@@ -339,7 +336,7 @@ if [ "$INSTALL_AGENTS" = 1 ]; then
   # They hold absolute paths, so they are installed here and never copied from the old Mac.
   bash scripts/tracker_schedule.sh install            # the 60-second tick: feeds, prices, signals, alerts
   bash scripts/kite_daily_schedule.sh install         # Kite holdings save, weekdays 16:00-21:00
-  bash scripts/swing_schedule.sh install              # evening swing plan (uses .venv/bin/python)
+  bash scripts/swing_schedule.sh install              # evening swing plan (uses the conda env python)
   bash scripts/intraday_schedule.sh install           # intraday paper test reader, weekdays 09:10
   bash scripts/video_notes_schedule.sh install        # "paste a YouTube link" pop-ups 21:00 / 09:00
   bash scripts/evening_schedule.sh install            # installs priority (keep) + two finished comparison jobs (removed next)
