@@ -91,24 +91,28 @@ export function CompaniesPage({ params, version }) {
   const [q, setQ] = useState(params.q || '');
   const [sort, setSort] = useState(SORTS.some(([k]) => k === params.sort) ? params.sort : (params.action ? 'score' : (params.scope || 'portfolio') === 'portfolio' ? 'score' : 'default'));
   const [group, setGroup] = useState(params.group || '');
+  const [acct, setAcct] = useState(params.acct || '');
   const [actions, setActions] = useState(params.action ? params.action.split(',') : []);
   const [phase, setPhase] = useState(params.phase || '');
   const [open, setOpen] = useState(params.open || null);
   const { data, loading, error } = useApi(`/companies?scope=${scope}`, [scope, version]);
   useEffect(() => {
-    const p = new URLSearchParams(Object.entries({ scope, q, sort: sort === 'default' ? '' : sort, group, open,
+    const p = new URLSearchParams(Object.entries({ scope, q, sort: sort === 'default' ? '' : sort, group, acct, open,
       action: actions.join(','), phase }).filter(([, v]) => v)).toString();
     history.replaceState(null, '', `#/companies${p ? '?' + p : ''}`);
-  }, [scope, q, sort, group, open, actions, phase]);
+  }, [scope, q, sort, group, acct, open, actions, phase]);
   const actionCounts = useMemo(() => {
     const c = {};
     (data ? data.rows : []).forEach(r => { if (r.action) c[r.action] = (c[r.action] || 0) + 1; });
     return c;
   }, [data]);
   const groups = useMemo(() => [...new Set((data ? data.rows : []).map(r => r.group).filter(Boolean))], [data]);
+  const accts = useMemo(() => [...new Set((data ? data.rows : [])
+    .flatMap(r => ((r.holding && r.holding.accounts) || '').split(',').filter(Boolean)))].sort(), [data]);
   const rows = useMemo(() => {
     let r = data ? data.rows : [];
     if (group) r = r.filter(x => x.group === group);
+    if (acct) r = r.filter(x => x.holding && ((x.holding.accounts || '').split(',').includes(acct)));
     if (actions.length) r = r.filter(x => actions.includes(x.action));
     if (phase) r = r.filter(x => (x.phase || 'No data') === phase);
     if (q) { const s = q.toLowerCase(); r = r.filter(x => `${x.sid} ${x.name} ${x.sector || ''} ${x.one_line || ''}`.toLowerCase().includes(s)); }
@@ -124,7 +128,7 @@ export function CompaniesPage({ params, version }) {
       if (y == null) return -1;
       return (typeof x === 'string' ? x.localeCompare(y) : x - y) * dir;
     });
-  }, [data, q, sort, group, actions, phase]);
+  }, [data, q, sort, group, acct, actions, phase]);
   return html`
     <div class="page-head"><h1>Companies</h1><span class="muted">results and estimates, order book, bear / base / bull — click a row for the quarter-by-quarter model</span></div>
     <div class="filters">
@@ -133,6 +137,8 @@ export function CompaniesPage({ params, version }) {
       <label class="small row">Sort <select class="input" value=${sort} onChange=${e => setSort(e.target.value)}>
         ${SORTS.map(([k, l]) => html`<option value=${k}>${l}</option>`)}</select></label>
       ${groups.length ? html`<div class="row small">${['', ...groups].map(g => html`<button class=${'chip' + (group === g ? ' on' : '')} onClick=${() => setGroup(g)}>${g || 'All groups'}</button>`)}</div>` : null}
+      ${accts.length > 1 ? html`<div class="row small" aria-label="account">${['', ...accts].map(a => html`
+        <button class=${'chip' + (acct === a ? ' on' : '')} onClick=${() => setAcct(a)} title=${a ? `only companies held in ${a}` : 'all accounts'}>${a || 'All accounts'}</button>`)}</div>` : null}
       ${Object.keys(actionCounts).length ? html`<div class="row small" aria-label="action">${['Add', 'Hold', 'Trim', 'Exit', 'Watch'].filter(a => actionCounts[a]).map(a => html`
         <button class=${'chip' + (actions.includes(a) ? ' on' : '')} onClick=${() => setActions(actions.includes(a) ? actions.filter(x => x !== a) : [...actions, a])}>${a} ${actionCounts[a]}</button>`)}</div>` : null}
       ${phase ? html`<button class="chip on" onClick=${() => setPhase('')} title="clear the phase filter">${phase} ✕</button>` : null}
@@ -149,7 +155,8 @@ export function CompaniesPage({ params, version }) {
           return html`
           <tr class="click" onClick=${() => setOpen(open === r.sid ? null : r.sid)} aria-expanded=${open === r.sid}>
             <td><a class="sym" href="#/stock/${encodeURIComponent(r.sid)}" onClick=${e => e.stopPropagation()}>${r.sid}</a>
-              ${r.held ? html` <span class="badge">held</span>` : r.exited_on ? html` <span class="badge" title="exited on ${r.exited_on}">exited ${fmt.date(r.exited_on)}</span>` : ''}
+              ${r.held ? html` <span class="badge">held</span>${((r.holding && r.holding.accounts) || '').split(',').filter(Boolean).map(a => html`
+                <span class="badge" title="held in ${a}">${a}</span>`)}` : r.exited_on ? html` <span class="badge" title="exited on ${r.exited_on}">exited ${fmt.date(r.exited_on)}</span>` : ''}
               ${r.group ? html` <span class="badge">${r.group}</span>` : ''}
               <span class="cname" title=${r.name}>${r.name}</span><span class="tiny muted">${r.sector && r.sector !== 'Unknown' ? r.sector : ''}</span>
               <div class="only-narrow small" style="margin-top:6px">
