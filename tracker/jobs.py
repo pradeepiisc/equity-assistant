@@ -132,6 +132,14 @@ def signals_job():
         res = technicals.update_all(conn, cfg, live_since)
         from . import notes
         res["note_levels_hit"] = notes.check_levels(conn, live_since)
+        from . import breadth, portfolio_history
+        res["portfolio_history"] = portfolio_history.refresh(conn, log=lambda *_: None)
+        res["breadth"] = breadth.refresh(conn, latest.isoformat() if latest else None)
+        from . import breakouts
+        try:
+            res["breakouts"] = breakouts.refresh(conn, latest.isoformat() if latest else None)
+        except Exception as exc:                       # the card must never hold the signals job back
+            res["breakouts"] = f"failed: {exc.__class__.__name__}: {exc}"
         kv_set(conn, "signals_at", now_ist().isoformat(timespec="seconds"))
         return res
     return _run("signals", _signals)
@@ -538,6 +546,11 @@ def _tick(push: bool, force: bool) -> list[str]:
         if res and res.get("new"):
             ran.append(f"conviction:{res['new']} new")
 
+    if settings.get("developments", {}).get("enabled", True):   # promoter / investor / capital / KPI developments
+        res = developments_job()
+        if res and any(res.get(k) for k in ("pit_rows", "deals", "holders", "events")):
+            ran.append("developments:" + ",".join(f"{k} {res[k]}" for k in ("pit_rows", "deals", "holders", "events") if res.get(k)))
+
     if settings.get("allocation", {}).get("enabled", True):  # allocation agent, shadow: paper book + ledger rows only
         res = alloc_job()
         if res and "skipped" not in res:
@@ -659,10 +672,27 @@ def conviction_job(force: bool = False):
                 record=lambda r: bool(r) and "skipped" not in r)
 
 
+def developments_job(force: bool = False):
+    """Developments (developments.py) every 30 minutes: new PIT XMLs read (30 a pass), promoter / investor deals,
+    holder changes between quarters, capital raised, operating updates — for the valuation memo, the thesis repairs
+    and the allocation agent. Rules only, no model."""
+    from . import developments
+    def _d(conn):
+        last = kv_get(conn, "developments_last")
+        if not force and last and datetime.fromisoformat(last) > now_ist() - timedelta(minutes=30):
+            return {"skipped": "ran " + last}
+        out = developments.build(conn, load_settings())
+        kv_set(conn, "developments_last", now_ist().isoformat(timespec="seconds"))
+        return out
+    return _run("developments", _d, record=lambda r: bool(r) and "skipped" not in r)
+
+
 def alloc_job(force: bool = False):
     """The allocation agent (allocation.py), shadow: once a session after the close — adds on 52-week highs up to 5%,
-    trims to 0.5% or exits on quiet 52-week lows by thesis state, re-entries; a paper book, the ledger (agent 'alloc')
-    and data/tracker/alloc/ reports; checkpoints after paper sessions 10 and 20, the final report after 30. No orders."""
+    trims to 0.5% or exits on quiet 52-week lows by thesis state, re-entries; run 2 (from 18 Dec 2026) adds the rotation
+    back-test's rules (X2 / H2 / T2 / A5 / E1) and a gpt-4.1 company review of every order; three books (agent, rules,
+    frozen), the ledger (agents 'alloc', 'alloc_rules') and data/tracker/alloc/ reports; milestones after paper sessions
+    10, 20 and 30 (milestone-N.md + a macOS notification). No orders."""
     from . import allocation
     return _run("alloc", lambda conn: allocation.run(conn, load_settings(), force=force),
                 record=lambda r: bool(r) and "skipped" not in r)

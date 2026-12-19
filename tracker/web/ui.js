@@ -78,6 +78,7 @@ export const fmt = {
 
 // ── event semantics ──────────────────────────────────────────────────────
 const POS = new Set(['cross_dma40_up', 'cross_dma200_up', 'golden_cross', 'phase_bullish', 'high_52w', 'order_win',
+  'breakout', 'breakout_live', 'breakout_pullback',
   'capacity', 'investor_entry', 'investor_up', 'promoters_up', 'fiis_up', 'diis_up', 'note_target_hit']);
 const NEG = new Set(['cross_dma40_down', 'cross_dma200_down', 'death_cross', 'phase_bearish', 'low_52w', 'pledge_reg31',
   'pledge_reason', 'pledge', 'auditor_resignation', 'kmp_resignation', 'litigation', 'investor_exit', 'investor_down',

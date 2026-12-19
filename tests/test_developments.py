@@ -126,6 +126,14 @@ class Dev(unittest.TestCase):
         r = dv.eps_revision(self.conn, "AAA", "2026-12-03")
         self.assertEqual((r["fy"], round(r["rev"], 2)), ("FY28", 0.32))
 
+    def test_eps_revision_reads_text_eps(self):
+        """Model-written memos carry "48.19", "~10" or "" (the alloc agent crashed on them, 10–18 Dec 2026)."""
+        for at, eps in (("2026-11-04T10:00:00+05:30", "~5.28"), ("2026-11-28T10:00:00+05:30", "6.97")):
+            memo = {"projections": {"years": [{"fy": "FY27", "eps": ""}, {"fy": "FY28", "eps": eps}, "note"]}}
+            self.conn.execute("INSERT INTO valuations(sid, created_at, memo) VALUES('AAA',?,?)", (at, json.dumps(memo)))
+        r = dv.eps_revision(self.conn, "AAA", "2026-12-03")
+        self.assertEqual((r["fy"], round(r["rev"], 2)), ("FY28", 0.32))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -18,6 +18,10 @@ Tracker CLI.
   python -m tracker eval-nightly [--force]   # comparison week: local reads 17:00–21:00, grading, <mon>-<d>-eval.md
   python -m tracker eval-final [--force]     # comparison week: overall table and decision, once after 7 evenings
   python -m tracker priority                 # 21:00: held/watched stocks with new filings, invest more → exit
+  python -m tracker video-notes ask|add URL|list|show ID|approve ID|reject ID   # YouTube link → reviewed notes
+  python -m tracker breadth [--grid]         # holdings' market breadth: regime, washouts, 12-month back-test
+  python -m tracker breakouts [--backtest]   # Today's breakout card (followed stocks under 0.5%) / its back-test
+  python -m tracker portfolio-history [--rebuild]   # your real portfolio day by day, from tradebooks + daily Kite saves
   python -m tracker status
 """
 from __future__ import annotations
@@ -54,6 +58,13 @@ def main(argv: list[str] | None = None) -> int:
     sv.add_argument("--port", type=int, default=None)
     sv.add_argument("--no-poll", action="store_true", help="serve pages only; don't poll in the background")
     sub.add_parser("status")
+    sph = sub.add_parser("portfolio-history", help="your real portfolio day by day (tradebooks in data/tracker/tradebook/ "
+                                                   "+ the daily Kite saves) and the reconciliation")
+    sph.add_argument("--rebuild", action="store_true", help="rebuild even if no input changed")
+    sbo = sub.add_parser("breakouts", help="breakouts in followed stocks under 0.5% of the portfolio, and the back-test")
+    sbo.add_argument("--backtest", action="store_true")
+    sbr = sub.add_parser("breadth", help="holdings' market breadth: regime (Deploy / Hold / Hold cash) and its back-test")
+    sbr.add_argument("--grid", action="store_true", help="also the neighbouring thresholds")
     sk = sub.add_parser("kite-daily", help="save today's holdings for every Kite account (the 16:00 job)")
     sk.add_argument("--force", action="store_true", help="also accounts already saved today")
     sv2 = sub.add_parser("valuations", help="write the valuation memo (analyst prompt) for held / watched companies")
@@ -106,7 +117,25 @@ def main(argv: list[str] | None = None) -> int:
     ssec.add_argument("--tag", action="store_true", help="also tag held companies not tagged to a sector yet (gpt-4.1 "
                       "for the ones in no sector list)")
     ssec.add_argument("--set", nargs=2, metavar=("SYMBOL", "LABEL"), help="tag one held company by hand, then stop")
+    svn = sub.add_parser("video-notes", help="YouTube link → draft notes for review (ask | add | list | show | approve | reject)")
+    vsub = svn.add_subparsers(dest="vcmd", required=True)
+    va = vsub.add_parser("ask", help="pop-up asking for link(s) (the 21:00 / 09:00 job)")
+    va.add_argument("--slot", choices=["evening", "morning"], default="evening")
+    va.add_argument("--force", action="store_true", help="ask even if already answered / weekend")
+    vd = vsub.add_parser("add", help="process link(s) into drafts in notes/_inbox/")
+    vd.add_argument("urls", nargs="+")
+    vd.add_argument("--force", action="store_true", help="even if the video is already known")
+    vsub.add_parser("list")
+    vs = vsub.add_parser("show"); vs.add_argument("id")
+    vp = vsub.add_parser("approve"); vp.add_argument("id", nargs="?"); vp.add_argument("--all", action="store_true")
+    vr = vsub.add_parser("reject"); vr.add_argument("id")
     args = p.parse_args(argv)
+
+    if args.cmd == "video-notes":
+        from . import videonotes as vn
+        return {"ask": lambda: vn.ask(args.slot, args.force), "add": lambda: vn.add(" ".join(args.urls), args.force),
+                "list": vn.list_, "show": lambda: vn.show(args.id),
+                "approve": lambda: vn.approve(args.id, args.all), "reject": lambda: vn.reject(args.id)}[args.vcmd]()
 
     if args.cmd == "sectors":
         from . import sectors
@@ -135,6 +164,35 @@ def main(argv: list[str] | None = None) -> int:
         held = None if args.held is None else args.held == "yes"
         print(_json.dumps(zones.replay(connect(), config.load_settings(), args.sid, args.day, ai=args.ai, held=held),
                           ensure_ascii=False, indent=1, default=str))
+        return 0
+    if args.cmd == "portfolio-history":
+        import json as _json
+        from . import breadth, portfolio_history, technicals
+        from .db import connect, kv_get
+        conn = connect()
+        print(_json.dumps(portfolio_history.refresh(conn, force=args.rebuild), ensure_ascii=False, indent=1, default=str))
+        print(_json.dumps(kv_get(conn, "pf_history"), ensure_ascii=False, indent=1, default=str))
+        latest = technicals.latest_trading_day(conn)
+        breadth.refresh(conn, latest.isoformat() if latest else None)
+        return 0
+    if args.cmd == "breakouts":
+        from . import breakouts
+        return breakouts._main(["--backtest"] if args.backtest else [])
+    if args.cmd == "breadth":
+        import json as _json
+        from . import breadth
+        from .db import connect
+        conn = connect()
+        C = breadth.closes(conn)
+        F = breadth.frame(C)
+        c = breadth.card(conn, C)
+        print(f"{c['as_of']} · {c['stocks']} holdings · {c['label']} since {c['since']} ({c['sessions']} sessions) · "
+              f"{c['rows'][-1]['g']} green / {c['rows'][-1]['r']} red · {c['rows'][-1]['a50']:.0%} above DMA50")
+        print(_json.dumps({"today's holdings, equal weight": c["backtest"], "your real portfolio": c["backtest_p"]},
+                          ensure_ascii=False, indent=1))
+        if args.grid:
+            for r in breadth.grid(F):
+                print(r)
         return 0
     if args.cmd == "zones-backtest":
         import json as _json
