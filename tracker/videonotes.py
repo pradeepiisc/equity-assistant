@@ -94,7 +94,7 @@ def fetch(vid: str, url: str, work: Path) -> tuple[dict, list[tuple[int, str]], 
     info_p = work / f"{vid}.info.json"
     err = ""
     for langs in ("hi-orig,en-orig", "en,hi"):          # originals first; "en"/"hi" may be auto-translations (429-prone)
-        cmd = [str(YTDLP), "-q", "--no-warnings", "--skip-download", "--write-info-json", "--write-subs", "--write-auto-subs",
+        cmd = [str(YTDLP), "-q", "--no-warnings", "--skip-download", "--ignore-no-formats-error", "--write-info-json", "--write-subs", "--write-auto-subs",
                "--sub-langs", langs, "--sub-format", "json3", "-o", str(work / "%(id)s.%(ext)s"),
                f"https://www.youtube.com/watch?v={vid}"]
         if COOKIES.exists():

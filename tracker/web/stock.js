@@ -6,9 +6,10 @@ import { StockOrderBook } from './orders.js';
 import { ScoreTab, Action } from './priorities.js';
 import { CompanyNotes } from './notes.js';
 import { CompanyDetail } from './companies.js';
+import { ObservationTab } from './brief.js';
 
 const RANGES = [['3M', 63], ['6M', 126], ['1Y', 250], ['All', 9999]];
-const TABS = [['fin', 'Financials & estimates'], ['timeline', 'Timeline'], ['score', 'Score'], ['orders', 'Orders'], ['outlook', 'Concall & outlook'],
+const TABS = [['obs', 'Observations'], ['fin', 'Financials & estimates'], ['timeline', 'Timeline'], ['score', 'Score'], ['orders', 'Orders'], ['outlook', 'Concall & outlook'],
               ['holding', 'Shareholding & deals'], ['notes', 'Notes'], ['research', 'Reports']];
 const qlabel = q => { const [y, m] = q.split('-'); return `${['', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][+m]} ${y.slice(2)}`; };
 
@@ -16,7 +17,7 @@ export function StockPage({ sid, version, tab: initialTab }) {
   const { data, error, loading, reload } = useApi(`/stock/${encodeURIComponent(sid)}`, [sid, version]);
   const chart = useApi(`/stock/${encodeURIComponent(sid)}/chart?days=400`, [sid]);
   const score = useApi(`/score/${encodeURIComponent(sid)}`, [sid, version]);
-  const [tab, setTab] = useState(initialTab || 'fin');
+  const [tab, setTab] = useState(initialTab || 'obs');
 
   if (error) return html`<div class="card"><p class="err">Couldn't load ${sid}: ${error.message}</p><a href="#/companies">← Companies</a></div>`;
   if (!data) return html`<div class="muted">Loading ${sid}…</div>`;
@@ -86,6 +87,7 @@ export function StockPage({ sid, version, tab: initialTab }) {
       <div class="tabs" role="tablist">
         ${TABS.map(([k, label]) => html`<button role="tab" aria-selected=${tab === k} class=${tab === k ? 'on' : ''} onClick=${() => setTab(k)}>${label}</button>`)}
       </div>
+      ${tab === 'obs' && html`<${ObservationTab} sid=${s.sid} version=${version} />`}
       ${tab === 'fin' && html`<div class="card"><${CompanyDetail} sid=${s.sid} version=${version} /></div>`}
       ${tab === 'timeline' && html`<${Timeline} events=${data.events} />`}
       ${tab === 'outlook' && html`<div class="stack"><div class="card"><h2>Company notes <span class="muted">last four quarters → latest view</span></h2>

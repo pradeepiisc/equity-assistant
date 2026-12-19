@@ -85,3 +85,16 @@
   notification. Milestone check-in with the user: read the milestone report, give feedback on the rules and the review,
   record the user's points with `python -m tracker.allocation feedback "…"` (later reviews read them); parameter changes
   only after that conversation (`auto_adopt` off). `python -m tracker.allocation show` = today's calls + session count.
+
+## Evening agent and observations (since 2026-12-19; `tracker/agent/`, README "Evening brief and observations")
+- Owner's rule: observations in four levels (L1 facts → L2 numbers → L3 by when → L4 valuation), never buy/sell advice.
+  `observe.py` builds the card (rules); `brain.py` writes the brief in two designs, A (pipeline) and B (tool-calling
+  agent), forward-tested side by side from 19 Dec 2026 for 22, then 44 sessions (`memory.scorecard`, milestone reports in
+  `data/tracker/agent/`); then keep one via `agent.variants`. Both drop lines with figures no tool returned.
+- LaunchAgent `com.equity-assistant.evening-agent` (`scripts/evening_agent_schedule.sh install|status|logs`): daily
+  21:00–23:30 every 10 min until done; log `data/tracker/logs/agent.log`. It replaced the video-notes pop-ups.
+- Videos from Financially Free + Weekend Investing are found and processed automatically (`external.py`, auto-approve,
+  unresolved company lines held back in `video_insights.held_back`); FF videos are appended to `video_urls.txt` and the
+  manifest cursor moves. The worker takes the local-model lock (`data/tracker/localllm.lock`).
+- `tracker/disclosures.py` rewrites insider / SAST / pledge events in plain words inside the tick (before alerts).
+- Tests: `python -m unittest tests.test_agent`.

@@ -114,6 +114,14 @@ score:                                # Add / Hold / Trim / Exit / Watch — rul
 #     epc: {floor: 8, mid: 14, ceil: 22, opm: 13, roce: 16, book: 3.0}
 #     capital_goods: {floor: 18, mid: 32, ceil: 55, opm: 15, roce: 20, book: 1.5}
 
+# agent:                              # the evening agent (tracker/agent) — defaults in tracker/config.py
+#   variants: [A, B]                  # A pipeline · B tool agent; forward test for 22, then 44 sessions, then keep one
+#   max_tool_calls: 40                # design B
+#   auto_approve: true                # video notes reach notes/ on their own (unresolved company lines held back)
+#   channels:                         # YouTube channels read every evening 21:00–23:30
+#     - {name: Financially Free, id: UCkGjGT2B7LoDyL2T4pHsUqw, cookies: true, track_new: true}   # ideas: new companies tracked
+#     - {name: WeekendInvesting, id: UCktNrMO9OMd-BJliAaG7xWg, cookies: false, track_new: false} # market talk: followed ones only
+
 # dashboard:
 #   port: 7788
 

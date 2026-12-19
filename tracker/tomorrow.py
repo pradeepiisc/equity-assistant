@@ -508,8 +508,11 @@ def _pp(v) -> str:
 
 # ── the list ─────────────────────────────────────────────────────────────────
 
-_CACHE: dict = {}
+_CACHE: dict = {}                    # (day, sids) → {"k": soft key, "t": built at, "v": the list}
 _LOCK = threading.Lock()
+_BUILDING: set = set()
+KV_KEY = "tomorrow_cache"
+SOFT_AGE = 600                       # a list whose filings / thesis moved on is rebuilt in the background after 10 min
 
 
 def latest_day(conn: sqlite3.Connection) -> str | None:
@@ -517,17 +520,16 @@ def latest_day(conn: sqlite3.Connection) -> str | None:
     return r[0] if r else None
 
 
-def build(conn: sqlite3.Connection, day: str | None = None, sids: list[str] | None = None) -> dict:
-    day = day or latest_day(conn)
-    if not day:
-        return {"day": None, "buckets": [], "counts": {}}
-    key = (day, tuple(sids or ()), conn.execute("SELECT COUNT(*), MAX(id) FROM documents").fetchone()[1],
-           conn.execute("SELECT MAX(as_of) FROM thesis_state").fetchone()[0],
-           conn.execute("SELECT COUNT(*) FROM prices WHERE d=?", (day,)).fetchone()[0])
-    with _LOCK:
-        hit = _CACHE.get("k") == key and time.time() - _CACHE.get("t", 0) < 900
-        if hit:
-            return _CACHE["v"]
+def _keys(conn: sqlite3.Connection, day: str, sids) -> tuple[tuple, tuple]:
+    """(hard, soft): a new session's prices make the list wrong (hard); a new filing or thesis only makes it a bit
+    behind (soft) — so the page shows the last list at once and a fresh one follows."""
+    hard = (day, tuple(sids or ()), conn.execute("SELECT COUNT(*) FROM prices WHERE d=?", (day,)).fetchone()[0])
+    soft = (conn.execute("SELECT MAX(id) FROM documents").fetchone()[0],
+            conn.execute("SELECT MAX(as_of) FROM thesis_state").fetchone()[0])
+    return hard, soft
+
+
+def _compute(conn: sqlite3.Connection, day: str, sids: list[str] | None) -> dict:
     st = stats()
     t0 = time.time()
     stocks = [s for s in _universe(conn) if not sids or s["sid"] in sids]
@@ -542,7 +544,7 @@ def build(conn: sqlite3.Connection, day: str | None = None, sids: list[str] | No
         if r:
             rows.append(r)
     out = {"day": day, "for": _next_open_ts(day)[:10], "scanned": seen, "secs": round(time.time() - t0, 1),
-           "stats_asof": st.get("asof"), "buckets": []}
+           "stats_asof": st.get("asof"), "buckets": [], "built_at": now_iso()}
     for k, title, blurb in BUCKETS:
         rs = sorted([r for r in rows if r["bucket"] == k], key=lambda r: (-r["score"], -(r["held"]), r["sid"]))
         out["buckets"].append({"key": k, "title": title, "blurb": blurb, "rows": rs})
@@ -552,9 +554,78 @@ def build(conn: sqlite3.Connection, day: str | None = None, sids: list[str] | No
             r["rank"] = rank
             rank += 1
     out["counts"] = {b["key"]: len(b["rows"]) for b in out["buckets"]}
-    with _LOCK:
-        _CACHE.update(k=key, t=time.time(), v=out)
     return out
+
+
+def now_iso() -> str:
+    from .util import now_ist
+    return now_ist().isoformat(timespec="seconds")
+
+
+def _store(conn, hard, soft, out: dict, persist: bool) -> None:
+    with _LOCK:
+        _CACHE[hard[:2]] = {"h": hard, "k": soft, "t": time.time(), "v": out}
+    if persist:
+        from .db import kv_set
+        try:
+            kv_set(conn, KV_KEY, {"h": list(hard[:1]) + [list(hard[1]), hard[2]], "k": list(soft), "v": out})
+            conn.commit()
+        except sqlite3.Error:
+            pass
+
+
+def _refresh_bg(day: str, sids, hard, soft) -> None:
+    key = hard[:2]
+    with _LOCK:
+        if key in _BUILDING:
+            return
+        _BUILDING.add(key)
+
+    def go():
+        from .db import connect
+        c = connect()
+        try:
+            _store(c, hard, soft, _compute(c, day, list(sids) if sids else None), persist=not sids)
+        except Exception as exc:                                  # noqa: BLE001
+            print(f"tomorrow: background rebuild failed: {exc}")
+        finally:
+            c.close()
+            with _LOCK:
+                _BUILDING.discard(key)
+    threading.Thread(target=go, name="tomorrow-rebuild", daemon=True).start()
+
+
+def build(conn: sqlite3.Connection, day: str | None = None, sids: list[str] | None = None, wait: bool = False) -> dict:
+    """The list for the session after `day` (default: the latest close). Served from the cache when the session's
+    prices are the same; a list whose filings or thesis states moved on is rebuilt in the background (the page
+    gets the fresh one on its next load). `wait` always returns a fresh list (CLI, warm-up)."""
+    latest = latest_day(conn)
+    day = day or latest
+    if not day:
+        return {"day": None, "buckets": [], "counts": {}}
+    hard, soft = _keys(conn, day, sids)
+    with _LOCK:
+        hit = _CACHE.get(hard[:2])
+    if hit is None and not sids and day == latest:
+        from .db import kv_get
+        kv = kv_get(conn, KV_KEY) or {}
+        if kv.get("v") and kv.get("h") and kv["h"][0] == day and kv["h"][2] == hard[2]:
+            hit = {"h": hard, "k": tuple(kv.get("k") or ()), "t": 0, "v": kv["v"]}
+            with _LOCK:
+                _CACHE[hard[:2]] = hit
+    if hit and hit["h"] == hard and not wait:
+        if tuple(hit["k"]) != soft and time.time() - hit["t"] > SOFT_AGE:
+            _refresh_bg(day, sids, hard, soft)
+        return hit["v"]
+    out = _compute(conn, day, sids)
+    _store(conn, hard, soft, out, persist=not sids and day == latest)
+    return out
+
+
+def warm(conn: sqlite3.Connection) -> dict:
+    """After the evening prices (signals job): build the list once so the page opens at once."""
+    out = build(conn, wait=True)
+    return {"day": out.get("day"), "secs": out.get("secs"), "counts": out.get("counts")}
 
 
 def _main() -> None:
@@ -565,7 +636,7 @@ def _main() -> None:
     ap.add_argument("--sid", action="append")
     a = ap.parse_args()
     conn = connect()
-    out = build(conn, a.day, a.sid)
+    out = build(conn, a.day, a.sid, wait=True)
     print(f"Tomorrow after {out['day']} ({out['scanned']} stocks, {out['secs']}s)")
     for b in out["buckets"]:
         if not b["rows"]:

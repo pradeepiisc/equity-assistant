@@ -132,6 +132,8 @@ def parse_pit(xml: str) -> list[dict]:
                     "category": f.get("CategoryOfPerson"), "name": f.get("NameOfThePerson"),
                     "instrument": f.get("TypeOfInstrument"), "type": f.get("SecuritiesAcquiredOrDisposedTransactionType"),
                     "qty": num("SecuritiesAcquiredOrDisposedNumberOfSecurity"),
+                    "pre_qty": num("SecuritiesHeldPriorToAcquisitionOrDisposalNumberOfSecurity"),
+                    "post_qty": num("SecuritiesHeldPostAcquistionOrDisposalNumberOfSecurity"),
                     "value": num("SecuritiesAcquiredOrDisposedValueOfSecurity"),
                     "pre_pct": num("SecuritiesHeldPriorToAcquisitionOrDisposalPercentageOfShareholding"),
                     "post_pct": num("SecuritiesHeldPostAcquistionOrDisposalPercentageOfShareholding"),

@@ -206,6 +206,16 @@ DEFAULTS: dict[str, Any] = {
     },
     # price zones (zones.py, live.py): intraday readings every 15 minutes in market hours; the price near its bear /
     # base / bull case and the back-tested hold / add / exit verdict (data/tracker/evals/zones-backtest-2026-11-29.md)
+    # ── the evening agent (tracker/agent): observations in four levels and the brief, 21:00–23:30 ──
+    "agent": {
+        "variants": ["A", "B"],            # the designs forward-tested side by side (brain.py); keep one after 22 / 44 sessions
+        "max_tool_calls": 40,              # design B: tool calls per brief
+        "auto_approve": True,              # video notes reach notes/ without `video-notes approve` (unresolved lines held back)
+        "channels": [                      # YouTube channels picked up every evening (external.py)
+            {"name": "Financially Free", "id": "UCkGjGT2B7LoDyL2T4pHsUqw", "cookies": True, "track_new": True},
+            {"name": "WeekendInvesting", "id": "UCktNrMO9OMd-BJliAaG7xWg", "cookies": False, "track_new": False},
+        ],
+    },
     "zones": {
         "enabled": True,
         "every_min": 15,                   # a reading of every held and watched stock this often in market hours

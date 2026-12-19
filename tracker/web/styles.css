@@ -654,3 +654,21 @@ table.t.bo td { padding: 5px 6px; border-bottom: 0; }
 table.t.bo tr.bo-plan td { padding-top: 0; border-bottom: 1px solid var(--grid); }
 table.t.bo tr.bo-off td { opacity: .6; }
 .bo-live { background: var(--accent-wash); border-radius: 8px; padding: 8px 10px; margin: 4px 0 8px; }
+
+/* evening brief and observation card (brief.js) */
+.bstock { border-top: 1px solid var(--border); padding: 10px 0 8px; }
+.bsec { margin: 10px 0 6px; }
+.lvrow { display: flex; gap: 8px; align-items: flex-start; margin: 2px 0; }
+.lvrow ul { margin: 0; flex: 1; }
+.lv { flex: none; font-size: 10px; font-weight: 700; min-width: 22px; text-align: center; padding: 1px 4px; border-radius: 4px;
+      background: var(--surface-2); color: var(--ink-2); margin-top: 1px; }
+.lv-L1 { background: var(--accent-wash); color: var(--ink); }
+.lv-L2 { background: #e7f1e9; color: #22663a; }
+.lv-L3 { background: #fbf0dc; color: #8a5a00; }
+.lv-L4 { background: #efe8f8; color: #5b3a8f; }
+@media (prefers-color-scheme: dark) {
+  .lv-L2 { background: #1d3325; color: #8fd3a5; } .lv-L3 { background: #3a2e17; color: #f0c56b; } .lv-L4 { background: #2e2540; color: #c7a9f2; }
+}
+.rate { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin-top: 6px; }
+.rate .chip { font-size: 11px; padding: 1px 8px; }
+.card.click { cursor: pointer; } .card.click:hover { background: var(--hover); }

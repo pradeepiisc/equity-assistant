@@ -15,6 +15,7 @@ import { ZonesPage } from './zones.js';
 import { TomorrowPage } from './tomorrow.js';
 import { SectorsPage } from './sectors.js';
 import { ConcallPage } from './concall.js';
+import { BriefPage, BriefCard } from './brief.js';
 
 // ── router ───────────────────────────────────────────────────────────────
 function parseHash() {
@@ -40,7 +41,7 @@ const setParams = (page, params) => {
 
 // ── shell ────────────────────────────────────────────────────────────────
 // Companies replaces Stocks, Priorities and the per-company notes list; Concall is the guidance board; Orders holds order books and orders.
-const NAV = [['today', 'Today'], ['tomorrow', 'Tomorrow'], ['zones', 'Zones'], ['sectors', 'Sectors'], ['companies', 'Companies'], ['concall', 'Concall'], ['orders', 'Orders'], ['events', 'Events'], ['deals', 'Deals'],
+const NAV = [['today', 'Today'], ['brief', 'Brief'], ['tomorrow', 'Tomorrow'], ['zones', 'Zones'], ['sectors', 'Sectors'], ['companies', 'Companies'], ['concall', 'Concall'], ['orders', 'Orders'], ['events', 'Events'], ['deals', 'Deals'],
              ['notes', 'Notes'], ['status', 'Status']];
 const NAV_OF = { stock: 'companies', stocks: 'companies', priorities: 'companies', orderbooks: 'orders' };
 
@@ -78,6 +79,7 @@ function App() {
   const unread = summary.data ? Object.values(summary.data.unread).reduce((a, b) => a + b, 0) : 0;
   const page = {
     today: html`<${Today} summary=${summary} version=${v} />`,
+    brief: html`<${BriefPage} params=${route.params} version=${v} />`,
     companies: html`<${CompaniesPage} params=${route.params} version=${v} />`,
     concall: html`<${ConcallPage} params=${route.params} version=${v} />`,
     zones: html`<${ZonesPage} params=${route.params} version=${v} />`,
@@ -182,6 +184,7 @@ function Today({ summary, version }) {
         </div>
       </div>
       <div class="stack">
+        <${BriefCard} version=${version} />
         <${IntradayCard} card=${s.intraday} />
         <${BreakoutCard} version=${version} />
         <${MarketCard} version=${version} />

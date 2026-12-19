@@ -161,6 +161,15 @@ def catch_up_job(force: bool = False):
     return _run("catch_up", _cu, record=lambda r: "skipped" not in r)
 
 
+def disclosures_job():
+    """Insider, SAST and pledge filings read into who / bought or sold / how many / stake before → after (disclosures.py)."""
+    from . import disclosures
+
+    def _d(conn):
+        return disclosures.run(conn, load_settings(), http=_http())
+    return _run("disclosures", _d, record=lambda r: bool(r) and bool(r.get("read") or r.get("failed")))
+
+
 def deals_job():
     from . import deals
 
@@ -481,6 +490,10 @@ def _tick(push: bool, force: bool) -> list[str]:
                       for i in ("equities", "sme"))
             ran.append(f"catch-up:{got}" if "error" not in res else "catch-up:error")
 
+    res = disclosures_job()             # insider / SAST / pledge filings in plain words, before the alerts go out
+    if res and res.get("read"):
+        ran.append(f"disclosures:{res['read']}")
+
     if weekday and _after(now, sch["deals_after"]) and deals_done != now.date().isoformat():
         deals_job()
         ran.append("deals")
@@ -565,6 +578,10 @@ def _tick(push: bool, force: bool) -> list[str]:
         if res and res.get("new"):
             ran.append(f"pm:{res['new']} new for {res.get('d')}")
 
+    res = tomorrow_warm_job()            # the Tomorrow page's list for the new session, built once so the page opens at once
+    if res and res.get("built"):
+        ran.append(f"tomorrow:{res.get('secs')}s")
+
     if settings.get("review", {}).get("enabled", True):      # self-review, shadow: md + tables + one low event, every 5th session
         res = review_job()
         if res:
@@ -646,6 +663,20 @@ def intraday_job():
     the day's report, the checkpoints after counted days 5 and 10 and the 15-day report (a high event). No orders."""
     from . import intraday
     return _run("intraday", lambda conn: intraday.step(conn), record=lambda r: bool(r) and bool(r.get("finished")))
+
+
+def tomorrow_warm_job():
+    """Build the Tomorrow list when the latest session has none cached yet (a fresh one takes ~15 s)."""
+    from . import tomorrow
+
+    def _t(conn):
+        day = tomorrow.latest_day(conn)
+        kv = kv_get(conn, tomorrow.KV_KEY) or {}
+        n = conn.execute("SELECT COUNT(*) FROM prices WHERE d=?", (day,)).fetchone()[0] if day else 0
+        if not day or (kv.get("h") and kv["h"][0] == day and kv["h"][2] == n):
+            return {"built": False}
+        return {"built": True, **tomorrow.warm(conn)}
+    return _run("tomorrow", _t, record=lambda r: bool(r) and bool(r.get("built")))
 
 
 def ledger_job(force: bool = False):

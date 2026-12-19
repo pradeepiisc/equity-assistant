@@ -49,6 +49,56 @@ All data is public and fetched with an honest user agent, one request per second
 Everything is stored locally in `data/tracker/` (git-ignored): `tracker.db` plus the raw
 exchange files, so a newly added stock is back-filled without downloading again.
 
+## Evening brief and observations: L1 → L4, two agent designs on test (since 2026-12-19)
+
+The owner's rule: **observation, not recommendation** — what happened (L1), what it can mean in numbers (L2), by when
+(L3), what the price already pays (L4); the owner decides. `tracker/agent/`:
+
+- **Observations** (`observe.py`, rules, no model): one card per held / watched company, the same shape for all —
+  L1 price and volume against its own averages, your position and your trades in the last 90 days, the latest results,
+  order book and orders won, capacity being built, guidance, commitments kept / missed / open, insider / investor /
+  capital moves, filings of the week, your notes and video notes; the story check (thesis); L2 capex × the company's own
+  fixed-asset turnover (Screener's March years) = revenue it can add, order book ÷ revenue, guidance in ₹, the estimate;
+  L3 the quarter each capacity is due (from the filing's timeline) → revenue from the next quarter, a full run-rate about
+  four quarters later (an assumption, shown as one), overdue plans, open commitments, guidance years; L4 trailing and
+  forward P/E, bear / base / bull, EPS revision between memos, the zone. Every evening a snapshot (table `observations`)
+  and the **changes since the last session**, each tagged with its level (`obs_changes`). Company page → **Observations**
+  (the first tab) shows the card and its history.
+- **Tools** the agent calls (`tools.py`): observation card, price action, fundamentals / thesis, valuation, external
+  info (notes, videos, news, investors, policy), the market (`macro.py`: ICE dollar index, Brent, USD/INR, US 10-year,
+  gold, S&P 500, Nifty, India VIX from Yahoo's daily chart API; FII / DII from NSE; breadth; sectors against your
+  allocation; policy cards), your portfolio, your feedback.
+- **External** (`external.py`): the Financially Free and Weekend Investing channels are listed every evening (yt-dlp,
+  members-only with the cookies); a new upload is captioned, translated, read by the local model and **approved on its
+  own** (lines naming a company the tracker can't resolve are held back and listed); its TL;DR goes to `video_insights`.
+  Any other link: the Brief page's box. Tracked investors (investor_watchlist.yaml) in Google News: one gpt-4.1 read keeps
+  only headlines that name both the investor and the company → `investor_news` events (Discovery when you don't follow it).
+- **The brain** (`brain.py`), an expert small-cap investor persona, in two designs run side by side every evening:
+  **A** pipeline (the day's changes pick ≤18 held + 7 watched + video-named companies; one write-up each from its card;
+  one market part; ~₹17, ~40 s) and **B** tool agent (gpt-4.1 with the tools as functions decides what to look into,
+  ≤8 calls a turn, ≤40 in all; ~₹140, ~2.5 min). Both drop any line with a figure no tool returned and any line that
+  tells you to trade. Your lessons (Brief page → Teach the agent, or a rating's note) go into every prompt; every 5th
+  brief day gpt-4.1 distils ratings and notes into ≤15 lessons.
+- **Forward test** (`memory.py`): useful / wrong / missed share of your ratings, lines dropped, ₹ and minutes per brief,
+  and coverage (of held / watched stocks that moved 10%+ in the next 5 sessions, the share the brief had written about
+  that evening). After 22 and 44 sessions: `data/tracker/agent/milestone-N.md` + a notification → keep one design
+  (`agent.variants`).
+- **When** (`evening.py`, LaunchAgent `com.equity-assistant.evening-agent`, `scripts/evening_agent_schedule.sh`): every
+  day 21:00–23:30, every 10 minutes until done — videos, investors, market, observations, both briefs (waiting for the
+  videos until 22:00), rewritten once if a video finishes after the first brief; one notification; markdown copies in
+  `data/tracker/agent/brief-<day>-<A|B>.md`. It replaced the 21:00 / 09:00 link pop-ups. **Brief** page: both designs
+  side by side, ratings per company, lessons, the video box, the market tool, the scorecard; a card on Today.
+
+**Insider / SAST / pledge filings in plain words** (`disclosures.py`, in the tick right after the feeds, before the
+alerts): NSE PIT XBRL read directly; SAST Reg 29 / 31 and Form C PDFs (NSE zips, BSE PDFs) through one gpt-4.1 read whose
+every figure must be printed in the filing. The PIT percentage is checked against paid-up capital ÷ face value (filers
+write it as a fraction, a percent or nonsense). "Promoter Rajendra Nagin Agarwal bought 8,445 sh ₹52.3 L · 47.05%→47.10%";
+promoter / director market buys and sells high (▲ / ▼), gifts and inter-se transfers low, outside holders medium (high
+for a holding on a 2%+ move or a tracked investor), pledges high ▼. `python -m tracker.disclosures run [--again]`.
+
+**Tomorrow opens at once**: the list is cached per session (and in kv, so a restart doesn't rebuild it); a newer filing or
+thesis state rebuilds it in the background; the tick builds the new session's list once after the evening prices.
+
 ## Companies: results, estimates, bear / base / bull (since 2026-11-02)
 
 The **Companies** page replaces Stocks, Priorities and the per-company notes list (old links still work).
@@ -452,6 +502,12 @@ python -m tracker breadth [--grid]   # holdings' breadth regime (Deploy / Hold /
 python -m tracker breakouts [--backtest]   # the Today breakout card as text / its back-test → tracker/breakouts_stats.json
 python -m tracker.allocation show | feedback "…" | milestone N   # paper test run 2: today's calls, your feedback, a milestone report
 python -m tracker portfolio-history [--rebuild]   # your real portfolio from the tradebooks + daily Kite saves; reconciliation
+python -m tracker.agent.evening run [--force] | status   # the evening agent now (what 21:00–23:30 runs)
+python -m tracker.agent.brain run [--variant A|B]       # tonight's brief(s) only
+python -m tracker.agent.observe card SID | snapshot | changes   # the L1–L4 card, all cards, today's changes
+python -m tracker.agent.external videos | add URL | investors | status
+python -m tracker.agent.memory lesson "…" [--sid X] | scorecard
+python -m tracker.disclosures run [--again] | show EVENT_ID     # insider / SAST / pledge filings in plain words
 python -m tracker status
 python -m tracker serve [--no-poll]   # dashboard (also mounts the old workflow launcher at /legacy)
 ```

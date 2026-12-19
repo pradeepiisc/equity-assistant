@@ -95,6 +95,8 @@ export function polarity(e) {
   if (t === 'policy') return d.impact === 'positive' ? 'pos' : d.impact === 'negative' ? 'neg' : 'neu';
   if (t === 'daily_movers' || t === 'daily_technicals' || t === 'policy_release') return 'neu';
   if (t.startsWith('zone_')) return d.side === 'pos' ? 'pos' : d.side === 'neg' ? 'neg' : 'neu';   // price zones (zones.py)
+  if (['insider_disclosure', 'sast_reg29', 'insider_trade', 'pledge', 'pledge_reg31'].includes(t) && d.read)
+    return d.side === 'pos' ? 'pos' : d.side === 'neg' ? 'neg' : 'neu';                            // read filings (disclosures.py)
   if (POS.has(t)) return 'pos';
   if (NEG.has(t)) return 'neg';
   return 'neu';
