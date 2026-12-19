@@ -39,8 +39,9 @@ line in `data/ff-notes/video_urls.txt`. For each video:
 - If there's nothing new, say so briefly rather than ending silently.
 
 ## Proven context from a prior working session (trust this, it saves you time)
-- yt-dlp (v2025.10.14) is already installed in `.venv` of this repo. Use
-  `.venv/bin/yt-dlp` or `.venv/bin/python -m yt_dlp`.
+- yt-dlp is installed in the conda env `equity-assistant`. Use
+  `yt-dlp` (env active), `/Users/pradeep.bansal1/miniconda3/envs/equity-assistant/bin/yt-dlp`,
+  or `python -m yt_dlp` with that env's python.
 - Members-only access works via a cookies file: `--cookies <path>/cookies.txt`
   (Netscape format) at `data/ff-notes/cookies.txt` — if it's missing, STOP and
   ask me for it. NEVER print, log, or commit cookie contents; `cookies.txt` is

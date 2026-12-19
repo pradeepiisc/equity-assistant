@@ -1,0 +1,87 @@
+# Project Notes
+
+## Running the tracker (Python environment)
+- The tracker runs from the conda env `equity-assistant` (Python 3.11, has fastapi).
+  As of 2026-12-19 the conda env is the ONLY environment the repo needs: yt-dlp is
+  installed in it, `tracker/videonotes.py` resolves yt-dlp dynamically (interpreter
+  dir → `.venv` → PATH), and the swing LaunchAgent runs the conda python
+  (`scripts/swing_schedule.sh`: `SWING_PYTHON` > `TRACKER_PYTHON` > conda env).
+  The old repo `.venv` (Python 3.9) is a leftover, kept only as a yt-dlp fallback —
+  do not rely on it; a `conda()` wrapper in `~/.zshrc` auto-deactivates any active
+  virtualenv before `conda activate`, so plain `conda activate equity-assistant`
+  works even in IDE terminals that auto-activate `.venv`.
+- Bulletproof: always launch by absolute path, no activation needed:
+  `/Users/pradeep.bansal1/miniconda3/envs/equity-assistant/bin/python -m tracker serve`
+- The launchd job (`com.equity-assistant.tracker`) uses this same absolute path.
+
+## Financially Free (FF) YouTube transcript pipeline
+- Members-only videos from the "Financially Free™" channel are archived as
+  translated notes in `data/ff-notes/` (one file per video, named after the
+  companies discussed; see `data/ff-notes/index.md`).
+- URLs are appended to `data/ff-notes/video_urls.txt` (one per line, always at
+  the end); the processing cursor (`last_processed_url`) lives in
+  `data/ff-notes/_manifest.json` — never reprocess URLs already in the manifest.
+- Access requires cookies: `yt-dlp --cookies <cookies.txt>` (Netscape format,
+  kept at `data/ff-notes/cookies.txt`, gitignored — never print or commit it).
+- Video/audio streams return HTTP 403 (YouTube SABR experiment) — expected and
+  harmless; only subtitles are needed. Success check = subtitle file exists.
+- Captions are Hindi auto-generated (ASR). Working recipe:
+  `yt-dlp --cookies data/ff-notes/cookies.txt --skip-download --write-auto-subs --sub-langs "hi-orig,hi.*" --sub-format json3 -o "out/%(id)s.%(ext)s" <url>`
+  (`hi-orig` = original ASR track; `hi` may be auto-translated).
+- json3 parsing: text in `events[].segs[].utf8`, timing in `events[].tStartMs`.
+  Example parser output: `notes/kitex_mama_earth_steel_strip_wheel_transcript.txt`.
+- yt-dlp is installed in the conda env `equity-assistant`.
+- Full prompt for running this bulk job in Claude Code:
+  `data/ff-notes/CLAUDE_CODE_PROMPT.md`.
+- Each processed FF video yields: full note `data/ff-notes/<date>-<slug>.md`, a condensed
+  tracker note `notes/<date>-ff-<slug>.md` (`$SYMBOL` lines; the tracker's Companies page
+  Notes section aggregates by symbol, so same-company notes accumulate automatically; run
+  `python -m tracker notes` to re-index), and generic method videos also go to
+  `data/ff-notes/knowledge/`. Cursor is line 127 (lines 110-127 done 2026-12-18; two
+  videos, MMJjlTCY1TI and EtrSpba_mRs, are `members-locked` for the current membership level).
+- Video link → notes automation: `python -m tracker video-notes add|list|show|approve|reject`
+  (code `tracker/videonotes.py`, schedule `scripts/video_notes_schedule.sh install`). Drafts sit in
+  `notes/_inbox/` (ignored by the tracker) until approved; UNRESOLVED(name) lines must be fixed first.
+
+## Market breadth (Today page, right column)
+- `tracker/breadth.py` → `/api/t/market` → `tracker/web/market.js` (`MarketCard`, above Trend phases).
+  Regime = % of held stocks above their own DMA50: ≥60% Deploy, ≤40% Hold cash, else Hold (2-session confirm);
+  washout = ≥80% of holdings red. Cached in kv `market_breadth`, refreshed by the `signals` job (≈7 s for 168 stocks).
+- Back-test / threshold grid: `python -m tracker breadth --grid`; tests `python -m unittest tests.test_breadth`.
+- Full suite: `python -m unittest discover -s tests` (one long-standing "unexpected success" makes it report FAILED).
+
+## Real portfolio history (Today card, top panel)
+- `tracker/portfolio_history.py`: Zerodha tradebooks in `data/tracker/tradebook/tradebook-<ACCT>-EQ.csv` (git-ignored; keep
+  them — a rebuild needs them) + the 16:00 Kite save (`portfolio/<acct>/holdings/`, which now also writes `trades/<date>.csv`).
+  Kite's saved `quantity` leaves out the previous session's buys (T1) and already has the day's sells off.
+- Tables `pf_daily` (account + 'ALL'), `pf_positions`, `pf_quotes`; rebuilt by the signals job only when inputs change.
+  `python -m tracker portfolio-history [--rebuild]`; tests `python -m unittest tests.test_portfolio_history`.
+- CQN676 (HUF) got its own Kite keys on 2026-12-19 (`KITE_API_KEY_CQN676` / `KITE_API_SECRET_CQN676` in `.env`):
+  the 16:00 job saves its holdings like the other accounts. A CNC buy still shows quantity 0 in Kite until it
+  settles (T+1), so a Friday buy appears in Monday's save.
+- ETFs (GOLDIETF, SILVERIETF, NIFTYBEES …) are not in the equity bhavcopy cache, so they're left out (listed as "unpriced").
+
+## Breakouts (Today page, right column, under the intraday paper test)
+- `tracker/breakouts.py` → `/api/t/breakouts` → `tracker/web/breakouts.js` (`BreakoutCard`). Followed stocks
+  (held/watch/exited/notes, or a sold holdings row) not held or under 0.5% weight; signal = +5% close, 5× 50-day median
+  traded value, ₹5 cr+ day, high over the 120-session high with the close within 2%. Cached in kv `breakouts`
+  (+ `breakouts_levels` for the live check), refreshed by the `signals` job; live alerts from `intraday_reader.py`
+  (event type `breakout_live`, severity high, once per stock per day).
+- Back-test: `python -m tracker breakouts --backtest` → `tracker/breakouts_stats.json` (uses `swing.data.build()`, the
+  NSE panel since Jan 2024; ~10 s when a new bhavcopy day forces a rebuild). Finding (19 Dec 2026): edge only in
+  followed stocks (+3.0% avg / 20 sessions, n=374); not-followed breakouts and "spikes from lower down" lose; the day
+  after a breakout is not a day trade. Tests: `python -m unittest tests.test_breakouts`.
+- Intraday paper test: split/bonus ex-dates are adjusted via `corp_actions` (`intraday.ex_date_adjust`); CHOICEIN
+  (18 Dec) and SPAL (10 Dec) were phantom trades, days re-finalized with `python -m tracker.intraday finalize <d> --force`.
+
+
+## Paper test: allocation agent, run 2 (started at the 18 Dec 2026 close, 30 sessions)
+- `tracker/allocation.py` (the `alloc` job, once a session after the close). Run 1 (2 sessions) is archived in
+  `alloc_*_run1` tables and `data/tracker/alloc/run1/`.
+- Rules: the original A1–A4 / T1 / X1 / W1 / R1–R2 plus the rotation back-test's X2 / H2 / T2 / A5 / E1
+  (`data/tracker/evals/rotation-backtest-2026-12-18.md`); every order is reviewed by gpt-4.1 with the company's latest
+  updates + last 15 sessions (follow / reduce / skip). Books: agent (reviewed), rules (rules only), frozen.
+- Reports `data/tracker/alloc/day-<date>.md`; milestones after sessions 10 / 20 / 30 → `milestone-N.md` + macOS
+  notification. Milestone check-in with the user: read the milestone report, give feedback on the rules and the review,
+  record the user's points with `python -m tracker.allocation feedback "…"` (later reviews read them); parameter changes
+  only after that conversation (`auto_adopt` off). `python -m tracker.allocation show` = today's calls + session count.

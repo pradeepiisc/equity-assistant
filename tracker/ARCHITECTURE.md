@@ -27,6 +27,8 @@ How the tracker turns exchange files into the dashboard, and where each model is
                                                          back-tested rule + gpt-4.1 on the story
  NSE / BSE bhavcopy    →  prices.py, corpactions.py   →  technicals.py: DMAs, phases, crosses     →  one "Technicals"
                                                                                                       card a session
+                                                         breadth.py: holdings' green / red, % over →  Today: Market
+                                                         DMA50 → Deploy / Hold / Hold cash          breadth card
                                                          movers.py: unusual moves (own σ, volume) →  one "Movers" card
                                                          + tracker events + Google News headlines     with the trigger
                                                          → local model names the trigger              per stock
@@ -35,6 +37,9 @@ How the tracker turns exchange files into the dashboard, and where each model is
  Screener pages,       →  profiles.py (5 a day)       →  local model: what the company does,      →  "About the
  concall notes,                                          its end-markets and exposures                 company" card
  research reports
+ Zerodha tradebooks,   →  portfolio_history.py        →  what you held each session, value,  →  Today: your money
+ the day's Kite trades    (positions walked back from    flows, charges, daily return            vs the same stocks,
+                          the Kite save, splits, IPOs)   (pf_daily, pf_positions, pf_quotes)     stopped trading, index
  Kite holdings,        →  universe.py                 →  stocks (held, watched, in notes)
  watchlist.yaml
                                      all of it in data/tracker/tracker.db (SQLite) + raw files in data/tracker/

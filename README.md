@@ -22,38 +22,54 @@ Last reviewed: 2026-11-29.
 
 ## New machine
 
-The step-by-step runbook is [tracker/SETUP.md](tracker/SETUP.md). It covers the Python environment, secrets, tesseract,
-ollama and the local models, the Chrome profile, the LaunchAgents, and what happens to the database. Start there.
+One script does it: [`scripts/setup_new_mac.sh`](scripts/setup_new_mac.sh). Start it on a fresh Mac and read the `MANUAL` lines it prints.
 
-Short version:
+```bash
+curl -fsSL https://raw.githubusercontent.com/pradeepiisc/equity-assistant/tracker-phase3-agentic/scripts/setup_new_mac.sh -o setup_new_mac.sh
+bash setup_new_mac.sh          # safe to re-run; each step skips what is already done
+```
 
-1. Install Xcode Command Line Tools, Homebrew, and a Python 3.11 environment (`requirements.lock.txt` pins the versions
-   that run today).
-2. Clone the repo, create `.env` from `.env.example`, and copy the secrets from the password manager.
-3. `brew install tesseract ollama`, then `ollama pull qwen3.8:27b` (18 GB).
-4. Copy the data folders you want to keep (`data/tracker/tracker.db`, `data/swing/live/`, `data/companies/`) from the
-   old Mac. Otherwise start from a fresh database. See SETUP §7 for what each choice keeps and loses.
-5. Install the LaunchAgents, then check with `python -m tracker status`.
+What it sets up, in order: Xcode command-line tools, Homebrew, the brew tools (git, gh, sqlite, tesseract, ollama, jq,
+zstd) and apps (Chrome, VS Code, Devin Desktop, Claude app, Claude Code), Miniconda with the one Python environment the repo
+uses (conda env `equity-assistant`, Python 3.11, `requirements.lock.txt` + yt-dlp; there is no repo `.venv`), the repo,
+`.env` from `.env.example`, the Ollama service and all the local models (`PULL_MODELS=core` for just `qwen3.8:27b`), the
+Hugging Face faster-whisper models, the database and data, `python -m tracker init`, and the LaunchAgents. Only you can do:
+sudo password, the Xcode dialog, the keys in `.env` (the script prints which key is which and how to get a new Azure OpenAI
+key), the daily Kite login, `cookies.txt` for the YouTube notes, and the macOS permission prompts.
+
+Where the data comes from: the database, the paid LLM reads, evals, intraday readings, tradebooks and the swing book are
+**not** on the main branch. `scripts/make_data_snapshot.sh` (old Mac) publishes them, compressed and cut into 90 MB parts, to the
+branch `data-snapshot`; `scripts/restore_data_snapshot.sh` (called by the setup script) unpacks them on the new Mac. Every file
+is scanned for the values in `.env` before the push. Anything over 500 MB (`data/tracker/filings`, `backups`, filing PDFs) is
+left out and downloaded again by the tick. `scripts/migrate_data_from_old_mac.sh` (rsync over SSH) is an optional alternative.
+Re-run the snapshot script just before the cutover; delete the branch afterwards (`git push origin --delete data-snapshot`).
+
+Other projects on the same Mac (atterns, studio) add their needs to the `EXTRA_*` block at the top of the setup script.
+The manual runbook behind it, with the reasons, is [tracker/SETUP.md](tracker/SETUP.md).
 
 ## What goes in git and what does not
 
-The repo is a code and configuration repo. It is not a data store.
+The repo is **public** (github.com/pradeepiisc/equity-assistant). Code and configuration live on the working branch; the
+big and private data is not in the normal history.
 
-| Keep in git | Keep out of git (move by external drive or encrypted archive) |
+| Keep in git (working branch) | Not in the normal history |
 |---|---|
-| Code (`tracker/`, `swing/`, `workflows/`, `skills/`, `llm/`, `integrations/`, `scripts/`) | `data/tracker/tracker.db` (128 MB; changes every minute; above GitHub's 100 MB per-file limit) |
-| Docs and prompts (`prompts/`, READMEs, `SETUP.md`) | `data/tracker/` other than small text (filings 1.7 GB, raw and text caches ~200 MB, backups 640 MB) |
-| Config templates: `tracker.yaml`, `config.yaml`, `.env.example`, `requirements.txt`, `requirements.lock.txt` | `data/companies/` (about 8 GB of PDFs, transcripts, extracts) |
-| Reference data that changes rarely: `sector_map.yaml`, `watchlist.yaml`, `notes/` | `data/swing/` live book, logs, `panel.pkl` (116 MB) and NSE caches (45 MB) |
-| | `.env` (secrets), the conda env (recreate it, §2 of SETUP.md), the ollama model store (`~/.ollama`, 18–29 GB per model) |
+| Code (`tracker/`, `swing/`, `workflows/`, `skills/`, `llm/`, `integrations/`, `scripts/`) | `data/tracker/tracker.db` (257 MB, changes every minute; above GitHub's 100 MB per-file limit): the `data-snapshot` branch only |
+| Docs and prompts (`prompts/`, READMEs, `SETUP.md`) | `data/tracker/` other than small text: filings (2 GB) and backups (2 GB) never go to GitHub; caches and tradebooks only in the snapshot |
+| Config templates: `tracker.yaml`, `config.yaml`, `.env.example`, `requirements.txt`, `requirements.lock.txt` | `data/companies/**/*.pdf` (8.5 GB; `.gitignore`) and DMA chart PNGs |
+| Reference data: `sector_map.yaml`, `watchlist.yaml`, `notes/`, company text / json / md, FF notes, portfolio reports and holdings | `data/swing/live`, logs, `panel.pkl`: the live book is in the snapshot, the rest is rebuilt |
+| | `.env`, `data/ff-notes/cookies.txt` (never committed, never in the snapshot), the conda env, `~/.ollama` and `~/.cache/huggingface` model stores |
 
-Rules that keep the code push clean:
+Rules that keep the push clean:
 
 - Nothing from ServiceNow internal sources goes into the repo. A search of the tracked files for "servicenow",
   "snowflake" and "ssc-connector" found nothing on 2026-11-29; keep it that way.
-- Personal holdings, account numbers, Kite tokens and the database stay out. Tracked `portfolio/.cache/` files (DMA
-  caches) are already in git history. Check that the GitHub remote is private before pushing more.
-- Do not commit PDFs, which are third-party documents, or the model weights.
+- No key, token or cookie is ever committed. The pre-commit hook blocks key-like text and any `.env*` file name
+  (`.env.example` holds names only and needs `git commit --no-verify` for that one file). The snapshot script aborts if any
+  value from `.env` appears in a file it packs.
+- Because the repo is public, holdings, tradebooks and the paid FF notes are visible to anyone. Delete the snapshot branch
+  once the new Mac works, or make the repo private.
+- Do not commit PDFs (third-party documents) or model weights.
 
 ## Configuration
 

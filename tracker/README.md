@@ -6,6 +6,9 @@ on a schedule, detects milestones and corporate events, and pushes the important
 macOS notifications. It reuses — and never rewrites — the research the existing workflows
 produce (concall analysis, master reports, valuations, Screener files).
 
+**New Mac?** `bash scripts/setup_new_mac.sh` installs everything (one conda env `equity-assistant`, ollama + models, data restored from the
+`data-snapshot` branch, LaunchAgents); see [SETUP.md](SETUP.md) and the root [README](../README.md#new-machine).
+
 ```
 bash scripts/run_tracker.sh                 # dashboard → http://127.0.0.1:7788 (polls while open)
 bash scripts/tracker_schedule.sh install    # keep polling when it is closed (macOS LaunchAgent, every 3 min)
@@ -27,6 +30,9 @@ Documents folder — until that is allowed the agent's ticks hang (the Status pa
 | Intraday prices of held and watched stocks (price zones) | NSE stocks-traded list, SME board, index list; BSE quotes | every 15 min, 09:15–15:35 on trading days |
 | Split / bonus adjustment | NSE PR archive `Bc*.csv` ex-dates; BSE-only stocks inferred from gaps no circuit band allows | daily |
 | Trend phase | price vs DMA40 vs DMA100 — same rule as `workflows/shared_sections.classify_trend` | daily |
+| Your real portfolio, day by day (Today → Market breadth, top panel): what you held each session, its value, money added / taken out, estimated charges and the day's return; against the same stocks equal-weight, "if you'd stopped trading" and Smallcap 250 (`portfolio_history.py`) | Zerodha Console tradebooks in `data/tracker/tradebook/` (one-time back-fill) + the 16:00 Kite save, which now also keeps the day's trades (`portfolio/<acct>/holdings/trades/<date>.csv`) | with `signals`, only when a tradebook, a day's trades, a Kite save or a day's prices is new |
+| Market breadth of the holdings (Today → Market breadth): green vs red count, % above DMA50, equal-weight basket; regime Deploy (≥60% above DMA50) / Hold / Hold cash (≤40%), changed after 2 sessions in a row; washout days (≥80% red); 12-month back-test on the card (`breadth.py`) | the holdings' adjusted closes; live green / red from the 15-minute readings | daily with `signals`; live count every 15 min |
+| Breakouts (Today → right column, under the intraday paper test): followed stocks (held / watched / exited / notes) not held or under 0.5% of the portfolio with a +5% day on 5× traded value that takes out the 120-session high (close within 2%) — stage day by day (breakout, first pullback, holding, extended, weak, failed), "N-month high" label, memo base-case upside; spikes from lower down and breakouts in stocks you don't follow listed separately with their (weak) back-test; live "breaking out now" from the 5-minute readings with a pushed alert (`breakouts.py`) | NSE bhavcopy panel (`swing/data.py`), the intraday reader's readings | daily with `signals`; live every 5 min |
 | Crossovers | close × DMA40 / DMA200 (0.5% confirmation), golden / death cross (DMA50 × DMA200), entered Strong Bullish / Bearish, 52-week high/low, volume spikes | daily |
 | Filings: order wins (with ₹ value and % of TTM revenue), capacity expansion, fund raising (preferential / QIP / rights / warrants), acquisitions, results, concall transcripts & meets, board meetings, credit ratings, auditor / KMP resignations, litigation | NSE `Online_announcements` RSS, classified by SEBI LODR subject | every 3 min on weekdays 09:00–18:00, else every 10 min, 07:00–23:30 |
 | SAST Reg 29 (substantial stake changes), Reg 31 pledges, encumbrance, insider (PIT), shareholding filings, corporate actions | NSE RSS feeds | every 10 min |
@@ -110,6 +116,29 @@ recorded as exited (`exits` table, on the next holdings save) and stays watched 
 **Alerts that say "look at this".** Strong results (revenue ≥ 15% and PAT ≥ 20% YoY, a profit
 turnaround, margin +200 bp on ≥ 10% growth, or ahead of commitments) are high importance — pushed,
 titled "Strong …", ▲ in the inbox; a fall is ▼. DMA40 crosses are pushed like DMA200 crosses.
+
+## Concall: guidance raised, cut or kept (since 2026-12-18)
+
+The **Concall** page (between Companies and Orders) shows, for every company, what management guided in each quarter's
+call — one block per company with **Sales**, **Margin** and **Profit** rows, across a four-quarter window (← → moves it).
+A cell is the quarter of the call (Q2 FY27 = the call after September 2026's results): the range (`18–20%`, `≥13%`,
+`~30%`, `+300–400 bps`), what it was given for (EBITDA / PAT / gross / NIM margin; loan book, AUM, volume growth), and a
+status against the company's earlier word — **▲ raised**, **▼ lowered**, **= maintained**, **+ new** — compared with the
+latest earlier figure for the same metric and target year, else last quarter's figure (a target rolled to the next year).
+Tags: *Segment* (only a segment was guided), *Volume*, *derived* (a ₹ Cr target turned into growth over the last
+reported year, a CAGR when 2–3 years out), *+N* (more figures that quarter). Hover or click a cell: the quote and its
+source (PDF and page), what was said before, the other figures, the quarter's actual revenue / margin / PAT growth and —
+once the target year is reported — whether it met the guidance, and the quarter's headline statements.
+
+Current quarter (companies whose latest call is in the window's last quarter) · All quarters · search · ★ shortlist
+(kept in the browser) · filters (portfolio / watchlist / tracked, status, verified figures only, rows, segment figures) ·
+sort by upgrades, downgrades, latest call, most guidance, name, or any quarter's Sales / Margin / Profit column.
+
+Sources (`concall.py`, read-only, no LLM): the `guidance` table read from transcripts, presentations and results filings
+(credit-rating rationales left out); each quarter's guidance lines in `company_notes`; `reports/transcript_analysis.json`
+(guidance evolution, forward estimates — also report folders the tracker does not follow); and
+`screener-concall-summary-<Mon>-<YYYY>.md` files. A note or report line becomes a figure only when a clause names the metric
+and its number, and only for a cell the filings left empty. `/api/t/concall` is rebuilt when any of these change.
 
 ## Price zones: hold, add or exit — every 15 minutes (since 2026-11-29)
 
@@ -419,6 +448,10 @@ python -m tracker repair-financials   # derived quarters (Q2 = H1 − Q1 …), t
 python -m tracker zones [--sid X] [--no-ai]   # price zones now: readings (market hours), zone, rule and AI verdict
 python -m tracker zones-replay SID DAY [--held yes] [--ai]   # what the zones would have said on a past day
 python -m tracker zones-backtest [--force]   # the back-test behind the zone rules → data/tracker/evals/
+python -m tracker breadth [--grid]   # holdings' breadth regime (Deploy / Hold / Hold cash) and its 12-month back-test
+python -m tracker breakouts [--backtest]   # the Today breakout card as text / its back-test → tracker/breakouts_stats.json
+python -m tracker.allocation show | feedback "…" | milestone N   # paper test run 2: today's calls, your feedback, a milestone report
+python -m tracker portfolio-history [--rebuild]   # your real portfolio from the tradebooks + daily Kite saves; reconciliation
 python -m tracker status
 python -m tracker serve [--no-poll]   # dashboard (also mounts the old workflow launcher at /legacy)
 ```
