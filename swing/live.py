@@ -11,13 +11,13 @@ date with the same engine as the back-test (your recorded fills replace the rule
 session's orders to portfolio/swing/plan.md with a macOS notification. Safe to run any number of times: a run with
 nothing new does nothing.
 
-    .venv/bin/python -m swing.live evening [--force]          # what the LaunchAgent runs (scripts/swing_schedule.sh)
-    .venv/bin/python -m swing.live status
-    .venv/bin/python -m swing.live bought SYM QTY PRICE [--date YYYY-MM-DD]
-    .venv/bin/python -m swing.live sold SYM PRICE [--date YYYY-MM-DD]
-    .venv/bin/python -m swing.live drop SYM [--date YYYY-MM-DD]      # a buy the plan assumed filled that didn't
-    .venv/bin/python -m swing.live holding SYM [--date YYYY-MM-DD]   # a sale the plan assumed that didn't happen
-    .venv/bin/python -m swing.live undo                              # forget the last correction
+    python -m swing.live evening [--force]          # what the LaunchAgent runs (scripts/swing_schedule.sh)
+    python -m swing.live status
+    python -m swing.live bought SYM QTY PRICE [--date YYYY-MM-DD]
+    python -m swing.live sold SYM PRICE [--date YYYY-MM-DD]
+    python -m swing.live drop SYM [--date YYYY-MM-DD]      # a buy the plan assumed filled that didn't
+    python -m swing.live holding SYM [--date YYYY-MM-DD]   # a sale the plan assumed that didn't happen
+    python -m swing.live undo                              # forget the last correction
 """
 from __future__ import annotations
 
@@ -49,7 +49,7 @@ UNIVERSE = ROOT / "data" / "swing" / "universe100.json"
 TOP = 10                           # candidates shown (and recorded for evaluation), best RSI-2 first
 SETUP, EXIT = "dip_up200_rsi10_lim1.0", "5d tp4% trig>=0.5%"
 PUBLISHED_AFTER = (18, 0)          # NSE's bhavcopy is out by ~18:00–19:00 IST
-CMD = ".venv/bin/python -m swing.live"
+CMD = "python -m swing.live"       # with the conda env equity-assistant active
 
 
 def now() -> datetime:

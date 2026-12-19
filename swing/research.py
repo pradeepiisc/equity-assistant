@@ -1,7 +1,7 @@
 """Run the swing research: data checks, market context, trade-level grid (in-sample vs hold-out), ₹1 lakh portfolio
 simulations. Writes data/swing/results/*.csv and prints the tables.
 
-    .venv/bin/python -m swing.research [grid|sims|all]
+    python -m swing.research [grid|sims|all]    # conda env equity-assistant
 """
 from __future__ import annotations
 
