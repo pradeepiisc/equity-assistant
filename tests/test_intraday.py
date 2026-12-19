@@ -171,6 +171,20 @@ class Checkpoints(unittest.TestCase):
         self.assertEqual(b["n"], 1)
 
 
+class ExDateTest(unittest.TestCase):
+    def test_bonus_ex_date_previous_close_scaled(self):
+        """CHOICEIN 18 Dec 2026: 1:1 bonus, NSE's previous close ₹773.25 against ₹384 — not a 50% fall."""
+        c = conn()
+        c.execute("CREATE TABLE corp_actions (exch TEXT, code TEXT, ex_date TEXT, purpose TEXT, factor REAL, source TEXT)")
+        c.execute("INSERT INTO corp_actions VALUES('NSE','CHOICEIN','2026-12-18','BONUS 1:1',0.5,'t')")
+        c.execute("INSERT INTO corp_actions VALUES('NSE','OTHER','2026-12-18','DIVIDEND',NULL,'t')")
+        rd = {"09:45": {"CHOICEIN": (384.23, 773.25, 1e6), "OTHER": (95.0, 100.0, 1e5)}}
+        I.ex_date_adjust(c, "2026-12-18", rd)
+        self.assertAlmostEqual(rd["09:45"]["CHOICEIN"][1], 386.625)
+        self.assertEqual(rd["09:45"]["OTHER"][1], 100.0)
+        I.ex_date_adjust(sqlite3.connect(":memory:"), "2026-12-18", rd)      # no table: left alone
+
+
 if __name__ == "__main__":
     unittest.main()
 
