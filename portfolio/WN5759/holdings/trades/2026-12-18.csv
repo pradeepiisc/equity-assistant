@@ -1,0 +1,9 @@
+symbol,isin,trade_date,exchange,segment,series,trade_type,auction,quantity,price,trade_id,order_id,order_execution_time
+AWHCL,,2026-12-18,NSE,EQ,EQ,buy,false,15,350.44,kite-net-0,,2026-12-18T15:30:00
+BLS,,2026-12-18,NSE,EQ,EQ,buy,false,100,286.38,kite-net-1,,2026-12-18T15:30:00
+GANESHCP,,2026-12-18,NSE,EQ,EQ,sell,false,14,157.98,kite-net-2,,2026-12-18T15:30:00
+HPL,,2026-12-18,NSE,EQ,EQ,buy,false,31,302.25,kite-net-3,,2026-12-18T15:30:00
+MARINE,,2026-12-18,NSE,EQ,EQ,sell,false,100,418.57,kite-net-4,,2026-12-18T15:30:00
+RAYMONDLSL,,2026-12-18,NSE,EQ,EQ,buy,false,24,626.5,kite-net-5,,2026-12-18T15:30:00
+SHALBY,,2026-12-18,NSE,EQ,EQ,sell,false,96,133.32,kite-net-6,,2026-12-18T15:30:00
+UNICHEMLAB,,2026-12-18,NSE,EQ,EQ,buy,false,100,578.85,kite-net-7,,2026-12-18T15:30:00

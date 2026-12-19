@@ -349,6 +349,30 @@ def get_user_profile(user_id: str | None = None) -> dict:
     return kite.profile()
 
 
+TRADE_FIELDS = ["symbol", "isin", "trade_date", "exchange", "segment", "series", "trade_type", "auction", "quantity",
+                "price", "trade_id", "order_id", "order_execution_time"]
+
+
+def get_trades(user_id: str | None = None) -> list[dict]:
+    """Today's executed equity trades, in the Console tradebook's columns (ISIN left blank: Kite doesn't give it)."""
+    kite = _get_kite_client(user_id=user_id)
+    out = []
+    for t in kite.trades():
+        if t.get("exchange") not in ("NSE", "BSE"):
+            continue
+        ts = t.get("exchange_timestamp") or t.get("fill_timestamp")
+        raw_sym = t.get("tradingsymbol", "")
+        out.append({
+            "symbol": re.sub(r'-[A-Z]{2}$', '', raw_sym, flags=re.IGNORECASE),
+            "isin": "", "trade_date": str(ts)[:10], "exchange": t.get("exchange"), "segment": "EQ",
+            "series": (raw_sym.rsplit("-", 1)[1] if "-" in raw_sym else "EQ"),
+            "trade_type": str(t.get("transaction_type", "")).lower(), "auction": "false",
+            "quantity": t.get("quantity", 0), "price": t.get("average_price", 0), "trade_id": t.get("trade_id"),
+            "order_id": t.get("order_id"), "order_execution_time": str(ts).replace(" ", "T"),
+        })
+    return out
+
+
 def save_portfolio(
     folder_name: str | None = None,
     date_str: str | None = None,
@@ -386,6 +410,18 @@ def save_portfolio(
     holdings = get_holdings(user_id=norm_user)
     positions = get_positions(user_id=norm_user)
     summary = get_portfolio_summary(user_id=norm_user)
+
+    # the day's trades, kept per day (tracker/portfolio_history.py rebuilds the portfolio's history from them)
+    try:
+        trades = get_trades(user_id=norm_user)
+        tdir = save_dir / "trades"
+        tdir.mkdir(exist_ok=True)
+        with open(tdir / f"{date_str}.csv", "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=TRADE_FIELDS)
+            w.writeheader()
+            w.writerows(trades)
+    except Exception as e:
+        print(f"Failed to save trades: {e}")
 
     # JSON
     (save_dir / "holdings.json").write_text(
