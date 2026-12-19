@@ -54,6 +54,28 @@ ENV_NAME="equity-assistant"
 PY="$CONDA_ROOT/envs/$ENV_NAME/bin/python"
 MANUAL_TODO=()
 
+# ══════════════════════════════════════════════════════════════════════════════════════════════════
+# EXTRA SOFTWARE FOR OTHER PROJECTS ON THIS MAC (e.g. atterns, studio, ...)
+# Other projects: add what YOUR project needs here, one entry per line inside the parentheses, with a short
+# "# project: reason" comment. Do not remove or reorder existing lines. Everything is installed idempotently below.
+# Keep to legitimate sources: Homebrew, the Ollama library, Hugging Face, official installers; never paste keys here.
+# ══════════════════════════════════════════════════════════════════════════════════════════════════
+EXTRA_FORMULAE=(            # brew install <name>      e.g. node, go, postgresql@16, ffmpeg
+)
+EXTRA_CASKS=(               # brew install --cask <name>   e.g. docker, postman
+)
+EXTRA_OLLAMA_MODELS=(       # ollama pull <tag>        e.g. llama3.1:8b
+)
+EXTRA_HF_MODELS=(           # Hugging Face repo id, downloaded into ~/.cache/huggingface   e.g. BAAI/bge-small-en-v1.5
+)
+EXTRA_PIP=(                 # pip packages for the repo .venv (Python 3.11)   e.g. sentence-transformers
+)
+EXTRA_REPOS=(               # "git-url|destination-dir"  cloned if the directory is missing   e.g. "https://github.com/me/atterns.git|$HOME/Documents/learning/atterns"
+)
+EXTRA_MANUAL=(              # text lines printed at the end for things only a human can do (sign-ins, licences, files to copy)
+)
+# ══════════════════════════════════════════════════════════════════════════════════════════════════
+
 say()    { printf '\n\033[1;34m==> %s\033[0m\n' "$*"; }
 ok()     { printf '    \033[32mok\033[0m  %s\n' "$*"; }
 warn()   { printf '    \033[33mWARN\033[0m %s\n' "$*"; }
@@ -115,6 +137,9 @@ if [ "$INSTALL_IDE" = 1 ]; then
   done
 fi
 
+for f in "${EXTRA_FORMULAE[@]:-}"; do [ -n "$f" ] || continue; brew list --formula "$f" >/dev/null 2>&1 && ok "$f present" || brew install "$f" || warn "extra formula $f failed"; done
+for c in "${EXTRA_CASKS[@]:-}"; do [ -n "$c" ] || continue; brew list --cask "$c" >/dev/null 2>&1 && ok "$c present" || brew install --cask "$c" || warn "extra cask $c failed"; done
+
 # ── 5. Python: Miniconda + 3.11 env ──────────────────────────────────────────────────────────────
 say "5/12 Python 3.11 (Miniconda at $CONDA_ROOT)"
 if [ ! -x "$CONDA_ROOT/bin/conda" ]; then
@@ -145,6 +170,12 @@ cd "$ROOT"
 git config user.email >/dev/null || MANUAL_TODO+=("git config --global user.name 'Your Name'; git config --global user.email you@example.com")
 gh auth status >/dev/null 2>&1 || MANUAL_TODO+=("gh auth login   (HTTPS, browser) then: gh auth setup-git   — needed only to PUSH; clone/pull of this public repo needs no login")
 
+for spec in "${EXTRA_REPOS[@]:-}"; do
+  [ -n "$spec" ] || continue
+  url="${spec%%|*}"; dest="${spec#*|}"
+  if [ -d "$dest/.git" ]; then ok "$dest present"; else mkdir -p "$(dirname "$dest")"; git clone "$url" "$dest" || warn "clone of $url failed (private repo? run gh auth login first)"; fi
+done
+
 # ── 7. Python packages ───────────────────────────────────────────────────────────────────────────
 say "7/12 Python packages"
 # Exact versions of the working environment (2026-11-29, verified identical to the old Mac's env).
@@ -160,6 +191,8 @@ if [ ! -x .venv/bin/python ]; then "$PY" -m venv .venv; fi
 .venv/bin/python -m pip install --upgrade pip
 .venv/bin/python -m pip install -r requirements.lock.txt "pandas==2.3.3" yt-dlp
 ok ".venv ready: $(.venv/bin/yt-dlp --version) (yt-dlp)"
+
+for pkg in "${EXTRA_PIP[@]:-}"; do [ -n "$pkg" ] && .venv/bin/python -m pip install "$pkg"; done
 
 # ── 8. Secrets (.env) ────────────────────────────────────────────────────────────────────────────
 say "8/12 .env (API keys)"
@@ -241,6 +274,11 @@ for repo in ("Systran/faster-whisper-tiny", "Systran/faster-whisper-base", "Syst
 PYEND
 fi
 
+for m in "${EXTRA_OLLAMA_MODELS[@]:-}"; do [ -n "$m" ] && { ollama pull "$m" || MANUAL_TODO+=("ollama pull $m"); }; done
+for m in "${EXTRA_HF_MODELS[@]:-}"; do
+  [ -n "$m" ] && { .venv/bin/python -m pip install -q huggingface_hub && .venv/bin/python -c "from huggingface_hub import snapshot_download as d; print('    hf:', d('$m'))" || MANUAL_TODO+=("Hugging Face model $m failed to download"); }
+done
+
 # ── 10. Data (not in git) ────────────────────────────────────────────────────────────────────────
 say "10/12 Database and data folders"
 mkdir -p data/tracker data/companies data/swing
@@ -307,5 +345,6 @@ Setup finished. Still manual (cannot be scripted):
      from a logged-in browser. Never commit it.
   6. Power: System Settings > Battery/Energy: allow the Mac to wake/stay awake in the evening windows (17:00-21:30) for the jobs.
 EOF
+for t in "${EXTRA_MANUAL[@]:-}"; do [ -n "$t" ] && printf '  EXTRA: %s\n' "$t"; done
 for t in "${MANUAL_TODO[@]:-}"; do [ -n "$t" ] && printf '  TODO: %s\n' "$t"; done
 echo "────────────────────────────────────────────────────────────────────────────────────────────────"
