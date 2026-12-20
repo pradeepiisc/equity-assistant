@@ -163,6 +163,8 @@ button.chip.on { background: var(--accent-wash); color: var(--ink); border-color
 .pol.neu { color: var(--muted); }
 .up { color: var(--good-text); }
 .down { color: var(--critical-text); }
+.wk-track { fill: var(--grid); }
+.wk-mark { fill: var(--ink-2); }
 
 /* phase chip: swatch + label */
 .phase { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; white-space: nowrap; color: var(--ink); }
