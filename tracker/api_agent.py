@@ -31,14 +31,64 @@ class Video(BaseModel):
     url: str
 
 
+class Rate(BaseModel):
+    rating: str
+
+
 @router.get("/agent/brief")
-def brief(d: str | None = None):
+def brief(d: str | None = None, shadow: bool = False):
+    """The briefs of a day; `shadow` adds the local-model twins (A-local, B-local)."""
     from .agent import memory
     conn = connect()
     try:
-        out = memory.briefs(conn, d)
+        out = memory.briefs(conn, d, shadow=shadow)
         out["scorecard"] = memory.scorecard(conn)
         return out
+    finally:
+        conn.close()
+
+
+@router.post("/events/{event_id}/rate")
+def rate_event(event_id: int, r: Rate):
+    from .agent import memory
+    conn = connect()
+    try:
+        return memory.rate_event(conn, event_id, r.rating)
+    except ValueError as exc:
+        raise HTTPException(400, str(exc))
+    finally:
+        conn.close()
+
+
+@router.get("/agent/learning")
+def learning(h: int = 10):
+    """What the agent is learning: signal tags vs the price, post-mortems and data gaps, your source ratings, the
+    local-model judge."""
+    from .agent import learn, memory
+    conn = connect()
+    try:
+        pms = learn.recent(conn, 40)
+        return {"signals": learn.signal_stats(conn, h), "postmortems": pms,
+                "data_gaps": [{"sid": p["sid"], "d_to": p["d_to"], "gap": p["data_gap"]} for p in pms if p.get("data_gap")],
+                "sources": memory.source_usefulness(conn),
+                "judgements": [dict(r) for r in conn.execute("SELECT d, pair, scores, winner, reason FROM agent_judgements "
+                                                             "ORDER BY id DESC LIMIT 20")]}
+    finally:
+        conn.close()
+
+
+@router.get("/agent/philosophy/{sid}")
+def philosophy(sid: str):
+    from .agent import knowledge, observe
+    from .identity import canonical
+    conn = connect()
+    try:
+        sid = canonical(conn, sid)
+        c = observe.latest(conn, sid) or observe.card(conn, sid, load_settings())
+        if c is None:
+            raise HTTPException(404, f"{sid} is not tracked")
+        return {**knowledge.consult(conn, load_settings(), sid, c), "core": knowledge.core(conn),
+                "n_principles": knowledge.count(conn)}
     finally:
         conn.close()
 

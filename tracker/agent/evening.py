@@ -6,12 +6,15 @@ the channels' daily videos land in the evening). Each run does only what is stil
   2 videos     the followed channels' new uploads are found and processed in a detached worker (captions may come late:
                every run tries again)
   3 investors  tracked investors in the news (once a night)
-  4 macro      dollar, crude, rupee, yields, gold, VIX, FII / DII (once a night)
+  4 macro      dollar, crude, rupee, yields, gold, VIX, FII / DII (once a night); new knowledge notes → principles
   5 observe    a card per held / watched company and what changed since the last session (observe.snapshot; again when a
                video note named a company after the first snapshot)
   6 briefs     designs A and B (brain.py) once the inputs are in and the videos are done — or from 22:00 whatever is
                still processing; written again once, when videos finished after the first brief. One notification.
-  7 learning   every 5th brief day: your ratings and notes distilled into lessons; milestones after 22 and 44 sessions
+  6b local     the same two designs on the local model (A-local, B-local; stored, not shown) in a detached worker once
+               the videos are done, then a blind judge (gpt-5.2) scores each against its cloud twin
+  7 learning   the signal tags' outcomes (learn.outcomes), post-mortems of big movers every 10 sessions (learn.postmortems),
+               every 5th brief day your ratings and notes distilled into lessons; milestones after 22 and 44 sessions
 On a day without a session (weekend, holiday) only 2–4 run; the videos reach the notes and Monday's brief reads them.
 
     python -m tracker.agent.evening run [--force]    # what the LaunchAgent runs (scripts/evening_agent_schedule.sh)
@@ -27,7 +30,7 @@ from datetime import datetime, time as dtime
 from ..config import ROOT, load_settings
 from ..db import connect, kv_get, kv_set
 from ..util import now_ist
-from . import brain, external, macro, memory, observe
+from . import brain, external, knowledge, learn, macro, memory, observe
 
 LOCK = ROOT / "data" / "tracker" / "agent" / "evening.lock"
 OUT_DIR = ROOT / "data" / "tracker" / "agent"
@@ -89,7 +92,8 @@ def run(force: bool = False) -> dict:
             pending_videos = external.pending()
             # 3 investors, 4 macro: once a night
             for name, fn in (("investors", lambda: external.investor_news(conn, settings)),
-                             ("macro", lambda: macro.fetch(conn))):
+                             ("macro", lambda: macro.fetch(conn)),
+                             ("knowledge", lambda: knowledge.refresh(conn, settings))):
                 if not st["steps"].get(name) or force:
                     try:
                         out[name] = fn()
@@ -126,7 +130,19 @@ def run(force: bool = False) -> dict:
                             st["rebuilds"] = st.get("rebuilds", 0) + 1
                         st["brief_at"] = now_ist().isoformat(timespec="seconds")
                         _notify(conn, day, ok, rebuild=bool(rebuild))
-                # 7 learning
+                # 6b the local-model twins, once the cloud briefs are out and the videos are done (one local model at a time)
+                if st.get("brief_at") and not st.get("local_started") and not external.pending() and not external.worker_running() \
+                        and brain.local_variants(settings) and (settings.get("agent") or {}).get("local", True):
+                    out["local"] = brain.start_local(day)
+                    st["local_started"] = now_ist().isoformat(timespec="seconds") if out["local"] else None
+                # 7 learning: outcomes of past signal tags, post-mortems every 10 sessions, lessons
+                for name, fn in (("outcomes", lambda: learn.outcomes(conn)), ("postmortems", lambda: learn.postmortems(conn, settings))):
+                    if not st["steps"].get(name) or force:
+                        try:
+                            out[name] = fn()
+                            st["steps"][name] = now_ist().isoformat(timespec="seconds")
+                        except Exception as exc:            # noqa: BLE001
+                            out[name] = {"error": f"{exc.__class__.__name__}: {exc}"[:200]}
                 try:
                     days = conn.execute("SELECT COUNT(DISTINCT d) FROM agent_briefs WHERE status='published'").fetchone()[0]
                     if days and days % 5 == 0 and kv_get(conn, "agent_distilled_at_days") != days:

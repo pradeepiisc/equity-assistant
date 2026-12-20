@@ -89,6 +89,31 @@ The owner's rule: **observation, not recommendation** — what happened (L1), wh
   `data/tracker/agent/brief-<day>-<A|B>.md`. It replaced the 21:00 / 09:00 link pop-ups. **Brief** page: both designs
   side by side, ratings per company, lessons, the video box, the market tool, the scorecard; a card on Today.
 
+**Added 20 Dec 2026** (the owner's review of the first briefs):
+- **Local-model twins**: designs A and B also run on qwen3.8:27b (ollama, ₹0) after the cloud briefs and the videos, stored as
+  `shadow` (Brief page → "Local model"); a blind gpt-5.2 judge scores each against its cloud twin every night (accuracy,
+  coverage, insight, clarity). If the local model holds up over 22 / 44 sessions, the cloud designs can stop.
+- **B's critique**: B gets A's picks and must say, for each one it leaves out, why it doesn't matter tonight (`left_out`).
+  B's cost fell from ~₹139 to ~₹30: compact tool answers (`tools.compact`), older tool answers trimmed as the conversation
+  grows, several tool calls a turn, at most 30.
+- **Philosophy consultant** (`knowledge.py`): the owner's 35 method notes (Financially Free, the Shubham webinar, Weekend
+  Investing knowledge notes) → 192 principles by lens; a ≤12-line core philosophy in every prompt; per company, which
+  principles it meets / breaks / can't be judged on, with the note each comes from (a tool for B, a fixed step for A, a
+  button on the company's Observations tab). Cached per company until its facts or the notes change (~₹1 a consult).
+- **House evidence** (`house_evidence.md`): the owner's back-test findings (his trades, developments, Tomorrow signals,
+  zones, breakouts, valuation) in every prompt, so an observation is weighed ("a generic order win — no edge").
+- **Contradictions** must be named with the data that explains them (guidance raised but the estimate cut …).
+- **Learning from the price** (`learn.py`): each company in a brief carries 1–4 signal tags {kind, lean}; 5 / 10 / 20 sessions
+  later its return against the median of the held and watched stocks is recorded → which observations came before moves.
+  Every 10 sessions a post-mortem of each 10%+ mover: the price leg by leg with the dated filings and headlines (Google News
+  after: / before:), → foreseen / contradicted / missed (a lesson for the agent) / unexplained (a data gap). Shaily, 24 Nov →
+  18 Dec, as a look back: the +16.3% day on 31× volume (26 Nov) is unexplained — the headlines that day only report the move
+  or repeat the 29 Oct results; the Abu Dhabi agreement explains only the 18 Dec leg.
+- **useful / noise** on every event and alert (`event_ratings`): the agent reads which sources you value; the Brief page
+  lists them.
+- **Videos in full**: every TL;DR point, the lines about companies you follow, the method notes (`video_insights.for_you`,
+  `.method`); the brief's external part keeps every point that touches your holdings, sectors or the market regime.
+
 **Insider / SAST / pledge filings in plain words** (`disclosures.py`, in the tick right after the feeds, before the
 alerts): NSE PIT XBRL read directly; SAST Reg 29 / 31 and Form C PDFs (NSE zips, BSE PDFs) through one gpt-4.1 read whose
 every figure must be printed in the filing. The PIT percentage is checked against paid-up capital ÷ face value (filers
@@ -507,6 +532,9 @@ python -m tracker.agent.brain run [--variant A|B]       # tonight's brief(s) onl
 python -m tracker.agent.observe card SID | snapshot | changes   # the L1–L4 card, all cards, today's changes
 python -m tracker.agent.external videos | add URL | investors | status
 python -m tracker.agent.memory lesson "…" [--sid X] | scorecard
+python -m tracker.agent.brain local --d D | judge [--d D]   # the local-model twins / the blind judge
+python -m tracker.agent.knowledge refresh | core | consult SID   # the philosophy consultant
+python -m tracker.agent.learn outcomes | stats | postmortems | postmortem SID --from D --to D
 python -m tracker.disclosures run [--again] | show EVENT_ID     # insider / SAST / pledge filings in plain words
 python -m tracker status
 python -m tracker serve [--no-poll]   # dashboard (also mounts the old workflow launcher at /legacy)

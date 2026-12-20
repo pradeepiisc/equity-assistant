@@ -209,3 +209,95 @@ class Disclosures(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class NewPieces(unittest.TestCase):
+    """Signal tags, the critique, the context trim, compact tool answers, the consultant's cache key, price legs and
+    outcomes, event ratings."""
+
+    def test_signals_and_left_out(self):
+        b = {"headline": "x", "stocks": [{"sid": "X", "why_now": "close 100", "L1": ["close 100"],
+                                          "signals": [{"kind": "promoter_buy", "lean": "+"}, {"kind": "made_up", "lean": "down"},
+                                                      {"kind": "valuation_rich", "lean": "neutral"}]}],
+             "left_out": [{"sid": "Y", "why": "no new filing"}, {"sid": "Z", "why": "fell 77%"}]}
+        out, kept, dropped = brain.verify_all(b, "100")
+        self.assertEqual(out["stocks"][0]["signals"], [{"kind": "promoter_buy", "lean": "+"}, {"kind": "other", "lean": "-"},
+                                                       {"kind": "valuation_rich", "lean": "0"}])
+        self.assertEqual([x["sid"] for x in out["left_out"]], ["Y"])          # Z's figure was never given
+        self.assertEqual(dropped, 1)
+
+    def test_trim_context(self):
+        msgs = [{"role": "system", "content": "s"}] + [{"role": "tool", "content": "x" * 5000} for _ in range(5)]
+        brain._trim_context(msgs, 12000)
+        self.assertLessEqual(sum(len(m["content"]) for m in msgs), 12000 + 500)
+        self.assertTrue(msgs[1]["content"].endswith("you read this earlier]"))
+        self.assertEqual(len(msgs[5]["content"]), 5000)                      # the newest stays whole
+
+    def test_compact(self):
+        from tracker.agent import tools
+        s = tools.compact({"a": 1.23456, "url": "http://x", "b": None, "c": [], "d": {"e": ""}, "f": "ok"})
+        self.assertEqual(s, '{"a":1.23,"f":"ok"}')
+        self.assertEqual(tools.compact({"text": "card"}), "card")
+
+    def test_consult_key_ignores_ticks(self):
+        from tracker.agent import knowledge
+        a, b = card(close=100, chg=1.0), card(close=101, chg=2.0)
+        self.assertEqual(knowledge.card_sig(a), knowledge.card_sig(b))       # a day's tick: same answer, no new call
+        c = card(results={"period": "Q3 FY27", "sales": 1, "pat": 1})
+        self.assertNotEqual(knowledge.card_sig(a), knowledge.card_sig(c))     # new results: ask again
+
+
+class LearnFromPrice(unittest.TestCase):
+    def setUp(self):
+        from tracker.agent import learn
+        self.L = learn
+        self.c = sqlite3.connect(":memory:")
+        self.c.row_factory = sqlite3.Row
+        self.c.execute("CREATE TABLE kv (k TEXT PRIMARY KEY, v TEXT)")
+        self.c.execute("CREATE TABLE prices (exch TEXT, code TEXT, d TEXT, close REAL, volume REAL)")
+        self.c.execute("CREATE TABLE stocks (sid TEXT, name TEXT, price_exch TEXT, nse_symbol TEXT, bse_code TEXT, in_portfolio INT, in_watchlist INT)")
+        for sid in ("UP", "FLAT", "DOWN"):
+            self.c.execute("INSERT INTO stocks VALUES(?,?,?,?,?,?,?)", (sid, sid, "NSE", sid, None, 1, 0))
+        days = [f"2026-12-{d:02d}" for d in range(1, 31) if date(2026, 12, d).weekday() < 5]
+        for i, d in enumerate(days):
+            for sid, px in (("UP", 100 * (1.02 ** i)), ("FLAT", 100.0), ("DOWN", 100 * (0.99 ** i))):
+                self.c.execute("INSERT INTO prices VALUES('NSE',?,?,?,?)", (sid, d, px, 1000 if not (sid == "UP" and i == 3) else 9000))
+        self.days = days
+        memory.ensure(self.c)
+        learn.ensure(self.c)
+
+    def test_outcomes_and_stats(self):
+        d0 = self.days[0]
+        memory.save_brief(self.c, d0, "A", {"stocks": [{"sid": "UP", "signals": [{"kind": "promoter_buy", "lean": "+"}]},
+                                                    {"sid": "DOWN", "signals": [{"kind": "results_strong", "lean": "+"}]}]},
+                          10, 10, 1, 0, "s")
+        self.assertGreater(self.L.outcomes(self.c)["new"], 0)
+        st = self.L.signal_stats(self.c, 10)
+        by = {x["kind"]: x for x in st["kinds"]}
+        self.assertEqual(by["promoter_buy"]["hit_pct"], 100)
+        self.assertEqual(by["results_strong"]["hit_pct"], 0)
+        self.assertEqual(st["designs"]["A"]["hit_pct"], 50)
+        self.assertEqual(self.L.outcomes(self.c)["new"], 0)                  # each outcome once
+
+    def test_price_path_legs(self):
+        self.c.execute("UPDATE prices SET close=close*1.08 WHERE code='FLAT' AND d>=?", (self.days[5],))
+        path, legs = self.L.price_path(self.c, "FLAT", self.days[2], self.days[10])
+        self.assertEqual([g["d"] for g in legs], [self.days[5]])
+        self.assertIn("+8.0%", path)
+
+
+class EventRatings(unittest.TestCase):
+    def test_rate_and_usefulness(self):
+        c = sqlite3.connect(":memory:")
+        c.row_factory = sqlite3.Row
+        c.execute("CREATE TABLE kv (k TEXT PRIMARY KEY, v TEXT)")
+        c.execute("CREATE TABLE events (id INTEGER PRIMARY KEY, kind TEXT, type TEXT, sid TEXT)")
+        c.executemany("INSERT INTO events VALUES(?,?,?,?)", [(1, "investor", "investor_news", None), (2, "price", "zone_verdict", "X"),
+                                                             (3, "investor", "investor_news", "Y")])
+        memory.rate_event(c, 1, "useful")
+        memory.rate_event(c, 3, "useful")
+        memory.rate_event(c, 2, "noise")
+        self.assertEqual(memory.source_usefulness(c), {"investor_news": {"useful": 2, "noise": 0},
+                                                       "zone_verdict": {"useful": 0, "noise": 1}})
+        memory.rate_event(c, 2, "clear")
+        self.assertNotIn("zone_verdict", memory.source_usefulness(c))

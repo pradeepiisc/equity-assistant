@@ -33,6 +33,10 @@ DDL = [
         variant TEXT, d TEXT, sid TEXT, rating TEXT NOT NULL, note TEXT)""",
     """CREATE TABLE IF NOT EXISTS agent_memory (id INTEGER PRIMARY KEY AUTOINCREMENT, created_at TEXT, scope TEXT NOT NULL,
         text TEXT NOT NULL, source TEXT NOT NULL, active INTEGER DEFAULT 1)""",
+    """CREATE TABLE IF NOT EXISTS agent_judgements (id INTEGER PRIMARY KEY AUTOINCREMENT, d TEXT, cloud_id INTEGER, local_id INTEGER,
+        pair TEXT, scores TEXT, winner TEXT, reason TEXT, created_at TEXT, cost_inr REAL)""",
+    """CREATE TABLE IF NOT EXISTS event_ratings (event_id INTEGER PRIMARY KEY, rating TEXT NOT NULL, kind TEXT, type TEXT,
+        sid TEXT, created_at TEXT)""",
 ]
 RATINGS = ("useful", "not_useful", "wrong", "missed")
 MILESTONES = (22, 44)
@@ -47,25 +51,29 @@ def ensure(conn: sqlite3.Connection) -> None:
 
 # ── briefs ──────────────────────────────────────────────────────────────────
 
-def save_brief(conn, d: str, variant: str, data: dict, cost: float, secs: float, kept: int, dropped: int, sig: str) -> int:
+def save_brief(conn, d: str, variant: str, data: dict, cost: float, secs: float, kept: int, dropped: int, sig: str,
+               status: str = "published") -> int:
+    """`status`: published (shown) or shadow (the local-model twins: stored, scored, judged, not shown)."""
     ensure(conn)
-    conn.execute("UPDATE agent_briefs SET status='superseded' WHERE d=? AND variant=? AND status='published'", (d, variant))
+    conn.execute("UPDATE agent_briefs SET status='superseded' WHERE d=? AND variant=? AND status IN ('published','shadow')",
+                 (d, variant))
     cur = conn.execute("INSERT INTO agent_briefs(d, variant, created_at, status, data, cost_inr, secs, kept, dropped, sig) "
-                       "VALUES(?,?,?,?,?,?,?,?,?,?)", (d, variant, now_ist().isoformat(timespec="seconds"), "published",
+                       "VALUES(?,?,?,?,?,?,?,?,?,?)", (d, variant, now_ist().isoformat(timespec="seconds"), status,
                                                        json.dumps(data, ensure_ascii=False, default=str), round(cost, 2),
                                                        round(secs, 1), kept, dropped, sig))
     conn.commit()
     return cur.lastrowid
 
 
-def briefs(conn, d: str | None = None) -> dict:
+def briefs(conn, d: str | None = None, shadow: bool = False) -> dict:
     ensure(conn)
-    d = d or conn.execute("SELECT MAX(d) FROM agent_briefs WHERE status='published'").fetchone()[0]
+    st = "('published','shadow')" if shadow else "('published')"
+    d = d or conn.execute(f"SELECT MAX(d) FROM agent_briefs WHERE status IN {st}").fetchone()[0]
     out = {"d": d, "variants": {}, "days": [r[0] for r in conn.execute(
-        "SELECT DISTINCT d FROM agent_briefs WHERE status='published' ORDER BY d DESC LIMIT 60")]}
+        f"SELECT DISTINCT d FROM agent_briefs WHERE status IN {st} ORDER BY d DESC LIMIT 60")]}
     if not d:
         return out
-    for r in conn.execute("SELECT * FROM agent_briefs WHERE d=? AND status='published' ORDER BY id", (d,)):
+    for r in conn.execute(f"SELECT * FROM agent_briefs WHERE d=? AND status IN {st} ORDER BY id", (d,)):
         fb = {}
         for f in conn.execute("SELECT sid, rating, note FROM agent_feedback WHERE brief_id=? ORDER BY id", (r["id"],)):
             fb[f["sid"] or "_"] = {"rating": f["rating"], "note": f["note"]}
@@ -150,6 +158,40 @@ def distill(conn, settings: dict) -> dict:
     return {"distilled": len(new)}
 
 
+# ── your ratings of events (any alert, not only the brief) ───────────────────
+
+def rate_event(conn, event_id: int, rating: str) -> dict:
+    ensure(conn)
+    if rating not in ("useful", "noise", "clear"):
+        raise ValueError("rating must be useful | noise | clear")
+    if rating == "clear":
+        conn.execute("DELETE FROM event_ratings WHERE event_id=?", (event_id,))
+    else:
+        e = conn.execute("SELECT kind, type, sid FROM events WHERE id=?", (event_id,)).fetchone()
+        if not e:
+            raise ValueError(f"no event {event_id}")
+        conn.execute("INSERT OR REPLACE INTO event_ratings VALUES(?,?,?,?,?,?)",
+                     (event_id, rating, e["kind"], e["type"], e["sid"], now_ist().isoformat(timespec="seconds")))
+    conn.commit()
+    return {"ok": True}
+
+
+def source_usefulness(conn) -> dict[str, dict]:
+    """{event type: {useful, noise}} from your ratings — the agent reads it, and it shows which feeds to trim."""
+    ensure(conn)
+    out: dict[str, dict] = {}
+    for r in conn.execute("SELECT type, rating, COUNT(*) n FROM event_ratings GROUP BY type, rating"):
+        out.setdefault(r["type"], {"useful": 0, "noise": 0})[r["rating"]] = r["n"]
+    return dict(sorted(out.items(), key=lambda kv: -(kv[1]["useful"] + kv[1]["noise"])))
+
+
+def event_ratings(conn, ids: list[int]) -> dict[int, str]:
+    ensure(conn)
+    if not ids:
+        return {}
+    return {r[0]: r[1] for r in conn.execute(f"SELECT event_id, rating FROM event_ratings WHERE event_id IN ({','.join('?' * len(ids))})", ids)}
+
+
 # ── the scorecard ───────────────────────────────────────────────────────────
 
 def _code(conn, sid: str):
@@ -182,7 +224,7 @@ def scorecard(conn) -> dict:
     ensure(conn)
     out: dict = {"variants": {}, "milestones": list(MILESTONES)}
     for v in [r[0] for r in conn.execute("SELECT DISTINCT variant FROM agent_briefs ORDER BY variant")]:
-        rows = conn.execute("SELECT * FROM agent_briefs WHERE variant=? AND status='published' ORDER BY d", (v,)).fetchall()
+        rows = conn.execute("SELECT * FROM agent_briefs WHERE variant=? AND status IN ('published','shadow') ORDER BY d", (v,)).fetchall()
         fb = conn.execute("SELECT rating, COUNT(*) n FROM agent_feedback WHERE variant=? GROUP BY rating", (v,)).fetchall()
         rated = {r["rating"]: r["n"] for r in fb}
         n_rated = sum(rated.get(k, 0) for k in ("useful", "not_useful", "wrong"))
@@ -203,8 +245,24 @@ def scorecard(conn) -> dict:
             "cost_inr_avg": round(sum(r["cost_inr"] or 0 for r in rows) / len(rows), 1) if rows else None,
             "minutes_avg": round(sum(r["secs"] or 0 for r in rows) / len(rows) / 60, 1) if rows else None,
             "coverage_pct": round(cov_hit / cov_all * 100) if cov_all else None, "big_moves_seen": cov_all,
+            "shadow": bool(rows and rows[-1]["status"] == "shadow"),
         }
-    out["sessions"] = max((x["sessions"] for x in out["variants"].values()), default=0)
+        if v.endswith("-local"):
+            js = conn.execute("SELECT scores, winner FROM agent_judgements WHERE pair=?", (f"{v.split('-')[0]} vs {v}",)).fetchall()
+            if js:
+                def avg(name):
+                    vals = [sum((json.loads(j["scores"]).get(name) or {}).values()) / 4 for j in js
+                            if (json.loads(j["scores"]).get(name) or {})]
+                    return round(sum(vals) / len(vals), 2) if vals else None
+                out["variants"][v].update(judge_local=avg(v), judge_cloud=avg(v.split("-")[0]), judged=len(js),
+                                          local_wins=sum(1 for j in js if j["winner"] == v),
+                                          ties=sum(1 for j in js if j["winner"] == "tie"))
+    out["sessions"] = max((x["sessions"] for k, x in out["variants"].items() if not k.endswith("-local")), default=0)
+    try:
+        from .learn import signal_stats
+        out["signals"] = signal_stats(conn)
+    except Exception:                                        # noqa: BLE001 — no outcomes yet
+        out["signals"] = None
     return out
 
 
@@ -224,7 +282,9 @@ def milestone_check(conn) -> dict | None:
             keys = [("useful_pct", "Useful (% of rated lines)"), ("wrong_pct", "Wrong (%)"), ("missed", "Missed (count)"),
                     ("dropped_pct", "Lines dropped by the number check (%)"), ("coverage_pct", "Big moves written about beforehand (%)"),
                     ("big_moves_seen", "Big moves (10%+ in 5 sessions)"), ("cost_inr_avg", "₹ per brief"),
-                    ("minutes_avg", "Minutes per brief"), ("stocks_covered", "Stock write-ups")]
+                    ("minutes_avg", "Minutes per brief"), ("stocks_covered", "Stock write-ups"),
+                    ("judge_local", "Judge score, local model (1–5)"), ("judge_cloud", "Judge score, its cloud twin (1–5)"),
+                    ("local_wins", "Local model won (nights)")]
             for k, label in keys:
                 lines.append(f"| {label} | " + " | ".join(str(x.get(k)) for x in sc["variants"].values()) + " |")
             lines += ["", "Decide with the owner which design stays (`agent.variants` in tracker.yaml); the other stops."]

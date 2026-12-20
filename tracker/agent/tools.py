@@ -1,6 +1,6 @@
 """
 The agent's tools. Each one returns a compact JSON-able dict from what the tracker already holds (no model inside a
-tool); `call(name, args)` runs one and keeps its output, so the brain can check that every figure it writes came from
+tool, except the philosophy consultant, cached per company); `call(name, args)` runs one and keeps its output, so the brain can check that every figure it writes came from
 a tool. Design B is handed these as functions; design A calls them in a fixed order.
 
   observation_card(sid)   the L1–L4 card (observe.py) and today's changes
@@ -13,7 +13,9 @@ a tool. Design B is handed these as functions; design A calls them in a fixed or
                           investor moves, policy cards naming it
   market_context()        dollar index, crude, rupee, US yields, gold, VIX, FII / DII, breadth, sectors, policy
   portfolio()             your biggest positions, sector weights, and today's biggest changes across the book
-  owner_feedback(sid?)    your lessons and recent ratings
+  philosophy(sid)         the philosophy consultant (knowledge.py): which of the owner's own principles the company meets,
+                          breaks or can't be judged on, by lens, with the note each comes from
+  owner_feedback(sid?)    your lessons, recent ratings and which alert sources you found useful
 """
 from __future__ import annotations
 
@@ -26,6 +28,26 @@ from . import memory, observe
 MAX_CHARS = 6000
 
 
+def compact(x) -> str:
+    """A tool answer as short text for the model: no empty fields, no links, rounded numbers (each turn resends it)."""
+    empty = (None, "", [], {})
+
+    def clean(v):
+        if isinstance(v, dict):
+            out = {k: clean(w) for k, w in v.items() if k not in ("url", "path", "source_url")}
+            return {k: w for k, w in out.items() if w not in empty}
+        if isinstance(v, list):
+            return [w for w in (clean(x) for x in v) if w not in empty]
+        if isinstance(v, float):
+            return round(v, 2)
+        return v
+    if isinstance(x, str):
+        return x
+    if isinstance(x, dict) and set(x) == {"text"}:
+        return x["text"]
+    return json.dumps(clean(x), ensure_ascii=False, default=str, separators=(",", ":"))
+
+
 def _trim(x, n: int = MAX_CHARS):
     s = json.dumps(x, ensure_ascii=False, default=str)
     if len(s) <= n:
@@ -34,8 +56,8 @@ def _trim(x, n: int = MAX_CHARS):
 
 
 class Toolbox:
-    def __init__(self, conn: sqlite3.Connection, settings: dict, day: str | None = None):
-        self.conn, self.settings = conn, settings
+    def __init__(self, conn: sqlite3.Connection, settings: dict, day: str | None = None, backend=None):
+        self.conn, self.settings, self.backend = conn, settings, backend    # backend: the local model's, for the consultant
         self.ctx = observe.Ctx(conn, settings, day)
         self.day = self.ctx.day
         self.log: list[dict] = []                 # every call and its output (the number check reads them)
@@ -64,7 +86,15 @@ class Toolbox:
         c = self._card(s) if s else None
         if not c:
             return {"error": f"{sid} is not tracked"}
-        return c
+        return {"text": observe.as_text(c)}
+
+    def philosophy(self, sid: str) -> dict:
+        from . import knowledge
+        s = self._sid(sid)
+        c = self._card(s) if s else None
+        if not c:
+            return {"error": f"{sid} is not tracked"}
+        return {"text": knowledge.as_text(knowledge.consult(self.conn, self.settings, s, c, backend=self.backend))}
 
     def price_action(self, sid: str) -> dict:
         s = self._sid(sid)
@@ -140,7 +170,7 @@ class Toolbox:
     def market_context(self) -> dict:
         from . import external, macro
         out = macro.summary(self.conn, self.settings)
-        out["videos_today"] = external.recent_insights(self.conn, 1)
+        out["videos_today"] = external.recent_insights(self.conn, 2)
         since = (date.fromisoformat(self.day) - timedelta(days=3)).isoformat()
         out["investor_news"] = [{"title": r["title"], "followed": r["sid"] is not None} for r in self.conn.execute(
             "SELECT sid, title FROM events WHERE type='investor_news' AND d>=? ORDER BY ts DESC LIMIT 10", (since,))]
@@ -160,7 +190,8 @@ class Toolbox:
         recent = [dict(r) for r in self.conn.execute(
             "SELECT d, variant, sid, rating, note FROM agent_feedback " + ("WHERE sid=? " if s else "") + "ORDER BY id DESC LIMIT 10",
             ((s,) if s else ()))]
-        return {"lessons": memory.lessons(self.conn, s), "recent_ratings": recent}
+        return {"lessons": memory.lessons(self.conn, s), "recent_ratings": recent,
+                "sources_rated_useful_noise": memory.source_usefulness(self.conn)}
 
     # ── dispatch ──
     def call(self, name: str, args: dict | None = None) -> dict:
@@ -189,6 +220,8 @@ SPECS = [
     ("external_info", "Your notes and video notes, news headlines of the last 3 days, insider/investor moves, policy cards.", SID),
     ("market_context", "Dollar index, crude, rupee, US yields, gold, VIX, FII/DII flows, breadth, sectors, policy, today's videos.", NONE),
     ("portfolio", "Your positions by weight and today's biggest changes across the held and watched stocks.", NONE),
+    ("philosophy", "The owner's philosophy consultant: which of his own investing principles the company meets, breaks or "
+                   "can't be judged on, by lens (momentum / value / quality …), citing the note each comes from.", SID),
     ("owner_feedback", "The owner's lessons and recent ratings of your briefs (optionally for one stock).",
      {"type": "object", "properties": {"sid": {"type": "string"}}}),
 ]

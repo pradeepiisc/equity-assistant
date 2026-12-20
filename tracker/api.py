@@ -363,9 +363,12 @@ def events(scope: str = "all", kind: str = "", min_severity: str = "low", days: 
         if q:
             where.append("(e.title LIKE ? OR e.detail LIKE ? OR e.sid LIKE ? OR s.name LIKE ?)")
             args += [f"%{q}%"] * 4
+        from .agent.memory import ensure as _agent_tables
+        _agent_tables(conn)                     # event_ratings: your useful / noise mark on each event
         rows = _rows(conn.execute(
-            f"SELECT e.*, s.name, s.in_portfolio, s.in_watchlist, s.in_notes, a.id AS alert_id, a.read_at "
+            f"SELECT e.*, s.name, s.in_portfolio, s.in_watchlist, s.in_notes, a.id AS alert_id, a.read_at, r.rating AS my_rating "
             f"FROM events e LEFT JOIN stocks s ON s.sid=e.sid LEFT JOIN alerts a ON a.event_id=e.id "
+            f"LEFT JOIN event_ratings r ON r.event_id=e.id "
             f"WHERE {' AND '.join(where)} ORDER BY e.ts DESC, e.id DESC LIMIT ?", (*args, limit)))
         return {"rows": rows}
     finally:
@@ -377,9 +380,12 @@ def alerts(status: str = "unread", limit: int = 200):
     conn = _db()
     try:
         cond = "a.read_at IS NULL" if status == "unread" else "1=1"
+        from .agent.memory import ensure as _agent_tables
+        _agent_tables(conn)
         rows = _rows(conn.execute(
             f"SELECT a.id AS alert_id, a.read_at, a.pushed_at, e.*, s.name, s.in_portfolio, s.in_watchlist, "
-            f"s.in_notes FROM alerts a JOIN events e ON e.id=a.event_id LEFT JOIN stocks s ON s.sid=e.sid "
+            f"s.in_notes, r.rating AS my_rating FROM alerts a JOIN events e ON e.id=a.event_id LEFT JOIN stocks s ON s.sid=e.sid "
+            f"LEFT JOIN event_ratings r ON r.event_id=e.id "
             f"WHERE {cond} ORDER BY e.ts DESC LIMIT ?", (limit,)))
         return {"rows": rows}
     finally:

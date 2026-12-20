@@ -56,6 +56,10 @@ DDL = ["""CREATE TABLE IF NOT EXISTS video_insights (video_id TEXT PRIMARY KEY, 
 def ensure(conn: sqlite3.Connection) -> None:
     for s in DDL:
         conn.execute(s)
+    cols = {r[1] for r in conn.execute("PRAGMA table_info(video_insights)")}
+    for c in ("method", "for_you"):
+        if c not in cols:
+            conn.execute(f"ALTER TABLE video_insights ADD COLUMN {c} TEXT")
 
 
 def _log(msg: str) -> None:
@@ -227,16 +231,51 @@ def finish(conn, draft: Path, auto_approve: bool = True) -> dict:
         if not re.search(r"^\$", "\n".join(keep), re.M):
             tr.unlink()                                     # nothing left that names a tracked company
     tldr = _tldr(draft / "archive.md")
-    conn.execute("INSERT OR REPLACE INTO video_insights VALUES(?,?,?,?,?,?,?,?,?,?)",
+    method = [_method(draft / "knowledge" / n) for n in meta.get("knowledge_files") or []]
+    for_you = [l for l in (tr.read_text().split("\n") if tr.exists() else []) if l.startswith("$")]
+    conn.execute("INSERT OR REPLACE INTO video_insights(video_id, channel, d, title, url, tldr, companies, held_back, note, "
+                 "created_at, method, for_you) VALUES(?,?,?,?,?,?,?,?,?,?,?,?)",
                  (meta["video_id"], meta["channel"], meta["date"], meta["title"], meta["url"], json.dumps(tldr, ensure_ascii=False),
                   json.dumps(meta.get("companies") or [], ensure_ascii=False), json.dumps(held, ensure_ascii=False),
-                  meta.get("tracker_name") if tr.exists() else None, now_ist().isoformat(timespec="seconds")))
+                  meta.get("tracker_name") if tr.exists() else None, now_ist().isoformat(timespec="seconds"),
+                  json.dumps([m for m in method if m], ensure_ascii=False), json.dumps(for_you, ensure_ascii=False)))
     conn.commit()
     if auto_approve:
         videonotes.approve(draft.name)
         if "financially free" in (meta["channel"] or "").lower():
             _ff_cursor(meta["url"])
     return {"video": meta["video_id"], "companies": meta.get("companies"), "held_back": len(held), "approved": auto_approve}
+
+
+def _method(p: Path) -> dict | None:
+    """A knowledge note → {title, points (first 3)}."""
+    if not p.exists():
+        return None
+    text = p.read_text(errors="replace")
+    title = (re.search(r"^#\s+(.+)$", text, re.M) or [None, p.stem])[1]
+    pts = [l[2:].strip() for l in text.split("\n") if l.startswith("- ") and not l.startswith("- **")][:3]
+    return {"title": title.strip(), "points": pts}
+
+
+def backfill_insights(conn) -> int:
+    """Method notes and the lines for your holdings for videos recorded before those columns existed."""
+    from ..config import NOTES_DIR
+    from ..videonotes import FF_DIR, OTHER_DIR, slugify
+    ensure(conn)
+    n = 0
+    for r in conn.execute("SELECT * FROM video_insights WHERE method IS NULL").fetchall():
+        dest = FF_DIR if "financially free" in (r["channel"] or "").lower() else OTHER_DIR / slugify(r["channel"] or "", 40)
+        method = []
+        for k in sorted((dest / "knowledge").glob(f"{r['d']}-*.md")) if (dest / "knowledge").exists() else []:
+            if r["title"] and r["title"][:40] in k.read_text(errors="replace"):
+                method.append(_method(k))
+        note = NOTES_DIR / (r["note"] or "")
+        for_you = [l for l in note.read_text().split("\n") if l.startswith("$")] if r["note"] and note.exists() else []
+        conn.execute("UPDATE video_insights SET method=?, for_you=? WHERE video_id=?",
+                     (json.dumps([m for m in method if m], ensure_ascii=False), json.dumps(for_you, ensure_ascii=False), r["video_id"]))
+        n += 1
+    conn.commit()
+    return n
 
 
 def worker() -> int:
@@ -291,14 +330,29 @@ def _work(config, videonotes, connect) -> int:
     return 0
 
 
-def recent_insights(conn, days: int = 2) -> list[dict]:
+def recent_insights(conn, days: int = 2, since_d: str | None = None) -> list[dict]:
+    """Videos processed recently: every TL;DR point, the lines about companies you follow, the method notes."""
     ensure(conn)
-    since = (now_ist().date() - timedelta(days=days)).isoformat()
+    since = since_d or (now_ist().date() - timedelta(days=days)).isoformat()
     return [{"video": r["video_id"], "channel": r["channel"], "d": r["d"], "title": r["title"], "url": r["url"],
-             "tldr": json.loads(r["tldr"] or "[]")[:8], "companies": json.loads(r["companies"] or "[]"),
+             "tldr": json.loads(r["tldr"] or "[]"), "companies": json.loads(r["companies"] or "[]"),
+             "for_you": json.loads(r["for_you"] or "[]"), "method": json.loads(r["method"] or "[]"),
              "held_back": len(json.loads(r["held_back"] or "[]"))}
-            for r in conn.execute("SELECT * FROM video_insights WHERE COALESCE(created_at,'')>=? OR d>=? ORDER BY created_at DESC",
+            for r in conn.execute("SELECT * FROM video_insights WHERE COALESCE(created_at,'')>=? OR d>=? ORDER BY d DESC, created_at DESC",
                                   (since, since))]
+
+
+def insights_text(conn, since_d: str | None = None) -> str:
+    out = []
+    for v in recent_insights(conn, since_d=since_d):
+        out.append(f"VIDEO {v['channel']} {v['d']}: {v['title']}")
+        out += [f"  - {t}" for t in v["tldr"]]
+        if v["for_you"]:
+            out.append("  about companies the owner follows:")
+            out += [f"    {l}" for l in v["for_you"][:12]]
+        for m in v["method"]:
+            out.append(f"  method — {m['title']}: " + " / ".join(m["points"]))
+    return "\n".join(out)
 
 
 def video_status() -> dict:

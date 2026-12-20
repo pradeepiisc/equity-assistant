@@ -148,6 +148,19 @@ export function StockLink({ sid, name }) {
   return html`<a class="ev-stock" href="#/stock/${encodeURIComponent(sid)}" title=${name || sid}>${sid}</a>`;
 }
 
+// your useful / noise mark on any event: the agent reads it, and it shows which feeds earn their notifications
+function RateEvent({ e }) {
+  const [mine, setMine] = useState(e.my_rating || null);
+  async function rate(r) {
+    const next = mine === r ? 'clear' : r;
+    try { await post(`/events/${e.id}/rate`, { rating: next }); setMine(next === 'clear' ? null : next); }
+    catch (err) { toast(`Not saved: ${err.message}`); }
+  }
+  return html`<span class="ev-rate">
+    <button class=${'chip' + (mine === 'useful' ? ' on' : '')} title="Useful — I want more like this" onClick=${() => rate('useful')}>useful</button>
+    <button class=${'chip' + (mine === 'noise' ? ' on' : '')} title="Noise — I could do without this" onClick=${() => rate('noise')}>noise</button></span>`;
+}
+
 export function EventItem({ e, showStock = true }) {
   const unread = e.alert_id && !e.read_at;
   return html`
@@ -172,6 +185,7 @@ export function EventItem({ e, showStock = true }) {
           ${e.value_cr != null && html`<span class="num">${fmt.cr(e.value_cr)}</span>`}
           ${e.url && html`<a href=${e.url} target="_blank" rel="noopener">Source ↗</a>`}
           ${e.source && html`<span>${e.source}</span>`}
+          ${e.id ? html`<${RateEvent} e=${e} />` : null}
         </div>
       </div>
     </div>`;

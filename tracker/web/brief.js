@@ -5,7 +5,8 @@ import { api, post, useApi, fmt, Empty, toast, go } from './ui.js';
 
 const LEVELS = [['L1', 'What happened'], ['L2', 'What it can mean'], ['L3', 'By when'], ['L4', 'What the price pays'], ['watch', 'Watch']];
 const RATE = [['useful', 'Useful'], ['not_useful', 'Not useful'], ['wrong', 'Wrong'], ['missed', 'Missed something']];
-const DESIGN = { A: 'Design A · pipeline', B: 'Design B · tool agent' };
+const DESIGN = { A: 'Design A · pipeline', B: 'Design B · tool agent', 'A-local': 'Design A · local model (shadow)',
+                 'B-local': 'Design B · local model (shadow)' };
 
 function Rate({ briefId, sid, fb, onDone }) {
   const [note, setNote] = useState('');
@@ -37,6 +38,8 @@ function StockBlock({ s, briefId, fb, reload }) {
     ${s.why_now ? html`<div class="small ink2" style="margin:3px 0 6px"><i>${s.why_now}</i></div>` : null}
     ${LEVELS.map(([k, label]) => (s[k] || []).length ? html`<div class="lvrow"><span class=${'lv lv-' + k} title=${label}>${k === 'watch' ? 'W' : k}</span>
       <ul class="clean small">${s[k].map(x => html`<li>${x}</li>`)}</ul></div>` : null)}
+    ${(s.signals || []).length ? html`<div class="tiny muted" style="margin-top:4px" title="tags scored against the price 5 / 10 / 20 sessions later — measurement, not advice">
+      ${s.signals.map(g => html`<span class=${'sig ' + (g.lean === '+' ? 'up' : g.lean === '-' ? 'down' : '')}>${g.lean === '+' ? '▲' : g.lean === '-' ? '▼' : '•'} ${g.kind.replace(/_/g, ' ')}</span> `)}</div>` : null}
     <${Rate} briefId=${briefId} sid=${s.sid} fb=${fb} onDone=${reload} />
   </div>`;
 }
@@ -49,6 +52,8 @@ function BriefColumn({ v, b, reload }) {
     ${br.headline ? html`<div style="font-weight:600;margin-bottom:8px">${br.headline}</div>` : null}
     ${(br.market || []).length ? html`<div class="bsec"><div class="zh">Market</div><ul class="clean small">${br.market.map(x => html`<li>${x}</li>`)}</ul></div>` : null}
     ${br.stocks.map(s => html`<${StockBlock} s=${s} briefId=${b.id} fb=${b.feedback[s.sid]} reload=${reload} />`)}
+    ${(br.left_out || []).length ? html`<div class="bsec"><div class="zh">Left out — why the other design's picks don't matter tonight</div>
+      <ul class="clean small">${br.left_out.map(x => html`<li><a class="sym" href=${`#/stock/${encodeURIComponent(x.sid)}?tab=obs`}>${x.sid}</a> ${x.why}</li>`)}</ul></div>` : null}
     ${(br.external || []).length ? html`<div class="bsec"><div class="zh">Videos and investors</div><ul class="clean small">${br.external.map(x => html`<li>${x}</li>`)}</ul></div>` : null}
     ${(br.questions || []).length ? html`<div class="bsec"><div class="zh">Questions for you</div><ul class="clean small">${br.questions.map(x => html`<li>${x}</li>`)}</ul></div>` : null}
     <div class="bsec"><div class="zh">The brief as a whole</div><${Rate} briefId=${b.id} sid=${null} fb=${b.feedback._} onDone=${reload} /></div>
@@ -58,11 +63,12 @@ function BriefColumn({ v, b, reload }) {
 function Scorecard({ sc }) {
   if (!sc || !Object.keys(sc.variants || {}).length) return null;
   const cols = [['sessions', 'Sessions'], ['useful_pct', 'Useful %'], ['wrong_pct', 'Wrong %'], ['missed', 'Missed'], ['dropped_pct', 'Dropped %'],
-                ['coverage_pct', 'Big moves seen first %'], ['cost_inr_avg', '₹ / brief'], ['minutes_avg', 'Min / brief']];
+                ['coverage_pct', 'Big moves seen first %'], ['cost_inr_avg', '₹ / brief'], ['minutes_avg', 'Min / brief'],
+                ['judge_local', 'Judge: local'], ['judge_cloud', 'Judge: cloud twin'], ['local_wins', 'Local won']];
   return html`<div class="card"><h2>Forward test <span class="muted">${sc.sessions} of ${sc.milestones.join(' / ')} sessions — then we keep one design</span></h2>
     <table class="t small"><thead><tr><th></th>${cols.map(([, l]) => html`<th class="n">${l}</th>`)}</tr></thead>
     <tbody>${Object.entries(sc.variants).map(([v, x]) => html`<tr><td>${DESIGN[v] || v}</td>${cols.map(([k]) => html`<td class="n">${x[k] == null ? '—' : x[k]}</td>`)}</tr>`)}</tbody></table>
-    <div class="tiny muted" style="margin-top:6px">Big moves seen first: of the held / watched stocks that moved 10%+ over the next 5 sessions, the share the brief had written about that evening. Dropped: lines with a figure no tool returned, or that told you to trade.</div></div>`;
+    <div class="tiny muted" style="margin-top:6px">Big moves seen first: of the held / watched stocks that moved 10%+ over the next 5 sessions, the share the brief had written about that evening. Dropped: lines with a figure no tool returned, or that told you to trade. Judge: a blind gpt-5.2 score (1–5) of each local-model brief and its cloud twin, nightly.</div></div>`;
 }
 
 function Lessons() {
@@ -103,9 +109,12 @@ function Videos() {
     ${d ? html`<div class="tiny muted" style="margin:6px 0">${d.running ? 'Processing now…' : 'Idle'} · ${d.pending.length} waiting</div>
       <table class="t small"><tbody>${d.recent.map(r => html`<tr><td class="nowrap">${r.date || ''}</td><td>${r.channel || ''}</td>
         <td><a href=${r.url} target="_blank" rel="noopener">${(r.title || r.id).slice(0, 70)}</a></td><td>${r.status}${r.error ? html` <span class="tiny muted" title=${r.error}>ⓘ</span>` : ''}</td></tr>`)}</tbody></table>
-      ${(d.insights || []).length ? html`<div class="zh" style="margin-top:8px">Recent insights</div>${d.insights.slice(0, 6).map(i => html`<div class="small" style="margin-bottom:6px">
-        <b>${i.channel}</b> · ${i.d} · <a href=${i.url} target="_blank" rel="noopener">${i.title}</a>
-        <ul class="clean tiny">${i.tldr.slice(0, 4).map(t => html`<li>${t}</li>`)}</ul></div>`)}` : null}` : null}
+      ${(d.insights || []).length ? html`<div class="zh" style="margin-top:8px">Recent insights</div>${d.insights.slice(0, 6).map(i => html`<details class="small" style="margin-bottom:6px" open=${i === d.insights[0]}>
+        <summary><b>${i.channel}</b> · ${i.d} · <a href=${i.url} target="_blank" rel="noopener">${i.title}</a></summary>
+        <ul class="clean tiny">${i.tldr.map(t => html`<li>${t}</li>`)}</ul>
+        ${(i.for_you || []).length ? html`<div class="tiny" style="margin-top:4px"><b>About companies you follow</b><ul class="clean">${i.for_you.map(t => html`<li>${t.replace(/^\$/, '')}</li>`)}</ul></div>` : null}
+        ${(i.method || []).length ? html`<div class="tiny" style="margin-top:4px"><b>Method</b><ul class="clean">${i.method.map(m => html`<li><i>${m.title}</i>: ${m.points.join(' / ')}</li>`)}</ul></div>` : null}
+        ${i.held_back ? html`<div class="tiny muted">${i.held_back} lines about companies you don't follow were held back</div>` : null}</details>`)}` : null}` : null}
   </form>`;
 }
 
@@ -124,10 +133,33 @@ function Market() {
   </div>`;
 }
 
+function Learning({ version }) {
+  const { data: l } = useApi('/agent/learning', [version]);
+  if (!l) return null;
+  const k = (l.signals && l.signals.kinds) || [];
+  return html`<div class="card"><h2>What the agent is learning <span class="muted">from the price, from you, from the judge</span></h2>
+    <div class="zh">Signal tags vs the price, 10 sessions later</div>
+    ${k.length ? html`<table class="t small"><thead><tr><th>Observation</th><th>Lean</th><th class="n">n</th><th class="n">Median vs your stocks</th><th class="n">Lean right</th></tr></thead>
+      <tbody>${k.slice(0, 15).map(x => html`<tr><td>${x.kind.replace(/_/g, ' ')}</td><td>${x.lean}</td><td class="n">${x.n}</td>
+        <td class="n">${fmt.pct(x.median_excess)}</td><td class="n">${x.hit_pct == null ? '—' : x.hit_pct + '%'}</td></tr>`)}</tbody></table>`
+      : html`<div class="small muted">Starts 10 sessions after the first tagged brief. Small samples until about 44 sessions.</div>`}
+    <div class="zh" style="margin-top:10px">Post-mortems of big movers (every 10 sessions)</div>
+    ${(l.postmortems || []).length ? html`<table class="t small"><tbody>${l.postmortems.slice(0, 12).map(p => html`<tr>
+      <td><a class="sym" href=${`#/stock/${encodeURIComponent(p.sid)}?tab=obs`}>${p.sid}</a></td><td class=${p.move >= 0 ? 'up' : 'down'}>${fmt.pct(p.move)}</td>
+      <td><span class="badge">${p.verdict}</span></td><td>${p.what_moved || ''}${p.lesson ? html`<div class="tiny muted">lesson: ${p.lesson}</div>` : null}</td></tr>`)}</tbody></table>`
+      : html`<div class="small muted">None yet.</div>`}
+    ${(l.data_gaps || []).length ? html`<div class="zh" style="margin-top:10px">Data gaps found</div><ul class="clean small">${l.data_gaps.map(g => html`<li><span class="sym">${g.sid}</span> ${g.gap}</li>`)}</ul>` : null}
+    ${Object.keys(l.sources || {}).length ? html`<div class="zh" style="margin-top:10px">Alert sources you rated (useful / noise)</div>
+      <div class="small">${Object.entries(l.sources).map(([k2, v]) => html`<span style="margin-right:10px">${k2.replace(/_/g, ' ')} ${v.useful}/${v.noise}</span>`)}</div>` : null}
+    ${(l.judgements || []).length ? html`<div class="zh" style="margin-top:10px">Local model vs cloud (blind judge)</div><ul class="clean small">${l.judgements.slice(0, 6).map(j => html`<li>${j.d} · ${j.pair}: <b>${j.winner}</b> — ${j.reason}</li>`)}</ul>` : null}
+  </div>`;
+}
+
 export function BriefPage({ params, version }) {
   const [d, setD] = useState(params.d || '');
   const [view, setView] = useState('both');
-  const b = useApi(`/agent/brief${d ? '?d=' + d : ''}`, [d, version]);
+  const local = view === 'local';
+  const b = useApi(`/agent/brief?shadow=${local ? 1 : 0}${d ? '&d=' + d : ''}`, [d, version, local]);
   const st = useApi('/agent/status', [version]);
   async function runNow() {
     const r = await post('/agent/run');
@@ -135,18 +167,19 @@ export function BriefPage({ params, version }) {
   }
   const data = b.data;
   const vs = data ? Object.keys(data.variants) : [];
-  const show = view === 'both' ? ['A', 'B'].filter(v => vs.includes(v)).concat(vs.filter(v => !['A', 'B'].includes(v))) : [view];
+  const show = view === 'both' ? ['A', 'B'].filter(v => vs.includes(v))
+    : local ? ['A-local', 'B-local'].filter(v => vs.includes(v)) : [view];
   return html`
     <div class="page-head"><h1>Evening brief</h1><span class="muted">observations in four levels — what happened, what it can mean, by when, what the price pays. Not orders.</span>
       <div class="spacer"></div>
       ${data && data.days.length ? html`<select class="input" style="width:140px" value=${data.d} onChange=${e => setD(e.target.value)}>
         ${data.days.map(x => html`<option value=${x}>${x}</option>`)}</select>` : null}
-      <div class="seg">${[['both', 'Side by side'], ['A', 'A'], ['B', 'B']].map(([k, l]) => html`<button class=${view === k ? 'on' : ''} onClick=${() => setView(k)}>${l}</button>`)}</div>
+      <div class="seg">${[['both', 'Side by side'], ['A', 'A'], ['B', 'B'], ['local', 'Local model']].map(([k, l]) => html`<button class=${view === k ? 'on' : ''} onClick=${() => setView(k)}>${l}</button>`)}</div>
       <button class="btn" onClick=${runNow} disabled=${st.data && st.data.running}>${st.data && st.data.running ? 'Running…' : 'Run now'}</button></div>
     ${!data ? html`<div class="muted">Loading…</div>` : !vs.length ? html`<${Empty}>No brief yet. It is written each evening from 21:00 once the session's prices and the day's videos are in — or press Run now.<//>` : html`
       <div class="grid" style=${`grid-template-columns:repeat(${show.length}, minmax(0,1fr))`}>${show.map(v => html`<${BriefColumn} v=${v} b=${data.variants[v]} reload=${b.reload} />`)}</div>`}
     <div class="grid g-main-side" style="margin-top:16px">
-      <div class="stack"><${Scorecard} sc=${data && data.scorecard} /><${Market} /></div>
+      <div class="stack"><${Scorecard} sc=${data && data.scorecard} /><${Learning} version=${version} /><${Market} /></div>
       <div class="stack"><${Lessons} /><${Videos} /></div>
     </div>`;
 }
@@ -163,6 +196,24 @@ export function BriefCard({ version }) {
 }
 
 // ── the observation card (company page tab) ──────────────────────────────
+function Consultant({ sid }) {
+  const [c, setC] = useState(null);
+  const [busy, setBusy] = useState(false);
+  async function ask() {
+    setBusy(true);
+    try { setC(await api(`/agent/philosophy/${encodeURIComponent(sid)}`)); } catch (e) { toast(e.message); }
+    setBusy(false);
+  }
+  if (!c) return html`<div class="bsec"><div class="zh">Your philosophy</div>
+    <button class="btn" onClick=${ask} disabled=${busy}>${busy ? 'Consulting…' : 'Ask the philosophy consultant'}</button>
+    <span class="tiny muted"> your own principles from the videos and webinars you follow (cached; about ₹1 when the facts changed)</span></div>`;
+  return html`<div class="bsec"><div class="zh">Your philosophy · judged on ${(c.principles || []).length} of your ${c.n_principles} principles</div>
+    <div class="small">${c.summary}</div>
+    <div class="tiny muted">${Object.entries(c.fit || {}).map(([k, v]) => `${k}: ${v.met} met · ${v.broken} broken · ${v.unknown} unknown`).join('  |  ')}</div>
+    <ul class="clean small">${(Array.isArray(c.principles) ? c.principles : []).map(p => html`<li><span class=${p.verdict === 'met' ? 'up' : p.verdict === 'broken' ? 'down' : 'muted'}>${p.verdict}</span>
+      <span class="badge">${p.lens}</span> ${p.principle} <div class="tiny muted">${p.evidence} — from: ${p.source}</div></li>`)}</ul></div>`;
+}
+
 const n = (v, d = 1) => v == null ? '—' : Number(v).toFixed(d);
 
 function Sec({ title, children }) {
@@ -206,6 +257,7 @@ export function ObservationTab({ sid, version }) {
       <${Sec} title="L4 · What the price already pays">${v.bear ? html`<div class="small">${fmt.price(v.close)} · trailing P/E ${n(v.pe_trailing)}${v.pe_fwd1 ? ` · ${v.pe_fwd1.fy} P/E ${n(v.pe_fwd1.pe)}` : ''}${v.pe_fwd2 ? ` · ${v.pe_fwd2.fy} P/E ${n(v.pe_fwd2.pe)}` : ''}</div>
         <div class="small">${v.fy}: bear ${fmt.price(v.bear.price)} (${fmt.pct(v.bear.upside_pct)}) · base ${fmt.price(v.base.price)} (${fmt.pct(v.base.upside_pct)}) · bull ${fmt.price(v.bull.price)} (${fmt.pct(v.bull.upside_pct)}) <span class="tiny muted">${v.source}${v.memo_at ? ' · memo ' + v.memo_at : ''}</span></div>
         ${v.eps_revision ? html`<div class="small">EPS ${v.eps_revision.fy}: ${v.eps_revision.eps_then} → ${v.eps_revision.eps_now} (${fmt.pct(v.eps_revision.rev * 100)}) between memos</div>` : null}` : html`<div class="small muted">No estimate to value.</div>`}<//>
+      <${Consultant} sid=${sid} />
       ${(c.gaps || []).length ? html`<div class="tiny muted">Data gaps: ${c.gaps.join(' · ')}</div>` : null}
     </div>
     <div class="card"><h2>What changed, session by session</h2>

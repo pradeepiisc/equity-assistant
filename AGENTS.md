@@ -98,3 +98,8 @@
   manifest cursor moves. The worker takes the local-model lock (`data/tracker/localllm.lock`).
 - `tracker/disclosures.py` rewrites insider / SAST / pledge events in plain words inside the tick (before alerts).
 - Tests: `python -m unittest tests.test_agent`.
+- Since 20 Dec 2026: local-model twins (A-local / B-local, status `shadow`, blind gpt-5.2 judge in `agent_judgements`),
+  B's `left_out` critique of A, the philosophy consultant (`tracker/agent/knowledge.py`, principles from
+  `data/ff-notes/knowledge/**` and `data/video-notes/*/knowledge/**`), house evidence (`tracker/agent/house_evidence.md` —
+  update it when a back-test changes a finding), signal tags scored against the price + post-mortems every 10 sessions
+  (`tracker/agent/learn.py`), useful / noise on every event (`event_ratings`).

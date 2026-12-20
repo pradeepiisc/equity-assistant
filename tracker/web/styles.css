@@ -672,3 +672,5 @@ table.t.bo tr.bo-off td { opacity: .6; }
 .rate { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin-top: 6px; }
 .rate .chip { font-size: 11px; padding: 1px 8px; }
 .card.click { cursor: pointer; } .card.click:hover { background: var(--hover); }
+.ev-rate { margin-left: auto; display: inline-flex; gap: 4px; } .ev-rate .chip { font-size: 10.5px; padding: 0 7px; }
+.sig { margin-right: 6px; white-space: nowrap; }
