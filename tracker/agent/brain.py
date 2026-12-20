@@ -637,15 +637,20 @@ def local_variants(settings: dict) -> list[str]:
 
 # ── the blind judge: each local brief against its cloud twin ─────────────────
 
-JUDGE = """Two analysts wrote tonight's observation brief for the same investor from the same data. Judge them blind.
-Score each 1–5 on: accuracy (claims consistent with the data below; no invented figures), coverage (the material changes
+JUDGE_SAMPLE = 8
+JUDGE = """Two analysts wrote tonight's observation brief for the same investor from the same data. Judge them blind, on the
+sample of companies shown (a company missing from one brief counts against its coverage).
+Score each 1–5 on: accuracy (claims consistent with the cards below; a figure not on any card counts against it), coverage (the material changes
 below are covered), insight (facts connected to what they mean, by when and what the price pays; contradictions explained),
 clarity (short, plain, ordered by importance). Then the overall winner.
 Return JSON {{"X": {{"accuracy": n, "coverage": n, "insight": n, "clarity": n}}, "Y": {{...}}, "winner": "X|Y|tie",
 "reason": "one line"}}
 
-TONIGHT'S MATERIAL CHANGES (the data):
+TONIGHT'S MATERIAL CHANGES:
 {changes}
+
+THE DATA BOTH ANALYSTS HAD (each company's observation card, shortened):
+{cards}
 
 BRIEF X:
 {x}
@@ -672,8 +677,27 @@ def judge(conn, settings: dict, day: str | None = None) -> list[dict]:
             continue
         pair = [(cloud, rows[cloud]), (loc, rows[loc])]
         random.shuffle(pair)
-        md = [as_markdown(json.loads(r["data"]), anon=True) for _, r in pair]
-        msg = jb.call([{"role": "user", "content": JUDGE.format(changes=changes, x=md[0][:30000], y=md[1][:30000])}],
+        a = [s["sid"] for s in json.loads(rows[cloud]["data"]).get("stocks") or []]
+        b = [s["sid"] for s in json.loads(rows[loc]["data"]).get("stocks") or []]
+        sids = ([x for x in a if x in b] + [x for x in a + b if x not in a or x not in b])
+        sids = list(dict.fromkeys(sids))[:JUDGE_SAMPLE]       # a sample keeps the judge at a few rupees a night
+        cards = []
+        for sid in sids:
+            c = conn.execute("SELECT data FROM observations WHERE sid=? AND d=?", (sid, day)).fetchone()
+            if c:
+                lines = observe.as_text(json.loads(c["data"])).split("\n")
+                first = [l for l in lines[:2]] + [l for l in lines[2:] if l.startswith(("L4", "L2", "L3", "L1 results", "L1 price", "story"))]
+                rest = [l for l in lines[2:] if l not in first]
+                cards.append("\n".join(first + rest)[:4000])
+        cards_txt = "\n\n".join(cards)[:140000] + ("\n\nBOTH ALSO HAD THE OWNER'S HOUSE EVIDENCE:\n" + HOUSE.read_text()
+                                                    if HOUSE.exists() else "")
+        md = []
+        for _, r in pair:
+            d = json.loads(r["data"])
+            d["stocks"] = [x for x in d.get("stocks") or [] if x["sid"] in sids]
+            d.pop("left_out", None)
+            md.append(as_markdown(d, anon=True))
+        msg = jb.call([{"role": "user", "content": JUDGE.format(changes=changes, cards=cards_txt, x=md[0][:30000], y=md[1][:30000])}],
                       purpose="agent_judge", max_tokens=1500, json_mode=True)
         j = _json(msg.content)
         names = {"X": pair[0][0], "Y": pair[1][0]}
