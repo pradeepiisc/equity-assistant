@@ -6,6 +6,8 @@
   it on 1 Jan 2027 (README "Branches"). Do new work on a short-lived branch in its own worktree and merge it back once
   tested; the tick runs this checkout's files, so `main` here is what runs. `swing-trend-research` stays unmerged (negative
   back-test that would change the live swing engine).
+- Back-test and forward-test reports are kept in git (the owner wants them for presentations later): never delete them;
+  a new back-test writes its report under `data/tracker/evals/` (tracked by `data/tracker/.gitignore`) and gets committed.
 
 ## Running the tracker (Python environment)
 - The tracker runs from the conda env `equity-assistant` (Python 3.11, has fastapi).

@@ -78,6 +78,7 @@ the normal history.
 | Docs and prompts (`prompts/`, READMEs, `SETUP.md`) | `data/tracker/` other than small text: filings (2 GB) and backups (2 GB) never go to GitHub; caches and tradebooks only in the snapshot |
 | Config templates: `tracker.yaml`, `config.yaml`, `.env.example`, `requirements.txt`, `requirements.lock.txt` | `data/companies/**/*.pdf` (8.5 GB; `.gitignore`) and DMA chart PNGs |
 | Reference data: `sector_map.yaml`, `watchlist.yaml`, `notes/`, company text / json / md, FF notes, portfolio reports and holdings | `data/swing/live`, logs, `panel.pkl`: the live book is in the snapshot, the rest is rebuilt |
+| Back-test and forward-test reports: `data/tracker/evals/` (except the zones `panel_all.pkl`), `alloc/`, `agent/*.md`, `intraday/*.md`, `reviews/*.md`, `data/swing/results/` — kept as the record of what was tried, for write-ups later (`data/tracker/.gitignore`) | |
 | | FF member data: `data/tracker/ff/` (raw tool snapshots, the member cookie file) and the full webinar transcripts in `data/ff-notes/webinar/` |
 | | `.env`, `data/ff-notes/cookies.txt` (never committed, never in the snapshot), the conda env, `~/.ollama` and `~/.cache/huggingface` model stores |
 
