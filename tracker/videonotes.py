@@ -173,30 +173,138 @@ def extract(conn, settings: dict, title: str, transcript: str, vid: str) -> dict
                               cache_name=f"video_notes_{vid}", max_tokens=7000, model=model, timeout=1800)
 
 
-# ---------------------------------------------------------------- render
-def _sid(conn, c: dict) -> dict | None:
+# ---------------------------------------------------------------- company names
+# Spoken names reach us through Hindi ASR and a translation: "Sambhav Steel" (Sambhv Steel Tubes), "Sunsera" (Sansera),
+# "Bajaj Health Care" (Bajaj Healthcare), "Kens" (Kaynes). An exact name match misses all of them, so a name that
+# doesn't match goes through name_candidates(): the same letters without spaces (two words or more) is taken as it is;
+# anything else — close spellings (difflib), at most six candidates — goes to gpt-4.1 with what the speaker said the
+# company does, which picks one or names the right NSE symbol only when it is sure. A foreign company is never matched.
+_REF: list | None = None
+FOREIGN_RE = re.compile(r"US[- ]listed|listed (?:in|on) the US|\bNasdaq\b|\bNYSE\b|\bS&P 500\b|Wall Street|"   # listed abroad
+                        r"(?:mover|gainer|loser)s?\b[^.;]{0,20}\bin the US\b|\bin the US market|"
+                        r"\$\s?\d[\d.,]*\s?(?:billion|bn|trillion)", re.I)
+NAME_PROMPT = """A stock-market video (title: "{title}") mentions a company by a name that came through Hindi speech
+recognition and a translation, so the spelling may be off. Is it a company listed in India (NSE / BSE), and which one?
+
+Name as heard: {name}
+What the speaker said about it: {business}
+Other companies named in the same video: {others}
+
+Close spellings among Indian listed companies (may all be wrong):
+{cands}
+
+Answer one JSON object: {{"pick": <a candidate's number, or 0>, "nse_symbol": "<when none of the candidates is it but
+you know the right Indian listed company, its NSE symbol (or BSE code); else empty>", "foreign": true|false,
+"sure": true|false}}.
+Rules: "sure" only when the name is a plausible mishearing of that company AND what the speaker said fits its business.
+When what was said is too thin to tell the candidates apart (e.g. only "a finance company"), sure is false.
+A company listed only abroad (US etc. — when the video lists US stocks, a famous foreign name like HP, Oracle or AMD is
+that foreign company, not an Indian namesake), a private or unlisted company, a sector, or a group name shared by several
+listed companies ("Adani", "Jubilant", "Tata") with nothing saying which one, is not a match: pick 0, empty symbol.
+Never guess."""
+
+
+def _ref(conn) -> list:
+    global _REF
+    if _REF is None:
+        _REF = [r for r in conn.execute("SELECT exch, code, isin, symbol, name, norm_name FROM refdata "
+                                        "WHERE norm_name IS NOT NULL AND norm_name != ''")]
+    return _REF
+
+
+def name_candidates(conn, name: str, k: int = 6) -> tuple[object | None, list]:
+    """(the one sure match or None, [(score, refdata row)] candidates, one per issuer, best first).
+    Sure = the same letters without spaces, two words or more, one issuer ("Bajaj Health Care" → Bajaj Healthcare)."""
+    from difflib import SequenceMatcher
+
+    from .util import norm_name
+    q = norm_name(name)
+    toks = q.split()
+    if not toks:
+        return None, []
+    qs = q.replace(" ", "")
+    best: dict[str, tuple[float, object]] = {}
+    for r in _ref(conn):
+        n = r["norm_name"]
+        ns = n.replace(" ", "")
+        key = (r["isin"] or r["code"])[:7]              # the issuer: one company on NSE and BSE counts once
+        if ns == qs:
+            score = 1.0
+        else:
+            nt = n.split()
+            score = min(0.99, max(SequenceMatcher(None, qs, ns).ratio(),
+                                  SequenceMatcher(None, qs, "".join(nt[:len(toks)])).ratio(),
+                                  SequenceMatcher(None, toks[0], nt[0]).ratio() * (0.9 if len(toks[0]) >= 5 else 0.85)))
+        if score >= 0.78 and score > best.get(key, (0, None))[0]:
+            best[key] = (score, r)
+    ranked = sorted(best.values(), key=lambda x: -x[0])[:k]
+    exact = [r for s, r in ranked if s == 1.0]
+    return (exact[0] if len(exact) == 1 and len(toks) >= 2 else None), ranked
+
+
+def _pick(conn, settings: dict | None, c: dict, title: str, ranked: list, others: str = "") -> dict | None:
+    """gpt-4.1's match for a name the spelling rules can't settle → universe.resolve() result, or None."""
+    from . import extract, universe
+    if settings is None:
+        return None
+    cands = "\n".join(f"{i}. {r['name']} ({r['exch']}: {r['symbol'] or r['code']})" for i, (_, r) in enumerate(ranked, 1))
+    said = "; ".join(str(x) for x in ([c.get("business")] + list(c.get("facts") or [])[:3]) if x) or "not given"
+    if FOREIGN_RE.search(said):
+        return None                                     # the speaker placed it abroad: never an Indian namesake
+    prompt = NAME_PROMPT.format(title=title, name=c.get("name"), business=said[:600], cands=cands or "none",
+                                others=others[:700] or "none")
+    key = re.sub(r"[^a-z0-9]+", "_", (c.get("name") or "").lower())[:40] + "_" + \
+        __import__("hashlib").sha256(prompt.encode()).hexdigest()[:12]
+    try:
+        out = extract.llm_json(conn, settings, prompt, purpose="video_names", sid=None, cache_name=f"video_name_{key}",
+                               max_tokens=120)
+    except Exception as exc:                            # noqa: BLE001 — budget / network: the name stays unresolved
+        _log(f"name check '{c.get('name')}': {exc.__class__.__name__}: {str(exc)[:80]}")
+        return None
+    if out.get("sure") is not True or out.get("foreign") is True:
+        return None
+    try:
+        i = int(out.get("pick") or 0)
+    except (TypeError, ValueError):
+        i = 0
+    if 1 <= i <= len(ranked):
+        row = ranked[i - 1][1]
+        return universe.resolve(conn, isin=row["isin"] or "", symbol=row["code"] if row["exch"] == "NSE" else "",
+                                bse_code=row["code"] if row["exch"] == "BSE" else "")
+    sym = str(out.get("nse_symbol") or "").strip().upper()
+    return universe.resolve(conn, symbol=sym, exchange="BSE" if sym.isdigit() else "NSE") if sym else None
+
+
+def _sid(conn, c: dict, title: str = "", settings: dict | None = None, few: bool = True, others: str = "") -> dict | None:
+    """`few`: the video is about a handful of companies; in a long recap a name with no close spelling (most are
+    US companies) is not sent to gpt-4.1."""
     from . import universe
     res = None
     if c.get("symbol_hint"):
         res = universe.resolve(conn, symbol=c["symbol_hint"])
-    return res or universe.resolve(conn, name=c.get("name") or "")
+    res = res or universe.resolve(conn, name=c.get("name") or "")
+    if res or not (c.get("name") or "").strip():
+        return res
+    sure, ranked = name_candidates(conn, c["name"])
+    if sure is not None:
+        res = universe.resolve(conn, isin=sure["isin"] or "", symbol=sure["code"] if sure["exch"] == "NSE" else "",
+                               bse_code=sure["code"] if sure["exch"] == "BSE" else "")
+    elif ranked or few:
+        res = _pick(conn, settings, c, title, ranked, others)
+    if res:
+        _log(f"name '{c['name']}' → {res['sid']} ({res['name']}){'' if sure is not None else ' [gpt check]'}")
+    return res
 
 
-def _fmt_date(ud: str) -> str:
-    return f"{ud[:4]}-{ud[4:6]}-{ud[6:]}" if len(ud) == 8 else ud
-
-
-def render(conn, vid: str, url: str, info: dict, lang: str, ex: dict, transcript: str) -> dict:
-    d = _fmt_date(info.get("upload_date") or now_ist().strftime("%Y%m%d"))
-    channel = (info.get("channel") or info.get("uploader") or "unknown").replace("™", "").replace("(TM)", "").strip()
-    title = info.get("title") or vid
-    dur = info.get("duration_string") or ""
-    short = "FF" if "financially free" in channel.lower() else channel
-    slug = slugify(title)
-    unresolved, lines, doubts = [], [], list(ex.get("uncertain") or [])
-    names = []
-    for c in ex.get("companies") or []:
-        res = _sid(conn, c)
+# ---------------------------------------------------------------- render
+def company_lines(conn, ex: dict, short: str, d: str, title: str, settings: dict | None = None) -> tuple[list, list, list]:
+    """The tracker note's `$SYMBOL` lines for an extraction → (lines, names as spoken, unresolved names)."""
+    unresolved, lines, names = [], [], []
+    allc = [c for c in ex.get("companies") or [] if isinstance(c, dict)]
+    few = len(allc) <= 6
+    for c in allc:
+        others = ", ".join(str(o.get("name")) for o in allc if o is not c)
+        res = _sid(conn, c, title, settings, few, others)
         names.append(c.get("name", "?"))
         stance = c.get("stance") if c.get("stance") in ("add", "reduce", "exit", "watch", "hold", "avoid") else "mention"
         label = f"${res['sid']}" if res else f"UNRESOLVED({c.get('name')})"
@@ -215,6 +323,22 @@ def render(conn, vid: str, url: str, info: dict, lang: str, ex: dict, transcript
                 first = False
             else:
                 lines.append(f"{label} {kind}: {body}.")
+    return lines, names, unresolved
+
+
+def _fmt_date(ud: str) -> str:
+    return f"{ud[:4]}-{ud[4:6]}-{ud[6:]}" if len(ud) == 8 else ud
+
+
+def render(conn, vid: str, url: str, info: dict, lang: str, ex: dict, transcript: str) -> dict:
+    d = _fmt_date(info.get("upload_date") or now_ist().strftime("%Y%m%d"))
+    channel = (info.get("channel") or info.get("uploader") or "unknown").replace("™", "").replace("(TM)", "").strip()
+    title = info.get("title") or vid
+    dur = info.get("duration_string") or ""
+    short = "FF" if "financially free" in channel.lower() else channel
+    slug = slugify(title)
+    doubts = list(ex.get("uncertain") or [])
+    lines, names, unresolved = company_lines(conn, ex, short, d, title, config.load_settings())
     tracker_title = f"{short} · {', '.join(names[:4]) or title}"[:110]
     tracker_md = (f'---\ntitle: "{tracker_title}"\nsource: https://www.youtube.com/watch?v={vid}\nchannel: {channel}\n'
                   f'date: {d}\n---\n' + "\n".join(lines) + "\n")

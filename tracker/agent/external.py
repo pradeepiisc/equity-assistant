@@ -18,6 +18,7 @@ Investors in the news
 
     python -m tracker.agent.external videos [--no-worker]    # discover and start processing
     python -m tracker.agent.external add URL [URL …]
+    python -m tracker.agent.external reresolve [--since D] [--dry]   # match held-back company names again
     python -m tracker.agent.external investors
 """
 from __future__ import annotations
@@ -278,6 +279,69 @@ def backfill_insights(conn) -> int:
     return n
 
 
+def reresolve(conn, since: str = "2026-12-21", dry: bool = False, log=print) -> dict:
+    """Videos already processed, their company names matched again (videonotes.name_candidates + the model's pick):
+    lines that were held back only because the name didn't match reach the company's Notes now. Works from the cached
+    extraction (data/tracker/llm/video_notes_<id>.json), so nothing is fetched or translated again. Lines kept before
+    stay; new ones are added to the video's tracker note (written when the video had none)."""
+    from .. import config, videonotes
+    from ..config import NOTES_DIR
+    from ..extract import RESPONSE_DIR
+    ensure(conn)
+    settings = config.load_settings()
+    out = {"videos": 0, "added_lines": 0, "notes_written": [], "still_unresolved": 0}
+    for r in conn.execute("SELECT * FROM video_insights WHERE d >= ? ORDER BY d", (since,)).fetchall():
+        held = json.loads(r["held_back"] or "[]")
+        if not any("UNRESOLVED(" in h for h in held):
+            continue
+        cache = RESPONSE_DIR / f"video_notes_{r['video_id']}.json"
+        if not cache.exists():
+            log(f"{r['video_id']}: no cached extraction — skipped")
+            continue
+        ex = json.loads(cache.read_text())
+        short = "FF" if "financially free" in (r["channel"] or "").lower() else (r["channel"] or "")
+        lines, _, unresolved = videonotes.company_lines(conn, ex, short, r["d"], r["title"] or "", settings)
+        name = r["note"] or f"{r['d']}-{videonotes.slugify(short, 12)}-{videonotes.slugify(r['title'] or r['video_id'])}.md"
+        keep, held2 = keep_lines(conn, lines, _channel_cfg(r["channel"]), name)
+        path = NOTES_DIR / name
+        old = path.read_text().split("\n") if path.exists() else []
+        before = set(json.loads(r["for_you"] or "[]")) | {l for l in old if l.startswith("$")}
+        new = [l for l in keep if l.startswith("$") and l not in before]
+        out["videos"] += 1
+        out["still_unresolved"] += len(unresolved)
+        if new:
+            log(f"{r['d']} {r['title'][:50]}: +{len(new)} lines ({', '.join(sorted({l.split()[0] for l in new}))})")
+            out["added_lines"] += len(new)
+        if dry:
+            continue
+        if new:
+            if old:
+                text = "\n".join(old).rstrip("\n") + "\n" + "\n".join(new) + "\n"
+            else:
+                text = (f'---\ntitle: "{short} · {(r["title"] or "")[:100]}"\nsource: {r["url"]}\nchannel: {r["channel"]}\n'
+                        f'date: {r["d"]}\n---\n' + "\n".join(new) + "\n")
+                out["notes_written"].append(name)
+            path.write_text(text)
+        elif not old:
+            continue
+        else:
+            text = "\n".join(old)
+        for_you = [l for l in text.split("\n") if l.startswith("$")]
+        if for_you == json.loads(r["for_you"] or "[]") and r["note"] == name:
+            continue                                     # the record already matches the note
+        conn.execute("UPDATE video_insights SET note=?, for_you=?, held_back=? WHERE video_id=?",
+                     (name, json.dumps(for_you, ensure_ascii=False), json.dumps(held2, ensure_ascii=False), r["video_id"]))
+        conn.commit()                                    # one video at a time: never hold the database across model calls
+        if short == "FF":                                # the FF manifest names the video's tracker note
+            mp = videonotes.FF_DIR / "_manifest.json"
+            man = json.loads(mp.read_text()) if mp.exists() else {}
+            if (man.get("videos") or {}).get(r["video_id"], {}).get("tracker_note") != name and r["video_id"] in man.get("videos", {}):
+                man["videos"][r["video_id"]]["tracker_note"] = name
+                mp.write_text(json.dumps(man, indent=1, ensure_ascii=False))
+    conn.commit()
+    return out
+
+
 def worker() -> int:
     """Process the queued videos one after another; a video without captions yet waits for the next run."""
     from .. import config, videonotes
@@ -483,6 +547,9 @@ def _main(argv: list[str]) -> int:
     a = sub.add_parser("add")
     a.add_argument("urls", nargs="+")
     sub.add_parser("worker")
+    rr = sub.add_parser("reresolve")
+    rr.add_argument("--since", default="2026-12-21")
+    rr.add_argument("--dry", action="store_true")
     sub.add_parser("investors")
     sub.add_parser("status")
     x = ap.parse_args(argv)
@@ -495,6 +562,11 @@ def _main(argv: list[str]) -> int:
         print(add_url(" ".join(x.urls)))
     elif x.cmd == "worker":
         return worker()
+    elif x.cmd == "reresolve":
+        from .. import jobs
+        print(reresolve(connect(), x.since, x.dry))
+        if not x.dry:
+            jobs.notes_job()
     elif x.cmd == "investors":
         print(investor_news(connect(), st))
     else:

@@ -12,7 +12,8 @@ model's. The multiples come from the P/E scorecard (pe.py), shown to the memo; a
 the scorecard's base by at most ±20%.
 
 A memo is rewritten when a newer results filing, concall note, order-book figure, guidance or capex fact
-arrives for the company (or after `valuation.max_age_days`).
+arrives for the company, or a video note on it (Financially Free etc.; its lines are in the memo's input, as the
+channel's reading), or after `valuation.max_age_days`.
 """
 from __future__ import annotations
 
@@ -113,6 +114,25 @@ def _table(rows: list[dict], cols: list[tuple[str, str]]) -> str:
     return "\n".join(lines)
 
 
+VIDEO_DAYS = 180
+
+
+def video_lines(conn: sqlite3.Connection, sid: str, days: int = VIDEO_DAYS, limit_chars: int = 4000) -> list[str]:
+    """The company's lines from video notes (Financially Free, Weekend Investing …) of the last `days`, newest first."""
+    rows = conn.execute("SELECT n.d, n.channel, m.text FROM note_mentions m JOIN notes n ON n.id=m.note_id WHERE m.sid=? "
+                        "AND n.source_url LIKE '%youtu%' AND n.d >= date('now', ?) ORDER BY n.d DESC, n.id, m.line_no",
+                        (sid, f"-{int(days)} days")).fetchall()
+    out, used = [], 0
+    for r in rows:
+        t = re.sub(r"^\$\S+\s*", "", r["text"] or "").strip()
+        line = f"- [{r['d']} · {(r['channel'] or 'video').replace(' (FF)', '')}] {t[:1200]}"
+        if used + len(line) > limit_chars:
+            break
+        out.append(line)
+        used += len(line)
+    return out
+
+
 def context(conn: sqlite3.Connection, s, settings: dict) -> tuple[dict, str]:
     from . import company_notes, model, score
 
@@ -192,6 +212,11 @@ def context(conn: sqlite3.Connection, s, settings: dict) -> tuple[dict, str]:
         (s["sid"],))]
     if mine:
         parts.append("THE INVESTOR'S OWN NOTES\n" + "\n".join(f"- {x}" for x in mine))
+    vids = video_lines(conn, s["sid"])
+    if vids:
+        parts.append("WHAT INVESTING CHANNELS SAID (video notes, newest first; a commentator's reading, not a filing — use a "
+                     "figure from here only where the filings above don't contradict it, and name it as the channel's)\n"
+                     + "\n".join(vids))
     return {"h": h, "est": est}, "\n\n".join(p for p in parts if p)
 
 
@@ -472,6 +497,13 @@ def stale(conn: sqlite3.Connection, sid: str, settings: dict) -> str | None:
                 return why
         except sqlite3.OperationalError:
             continue
+    try:                                   # a video note on the company (FF etc.) written after the memo
+        if conn.execute("SELECT 1 FROM note_mentions m JOIN notes n ON n.id=m.note_id WHERE m.sid=? AND n.source_url LIKE "
+                        "'%youtu%' AND n.d >= date('now', '-60 days') AND n.mtime > ? LIMIT 1",
+                        (sid, datetime.fromisoformat(at).timestamp())).fetchone():
+            return "new video note"
+    except (sqlite3.OperationalError, ValueError):
+        pass
     try:                                   # a material development: a week after the memo at most, 10 memos a day
         from . import developments as _dev
         return _dev.rewrite_due(conn, sid, at)

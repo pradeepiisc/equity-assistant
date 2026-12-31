@@ -96,6 +96,14 @@
 - Videos from Financially Free + Weekend Investing are found and processed automatically (`external.py`, auto-approve,
   unresolved company lines held back in `video_insights.held_back`); FF videos are appended to `video_urls.txt` and the
   manifest cursor moves. The worker takes the local-model lock (`data/tracker/localllm.lock`).
+- Company names from video ASR (since 1 Jan 2027, `videonotes.name_candidates` / `_pick`): an exact-name miss is matched
+  by spelling (same letters without spaces, 2+ words = taken as is) or by gpt-4.1 over ≤ 6 close spellings with what the
+  speaker said and the video's other companies ("Sambhav Steel" → SAMBHV, "Kens" → KAYNES); "sure" only, never a foreign
+  name (`FOREIGN_RE`: US-listed, Nasdaq, $ bn caps …). Held-back lines of processed videos: `python -m tracker.agent.external
+  reresolve [--since D] [--dry]` (from the cached extraction; adds lines to the video's note; run it under `jobs.tick_lock`
+  when the server tick is busy). Tests `python -m unittest tests.test_video_names`.
+- Video notes feed the valuation memo: `valuation.video_lines` (last 180 days, as the channel's reading, block "WHAT
+  INVESTING CHANNELS SAID") and `stale()` → "new video note" when a video note (≤ 60 days old) is newer than the memo.
 - `tracker/disclosures.py` rewrites insider / SAST / pledge events in plain words inside the tick (before alerts).
 - Tests: `python -m unittest tests.test_agent`.
 - Since 20 Dec 2026: local-model twins (A-local / B-local, status `shadow`, blind gpt-5.2 judge in `agent_judgements`),
