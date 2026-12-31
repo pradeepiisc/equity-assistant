@@ -1,8 +1,9 @@
 """
 Concall guidance API (mounted under /api/t): the board of what each company guided per quarter for Sales, Margin and
 Profit (concall.build). Read-only; no LLM. Rebuilt when guidance, company notes, results, the report files or FF's
-concall matrix (ff_concall.py: FF beside our cells, never filling them) change. `?ff=all` adds the companies only FF
-covers (FF universe).
+concall matrix change. Where FF has a figure the cell shows FF's (with FF's tag); where it has none, ours stays; every
+cell carries `check` — how our own reading compares with FF's (ff_concall.annotate). `?ff=all` adds the companies only
+FF covers (FF universe).
 """
 from __future__ import annotations
 
@@ -39,7 +40,9 @@ def concall_board(ff: str | None = None):
         everyone = ff == "all"
         c = _cache.get(everyone)
         if not c or c["key"] != key:
-            c = _cache[everyone] = {"key": key, "data": ff_concall.annotate(conn, concall.build(conn), ff_all=everyone)}
+            ours = concall.build(conn)
+            board = concall.build(conn, with_ff="all" if everyone else "mapped")
+            c = _cache[everyone] = {"key": key, "data": ff_concall.annotate(conn, board, ours)}
         return c["data"]
     finally:
         conn.close()

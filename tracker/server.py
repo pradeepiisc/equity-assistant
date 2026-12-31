@@ -15,6 +15,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
+from starlette.middleware.gzip import GZipMiddleware
 
 from .api import router
 from .api_orders import router as orders_router
@@ -39,6 +40,7 @@ async def lifespan(_app):
 
 
 app = FastAPI(title="Stock Tracker", lifespan=lifespan)
+app.add_middleware(GZipMiddleware, minimum_size=4096)     # large JSON (the Concall board) goes compressed
 app.include_router(router, prefix="/api/t")
 app.include_router(orders_router, prefix="/api/t")
 app.include_router(companies_router, prefix="/api/t")

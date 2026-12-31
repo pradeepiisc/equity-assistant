@@ -12,6 +12,10 @@ Sources, best first — every figure keeps the sentence it came from:
 A note or report line becomes a figure only when one clause names the metric and its number (parse_line), and only for
 a quarter the filings left empty; every line is also kept as the quarter's headline statement. Read-only; no LLM.
 
+With FF's concall analysis (build(with_ff=...), ff_concall.py; the owner's rule): where FF has a figure for a cell, the
+cell shows FF's figure and FF's own raised / lowered / maintained / new tag; where FF has none, our own reading stays.
+Our reading of a cell FF also has is kept among the cell's other figures and checked against FF (ff_concall.annotate).
+
 The quarter of a figure is the quarter the call discusses (the document's period, else the last quarter ended two
 weeks before it was filed): Q2 FY27 for a call in November 2026. A ₹ Cr revenue / PAT / EBITDA target for a whole year
 is shown as growth over the last reported year ("derived"; a CAGR when the gap is 2–3 years).
@@ -521,7 +525,7 @@ def _pick(fs: list[dict], q: str) -> list[dict]:
     best source, a verified quote; one copy of the same figure (a transcript's and a presentation's). A later filing
     in the quarter that states the same metric, year and scope differently — a corrected transcript, an updated
     presentation — supersedes the earlier figure, which goes to the end marked superseded."""
-    fs = sorted(fs, key=lambda f: (bool(f["segment"]), f["rank"], period_distance(q, f["t_fy"], f["t_kind"]),
+    fs = sorted(fs, key=lambda f: (not f.get("ff_main"), bool(f["segment"]), f["rank"], period_distance(q, f["t_fy"], f["t_kind"]),
                                    f["src"]["rank"], -(f["verified"] or 0)))
     out, seen = [], set()
     for f in fs:
@@ -530,21 +534,26 @@ def _pick(fs: list[dict], q: str) -> list[dict]:
             seen.add(k)
             out.append(f)
     on = lambda f: f["src"].get("on") or ""
+    mine = lambda f: f["src"].get("kind") != "ff"        # FF's figures neither supersede ours nor are superseded
     newest: dict[tuple, str] = {}
     for f in out:
-        newest[_key(f)] = max(newest.get(_key(f), ""), on(f))
+        if mine(f):
+            newest[_key(f)] = max(newest.get(_key(f), ""), on(f))
     for f in out:
-        f["superseded"] = on(f) < newest[_key(f)]
+        f["superseded"] = mine(f) and on(f) < newest[_key(f)]
     return [f for f in out if not f["superseded"]] + [f for f in out if f["superseded"]]
 
 
 def _public(f: dict) -> dict:
     keep = ("value", "tag", "mid", "status", "vs", "period", "segment", "derived", "quote", "text", "conf", "delivered", "class",
             "superseded",
-            "bucket")
+            "bucket", "lo_v", "hi_v")
     out = {k: f.get(k) for k in keep}
     out["volume"] = f["tag"] == "volume"
     out["src"] = {k: f["src"].get(k) for k in ("kind", "label", "link", "page", "on", "title")}
+    if f["src"].get("kind") == "ff":
+        out["ff"] = {"text": f.get("ff_text"), "basis_q": f.get("ff_basis_q"), "derived": f.get("ff_derived"),
+                     "main": bool(f.get("ff_main"))}
     return out
 
 
@@ -598,6 +607,7 @@ def assemble(figs: list[dict], heads: list[dict], annual: dict[str, dict[int, di
         cells: dict[str, dict] = {}
         seen_figs: list[dict] = []          # every figure of earlier quarters, latest last
         prev_primary: dict[str, dict] = {}
+        main_at: dict[tuple, dict] = {}     # (quarter, bucket) → the cell's main figure
         for q in quarters:
             qn = q_num(q)
             row = {}
@@ -616,14 +626,25 @@ def assemble(figs: list[dict], heads: list[dict], annual: dict[str, dict[int, di
                         prev = None if _key(prev)[:4] != _key(f)[:4] else prev
                     f["status"] = compare(f, prev, rule) if prev else "new"
                     f["vs"] = {"q": prev["q"], "value": prev["value"], "period": prev["period"], "rolled": rolled} if prev else None
+                    if f.get("ff_main") and f.get("ff_status") in ("raised", "lowered", "maintained", "new"):
+                        f["status"] = f["ff_status"]          # FF's own tag for FF's figure
+                        p = main_at.get((f.get("ff_basis_q"), b)) if f["status"] != "new" else None
+                        f["vs"] = None if f["status"] == "new" else {
+                            "q": f.get("ff_basis_q") or (prev or {}).get("q"), "value": (p or prev or {}).get("value"),
+                            "period": (p or prev or {}).get("period"), "rolled": False}
                     f["delivered"] = _delivered(f, annual.get(cid) or {})
                 pub = _public(fs[0])
                 pub["others"] = [_public(f) for f in fs[1:8]]
                 pub["n_others"] = len(fs) - 1
                 row[b] = pub
                 prev_primary[b] = fs[0]
-            seen_figs.extend(f for b in BUCKETS for f in (by[cid][q].get(b) or [])
-                             if f.get("status") not in (None, "superseded"))
+                main_at[(q, b)] = fs[0]
+            for b in BUCKETS:
+                fq = [f for f in (by[cid][q].get(b) or []) if f.get("status") not in (None, "superseded")]
+                lead = main_at.get((q, b))
+                if lead is not None and lead.get("ff_main"):      # FF's figure is the cell's word: compared with first
+                    fq = [f for f in fq if f is not lead] + [lead]
+                seen_figs.extend(fq)
             if row:
                 cells[q] = row
         out[cid] = {"cells": cells, "heads": {q: v[:8] for q, v in hd.get(cid, {}).items()}}
@@ -641,7 +662,9 @@ def _actuals(h: dict) -> tuple[dict, dict[int, dict]]:
     return qa, annual
 
 
-def build(conn: sqlite3.Connection, rule: dict | None = None) -> dict:
+def build(conn: sqlite3.Connection, rule: dict | None = None, with_ff: str | None = None) -> dict:
+    """The board. with_ff: None = our own reading only (what ff_concall validates); "mapped" = FF's figure first in each
+    cell of the stocks we have, ours where FF has none; "all" = also the companies only FF covers."""
     from . import model
 
     stocks = {r["sid"]: r for r in conn.execute(
@@ -652,6 +675,13 @@ def build(conn: sqlite3.Connection, rule: dict | None = None) -> dict:
     ff, fh, extra = from_files(by_folder)
     figs += nf + ff
     heads = nh + fh
+    ff_names: dict[str, tuple] = {}
+    n_ff = 0
+    if with_ff:
+        from . import ff_concall
+        ffs, ff_names = ff_concall.board_figures(conn, universe=with_ff == "all")
+        n_ff = len(ffs)
+        figs += ffs
 
     cids = {f["cid"] for f in figs} | {h["cid"] for h in heads}
     qacts, annual = {}, {}
@@ -673,8 +703,10 @@ def build(conn: sqlite3.Connection, rule: dict | None = None) -> dict:
         s = stocks.get(cid)
         allq |= set(b["cells"])
         rows.append({
-            "id": cid, "sid": s["sid"] if s else None, "name": (s["name"] if s else None) or extra.get(cid) or cid,
-            "nse": s["nse_symbol"] if s else None, "bse": s["bse_code"] if s else None, "sector": s["sector"] if s else None,
+            "id": cid, "sid": s["sid"] if s else None,
+            "name": (s["name"] if s else None) or extra.get(cid) or (ff_names.get(cid) or (None,))[0] or cid,
+            "nse": s["nse_symbol"] if s else (ff_names.get(cid) or (None, None))[1], "bse": s["bse_code"] if s else None,
+            "sector": s["sector"] if s else None, "ff_universe": cid.startswith("ff:"),
             "held": bool(s and s["in_portfolio"]), "watch": bool(s and s["in_watchlist"]),
             "tracked": bool(s and (s["in_portfolio"] or s["in_watchlist"] or s["in_notes"])),
             "close": s["close"] if s else None, "chg_pct": s["chg_pct"] if s else None,
@@ -692,5 +724,5 @@ def build(conn: sqlite3.Connection, rule: dict | None = None) -> dict:
             counts[q] += 1
     return {"quarters": quarters, "latest": quarters[-1] if quarters else None, "rows": rows, "rule": rule,
             "per_quarter": {q: counts.get(q, 0) for q in quarters},
-            "sources": {"guidance": sum(1 for f in figs if f["src"]["rank"] < 4), "notes": len(nf), "files": len(ff),
-                        "headlines": len(heads)}}
+            "sources": {"guidance": sum(1 for f in figs if 0 <= f["src"]["rank"] < 4 and f["src"].get("kind") != "ff"),
+                        "notes": len(nf), "files": len(ff), "ff": n_ff, "headlines": len(heads)}}

@@ -169,10 +169,12 @@
   for any fixed method. 79 calls, ~0.8M tokens (≈ ₹150). Not wired into grading.
   Tests `python -m unittest tests.test_quality`.
 
-## FF Concall — FF's concall matrix as the benchmark for our Concall board (`#/concall`; since 31 Dec 2026)
-- Purpose (owner's rule): FF's table is the answer key for OUR pipeline (extract.py → guidance → concall.py), so it produces
-  the same Sales / Margin / Profit table with the same raised / lowered / maintained / new tags from each new or updated
-  concall, also where FF has none. FF never fills our cells (owner chose "beside ours only"); FF figures are never alert levels.
+## FF Concall — FF's concall analysis on our Concall board, and the check of our own reading (`#/concall`; since 31 Dec 2026)
+- Owner's rule: the board shows ONE value per cell, the most likely correct one. Where FF has a figure, the cell is FF's
+  (FF's figure and FF's raised / lowered / maintained / new tag, "FF" chip); where FF has none, our own reading stays. Our own
+  reading of a cell FF also has is checked against FF (≈ agrees / ≠ differs, ours in the popover) and the held-out accuracy
+  is in the header. Aim: our pipeline (extract.py → guidance → concall.py) gets FF's answer by itself from new or updated
+  concalls, also where FF has none. FF figures are never alert levels.
 - `tracker/ff_concall.py` pulls `tools.financiallyfree.in/concall/api/concall-analyses/matrix?quarters=4&period_offset=N&limit=5000`
   through `ff_client` (first pull offsets 0 / 4 / 8 = the nine quarters FF keeps, from Q2 FY25; then offset 0). Raw gz in
   `data/tracker/ff/concall/` (member data, git-ignored); `/concall/api/shortlist` is the member's own list (empty), saved raw only.
@@ -186,17 +188,22 @@
   figures of the 75 % and scored on the 25 % against always-"maintained". Report `data/tracker/evals/ff-concall-validation-<date>.md`;
   proposal `data/tracker/concall/ff_rule.json` (`approved: false`; once one is approved, later fits go to `ff_rule-proposed.json`).
   The board uses it only after `python -m tracker ff-concall --adopt` (`concall.active_rule()`).
-- Result 31 Dec 2026 (292 of 1,634 FF companies mapped; 208 / 84 fit / held out): numbers agree in 77.5 % of the held-out cells
-  both have, but we reproduce only 25 % of FF's held-out table. The gap is coverage ("no transcript read" 398 held-out misses,
+- Result 31 Dec 2026 (292 of 1,634 FF companies mapped; 208 / 84 fit / held out): numbers agree in 83.6 % of the held-out cells
+  both have, but we have only 27 % of FF's held-out cells right. The gap is coverage ("no transcript read" 398 held-out misses,
   "read, no figure" 45; extract.py's guidance metric list has no AUM / NIM / loan-book metrics). Tags on FF's figures, held out:
   rule in use 80.2 %, fitted 89.2 %, always-maintained 24.8 %; the big step is `before: same_tag` (compare with the same metric
-  whatever its target year). End to end on our own figures 50.9 % → 54.5 % (missing quarters make our figures "new").
+  whatever its target year). Our own tags where the numbers agree: 50.6 % (missing quarters make our figures "new").
+  FF is not always right: HFCL Q3 FY26 FF "10-15 %" is Q4's sequential growth, ours "~20 % FY26" is the year's guidance — the
+  "Our reading differs" filter lists such cells for a look.
 - Re-reads (owner chose yes, capped): each pull queues up to 5 transcripts behind a disagreement or a missing figure (fit-set
   followed stocks only, so the held-out score stays clean); between pulls the tick re-reads one per tick with a guidance-only
   prompt that knows every `concall.METRICS` key (`reread_one`, back-fill budget, cache `<sha>_<model>_ffreread1`); new figures
   go into `guidance`. FF's answer is never in the prompt. `--reread N` runs them now.
-- Board: a marker per cell (≈ agree / ≠ differs / FF = only FF has a figure), FF's text on hover and in the popover, Filters →
-  "FF benchmark" (Any / FF disagrees / Only FF has it) and "also companies only FF covers" (`/api/t/concall?ff=all`, FF universe
-  including unmapped companies), a header line with the held-out figures. `ff_concall.annotate` / `fingerprint` in `api_concall`.
+- Board: `concall.build(with_ff="mapped"|"all")` adds FF's figures as the best source (`ff_concall.board_figures`: FF's cell
+  figure leads the cell via `ff_main`, keeps FF's tag and FF's "before" quarter; FF's figures never supersede ours);
+  `concall.build()` without it is our own reading only (what the validation scores). `ff_concall.annotate(conn, merged,
+  ours)` puts `check` on every cell (agree / differs / missing / ours_only / ff_blank). Filters → "FF check" (Any / Our reading
+  differs / Only FF has it / Only ours) and "also companies the tracker doesn't follow" (`/api/t/concall?ff=all`). Responses
+  are gzipped (`server.py`, GZipMiddleware).
 - Job `jobs.ff_concall_job` (tick, after `quality_recheck_job`): weekly, every 3.5 days in Jan/Feb/Apr/May/Jul/Aug/Oct/Nov, only
   when `data/tracker/ff/cookies.txt` exists. Tests `python -m unittest tests.test_ff_concall tests.test_concall`.

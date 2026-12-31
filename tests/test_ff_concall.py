@@ -185,6 +185,47 @@ class TagRule(unittest.TestCase):
         self.assertEqual(cc.compare(a, b, {**cc.RULE, "tol_pct": 2}), "maintained")
 
 
+def ours(q, lo, hi, cid="A", period="FY27"):
+    m = {"metric": "revenue_growth", "kind": "pct", "low": lo, "high": hi, "dir": None, "period": period, "scope": "total"}
+    return cc._figure(cid, q, m, cc._src("transcript", link=None, page=None, on="2026-11-14"), "quote", "text", 1.0)
+
+
+def ffmain(q, lo, hi, tag, basis_q=None, cid="A"):
+    m = {"metric": "revenue_growth", "kind": "pct", "low": lo, "high": hi, "dir": None, "period": "FY27", "scope": "total"}
+    f = cc._figure(cid, q, m, {"kind": "ff", "rank": -1, "label": fc.LABEL, "link": None, "page": None, "on": None}, None, None, 1.0)
+    f.update(ff_main=True, ff_status=tag, ff_basis_q=basis_q, ff_text=f"{lo}-{hi}%")
+    return f
+
+
+class Merge(unittest.TestCase):
+    def test_ff_leads_ours_fills(self):
+        figs = [ours("Q4 FY26", 10, 12), ffmain("Q1 FY27", 14, 16, "raised", "Q4 FY26"), ours("Q1 FY27", 20, 20),
+                ours("Q2 FY27", 14, 16)]
+        b = cc.assemble(figs, [], {})["A"]["cells"]
+        c = b["Q1 FY27"]["sales"]
+        self.assertEqual((c["src"]["kind"], c["value"], c["status"]), ("ff", "14–16%", "raised"))   # FF's figure and tag
+        self.assertEqual(c["vs"]["q"], "Q4 FY26")
+        self.assertEqual(c["others"][0]["value"], "20%")                                           # our reading kept
+        self.assertEqual(b["Q4 FY26"]["sales"]["src"]["kind"], "transcript")                       # FF has none: ours
+        self.assertEqual(b["Q2 FY27"]["sales"]["status"], "maintained")                            # ours vs FF's before
+
+    def test_check_marks(self):
+        merged = {"rows": [{"id": "A", "sid": "A", "cells": cc.assemble(
+            [ffmain("Q1 FY27", 14, 16, "new"), ours("Q1 FY27", 15, 15), ffmain("Q2 FY27", 14, 16, "maintained"),
+             ours("Q2 FY27", 25, 25), ffmain("Q3 FY27", 14, 16, "maintained"), ours("Q4 FY27", 15, 15, period="FY28")],
+            [], {})["A"]["cells"]}]}
+        mine = {"rows": [{"id": "A", "sid": "A", "cells": cc.assemble(
+            [ours("Q1 FY27", 15, 15), ours("Q2 FY27", 25, 25), ours("Q4 FY27", 15, 15, period="FY28")], [], {})["A"]["cells"]}]}
+        conn = db()
+        fc.ensure(conn)
+        out = fc.annotate(conn, merged, mine)["rows"][0]["cells"]
+        self.assertEqual(out["Q1 FY27"]["sales"]["check"]["mark"], "agree")
+        self.assertEqual(out["Q2 FY27"]["sales"]["check"]["mark"], "differs")
+        self.assertEqual(out["Q2 FY27"]["sales"]["check"]["ours"]["value"], "25%")
+        self.assertEqual(out["Q3 FY27"]["sales"]["check"]["mark"], "missing")
+        self.assertEqual(out["Q4 FY27"]["sales"]["check"]["mark"], "ours_only")
+
+
 class RuleGate(unittest.TestCase):
     def test_only_approved_rule_is_used(self):
         with tempfile.TemporaryDirectory() as d:

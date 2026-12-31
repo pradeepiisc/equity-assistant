@@ -967,60 +967,59 @@ def run(conn: sqlite3.Connection, data: dict | None = None, validate: bool = Tru
     return out
 
 
-# ── the board: FF beside our cells ──────────────────────────────────────────
+# ── the board: FF's figure first, ours where FF has none, ours checked against FF ──
 
-def _ff_public(r, f: dict | None) -> dict:
-    return {"value": r["value"], "direction": r["direction"], "basis_q": r["basis_q"], "period": r["period_text"],
-            "scope": r["scope_label"] if r["scope"] == "segment" else None, "derived": bool(r["derived"]),
-            "detail": (r["detail"] or "")[:240] or None, "class": f and f.get("class")}
+def board_figures(conn: sqlite3.Connection, universe: bool = False) -> tuple[list[dict], dict[str, tuple]]:
+    """FF's figures as board figures: its cell's figure leads the cell (ff_main, FF's own tag kept), its other figures
+    join the cell's other figures. Stocks we have only, or (universe) every FF company. Also {cid: (name, slug)}."""
+    figs, names = [], {}
+    for r in _ff_rows(conn):
+        if not r["sid"] and not universe:
+            continue
+        cid = r["sid"] or f"ff:{r['ff_id']}"
+        names.setdefault(cid, (r["co_name"], r["slug"]))
+        f = _as_figure(r, cid)
+        if not f:
+            continue
+        f["src"]["rank"] = -1 if r["idx"] == 0 else 0
+        f["ff_main"] = r["idx"] == 0
+        f["ff_status"] = r["direction"]
+        f["ff_basis_q"] = r["basis_q"]
+        f["ff_text"] = r["value"]
+        f["conf"] = None                 # FF's figure: not checked against a PDF by us (the badge would say so)
+        f["quote"] = (r["quote"] or "")[:280] or None        # the board shows a line; the full text stays in ff_cc_cells
+        f["text"] = (r["detail"] or "")[:240] or None
+        figs.append(f)
+    return figs, names
 
 
-def annotate(conn: sqlite3.Connection, board: dict, ff_all: bool = False) -> dict:
-    """Adds r['ff'][q][b] = FF's cell + marker (agree | differs | ff_only) to the board's rows, FF's summary to the board,
-    and (ff_all) rows for followed stocks with no guidance of ours and FF companies we don't follow (FF universe)."""
+def annotate(conn: sqlite3.Connection, board: dict, ours: dict) -> dict:
+    """Each cell of the merged board gets `check`: for a cell FF leads, how our own reading of it compares (agree |
+    differs | missing — we have no figure) with our figure; for a cell only we have, 'ours_only' (FF has nothing, or
+    'ff_blank' when FF looked at that call and gave no figure). `board["ff"]`: counts and the latest held-out report."""
     if not conn.execute("SELECT 1 FROM sqlite_master WHERE name='ff_cc_cells'").fetchone():
         board["ff"] = None
         return board
-    ff = _ff_table(conn)
-    ours = _our_cells(board)
-    by_cid: dict[str, dict] = defaultdict(lambda: defaultdict(dict))
-    for (cid, q, b), x in ff["cells"].items():
-        if not x["main"] or not x["row"]:
-            continue
-        o = ours.get((cid, q, b))
-        pub = _ff_public(x["row"], x["main"])
-        if o:
-            seg = _seg(x["main"])
-            om = _same_scope(o["all"], seg) or o["main"]
-            pub["mark"] = "agree" if agree(x["main"], om) else "differs"
-        else:
-            pub["mark"] = "ff_only"
-        by_cid[cid][q][b] = pub
-    rows = board["rows"]
-    have = set()
-    for r in rows:
+    mine = _our_cells(ours)
+    blank = {(r["sid"], r["quarter"], r["bucket"]) for r in conn.execute(
+        "SELECT sid, quarter, bucket FROM ff_cc_cells WHERE idx=0 AND sid IS NOT NULL AND low IS NULL AND high IS NULL")}
+    marks = Counter()
+    for r in board["rows"]:
         key = r.get("sid") or r["id"]
-        have.add(key)
-        if key in by_cid:
-            r["ff"] = by_cid[key]
-    if ff_all:
-        stocks = {s["sid"]: s for s in conn.execute(
-            "SELECT s.*, t.close, t.chg_pct FROM stocks s LEFT JOIN technicals t USING(sid)")}
-        for cid, cells in by_cid.items():
-            if cid in have:
-                continue
-            co = ff["cos"][cid]
-            s = stocks.get(co["sid"]) if co["sid"] else None
-            rows.append({"id": cid, "sid": co["sid"], "name": (s["name"] if s else None) or co["name"],
-                         "nse": (s["nse_symbol"] if s else None) or co["slug"], "bse": s["bse_code"] if s else None,
-                         "sector": s["sector"] if s else None, "held": bool(s and s["in_portfolio"]),
-                         "watch": bool(s and s["in_watchlist"]),
-                         "tracked": bool(s and (s["in_portfolio"] or s["in_watchlist"] or s["in_notes"])),
-                         "close": s["close"] if s else None, "chg_pct": s["chg_pct"] if s else None,
-                         "latest": max(cells, key=cc.q_num), "cells": {}, "heads": {}, "actual": {}, "ff": cells,
-                         "ff_universe": True})
-        rows.sort(key=lambda r: r["name"].lower())
-    marks = Counter(c["mark"] for cid, qs in by_cid.items() if cid in have or ff_all for row in qs.values() for c in row.values())
+        for q, row in r["cells"].items():
+            for b, c in row.items():
+                o = mine.get((key, q, b))
+                if (c.get("ff") or {}).get("main"):
+                    if o:
+                        om = _same_scope(o["all"], bool(c.get("segment"))) or o["main"]
+                        c["check"] = {"mark": "agree" if agree(c, om) else "differs",
+                                      "ours": {k: om.get(k) for k in ("value", "tag", "period", "status", "segment")},
+                                      "src": {k: (om.get("src") or {}).get(k) for k in ("label", "link", "page", "on")}}
+                    else:
+                        c["check"] = {"mark": "missing"}
+                else:
+                    c["check"] = {"mark": "ff_blank" if (key, q, b) in blank else "ours_only"}
+                marks[c["check"]["mark"]] += 1
     hist = kv_get(conn, HISTORY_KV) or []
     st = kv_get(conn, FETCH_KV) or {}
     try:
@@ -1028,7 +1027,7 @@ def annotate(conn: sqlite3.Connection, board: dict, ff_all: bool = False) -> dic
     except (OSError, ValueError):
         rule = None
     board["ff"] = {"pulled_at": st.get("ok_at"), "marks": dict(marks), "last_report": hist[-1] if hist else None,
-                   "rule_approved": bool(rule and rule.get("approved")), "label": LABEL, "universe": ff_all}
+                   "rule_approved": bool(rule and rule.get("approved")), "label": LABEL}
     return board
 
 
