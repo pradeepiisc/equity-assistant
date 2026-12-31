@@ -42,8 +42,39 @@ const Up = ({ v }) => v == null ? html`<span class="muted">—</span>` : html`<s
 function Dma({ r }) {
   if (!r.close || !r.dma40) return null;
   const a40 = r.close >= r.dma40, a200 = r.dma200 ? r.close >= r.dma200 : null;
-  return html`<span class="tiny nowrap"><span class=${a40 ? 'up' : 'down'} title="vs DMA40">${a40 ? '▲' : '▼'}40</span>
-    ${a200 != null ? html` <span class=${a200 ? 'up' : 'down'} title="vs DMA200">${a200 ? '▲' : '▼'}200</span>` : ''}</span>`;
+  return html`<span class="tiny nowrap">
+    <span class=${a40 ? 'up' : 'down'} title=${`Price is ${a40 ? 'above' : 'below'} the 40-day moving average (₹${fmt.price(r.dma40)}) — the short trend`}>${a40 ? '▲' : '▼'}40</span>
+    ${a200 != null ? html` <span class=${a200 ? 'up' : 'down'} title=${`Price is ${a200 ? 'above' : 'below'} the 200-day moving average (₹${fmt.price(r.dma200)}) — the long trend`}>${a200 ? '▲' : '▼'}200</span>` : ''}</span>`;
+}
+
+// where today's price sits in its 52-week range (lo → hi), with a marker; "52w high/low" at the edges
+function Wk52({ r }) {
+  if (!r.close || !r.hi52 || !r.lo52 || r.hi52 <= r.lo52) return null;
+  const p = Math.max(0, Math.min(100, (r.close - r.lo52) / (r.hi52 - r.lo52) * 100));
+  const atHigh = r.close >= r.hi52 * 0.995, atLow = r.close <= r.lo52 * 1.005;
+  const tip = `52-week range ₹${fmt.price(r.lo52)} – ₹${fmt.price(r.hi52)}; the price sits ${p.toFixed(0)}% up the range`
+    + (atHigh ? ' — at its 52-week high' : atLow ? ' — at its 52-week low' : '');
+  return html`<span class="nowrap" title=${tip}>
+    <svg width="56" height="6" aria-hidden="true" style="vertical-align:middle"><rect width="56" height="6" rx="3" class="wk-track" />
+      <rect x=${Math.min(54.5, Math.max(0, p / 100 * 56 - 1.5))} y="0" width="3" height="6" rx="1.5" class=${atHigh ? 'up' : atLow ? 'down' : 'wk-mark'} /></svg>
+    <span class="tiny muted"> ${p.toFixed(0)}% of 52w</span>
+    ${atHigh ? html`<span class="badge up">52w high</span>` : atLow ? html`<span class="badge down">52w low</span>` : null}</span>`;
+}
+
+// the holding in one cell: qty @ avg buy price, weight of the book, P/L in ₹ and % (at the latest close)
+function Holding({ r, acct, totVal }) {
+  const h = r.holding;
+  if (!h || !h.qty) return html`<span class="muted">—</span>`;
+  const a = acct && h.by_account ? h.by_account[acct] : null;
+  const qty = a ? a.qty : h.qty, inv = a ? a.invested : h.invested;
+  const val = r.close != null ? qty * r.close : (a ? a.value : h.value);
+  const pl = val - inv, plp = inv ? pl / inv * 100 : null;
+  const w = totVal ? val / totVal * 100 : null;
+  return html`<div class="small" title=${`Holding: ${qty} shares at an average buy price of ₹${fmt.price(inv / qty)}`
+    + (w != null ? ` — ${w.toFixed(1)}% of the ${acct || 'combined'} book` : '')
+    + `. P/L at the latest close (₹${fmt.price(r.close || (val / qty))}) vs invested; Kite's avg price, refreshed at the 16:00 save.`}>
+    <b class="num">${qty}</b> <span class="tiny muted">@ ${fmt.price(inv / qty)}</span>${w != null ? html` <span class="tiny muted">· ${w.toFixed(1)}%</span>` : null}
+    <div class=${pl >= 0 ? 'up' : 'down'}>${fmt.compact(pl)} <span class="tiny">(${fmt.pct(plp, 1)})</span></div></div>`;
 }
 
 function Cases({ s, compact }) {
@@ -109,6 +140,9 @@ export function CompaniesPage({ params, version }) {
   const groups = useMemo(() => [...new Set((data ? data.rows : []).map(r => r.group).filter(Boolean))], [data]);
   const accts = useMemo(() => [...new Set((data ? data.rows : [])
     .flatMap(r => ((r.holding && r.holding.accounts) || '').split(',').filter(Boolean)))].sort(), [data]);
+  const bookVal = useMemo(() => (data ? data.rows : [])                    // the selected account's (or combined) book value,
+    .filter(r => r.holding && r.holding.qty && (!acct || (r.holding.accounts || '').split(',').includes(acct)))
+    .reduce((s, r) => s + (r.close != null ? r.holding.qty * r.close : r.holding.value || 0), 0), [data, acct]);
   const rows = useMemo(() => {
     let r = data ? data.rows : [];
     if (group) r = r.filter(x => x.group === group);
@@ -147,7 +181,8 @@ export function CompaniesPage({ params, version }) {
     ${error ? html`<div class="card"><p class="err">${error.message}</p></div>` : null}
     <div class="card" style="padding:0"><div class=${'tablewrap ' + (loading ? 'loading' : '')}>
       <table class="t co-t">
-        <thead><tr><th>Company</th><th class="n hide-narrow">Price</th><th class="hide-narrow">Revenue <span class="tiny muted">reported · est.</span></th>
+        <thead><tr><th>Company</th><th class="n hide-narrow">Price</th>
+          <th class="hide-narrow">Holding <span class="tiny muted">qty @ avg · P/L</span></th><th class="hide-narrow">Revenue <span class="tiny muted">reported · est.</span></th>
           <th class="hide-narrow">Latest period</th><th class="hide-narrow">Estimates</th><th class="hide-narrow">Order book</th>
           <th class="hide-narrow">Bear · base · bull</th><th class="hide-narrow">${scope === 'portfolio' ? 'Action' : 'Signal'}</th><th></th></tr></thead>
         <tbody>${rows.map(r => {
@@ -161,12 +196,16 @@ export function CompaniesPage({ params, version }) {
               <span class="cname" title=${r.name}>${r.name}</span><span class="tiny muted">${r.sector && r.sector !== 'Unknown' ? r.sector : ''}</span>
               <div class="only-narrow small" style="margin-top:6px">
                 <div class="row"><b class="num">${fmt.price(r.close)}</b> <${Delta} v=${r.chg_pct} /> <${Dma} r=${r} /></div>
+                <div class="row" style="margin-top:4px"><${Wk52} r=${r} /></div>
+                <div class="row" style="margin-top:4px"><${Holding} r=${r} acct=${acct} totVal=${bookVal} /></div>
                 <div class="row" style="margin-top:4px"><${SalesBars} pts=${r.sales} w=${110} h=${24} />
                   <span class="tiny">${L.label || ''} rev <${Up} v=${L.sales_yoy} /> · PAT <${Up} v=${L.pat_yoy} /></span></div>
                 <div style="margin-top:4px"><${Cases} s=${r.scenarios} compact /></div>
                 <div style="margin-top:4px"><${Signal} r=${r} /></div></div></td>
             <td class="n hide-narrow"><b class="num">${fmt.price(r.close)}</b><div><${Delta} v=${r.chg_pct} /></div><${Dma} r=${r} />
+              <div style="margin-top:2px"><${Wk52} r=${r} /></div>
               ${r.phase ? html`<div class="tiny"><${Phase} p=${r.phase} /></div>` : null}</td>
+            <td class="hide-narrow small"><${Holding} r=${r} acct=${acct} totVal=${bookVal} /></td>
             <td class="hide-narrow"><${SalesBars} pts=${r.sales} /></td>
             <td class="hide-narrow small">${L.label ? html`<span class="est-l"><b>${L.label}</b> ${fmt.cr(L.sales)}</span>
               <div class="tiny">rev <${Up} v=${L.sales_yoy} /> · PAT <${Up} v=${L.pat_yoy} />${L.opm != null ? ` · OPM ${L.opm.toFixed(1)}%` : ''}</div>` : html`<span class="muted">—</span>`}</td>
@@ -177,7 +216,7 @@ export function CompaniesPage({ params, version }) {
             <td class="hide-narrow"><${Cases} s=${r.scenarios} />${r.scen_fy ? html`<div class="tiny muted">on ${r.scen_fy} EPS · P/E scorecard</div>` : ''}</td>
             <td class="hide-narrow"><${Signal} r=${r} /></td>
             <td class="muted">${open === r.sid ? '▴' : '▾'}</td></tr>
-          ${open === r.sid ? html`<tr class="expand"><td colspan="9"><${CompanyDetail} sid=${r.sid} version=${version} />
+          ${open === r.sid ? html`<tr class="expand"><td colspan="10"><${CompanyDetail} sid=${r.sid} version=${version} />
             <div class="small" style="margin-top:8px"><a href="#/stock/${encodeURIComponent(r.sid)}">Open ${r.sid} →</a></div></td></tr>` : null}`;
         })}</tbody>
       </table>

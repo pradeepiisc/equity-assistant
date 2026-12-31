@@ -35,9 +35,16 @@ def _watch_groups() -> dict[str, str]:
 
 
 def _holding(conn, sid: str) -> dict | None:
-    r = conn.execute("SELECT SUM(quantity) q, SUM(invested) inv, SUM(quantity * COALESCE(last_price, 0)) val, "
-                     "GROUP_CONCAT(account) acc FROM holdings WHERE sid=? AND quantity > 0", (sid,)).fetchone()
-    return {"qty": r["q"], "invested": r["inv"], "value": r["val"], "accounts": r["acc"]} if r and r["q"] else None
+    rows = conn.execute("SELECT account, SUM(quantity) q, SUM(invested) inv, "
+                        "SUM(quantity * COALESCE(last_price, 0)) val FROM holdings "
+                        "WHERE sid=? AND quantity > 0 GROUP BY account ORDER BY account", (sid,)).fetchall()
+    if not rows or not sum(x["q"] for x in rows):
+        return None
+    q, inv, val = (sum(x[k] for x in rows) for k in ("q", "inv", "val"))
+    return {"qty": q, "avg": inv / q, "invested": inv, "value": val,
+            "accounts": ",".join(x["account"] for x in rows),
+            "by_account": {x["account"]: {"qty": x["q"], "avg": x["inv"] / x["q"], "invested": x["inv"],
+                                          "value": x["val"]} for x in rows}}
 
 
 def signal(m: dict, s, tone: str | None) -> dict:
@@ -101,7 +108,7 @@ def _row(conn, s, settings, ob_series, groups) -> dict:
         "sid": s["sid"], "name": s["name"], "sector": s["sector"], "held": held, "watch": bool(s["in_watchlist"]),
         "exited_on": s["exited_on"], "group": groups.get(s["sid"]), "nse": s["nse_symbol"], "bse": s["bse_code"],
         "close": s["close"], "chg_pct": s["chg_pct"], "phase": s["phase"], "ret_1m": s["ret_1m"], "price_d": s["price_d"],
-        "dma40": s["dma40"], "dma200": s["dma200"],
+        "dma40": s["dma40"], "dma200": s["dma200"], "hi52": s["hi52"], "lo52": s["lo52"],
         "holding": _holding(conn, s["sid"]) if held else None,
         "sales": [{"label": p["label"], "v": p["sales"], "est": False} for p in acts[-8:]]
                  + [{"label": p["label"], "v": p["sales"], "est": True} for p in (est.get("periods") or [])[:m["per_year"]]],
