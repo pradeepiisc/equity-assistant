@@ -60,8 +60,7 @@ running from this checkout. The older feature branches (`tracker-phase2`, `track
 
 - Left out on purpose: `swing-trend-research` (the trend-continuation back-test tested negative and would change the live
   swing engine; kept as a branch for reference).
-- `main` on GitHub is still the unrelated "Initial commit"; the first push of the local `main` replaces it
-  (`git push --force-with-lease origin main`). Push only after the repo is private (next section).
+- `main` was pushed to GitHub on 1 Jan 2027 (it replaced the unrelated "Initial commit") and tracks `origin/main`.
 - New work: a short-lived branch in its own worktree, merged back into `main` when it is tested. The tick runs the code of
   this checkout, so whatever is on `main` here is what runs.
 

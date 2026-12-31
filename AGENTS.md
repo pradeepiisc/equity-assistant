@@ -1,8 +1,7 @@
 # Project Notes
 
 ## Branches (since 1 Jan 2027)
-- One working branch, `main` (local; GitHub's `main` is still the unrelated "Initial commit" until the first
-  `git push --force-with-lease origin main`, which waits until the repo is private). Everything that runs was merged into
+- One working branch, `main` (tracks `origin/main`, pushed 1 Jan 2027). Everything that runs was merged into
   it on 1 Jan 2027 (README "Branches"). Do new work on a short-lived branch in its own worktree and merge it back once
   tested; the tick runs this checkout's files, so `main` here is what runs. `swing-trend-research` stays unmerged (negative
   back-test that would change the live swing engine).
