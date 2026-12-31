@@ -6,7 +6,7 @@ against the statement table, and puts alerts on a local dashboard. Everything ru
 data comes from NSE/BSE, Screener.in and Zerodha Kite; the LLM work uses Azure OpenAI (gpt-4.1, gpt-5.2) and a
 free local model (Qwen 3.8 under ollama).
 
-Last reviewed: 2026-11-29.
+Last reviewed: 2027-01-01.
 
 ---
 
@@ -18,6 +18,8 @@ Last reviewed: 2026-11-29.
 | **Swing book** (₹ swing plan, evening job) | `swing/`, `data/swing/`, `scripts/swing_schedule.sh` | live; next-session orders to `portfolio/swing/plan.md` | this file, §Swing |
 | **Background jobs and schedules** | LaunchAgents in `~/Library/LaunchAgents/` | live | [BACKGROUND_JOBS.md](BACKGROUND_JOBS.md) |
 | **Per-company research and reports** (older workflows) | `workflows/`, `skills/`, `integrations/`, `llm/`, `prompts/` | in use for reports, valuation and sector work | §Research workflows |
+| **Evening agent** (observations L1–L4, the evening brief in two designs on forward test, video notes) | `tracker/agent/`, `scripts/evening_agent_schedule.sh` | live, forward test since 19 Dec 2026 | [tracker/README.md](tracker/README.md#evening-brief-and-observations-l1--l4-two-agent-designs-on-test-since-2026-12-19) |
+| **FF member tools as benchmarks** (Master Tracker, Concall, Order Tracking, Market Mood) | `tracker/ff_*.py`, `tracker/quality*.py`, `tracker/discovery.py` | live, weekly pulls while `data/tracker/ff/cookies.txt` exists | [tracker/README.md](tracker/README.md#ff-member-tools-as-benchmarks-since-2026-12-31) · [AGENTS.md](AGENTS.md) |
 | **Investor data** (watchlists, notes, sector map) | `watchlist.yaml`, `portfolio_companies.yaml`, `notes/`, `sector_map.yaml` | edited by hand and by the Kite save | §Configuration |
 
 ## New machine
@@ -47,10 +49,28 @@ Re-run the snapshot script just before the cutover; delete the branch afterwards
 Other projects on the same Mac (atterns, studio) add their needs to the `EXTRA_*` block at the top of the setup script.
 The manual runbook behind it, with the reasons, is [tracker/SETUP.md](tracker/SETUP.md).
 
+## Branches
+
+One working branch: **`main`** (local). On 1 Jan 2027 everything that runs was consolidated into it: the observation-agent
+work (`scratch/devin/observation-agent`), the FF benchmarks (`v2/ff-master-quality`, built in the `equity-assistant-v2`
+worktree), the Companies holding column (`scratch/devin/companies-holding`), and the uncommitted fixes that were already
+running from this checkout. The older feature branches (`tracker-phase2`, `tracker-phase3-agentic`, `zones-live`,
+`audit-tests`, `ledger-backfill`, `swing-paper-book`, `tracker-review`, `tracker-sectors`, `insights-wip`,
+`minimal_version`) were already contained in it.
+
+- Left out on purpose: `swing-trend-research` (the trend-continuation back-test tested negative and would change the live
+  swing engine; kept as a branch for reference).
+- `main` on GitHub is still the unrelated "Initial commit"; the first push of the local `main` replaces it
+  (`git push --force-with-lease origin main`). Push only after the repo is private (next section).
+- New work: a short-lived branch in its own worktree, merged back into `main` when it is tested. The tick runs the code of
+  this checkout, so whatever is on `main` here is what runs.
+
 ## What goes in git and what does not
 
-The repo is **public** (github.com/pradeepiisc/equity-assistant). Code and configuration live on the working branch; the
-big and private data is not in the normal history.
+The repo is **public** (github.com/pradeepiisc/equity-assistant) until it is made private: GitHub → the repo → Settings →
+General → Danger Zone → Change repository visibility → Make private (the owner can do this on a free account; forks and
+copies others already made are not affected). Code and configuration live on `main`; the big and private data is not in
+the normal history.
 
 | Keep in git (working branch) | Not in the normal history |
 |---|---|
@@ -58,6 +78,7 @@ big and private data is not in the normal history.
 | Docs and prompts (`prompts/`, READMEs, `SETUP.md`) | `data/tracker/` other than small text: filings (2 GB) and backups (2 GB) never go to GitHub; caches and tradebooks only in the snapshot |
 | Config templates: `tracker.yaml`, `config.yaml`, `.env.example`, `requirements.txt`, `requirements.lock.txt` | `data/companies/**/*.pdf` (8.5 GB; `.gitignore`) and DMA chart PNGs |
 | Reference data: `sector_map.yaml`, `watchlist.yaml`, `notes/`, company text / json / md, FF notes, portfolio reports and holdings | `data/swing/live`, logs, `panel.pkl`: the live book is in the snapshot, the rest is rebuilt |
+| | FF member data: `data/tracker/ff/` (raw tool snapshots, the member cookie file) and the full webinar transcripts in `data/ff-notes/webinar/` |
 | | `.env`, `data/ff-notes/cookies.txt` (never committed, never in the snapshot), the conda env, `~/.ollama` and `~/.cache/huggingface` model stores |
 
 Rules that keep the push clean:
@@ -95,6 +116,12 @@ Most of it runs without you (see [BACKGROUND_JOBS.md](BACKGROUND_JOBS.md)).
 - **Swing**: `com.equity-assistant.swing` runs the evening plan (weekdays 18:40–21:40) and writes the next session's orders
   to `portfolio/swing/plan.md`.
 - **Priority list**: `com.equity-assistant.priority` at 21:00 every day.
+- **Intraday reader**: `com.equity-assistant.intraday` from 09:10 on weekdays: 5-minute readings for the intraday paper
+  test and live breakout alerts.
+- **Evening agent**: `com.equity-assistant.evening-agent` 21:00–23:30, every 10 min until done: new videos, observation
+  cards, the evening brief (`data/tracker/agent/brief-<date>-A|B.md`).
+- **FF pulls**: inside the tick, weekly (Market Mood daily after 19:45), only while the member cookie file exists; the
+  event "FF …: login needed" means export the cookies again.
 - **Local model**: ollama runs at login (`brew services start ollama`).
 
 ## Swing

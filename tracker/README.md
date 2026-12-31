@@ -124,6 +124,25 @@ for a holding on a 2%+ move or a tracked investor), pledges high ▼. `python -m
 **Tomorrow opens at once**: the list is cached per session (and in kv, so a restart doesn't rebuild it); a newer filing or
 thesis state rebuilds it in the background; the tick builds the new session's list once after the evening prices.
 
+## FF member tools as benchmarks (since 2026-12-31)
+
+Financially Free's member tools are pulled through one client (`ff_client.py`: cookie file
+`data/tracker/ff/cookies.txt`, login kept alive daily) and used as an **answer key**, not as a source of
+signals: FF figures are never alert levels. For each tool our own pipeline is fitted on 75 % of FF's
+companies (or the first 75 % of its sessions) and scored on the other 25 %, so the tracker can stand on
+its own once the membership lapses (31 Dec 2027). Full details and current scores are in
+[AGENTS.md](../AGENTS.md).
+
+| Tool | Where it shows | Our own version | Report |
+|---|---|---|---|
+| Master Tracker (`ff_master.py`) | `#/ff`, company page → Quality tab | business-quality grade (`quality.py`, Screener figures, gates rule): 69 % held out | `data/tracker/evals/quality-validation-<date>.md` |
+| Concall (`ff_concall.py`) | `#/concall`: FF's figure where it has one, ours elsewhere, checked against FF | guidance reading (`extract.py` → `concall.py`) | `ff-concall-validation-<date>.md` |
+| Order Tracking (`ff_orders.py`) | Order books page, stock Orders tab; FF's companies in a discovery universe (`discovery.py`) | order-book series from filings | `ff-orders-validation-<date>.md` |
+| Market Mood (`ff_mood.py`) | Today card, "Whole market" strip | whole-market breadth rebuilt from bhavcopy + NSE market caps | `ff-mood-validation-<date>.md` |
+
+Refits are proposals only; each tool has an `--adopt` step (`python -m tracker ff-mood --adopt`,
+`quality --adopt`, `ff-concall --adopt`).
+
 ## Companies: results, estimates, bear / base / bull (since 2026-11-02)
 
 The **Companies** page replaces Stocks, Priorities and the per-company notes list (old links still work).
@@ -557,6 +576,7 @@ python -m tracker serve [--no-poll]   # dashboard (also mounts the old workflow 
 | `notes.py` | notes parsing, stance + price levels, level alerts |
 | `research.py` | reads existing LLM reports for the stock page |
 | `alerts.py` | inbox + macOS notifications |
+| `jobs.prune_events` | events whose data already lives in its own table move to `events_archive` after 7 days (in the signals job) |
 | `jobs.py`, `scheduler.py`, `__main__.py` | orchestration, tick lock, due-feed cadence, server poll loop, LaunchAgent control, CLI |
 | `holders.py` | named holders from NSE SHP XBRL and Screener; anchor / tracked-investor events |
 | `financials.py` | NSE results XBRL → quarterly revenue, EBITDA, PAT, EPS |
@@ -570,6 +590,11 @@ python -m tracker serve [--no-poll]   # dashboard (also mounts the old workflow 
 | `company_notes.py` | quarterly notes, commitment checks, the company view; back-fill from earlier reports |
 | `metrics.py`, `score.py` | order-book series and growth, revenue / market cap, forward estimates, Add/Reduce score |
 | `bse_fallback.py` | BSE-only stocks via Screener (Chrome session) + BSE PDFs |
+| `intraday.py`, `intraday_reader.py` | intraday paper test; the reader holds readings in memory through a database lock and puts a hard deadline on NSE calls |
+| `agent/` | evening agent: observation cards, the two brief designs, video notes, judge, learning from the price |
+| `ff_client.py`, `ff_master.py`, `ff_concall.py`, `ff_orders.py`, `ff_mood.py` | FF member tools: shared access, pulls, tables, board figures |
+| `quality.py`, `quality_validate.py`, `quality_models.py`, `quality_ai.py` | our business-quality grade, its validation against FF, other model kinds, the AI grader experiment |
+| `ff_orders_validate.py`, `ff_mood_validate.py`, `discovery.py` | validation of our order books and market mood against FF; FF's companies as a discovery universe |
 | `api.py`, `api_orders.py`, `server.py`, `web/` | dashboard API and UI (`orders.js`, `priorities.js`, `status.js` are phase 2) |
 
 ## Known gaps
