@@ -217,3 +217,38 @@
   are gzipped (`server.py`, GZipMiddleware).
 - Job `jobs.ff_concall_job` (tick, after `quality_recheck_job`): weekly, every 3.5 days in Jan/Feb/Apr/May/Jul/Aug/Oct/Nov, only
   when `data/tracker/ff/cookies.txt` exists. Tests `python -m unittest tests.test_ff_concall tests.test_concall`.
+
+## FF Order Tracking + the discovery universe (Order books page + stock Orders tab; since 31 Dec 2026)
+- Owner's rule: one shown figure per company, the most likely correct one. Same quarter: ours when within 5 % of FF (we hold
+  the quote) or when triage finds FF wrong; FF's when triage finds ours wrong or can't tell; a newer quarter on either side wins.
+  Our pipeline becomes the default once held-out agreement reaches 90 % (kv `ff_orders_flip`). FF figures are never alert levels.
+- `tracker/ff_orders.py` pulls tools-ot.financiallyfree.in (`/api/order-book-timeline?verified=true`, `/api/orders`,
+  `/api/companies`, `/api/business-updates`) through `ff_client`, weekly in the tick (`jobs.ff_orders_job`, only when
+  `data/tracker/ff/cookies.txt` exists). Raw gz in `data/tracker/ff/ot/` (member data, git-ignored). Tables `ff_ot_companies`,
+  `ff_ot_points` (entry totals, sub 999, + the history each entry carries; units to ₹ cr), `ff_ot_orders` (contract value ₹ → cr,
+  `first_seen`), `ob_fundamentals` (our Screener FY revenue + market cap for book ÷ revenue). FF's page logic is mimicked from its
+  JS: one figure per quarter end (later entry wins), latest = max date (an undated entry counts, shown at the series' last quarter),
+  growth = latest vs nearest to latest − 3/6/12 months (JS setMonth), null beyond half the window; book ÷ revenue on the latest FY.
+- `tracker/ff_orders_validate.py` after every pull (`python -m tracker ff-orders --validate`): 75 / 25 split by symbol hash
+  (`quality_validate.split`), matching rule + revenue basis + growth rule fitted on the 75 %, scored on the 25 % (2 % / 5 %);
+  every figure off by > 5 % triaged in `ff_ot_checks` (ours-wrong / FF-wrong / different-definition / unresolved) by finding both
+  numbers, in any unit, on order-book pages of the cached filing text; FF is called wrong only on the text of FF's own cited
+  filing. Orders: same filing, recall of FF's orders from our feed, ours FF doesn't list. Report
+  `data/tracker/evals/ff-orders-validation-<date>.md` (change since the last), kv `ff_orders_validation_history`.
+  31 Dec 2026: held out 69 % within 5 % but only 13 of 82 FF figures matched (coverage); same filing 17 of 18 within 2 %;
+  revenue basis = latest FY from Screener (90 % held out vs TTM 29 %); parity 30 / 493 books, 102 / 1,073 recent orders.
+- Re-reads of FF's sources: every FF source PDF we never read is a `documents` row with `backfill=2`, status `held`
+  (`ff_orders.queue_rereads`; dated from the NSE file name, else retrieval, else as-of + 45 d) — the tick's queues never take
+  them; `ff_orders.reread()` reads them (status `rereading` while it works, back-fill LLM budget, ₹2,000 reserve), three per
+  tick or `python -m tracker ff-orders --reread N [--books]`.
+- Discovery universe (owner: FF companies go into `stocks`; the portfolio tag says what is held): `tracker/discovery.py`, stocks
+  columns `in_discovery`, `added_by` ('discovery' for rows it created), table `discovery_sources`. A discovery-only row
+  (`discovery.only_sql()` — added_by discovery, not portfolio / watchlist / notes, never exited) gets no feed events, alerts,
+  technicals, prices or company-view LLM refresh: gate new market-wide jobs with `discovery.not_only_sql(alias)`. Every tick
+  `discovery.orders_from_feed` scans the market-wide feed (sid NULL rows): order-win filers become discovery companies, their order
+  PDFs are queued, Reg 30 XBRL orders stored, and order-book companies' results / presentations queued.
+- API `/api/t/orderbooks?scope=all|portfolio|watchlist|discovery|universe` (rows carry `ff`, `shown`, `ours`; "FF only, not
+  checked" rows), `/api/t/orderbook/<sid>` (`ff`: FF's series vs ours with diff and verdict). UI `tracker/web/orders.js`: FF column
+  (value, as-of, ≠ when > 5 %), source tag, Discovery / All companies scopes, FF reading on the stock's Order book card.
+- CLI `python -m tracker ff-orders [--fetch | --file DIR | --validate | --reread N [--books] | --feed]`; tests
+  `python -m unittest tests.test_ff_orders`.

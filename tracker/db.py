@@ -451,6 +451,8 @@ CREATE TABLE IF NOT EXISTS job_runs (
 
 MIGRATIONS = [  # columns added after a table first shipped (ALTER is a no-op error when present)
     "ALTER TABLE orders ADD COLUMN dated INTEGER DEFAULT 1",
+    "ALTER TABLE stocks ADD COLUMN in_discovery INTEGER DEFAULT 0",   # discovery.py: in the discovery universe
+    "ALTER TABLE stocks ADD COLUMN added_by TEXT",                    # 'discovery': the row was added for discovery
     "ALTER TABLE guidance ADD COLUMN scope TEXT",          # total | a segment (only total drives estimates)
     "ALTER TABLE documents ADD COLUMN summary TEXT",       # json list: the 3–5 line summary of the document
     "ALTER TABLE documents ADD COLUMN numcheck TEXT",      # json: numcheck.py's fixes / dropped lines for the read

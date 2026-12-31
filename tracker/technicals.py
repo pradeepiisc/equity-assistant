@@ -237,7 +237,8 @@ def update_stock(conn: sqlite3.Connection, stock: sqlite3.Row, cfg: dict, live_s
 
 def update_all(conn: sqlite3.Connection, cfg: dict, live_since: str | None) -> dict:
     n_stocks = n_events = 0
-    for stock in conn.execute("SELECT * FROM stocks").fetchall():
+    from .discovery import not_only_sql
+    for stock in conn.execute(f"SELECT * FROM stocks WHERE {not_only_sql()}").fetchall():   # not discovery-only
         n_events += update_stock(conn, stock, cfg, live_since)
         n_stocks += 1
     day = latest_trading_day(conn)

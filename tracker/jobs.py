@@ -71,10 +71,11 @@ def _universe(conn, http: Http | None = None) -> dict:
     from . import notes
     notes.index(conn)
     summary = universe.sync_universe(conn, settings["accounts"])
+    from .discovery import not_only_sql
     # back-fill any stock without price history from the cached bhavcopy files
     # (new holdings, watchlist entries or note mentions — however they were added)
     missing = [r["sid"] for r in conn.execute(
-        "SELECT s.sid FROM stocks s WHERE NOT EXISTS (SELECT 1 FROM prices p WHERE p.exch = s.price_exch "
+        f"SELECT s.sid FROM stocks s WHERE {not_only_sql('s')} AND NOT EXISTS (SELECT 1 FROM prices p WHERE p.exch = s.price_exch "
         "AND (p.code = COALESCE(CASE WHEN s.price_exch='NSE' THEN s.nse_symbol ELSE s.bse_code END, '') "
         "OR p.isin = s.isin))")]
     if missing and conn.execute("SELECT 1 FROM trading_days WHERE rows > 0 LIMIT 1").fetchone():
@@ -646,6 +647,9 @@ def _tick(push: bool, force: bool) -> list[str]:
     res = ff_concall_job()
     if res:
         ran.append(res)
+    res = ff_orders_job()
+    if res:
+        ran.append(res)
     transcripts_ready_check()
     alerts_job(push=push)       # cheap: picks up new events and filings the AI read just settled to medium/high
     return ran
@@ -904,6 +908,41 @@ def ff_concall_job() -> str | None:
     if r and r.get("added") is not None:
         return f"ff_concall_reread:{r['sid']}+{r['added']}"
     return None
+
+
+def ff_orders_job() -> str | None:
+    """FF Order Tracking (ff_orders.py) and the discovery universe (discovery.py). Weekly, once the member cookie file
+    exists: the pull, FF's companies into the discovery universe, the re-read queue and the validation report. Every
+    tick (our own pipeline, no cookie needed): discovery companies' order filings (and order-book companies' results
+    and presentations) from the market-wide feed, up to three of FF's source filings re-read (≤ 25 s, back-fill LLM
+    budget), and every 10 minutes one Screener page of an FF company (our own revenue and market cap)."""
+    import time as _time
+    from . import discovery, ff_orders
+    out = []
+    try:
+        with session() as conn:
+            if ff_orders.COOKIES.exists() and ff_orders.due(conn):
+                res = ff_orders.run(conn)
+                out.append(f"ff_orders:{res.get('companies')} cos, {res.get('orders')} orders" if res.get("ok")
+                           else f"ff_orders:{str(res.get('error', 'failed'))[:60]}")
+            settings = load_settings()
+            r = discovery.orders_from_feed(conn, settings, http=_http(), since_days=3, xbrl_limit=5)
+            conn.commit()
+            if r["new_companies"] or r["queued_orders"] or r["xbrl"] or r["queued_books"]:
+                out.append(f"discovery:+{r['new_companies']} cos {r['queued_orders']} order pdfs {r['xbrl']} xbrl "
+                           f"{r['queued_books']} books")
+            t0 = _time.monotonic()
+            rr = ff_orders.reread(conn, settings, limit=3, deadline=lambda: _time.monotonic() - t0 < 25)
+            if rr["done"] or rr["failed"]:
+                out.append(f"ff_reread:{rr['done']} read {rr['held_left']} left")
+            last = (kv_get(conn, "ff_orders_page_at") or {}).get("at")
+            if not last or (now_ist() - datetime.fromisoformat(last)).total_seconds() > 600:
+                kv_set(conn, "ff_orders_page_at", {"at": now_ist().isoformat(timespec="seconds")})
+                conn.commit()
+                ff_orders.refresh_pages(conn, limit=1)
+    except Exception as exc:
+        out.append(f"ff_orders:failed {exc.__class__.__name__}")
+    return " ".join(out) or None
 
 
 def profiles_job():

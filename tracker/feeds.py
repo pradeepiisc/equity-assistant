@@ -85,7 +85,10 @@ class Matcher:
             self.by_norm.setdefault(r["norm_name"], r)
             self.by_code[r["code"]] = r
         # members last (in_portfolio / in_watchlist): the last row wins a shared key, so a stray row never does
-        rows = conn.execute("SELECT * FROM stocks ORDER BY (in_portfolio OR in_watchlist OR in_notes), added_at").fetchall()
+        # discovery-only companies are left out: no events for them (discovery.orders_from_feed reads their orders)
+        from .discovery import not_only_sql
+        rows = conn.execute(f"SELECT * FROM stocks WHERE {not_only_sql()} "
+                            "ORDER BY (in_portfolio OR in_watchlist OR in_notes), added_at").fetchall()
         self.tracked = {r["isin"]: r for r in rows if r["isin"]}
         self.tracked_bse = {r["bse_code"]: r for r in rows if r["bse_code"]}
         self.tracked_norm = {norm_name(r["name"]): r for r in self.tracked.values() if r["name"]}

@@ -817,6 +817,9 @@ def refresh_view_after(conn: sqlite3.Connection, sid: str, settings: dict) -> No
     """The company view is a separate LLM call — run it only after the document's writes are committed,
     so the SQLite write lock is never held across a network call."""
     from . import company_notes
+    from .discovery import only_sql
+    if conn.execute(f"SELECT 1 FROM stocks WHERE sid=? AND {only_sql()}", (sid,)).fetchone():
+        return                                    # a discovery-only company: no company view (no LLM spend)
     try:
         company_notes.refresh_view(conn, sid, settings)
         conn.commit()

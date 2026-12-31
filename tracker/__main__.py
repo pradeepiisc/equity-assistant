@@ -24,6 +24,7 @@ Tracker CLI.
   python -m tracker portfolio-history [--rebuild]   # your real portfolio day by day, from tradebooks + daily Kite saves
   python -m tracker ff-master [--fetch | --file DIR]   # FF Master Tracker: quality grades, verdicts, targets (weekly)
   python -m tracker ff-concall [--fetch | --file DIR | --validate | --adopt | --reread N]   # FF concall matrix as our benchmark
+  python -m tracker ff-orders [--fetch | --file DIR | --validate | --reread N [--books] | --feed]   # FF Order Tracking vs ours
   python -m tracker quality --validate | --weekly | --adopt | --grade SID … | --refresh N   # our grade vs FF's
   python -m tracker status
 """
@@ -75,6 +76,14 @@ def main(argv: list[str] | None = None) -> int:
     sfc.add_argument("--validate", action="store_true", help="re-validate now: report + rule proposal (not adopted)")
     sfc.add_argument("--adopt", action="store_true", help="approve the proposed tag rule: the board uses it from now on")
     sfc.add_argument("--reread", type=int, metavar="N", help="re-read up to N queued transcripts now (LLM, back-fill budget)")
+    sfo = sub.add_parser("ff-orders", help="FF Order Tracking: pull order books and orders, add FF's companies to the discovery "
+                                           "universe, validate ours (75/25 by symbol), re-read FF's source filings ourselves")
+    sfo.add_argument("--fetch", action="store_true", help="pull the feeds now")
+    sfo.add_argument("--file", help="load the newest saved raw feeds (timeline-*, orders-* …) in this folder")
+    sfo.add_argument("--validate", action="store_true", help="validate now and write the report")
+    sfo.add_argument("--reread", type=int, metavar="N", help="read up to N of FF's source filings ourselves (back-fill budget)")
+    sfo.add_argument("--books", action="store_true", help="with --reread: order-book sources only")
+    sfo.add_argument("--feed", action="store_true", help="read discovery companies' filings from the market-wide feed now")
     sq = sub.add_parser("quality", help="business quality Good / Moderate / Poor from Screener numbers; "
                                         "--validate fits the rule on 75%% of FF's grades and tests the rest")
     sq.add_argument("--validate", action="store_true", help="refit on FF's grades: report + proposal (not adopted)")
@@ -237,6 +246,32 @@ def main(argv: list[str] | None = None) -> int:
                 print(_json.dumps({"fetch": ff_concall.kv_get(conn, ff_concall.FETCH_KV),
                                    "last_report": (ff_concall.kv_get(conn, ff_concall.HISTORY_KV) or [None])[-1],
                                    "rereads": ff_concall.reread_status(conn)}, indent=1, default=str))
+        return 0
+    if args.cmd == "ff-orders":
+        import json as _json
+        from pathlib import Path as _Path
+        from . import discovery, ff_orders, ff_orders_validate
+        from .config import load_settings as _ls
+        from .db import kv_get as _kv, session
+        with session() as conn:
+            if args.fetch or args.file:
+                res = ff_orders.run(conn, ff_orders.load_dir(_Path(args.file)) if args.file else None)
+                res["unresolved"] = res.get("unresolved", [])[:20]
+                print(_json.dumps(res, indent=1, default=str))
+            elif args.validate:
+                res = ff_orders_validate.run(conn)
+                print("report:", res.get("path"))
+                print(_json.dumps(ff_orders_validate._summary(res), indent=1, default=str))
+            if args.reread:
+                print(ff_orders.reread(conn, _ls(), limit=args.reread, kinds=ff_orders.BOOK_KINDS if args.books else None))
+            if args.feed:
+                from .config import USER_AGENT as _UA
+                from .util import Http as _Http
+                print(discovery.orders_from_feed(conn, _ls(), http=_Http(_UA, min_interval=1.0), since_days=30))
+            if not (args.fetch or args.file or args.validate or args.reread or args.feed):
+                print(_json.dumps({"fetch": _kv(conn, "ff_orders_fetch"),
+                                   "last_report": (_kv(conn, "ff_orders_validation_history") or [None])[-1]},
+                                  indent=1, default=str))
         return 0
     if args.cmd == "quality":
         import json as _json
