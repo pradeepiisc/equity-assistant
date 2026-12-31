@@ -434,3 +434,94 @@ class ReaderGuard(unittest.TestCase):
         r = R.read_once(None, datetime(2026, 12, 2, 17, 56, tzinfo=ZoneInfo("Asia/Kolkata")))
         self.assertEqual(r["stored"], 0)
         self.assertIn("skipped", r)
+
+
+# ── 1 Jan 2027: a lock or a stuck network call no longer costs the day ─────────────────────────────────────────────
+
+import contextlib  # noqa: E402
+import sqlite3  # noqa: E402
+import time as _time  # noqa: E402
+from datetime import timedelta  # noqa: E402
+from unittest import mock  # noqa: E402
+
+
+class ReaderSurvivesLocks(unittest.TestCase):
+    IST = ZoneInfo("Asia/Kolkata")
+
+    def setUp(self):
+        R._pending.clear()
+        self.written = []
+        self.locked = 1                        # the first write meets a locked database
+
+        def capture(conn, ts, rows, kind="tick"):
+            if self.locked:
+                self.locked -= 1
+                raise sqlite3.OperationalError("database is locked")
+            self.written.append((ts, kind, [r["symbol"] for r in rows]))
+            return len(rows)
+        self.conn = mock.MagicMock()
+        patches = [mock.patch.object(R.intraday, "capture_wide", capture),
+                   mock.patch.object(R.intraday, "step", lambda conn, now, today=True: {"trades": 0}),
+                   mock.patch.object(R, "session", contextlib.contextmanager(lambda: (yield self.conn))),
+                   mock.patch.object(R, "kv_set", lambda *a: None),
+                   mock.patch("tracker.breakouts.live_alerts", lambda conn, ts: None)]
+        for p in patches:
+            p.start()
+            self.addCleanup(p.stop)
+        self.addCleanup(R._pending.clear)
+
+    def _rows(self, *syms):
+        return [{"symbol": s, "series": "EQ", "lastPrice": 10, "previousClose": 11, "pchange": -9} for s in syms] + \
+               [{"symbol": "SMEX", "series": "SM", "lastPrice": 5}]
+
+    def test_reading_held_through_a_lock_is_written_later_with_its_own_time(self):
+        t1, t2 = datetime(2026, 12, 31, 15, 0, 2, tzinfo=self.IST), datetime(2026, 12, 31, 15, 10, 2, tzinfo=self.IST)
+        with mock.patch.object(R, "fetch_traded", lambda http: self._rows("A", "B")):
+            with self.assertRaises(sqlite3.OperationalError):
+                R.read_once(None, t1)
+            self.assertEqual(len(R._pending), 1)               # kept, not thrown away
+            r = R.read_once(None, t2)
+        self.assertEqual([w[0][11:16] for w in self.written], ["15:00", "15:10"])   # oldest first, own times
+        self.assertEqual(self.written[0][1], "grid")
+        self.assertEqual(self.written[0][2], ["A", "B"])        # EQ rows only, trimmed to the fields kept
+        self.assertEqual(r["late"], 1)
+        self.assertEqual(R._pending, [])
+
+    def test_held_readings_are_capped(self):
+        self.locked = 10 ** 6
+        with mock.patch.object(R, "fetch_traded", lambda http: self._rows("A")):
+            for m in range(R.PENDING_MAX + 5):
+                with self.assertRaises(sqlite3.OperationalError):
+                    R.read_once(None, datetime(2026, 12, 31, 10, 0, tzinfo=self.IST) + timedelta(minutes=m))
+        self.assertEqual(len(R._pending), R.PENDING_MAX)
+        self.assertEqual(R._pending[0][0][11:16], "10:05")        # the oldest went first
+
+    def test_closing_write_retries_on_a_lock(self):
+        R._pending.append(("2026-12-31T15:35:02+05:30", "grid", self._rows("A")[:1]))
+        with mock.patch.object(R.time, "sleep", lambda s: None):
+            res = R.finish(datetime(2026, 12, 31, 15, 37, tzinfo=self.IST))
+        self.assertEqual(res, {"trades": 0})
+        self.assertEqual(len(self.written), 1)
+
+    def test_closing_write_gives_up_on_other_errors(self):
+        with mock.patch.object(R.intraday, "step", mock.Mock(side_effect=sqlite3.OperationalError("disk I/O error"))):
+            self.locked = 0
+            with self.assertRaises(sqlite3.OperationalError):
+                R.finish(datetime(2026, 12, 31, 15, 37, tzinfo=self.IST))
+
+
+class FetchDeadline(unittest.TestCase):
+    def test_a_stuck_call_times_out(self):
+        with mock.patch.object(R, "FETCH_DEADLINE", 0.2), \
+                mock.patch.object(R.live, "_nse", lambda http, path: _time.sleep(3)):
+            t0 = _time.monotonic()
+            with self.assertRaises(TimeoutError):
+                R.fetch_traded(None)
+            self.assertLess(_time.monotonic() - t0, 1.5)
+
+    def test_answer_and_errors_pass_through(self):
+        with mock.patch.object(R.live, "_nse", lambda http, path: {"total": {"data": [{"symbol": "A"}]}}):
+            self.assertEqual(R.fetch_traded(None), [{"symbol": "A"}])
+        with mock.patch.object(R.live, "_nse", mock.Mock(side_effect=RuntimeError("NSE: HTTP 403"))):
+            with self.assertRaises(RuntimeError):
+                R.fetch_traded(None)

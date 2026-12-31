@@ -173,6 +173,9 @@ def fetch(conn: sqlite3.Connection, http: Http, settings: dict) -> dict:
         out["wide"] = intraday.capture_wide(conn, ts, traded)
     except Exception as exc:
         out["errors"].append(f"intraday: {exc.__class__.__name__}: {exc}")
+    # commit before every web call below: an open write transaction locks the whole database for every other
+    # process (the intraday reader lost its 31 Dec 2026 day to this), and BSE calls can take minutes
+    conn.commit()
     try:
         idx = _nse(http, "allIndices")
         for x in idx.get("data") or []:
@@ -203,6 +206,7 @@ def fetch(conn: sqlite3.Connection, http: Http, settings: dict) -> dict:
                 conn.execute("UPDATE live_quotes SET high=?, low=?, open=COALESCE(open, ?), source='nse+bse_range' WHERE sid=? AND ts=?",
                              (max(hi, to_float(x.get("lastPrice")) or hi), min(lo, to_float(x.get("lastPrice")) or lo), op,
                               st_["sid"], ts))
+                conn.commit()
                 ranged += 1
         except Exception as exc:
             out.setdefault("errors", []).append(f"BSE range {sym}: {exc.__class__.__name__}")
@@ -225,6 +229,7 @@ def fetch(conn: sqlite3.Connection, http: Http, settings: dict) -> dict:
                 if ttq is not None:
                     q["volume"] = ttq * 1e5 if "lakh" in (t.get("TTQin") or "").lower() else ttq
             _store(conn, s["sid"], ts, q, "bse")
+            conn.commit()
             out["bse"] += 1
         except Exception as exc:
             out["errors"].append(f"BSE {s['sid']}: {exc.__class__.__name__}")
