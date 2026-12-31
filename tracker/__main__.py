@@ -23,7 +23,7 @@ Tracker CLI.
   python -m tracker breakouts [--backtest]   # Today's breakout card (followed stocks under 0.5%) / its back-test
   python -m tracker portfolio-history [--rebuild]   # your real portfolio day by day, from tradebooks + daily Kite saves
   python -m tracker ff-master [--fetch | --file DIR]   # FF Master Tracker: quality grades, verdicts, targets (weekly)
-  python -m tracker quality --validate | --grade SID … | --refresh N   # our business-quality grade vs FF's
+  python -m tracker quality --validate | --weekly | --adopt | --grade SID … | --refresh N   # our grade vs FF's
   python -m tracker status
 """
 from __future__ import annotations
@@ -69,7 +69,9 @@ def main(argv: list[str] | None = None) -> int:
     sff.add_argument("--file", help="load the newest saved master-*.json in this folder instead of pulling")
     sq = sub.add_parser("quality", help="business quality Good / Moderate / Poor from Screener numbers; "
                                         "--validate fits the rule on 75%% of FF's grades and tests the rest")
-    sq.add_argument("--validate", action="store_true")
+    sq.add_argument("--validate", action="store_true", help="refit on FF's grades: report + proposal (not adopted)")
+    sq.add_argument("--weekly", action="store_true", help="the weekly re-check now: change since last week, FF grade changes")
+    sq.add_argument("--adopt", action="store_true", help="make the latest proposal the rule in use; re-grade all")
     sq.add_argument("--grade", nargs="*", metavar="SID")
     sq.add_argument("--refresh", type=int, metavar="N", help="grade the N most overdue followed stocks")
     sbo = sub.add_parser("breakouts", help="breakouts in followed stocks under 0.5% of the portfolio, and the back-test")
@@ -211,7 +213,11 @@ def main(argv: list[str] | None = None) -> int:
                 print(_json.dumps({k: res[k] for k in ("stocks", "train", "test", "with_numbers", "train_acc", "test_acc",
                                                        "baseline_test_acc", "rule", "chosen")}, indent=1, default=str))
                 print(_json.dumps(res["part1"], indent=1, default=str))
-                print("report:", path)
+                print("report:", path, "| proposal:", quality_validate.PROPOSED, "(adopt with --adopt)")
+            if args.weekly:
+                print(_json.dumps(quality_validate.weekly(conn), indent=1, default=str))
+            if args.adopt:
+                print(_json.dumps(quality_validate.adopt(conn), indent=1, default=str))
             for sid in args.grade or []:
                 print(_json.dumps(quality.grade_stock(conn, sid), ensure_ascii=False, default=str))
             if args.refresh:

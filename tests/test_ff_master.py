@@ -35,13 +35,14 @@ def _db():
     conn = sqlite3.connect(":memory:")
     conn.row_factory = sqlite3.Row
     conn.executescript("""
-        CREATE TABLE stocks (sid TEXT PRIMARY KEY, nse_symbol TEXT, bse_code TEXT);
+        CREATE TABLE stocks (sid TEXT PRIMARY KEY, nse_symbol TEXT, bse_code TEXT,
+            in_portfolio INTEGER DEFAULT 0, in_watchlist INTEGER DEFAULT 0, in_notes INTEGER DEFAULT 0);
         CREATE TABLE technicals (sid TEXT PRIMARY KEY, d TEXT, close REAL);
         CREATE TABLE kv (k TEXT PRIMARY KEY, v TEXT, updated_at TEXT);
         CREATE TABLE events (id INTEGER PRIMARY KEY, sid TEXT, ts TEXT, d TEXT, kind TEXT, type TEXT, severity TEXT,
             title TEXT, detail TEXT, value_cr REAL, url TEXT, source TEXT, data TEXT, backfill INTEGER, dedupe TEXT UNIQUE,
             created_at TEXT);
-        INSERT INTO stocks VALUES ('E2E', 'E2E', '543000'), ('ABCBSE', NULL, '544304');
+        INSERT INTO stocks (sid, nse_symbol, bse_code, in_portfolio) VALUES ('E2E', 'E2E', '543000', 1), ('ABCBSE', NULL, '544304', 0);
         INSERT INTO technicals VALUES ('E2E', '2026-12-31', 420.85);
     """)
     return conn
@@ -117,6 +118,55 @@ class StoreTest(unittest.TestCase):
             ff.fetch = orig
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM events WHERE type='ff_login'").fetchone()[0], 1)
         self.assertFalse(ff.due(conn))              # retries after a day, not every tick
+
+
+class TableTest(unittest.TestCase):
+    def test_one_row_per_ff_stock_with_both_views(self):
+        conn = _db()
+        ff.store(conn, {"tracked": TRACKED, "targets": TARGETS})
+        conn.execute("CREATE TABLE quality_grades (sid TEXT PRIMARY KEY, grade TEXT, reason TEXT)")
+        conn.execute("INSERT INTO quality_grades VALUES ('E2E', 'moderate', 'ROCE 12%')")
+        rows = {r["ff_symbol"]: r for r in ff.table(conn)["rows"]}
+        self.assertEqual(len(rows), 3)
+        e = rows["E2E"]
+        self.assertTrue(e["held"] and e["followed"])
+        self.assertEqual(e["quarters"][0], ["Q2FY27", "beat"])
+        self.assertEqual((e["beats4"], e["misses4"]), (1, 1))
+        self.assertAlmostEqual(e["base_cagr"], 51.2, delta=0.2)
+        self.assertEqual((e["quality_grade"], e["our_grade"]), ("poor", "moderate"))
+        self.assertIsNone(rows["NOTFOLLOWED"]["price"])        # no close anywhere: no CAGR
+        self.assertFalse(rows["544304"]["held"])
+
+
+class ClientTest(unittest.TestCase):
+    def test_web_page_instead_of_json_is_login_needed(self):
+        from tracker import ff_client
+
+        class R:
+            headers = {}
+            def __init__(self, body): self.body = body
+            def read(self): return self.body
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+
+        class Op:
+            def __init__(self, body): self.body = body
+            def open(self, req, timeout=0):
+                self.req = req
+                return R(self.body)
+
+        op = Op(b'{"a": 1}')
+        self.assertEqual(ff_client.get(op, "https://tools-mmt.financiallyfree.in/", "/api/mood"), {"a": 1})
+        self.assertEqual(op.req.get_header("Referer"), "https://tools-mmt.financiallyfree.in/")
+        with self.assertRaises(ff_client.LoginNeeded):
+            ff_client.get(Op(b"<!DOCTYPE html><html>sign in</html>"), "https://x", "/api")
+        self.assertIs(ff.LoginNeeded, ff_client.LoginNeeded)     # one exception class for every FF tool
+
+    def test_missing_cookie_file(self):
+        from pathlib import Path
+        from tracker import ff_client
+        with self.assertRaises(ff_client.LoginNeeded):
+            ff_client.opener(Path("/nonexistent/cookies.txt"))
 
 
 if __name__ == "__main__":

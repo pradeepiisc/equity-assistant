@@ -1,5 +1,6 @@
-// Company page → "FF tracker" tab: Financially Free's Master Tracker view of the stock (tracker/ff_master.py).
-// Labels (quality grade, beat / met / missed, targets) are FF's own; the CAGRs are worked out from our latest close.
+// Company page → "Quality" tab: our grade (quality.py) and Financially Free's Master Tracker view of the stock
+// (ff_master.py). All FF stocks in one list: #/ff (ff_list.js). Labels (quality grade, beat / neutral / missed, targets)
+// are FF's own; the CAGRs are worked out from our latest close.
 import { html } from 'https://unpkg.com/htm@3.1.1/preact/standalone.module.js';
 
 const GRADE = { good: 'up', moderate: 'mid', poor: 'dn' };

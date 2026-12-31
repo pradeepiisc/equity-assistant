@@ -12,8 +12,13 @@ kept, then scored on the held-out set.
 Part 2 — the label: thresholds of quality.Rule fitted on the fitting set (coordinate search from several starts),
 scored on the held-out set against FF's grade, next to the "always Moderate" baseline.
 
-`python -m tracker quality --validate` writes data/tracker/evals/quality-validation-<date>.md and saves the fitted
-rule and number definitions to data/tracker/quality/rule.json.
+`python -m tracker quality --validate` writes data/tracker/evals/quality-validation-<date>.md and the refitted rule as
+a proposal (data/tracker/quality/rule-proposed.json); `--adopt` makes the proposal the rule in use (rule.json) and
+queues every stored grade for re-grading. Only the very first fit is adopted without asking.
+
+Weekly re-check (`weekly()`, run by the tick after each weekly FF pull): the same validation on that week's FF grades,
+plus the rule in use scored on the same held-out set, the change since the last run (kv quality_validation_history)
+and the stocks whose FF grade changed (ff_mt_quality_log). It writes the report and the proposal, never the rule.
 """
 from __future__ import annotations
 
@@ -27,6 +32,7 @@ from dataclasses import asdict, fields
 
 from . import quality as q
 from .config import TRACKER_DIR
+from .db import add_event, kv_get, kv_set
 from .util import now_ist
 
 GRADES = ("good", "moderate", "poor")
@@ -240,6 +246,7 @@ def run(conn: sqlite3.Connection) -> dict:
     items = {name: [(m, data[s]["grade"]) for s in ss if (m := ours(data[s], chosen)) is not None]
              for name, ss in (("train", train), ("test", test))}
     rule, train_acc = fit(items["train"])
+    live = live_rule_score(data, train, test)
     res = {
         "stocks": len(rows), "train": len(train), "test": len(test),
         "with_numbers": {k: len(v) for k, v in items.items()},
@@ -249,6 +256,7 @@ def run(conn: sqlite3.Connection) -> dict:
         "train_acc": train_acc, "test_acc": _acc(rule, items["test"]),
         "baseline_test_acc": sum(g == "moderate" for _, g in items["test"]) / len(items["test"]) if items["test"] else None,
         "default_rule_test_acc": _acc(q.Rule(), items["test"]),
+        "live": live,
         "confusion_test": confusion(rule, items["test"]),
         "confusion_train": confusion(rule, items["train"]),
         "test_rows": [(s, data[s]["grade"], *q.grade(ours(data[s], chosen), rule), data[s]["summary"])
@@ -257,18 +265,137 @@ def run(conn: sqlite3.Connection) -> dict:
     return res
 
 
-def save(res: dict) -> str:
-    qdir = TRACKER_DIR / "quality"
-    qdir.mkdir(parents=True, exist_ok=True)
-    (qdir / "rule.json").write_text(json.dumps({**res["rule"], "chosen": res["chosen"],
-                                                "fitted_at": now_ist().isoformat(timespec="seconds"),
-                                                "test_acc": res["test_acc"]}, indent=1))
+QDIR = TRACKER_DIR / "quality"
+RULE = QDIR / "rule.json"
+PROPOSED = QDIR / "rule-proposed.json"
+HISTORY = "quality_validation_history"      # kv: one summary per run, for the week-over-week change
+EVERY_DAYS = 7
+
+
+def live_rule_score(data: dict, train: set, test: set) -> dict | None:
+    """The rule in use (rule.json) scored on this run's sets, with its own way of working out the numbers."""
+    if not RULE.exists():
+        return None
+    rule = q.load_rule()
+    chosen = {k: tuple(v) for k, v in (rule.chosen or {}).items()}
+    out = {"fitted_at": json.loads(RULE.read_text()).get("fitted_at")}
+    for name, ss in (("train", train), ("test", test)):
+        items = [(m, data[s]["grade"]) for s in ss if (m := ours(data[s], chosen)) is not None]
+        out[f"{name}_acc"] = _acc(rule, items) if items else None
+    return out
+
+
+def _rule_json(res: dict) -> dict:
+    return {**res["rule"], "chosen": res["chosen"], "fitted_at": now_ist().isoformat(timespec="seconds"),
+            "test_acc": res["test_acc"], "train_acc": res["train_acc"], "stocks": res["stocks"]}
+
+
+def save(res: dict, week: dict | None = None) -> str:
+    """Report + proposal. The proposal becomes the rule only by adopt(), except the first fit."""
+    QDIR.mkdir(parents=True, exist_ok=True)
+    PROPOSED.write_text(json.dumps(_rule_json(res), indent=1))
+    if not RULE.exists():
+        RULE.write_text(PROPOSED.read_text())
     d = now_ist().date().isoformat()
     ev = TRACKER_DIR / "evals"
     ev.mkdir(parents=True, exist_ok=True)
     path = ev / f"quality-validation-{d}.md"
-    path.write_text(report_md(res, d))
+    path.write_text((week_md(week) if week else "") + report_md(res, d))
     return str(path)
+
+
+def adopt(conn: sqlite3.Connection) -> dict:
+    """Make the proposal the rule in use, and queue every stored grade for re-grading (one a tick)."""
+    if not PROPOSED.exists():
+        raise SystemExit("no proposal: run python -m tracker quality --validate first")
+    prop = json.loads(PROPOSED.read_text())
+    if RULE.exists():
+        (QDIR / f"rule-{now_ist().strftime('%Y%m%d-%H%M')}.json").write_text(RULE.read_text())   # keep the old one
+    RULE.write_text(json.dumps({**prop, "adopted_at": now_ist().isoformat(timespec="seconds")}, indent=1))
+    q.ensure(conn)
+    n = conn.execute("UPDATE quality_grades SET graded_at='2000-01-01T00:00:00'").rowcount
+    conn.commit()
+    return {"adopted": prop.get("fitted_at"), "test_acc": prop.get("test_acc"), "regrade_queued": n}
+
+
+def grade_changes(conn: sqlite3.Connection, since: str | None) -> list[dict]:
+    """FF grades that changed since `since` (ISO time), from the log of every grade FF has shown."""
+    rows = conn.execute("SELECT ff_symbol, assessed_at, grade, source FROM ff_mt_quality_log "
+                        "ORDER BY ff_symbol, assessed_at").fetchall()
+    out, prev = [], {}
+    for sym, at, g, src in rows:
+        p = prev.get(sym)
+        if p and p[0] != g and (since is None or (at or "") > since):
+            out.append({"ff_symbol": sym, "from": p[0], "to": g, "source": src, "assessed_at": at})
+        prev[sym] = (g, at)
+    return out
+
+
+def due(conn: sqlite3.Connection) -> bool:
+    hist = kv_get(conn, HISTORY) or []
+    if not hist:
+        return True
+    from datetime import date
+    return (now_ist().date() - date.fromisoformat(hist[-1]["date"])).days >= EVERY_DAYS
+
+
+def weekly(conn: sqlite3.Connection) -> dict:
+    """The weekly re-check: validate, compare with the last run and the rule in use, report, propose."""
+    hist = kv_get(conn, HISTORY) or []
+    prev = hist[-1] if hist else None
+    res = run(conn)
+    live = res.get("live") or {}
+    entry = {"date": now_ist().date().isoformat(), "at": now_ist().isoformat(timespec="seconds"),
+             "stocks": res["stocks"], "train": res["train"], "test": res["test"],
+             "proposed_test_acc": res["test_acc"], "proposed_train_acc": res["train_acc"],
+             "live_test_acc": live.get("test_acc"), "live_train_acc": live.get("train_acc"),
+             "baseline_test_acc": res["baseline_test_acc"],
+             "numbers_test": {f: r["test"]["share"] for f, r in res["part1"].items()}}
+    changes = grade_changes(conn, prev and prev.get("at"))
+    week = {"entry": entry, "prev": prev, "changes": changes}
+    path = save(res, week)
+    kv_set(conn, HISTORY, (hist + [entry])[-104:])
+    gain = (entry["proposed_test_acc"] or 0) - (entry["live_test_acc"] or 0)
+    pct = lambda x: "—" if x is None else f"{x * 100:.0f}%"
+    add_event(conn, sid=None, ts=entry["at"], kind="system", type="quality_recheck", severity="low",
+              title=f"Business quality vs FF: rule in use {pct(entry['live_test_acc'])} held out",
+              detail=(f"Weekly re-check on {res['stocks']} FF grades: rule in use {pct(entry['live_test_acc'])}, "
+                      f"refitted {pct(entry['proposed_test_acc'])}, always-Moderate {pct(entry['baseline_test_acc'])}; "
+                      f"{len(changes)} FF grade change(s) since the last check. Report {path}."
+                      + (" The refitted rule does better: review it, then `python -m tracker quality --adopt`."
+                         if gain >= 0.02 else "")),
+              dedupe=f"quality_recheck:{entry['date']}", source="quality_validate")
+    conn.commit()
+    return {**entry, "changes": len(changes), "report": path}
+
+
+def week_md(w: dict) -> str:
+    e, p, ch = w["entry"], w["prev"], w["changes"]
+    pct = lambda x: "—" if x is None else f"{x * 100:.0f}%"
+    def delta(k, sub=None):
+        a = e[k] if sub is None else e[k].get(sub)
+        b = None if not p else (p.get(k) if sub is None else (p.get(k) or {}).get(sub))
+        if a is None or b is None:
+            return "—"
+        return f"{(a - b) * 100:+.0f} pt"
+    L = [f"# Weekly re-check, {e['date']}", "",
+         f"Previous check: {p['date'] if p else 'none (first run)'}. FF grades this week: {e['stocks']} "
+         f"({e['train']} fit / {e['test']} held out).", "",
+         "| Held-out agreement with FF | This week | Change since last check |", "|---|---|---|",
+         f"| Rule in use (rule.json) | {pct(e['live_test_acc'])} | {delta('live_test_acc')} |",
+         f"| Rule refitted this week (proposal) | {pct(e['proposed_test_acc'])} | {delta('proposed_test_acc')} |",
+         f"| Always Moderate | {pct(e['baseline_test_acc'])} | {delta('baseline_test_acc')} |", "",
+         "| Our numbers matching FF's (held out) | This week | Change |", "|---|---|---|",
+         *[f"| {f} | {pct(v)} | {delta('numbers_test', f)} |" for f, v in e["numbers_test"].items()], "",
+         "The proposal is in data/tracker/quality/rule-proposed.json. It is not used until you run "
+         "`python -m tracker quality --adopt` (the old rule is kept as rule-<time>.json).", "",
+         f"## FF grade changes since the last check ({len(ch)})", ""]
+    if ch:
+        L += ["| Stock | From | To | Source | Assessed |", "|---|---|---|---|---|",
+              *[f"| {c['ff_symbol']} | {c['from']} | {c['to']} | {c['source']} | {c['assessed_at']} |" for c in ch]]
+    else:
+        L.append("None.")
+    return "\n".join(L) + "\n\n---\n\n"
 
 
 def report_md(r: dict, d: str) -> str:

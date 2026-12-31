@@ -147,6 +147,23 @@ def quality_stock(sid: str):
         conn.close()
 
 
+@router.get("/ff")
+def ff_list():
+    """#/ff page: every stock in FF's Master Tracker (Tracker and Valuation views) with our own quality grade,
+    the rule in use and the weekly re-check history."""
+    from . import ff_master, quality, quality_validate
+    conn = _db()
+    try:
+        out = ff_master.table(conn)
+        out["rule"] = quality.rule_info()
+        out["proposal"] = (json.loads(quality_validate.PROPOSED.read_text())
+                           if quality_validate.PROPOSED.exists() else None)
+        out["history"] = kv_get(conn, quality_validate.HISTORY) or []
+        return out
+    finally:
+        conn.close()
+
+
 @router.get("/stocks")
 def stocks(scope: str = Query("all")):
     conn = _db()

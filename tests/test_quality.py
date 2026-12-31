@@ -122,5 +122,43 @@ class StoreTest(unittest.TestCase):
         self.assertEqual(g["metrics"]["roce_med5"], 24)
 
 
+class WeeklyTest(unittest.TestCase):
+    def _conn(self):
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE ff_mt_quality_log (ff_symbol TEXT, assessed_at TEXT, grade TEXT, source TEXT, summary TEXT)")
+        conn.executemany("INSERT INTO ff_mt_quality_log VALUES (?,?,?,?,?)", [
+            ("AAA", "2026-11-01", "good", "ai", ""), ("AAA", "2026-12-20", "moderate", "ai", ""),
+            ("BBB", "2026-11-01", "poor", "ai", ""), ("BBB", "2026-12-20", "poor", "ai", ""),
+            ("CCC", "2026-10-01", "moderate", "ai", ""), ("CCC", "2026-11-05", "poor", "admin", "")])
+        return conn
+
+    def test_grade_changes_since_last_check(self):
+        conn = self._conn()
+        self.assertEqual([(c["ff_symbol"], c["from"], c["to"]) for c in qv.grade_changes(conn, "2026-12-01")],
+                         [("AAA", "good", "moderate")])
+        self.assertEqual(len(qv.grade_changes(conn, None)), 2)
+
+    def test_adopt_keeps_the_old_rule_and_queues_regrades(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as tmp:
+            old = (qv.QDIR, qv.RULE, qv.PROPOSED)
+            qv.QDIR, qv.RULE, qv.PROPOSED = Path(tmp), Path(tmp) / "rule.json", Path(tmp) / "rule-proposed.json"
+            try:
+                qv.RULE.write_text(json.dumps({"roce_good": 18, "test_acc": 0.69}))
+                qv.PROPOSED.write_text(json.dumps({"roce_good": 20, "test_acc": 0.72, "fitted_at": "2027-01-07"}))
+                conn = sqlite3.connect(":memory:")
+                q.ensure(conn)
+                conn.execute("INSERT INTO quality_grades (sid, grade, graded_at) VALUES ('X', 'good', '2026-12-31')")
+                res = qv.adopt(conn)
+                self.assertEqual(res["regrade_queued"], 1)
+                self.assertEqual(json.loads(qv.RULE.read_text())["roce_good"], 20)
+                self.assertEqual(len(list(Path(tmp).glob("rule-2*.json"))), 1)       # the old rule, kept
+                self.assertEqual(conn.execute("SELECT graded_at FROM quality_grades").fetchone()[0][:4], "2000")
+            finally:
+                qv.QDIR, qv.RULE, qv.PROPOSED = old
+
+
 if __name__ == "__main__":
     unittest.main()

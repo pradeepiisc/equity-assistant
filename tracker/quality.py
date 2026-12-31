@@ -469,6 +469,23 @@ def refresh(conn, limit: int = 2, max_age_days: int = MAX_AGE_DAYS) -> dict:
     return {"graded": len(done), "sids": todo}
 
 
+def refresh_ff_pages(conn, limit: int = 1, max_age_days: int = MAX_AGE_DAYS) -> list[str]:
+    """Re-read the Screener page of FF-graded stocks the tracker does not follow, oldest first, so the weekly
+    re-check against FF (quality_validate.weekly) uses this year's numbers. Followed stocks are kept fresh by refresh()."""
+    if not conn.execute("SELECT 1 FROM sqlite_master WHERE name='ff_mt_stocks'").fetchone():
+        return []
+    syms = [r[0] for r in conn.execute(
+        "SELECT ff_symbol FROM ff_mt_stocks WHERE quality_grade IN ('good','moderate','poor') "
+        "AND (sid IS NULL OR sid NOT IN (SELECT sid FROM stocks WHERE in_portfolio=1 OR in_watchlist=1 OR in_notes=1))")]
+    def age(sym):
+        p = _cache_path(sym, "c")
+        return p.stat().st_mtime if p.exists() else 0
+    stale = [s for s in sorted(syms, key=age) if time.time() - age(s) >= max_age_days * 86400][:limit]
+    for sym in stale:
+        load(sym)
+    return stale
+
+
 def get(conn, sid: str) -> dict | None:
     ensure(conn)
     r = conn.execute("SELECT grade, reason, metrics, basis, latest_year, graded_at, error FROM quality_grades "

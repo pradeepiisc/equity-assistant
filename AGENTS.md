@@ -104,7 +104,7 @@
   update it when a back-test changes a finding), signal tags scored against the price + post-mortems every 10 sessions
   (`tracker/agent/learn.py`), useful / noise on every event (`event_ratings`).
 
-## FF Master Tracker (company page → "FF tracker" tab, since 31 Dec 2026)
+## FF Master Tracker (page `#/ff` + company page → "Quality" tab; since 31 Dec 2026)
 - `tracker/ff_master.py` pulls FF's members' Master Tracker (mastertracker.financiallyfree.in `/api/stocks/tracked` +
   `/api/valuation/fy-targets`) once a week in the tick (`jobs.ff_master_job`), only when the member cookie file
   `data/tracker/ff/cookies.txt` exists (Netscape export for financiallyfree.in only; re-export when the event
@@ -113,7 +113,15 @@
   good/moderate/poor = FF's AI grade from ROCE, growth, stability, debt, cash flow; quarter green/white/red = beat/neutral/missed
   guidance; white also covers "no guidance to judge"). The tracker computes the CAGR to each target (to 31 Mar of its FY, matches FF's column within ~0.1 pt) and the
   V-score (base CAGR in 5-pt bands). FF prices are never alert levels.
-- `python -m tracker ff-master [--fetch | --file DIR]`; tests `python -m unittest tests.test_ff_master`; API `/api/t/ff/<sid>`.
+- `python -m tracker ff-master [--fetch | --file DIR]`; tests `python -m unittest tests.test_ff_master`; API `/api/t/quality/<sid>` (our grade + FF view, `tracker/web/ff.js`).
+- `#/ff` (nav "FF", `tracker/web/ff_list.js`, API `/api/t/ff` → `ff_master.table`): all ~221 FF stocks in FF's two views —
+  Tracker (status, stars, last four quarter calls, key trigger) and Valuation (base/bull/bear target, CAGR, V-score) — with
+  FF's grade next to ours, filters All / Followed / Held, and the weekly re-check history. Unfollowed stocks are priced from
+  the cached bhavcopy.
+- Shared FF access for every FF tool: `tracker/ff_client.py` (`opener()`, `get(op, base, path)` with the tool's own Referer,
+  `save_raw(tool, name, data)` → `data/tracker/ff/<tool>/`, `login_needed_event()`; an HTML page where JSON was expected
+  raises `LoginNeeded`). `ff_master` re-exports `COOKIES`, `UA`, `LoginNeeded` from it. Prompts for the other FF tools
+  (git-ignored): `data/tracker/ff/integration-prompts-2026-12-31.md`.
 
 ## Business quality — our own grade (company page → "Quality" tab, since 31 Dec 2026)
 - `tracker/quality.py`: Screener company page (consolidated, else standalone; cached 30 days in
@@ -129,4 +137,12 @@
   `rule.json`. FF admin overrides are left out. Result 31 Dec 2026 (193 AI grades, 144 fit / 49 held out): numbers match
   FF within tolerance for revenue 5y CAGR 21/28, CFO/PAT 18/19, D/E 13/18, ROCE 12/35 (23/35 within 2.5 pt — FF's ROCE
   is not Screener's row); label agreement 78 % fit, **69 % held out** (always-Moderate 61 %); no FF-Poor graded Good.
+- Weekly re-check (`jobs.quality_recheck_job` → `quality_validate.weekly`, ~30 s, every 7 days once rule.json exists): the
+  same validation on that week's FF grades, the rule in use scored on the same held-out set, the change since the last check
+  (kv `quality_validation_history`) and FF's grade changes (`ff_mt_quality_log`) → report at the top of
+  `quality-validation-<date>.md` + a low event. The refit is only a proposal (`data/tracker/quality/rule-proposed.json`);
+  `python -m tracker quality --adopt` makes it the rule (old one kept as `rule-<time>.json`) and queues all grades for
+  re-grading. `--validate` refits now, `--weekly` runs the re-check now. When no followed stock needs grading, the tick
+  re-reads one stale Screener page of an FF stock we don't follow (`quality.refresh_ff_pages`), so the check uses current
+  numbers.
   Tests `python -m unittest tests.test_quality`.

@@ -21,29 +21,22 @@ pulls now, `--file DIR` loads saved snapshots instead.
 """
 from __future__ import annotations
 
-import gzip
-import http.cookiejar
 import json
 import math
 import re
 import sqlite3
-import urllib.error
-import urllib.request
 from datetime import date
 from pathlib import Path
 
-from .config import TRACKER_DIR
-from .db import add_event, kv_get, kv_set
+from . import ff_client
+from .db import kv_get, kv_set
+from .ff_client import COOKIES, FF_DIR, UA, LoginNeeded  # noqa: F401  (shared by FF tools; kept importable here)
 from .util import now_ist
 
 BASE = "https://mastertracker.financiallyfree.in"
 FEEDS = {"tracked": "/api/stocks/tracked", "targets": "/api/valuation/fy-targets"}
-FF_DIR = TRACKER_DIR / "ff"
-COOKIES = FF_DIR / "cookies.txt"
 EVERY_DAYS = 7                # FF updates a stock after its concall; once a week is enough
 RETRY_HOURS = 24              # after a failed pull
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) "
-      "Chrome/131.0 Safari/537.36")
 
 COLOR = {"green": "beat", "white": "neutral", "yellow": "neutral", "red": "missed"}
 CASES = ("base", "bull", "bear", "management")
@@ -96,33 +89,13 @@ def ensure(conn: sqlite3.Connection) -> None:
 
 # ---------- fetch ----------
 
-class LoginNeeded(Exception):
-    """The cookie is missing or FF no longer accepts it: export cookies.txt again."""
-
-
 def _get(opener, path: str) -> object:
-    req = urllib.request.Request(BASE + path, headers={
-        "User-Agent": UA, "Accept": "application/json", "Accept-Encoding": "gzip",
-        "Referer": BASE + "/"})
-    try:
-        with opener.open(req, timeout=60) as r:
-            body = r.read()
-            if r.headers.get("Content-Encoding") == "gzip":
-                body = gzip.decompress(body)
-    except urllib.error.HTTPError as exc:
-        if exc.code in (401, 403):
-            raise LoginNeeded(f"{path}: HTTP {exc.code}") from None
-        raise
-    return json.loads(body)
+    return ff_client.get(opener, BASE, path)
 
 
-def fetch(cookies: Path = COOKIES) -> dict:
+def fetch(cookies: Path | None = None) -> dict:
     """Pull both feeds with the member cookie; save the raw JSON; return {name: data}."""
-    if not cookies.exists():
-        raise LoginNeeded(f"no cookie file at {cookies}")
-    jar = http.cookiejar.MozillaCookieJar(str(cookies))
-    jar.load(ignore_discard=True, ignore_expires=True)
-    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
+    opener = ff_client.opener(cookies)
     out = {name: _get(opener, path) for name, path in FEEDS.items()}
     FF_DIR.mkdir(parents=True, exist_ok=True)
     stamp = now_ist().strftime("%Y-%m-%d")
@@ -302,6 +275,76 @@ def summary(conn: sqlite3.Connection) -> list[dict]:
     return out
 
 
+_BHAV: dict = {}
+
+
+def _bhav_closes(conn) -> dict[str, tuple[float, str]]:
+    """Latest exchange close by NSE symbol and by BSE code, from the cached bhavcopy (for stocks the tracker
+    doesn't follow, so they have no technicals row)."""
+    from . import prices
+    out: dict[str, tuple[float, str]] = {}
+    for exch, key in (("BSE", "code"), ("NSE", "symbol")):          # NSE last: it wins for a symbol on both
+        try:
+            d = prices.latest_day(conn, exch)
+        except Exception:
+            d = None
+        if not d:
+            continue
+        ck = (exch, d.isoformat())
+        if ck not in _BHAV:
+            _BHAV.clear() if len(_BHAV) > 4 else None
+            _BHAV[ck] = {r[key]: (r["close"], r["d"]) for r in (prices.read_cache(exch, d) or []) if r.get("close")}
+        out.update(_BHAV[ck])
+    return out
+
+
+def table(conn: sqlite3.Connection) -> dict:
+    """Every stock in FF's Master Tracker, one row each, for the #/ff page: FF's Tracker view (status, last four
+    quarter calls, key triggers) and Valuation view (targets, CAGRs, V-score, quality), plus our own quality grade.
+    Prices are the tracker's latest close, else the latest cached exchange close (bhavcopy)."""
+    ensure(conn)
+    ours = {}
+    if conn.execute("SELECT 1 FROM sqlite_master WHERE name='quality_grades'").fetchone():
+        ours = {r[0]: (r[1], r[2]) for r in conn.execute("SELECT sid, grade, reason FROM quality_grades")}
+    flags = {r[0]: (r[1], r[2] or r[3] or r[4]) for r in conn.execute(
+        "SELECT sid, in_portfolio, in_watchlist, in_notes, 0 FROM stocks")}
+    quarters: dict[str, list] = {}
+    for sym, qt, verdict in conn.execute(
+            "SELECT ff_symbol, quarter, verdict FROM ff_mt_quarters ORDER BY ff_symbol, qkey DESC"):
+        lst = quarters.setdefault(sym, [])
+        if len(lst) < 4:
+            lst.append([qt, verdict])
+    bhav = _bhav_closes(conn)
+    rows = []
+    for r in conn.execute("SELECT ff_symbol, sid, company, sector, industry, status, priority, key_triggers, "
+                          "thesis_doc, quality_grade, quality_source, quality_summary, quality_at FROM ff_mt_stocks"):
+        r = dict(r) if hasattr(r, "keys") else dict(zip(
+            ("ff_symbol", "sid", "company", "sector", "industry", "status", "priority", "key_triggers", "thesis_doc",
+             "quality_grade", "quality_source", "quality_summary", "quality_at"), r))
+        sym, sid = r["ff_symbol"], r["sid"]
+        price, d = _close(conn, sid)
+        if price is None and sym in bhav:
+            price, d = bhav[sym]
+        v = _valuation(conn, sym, price, date.fromisoformat(d) if d else now_ist().date())
+        cases = (v or {}).get("cases") or {}
+        og = ours.get(sid) if sid else None
+        held, followed = flags.get(sid, (0, 0)) if sid else (0, 0)
+        qs = quarters.get(sym, [])
+        rows.append({
+            **r, "key_triggers": (r["key_triggers"] or "").strip().split("\n")[0][:160] or None,
+            "held": bool(held), "followed": bool(held or followed),
+            "price": price, "price_d": d, "quarters": qs,
+            "last_verdict": qs[0][1] if qs else None, "beats4": sum(q[1] == "beat" for q in qs),
+            "misses4": sum(q[1] == "missed" for q in qs),
+            **{f"{c}_price": (cases.get(c) or {}).get("price") for c in ("base", "bull", "bear")},
+            **{f"{c}_cagr": (cases.get(c) or {}).get("cagr") for c in ("base", "bull", "bear")},
+            "target_year": (cases.get("base") or {}).get("year"),
+            "vscore": (v or {}).get("vscore"),
+            "our_grade": og[0] if og else None, "our_reason": og[1] if og else None,
+        })
+    return {"rows": rows, "fetch": kv_get(conn, "ff_master_fetch") or {}}
+
+
 # ---------- job ----------
 
 def due(conn) -> bool:
@@ -322,10 +365,7 @@ def run(conn: sqlite3.Connection, data: dict | None = None) -> dict:
         data = data or fetch()
     except LoginNeeded as exc:
         kv_set(conn, "ff_master_fetch", {**st, "ok": False, "tried_at": ts, "error": str(exc)})
-        add_event(conn, sid=None, ts=ts, kind="system", type="ff_login", severity="low",
-                  title="FF Master Tracker: login needed",
-                  detail=f"{exc}. Export cookies for financiallyfree.in to {COOKIES} (Netscape format).",
-                  dedupe=f"ff_login:{ts[:10]}", source="ff_master")
+        ff_client.login_needed_event(conn, "Master Tracker", exc, source="ff_master")
         return {"ok": False, "error": str(exc)}
     except Exception as exc:                        # network / format: retry tomorrow
         kv_set(conn, "ff_master_fetch", {**st, "ok": False, "tried_at": ts, "error": f"{exc.__class__.__name__}: {exc}"})

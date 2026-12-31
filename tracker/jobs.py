@@ -637,6 +637,9 @@ def _tick(push: bool, force: bool) -> list[str]:
     res = quality_job()
     if res:
         ran.append(res)
+    res = quality_recheck_job()
+    if res:
+        ran.append(res)
     transcripts_ready_check()
     alerts_job(push=push)       # cheap: picks up new events and filings the AI read just settled to medium/high
     return ran
@@ -832,7 +835,31 @@ def quality_job() -> str | None:
             res = quality.refresh(conn, limit=1)
     except Exception as exc:
         return f"quality:failed {exc.__class__.__name__}"
-    return f"quality:{','.join(res['sids'])}" if res["sids"] else None
+    if res["sids"]:
+        return f"quality:{','.join(res['sids'])}"
+    try:                                     # nothing to grade: keep the Screener pages of FF's other stocks fresh
+        with session() as conn:
+            done = quality.refresh_ff_pages(conn, limit=1)
+    except Exception as exc:
+        return f"quality_pages:failed {exc.__class__.__name__}"
+    return f"quality_pages:{','.join(done)}" if done else None
+
+
+def quality_recheck_job() -> str | None:
+    """Weekly re-check of our quality rule against FF's grades (quality_validate.weekly, ~30 s): report + proposal;
+    the rule in use changes only with `python -m tracker quality --adopt`."""
+    from . import quality_validate
+    if not quality_validate.RULE.exists():
+        return None
+    try:
+        with session() as conn:
+            if not conn.execute("SELECT 1 FROM sqlite_master WHERE name='ff_mt_stocks'").fetchone() \
+                    or not quality_validate.due(conn):
+                return None
+            res = quality_validate.weekly(conn)
+    except Exception as exc:
+        return f"quality_recheck:failed {exc.__class__.__name__}"
+    return f"quality_recheck:{res['live_test_acc']}"
 
 
 def profiles_job():
