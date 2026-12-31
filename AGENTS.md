@@ -160,5 +160,11 @@
   end, 5y median) is the best fit — 45 % within ±1 pt, median gap 1.2 pt; no one formula explains FF (some gaps, e.g.
   Manorama 42 % vs ≤ 20 %, need different underlying financials). And it matters little: refitted with FF's own figures
   the rule scores 71 % held out vs 69 % with ours (`ceiling_test_acc` in the weekly report). The limit is the method:
-  FF's grade is an AI's judgement beyond these figures; the next candidate is an AI grader on the same figures.
+  FF's grade is an AI's judgement beyond these figures.
+- AI grader experiment (`python -m tracker.quality_ai`, `tracker/quality_ai.py` → `data/tracker/evals/quality-ai-<date>.md`;
+  answers cached in data/tracker/llm/quality_ai_*): gpt-4.1 with FF's grade description, 30 FF-graded examples from the
+  75 % and each stock's figures + six-year table. 31 Dec 2026: **65 % held out vs the rule's 69 %** (80 % vs 83 % on 30
+  unseen fitting stocks); harsher than FF (10 of 30 FF-Moderate called Poor). Where AI and rule agree (33 of 49) they
+  match FF 76 %. FF's own reasons switch windows (3y median, YoY, latest quarters), so ~70–75 % looks like the ceiling
+  for any fixed method. 79 calls, ~0.8M tokens (≈ ₹150). Not wired into grading.
   Tests `python -m unittest tests.test_quality`.
