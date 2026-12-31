@@ -1,0 +1,19 @@
+# tracker database and raw exchange files stay local
+*
+!.gitignore
+
+# Back-test and forward-test reports are kept in git: they are the record of what was tried and what it showed
+# (and the source for write-ups later). The 59 MB zones price panel is left out: zones_backtest.py rebuilds it.
+!evals/
+!evals/**
+evals/zones/*.pkl
+# forward tests: allocation agent days / milestones, evening-agent briefs and milestones, intraday paper test days,
+# self-review reports (reports only, not the raw readings or caches beside them)
+!alloc/
+!alloc/**
+!agent/
+!agent/*.md
+!intraday/
+!intraday/*.md
+!reviews/
+!reviews/*.md

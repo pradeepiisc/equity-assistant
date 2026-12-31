@@ -1,0 +1,313 @@
+setup,exit,central,IS ₹,OOS ₹,full ret%,DD%,trades,win%,rand IS%,rand OOS%,IS%,OOS%,is_t,oos_t,1 +both,2 >cash&rand,3 t>2,4 nbrs+,5 DD,PASS,n_pass,fam,timing
+trend_A2-8_close,10dma trail 20d,False,-110942.0,-33762.0,-21.21,-32.15,200.0,31.5,-16.05,17.0,-22.19,-6.75,-3.23,-0.93,False,False,False,False,False,False,0,A,close
+trend_A2-8_close,atr2 trail 20d,False,-105124.0,-49820.0,-21.31,-30.68,163.0,33.7,-23.64,33.13,-21.02,-9.96,-1.52,-0.25,False,False,False,False,False,False,0,A,close
+trend_A2-8_close,atr3 trail 20d,False,29864.0,-13289.0,-6.91,-27.61,130.0,40.0,-16.8,29.98,5.97,-2.66,0.27,0.42,False,False,False,False,False,False,0,A,close
+trend_A2-8_close,atr4 trail 20d,False,62883.0,-20491.0,-7.11,-27.91,128.0,39.1,-21.49,33.44,12.58,-4.1,0.63,0.46,False,False,False,False,False,False,0,A,close
+trend_A2-8_close,fixed 10d,False,-48867.0,-29166.0,-8.69,-28.26,188.0,44.1,1.79,32.27,-9.77,-5.83,-0.8,-0.51,False,False,False,False,False,False,0,A,close
+trend_A2-8_close,fixed 20d,False,69696.0,-18537.0,24.37,-28.47,122.0,41.0,-8.81,24.56,13.94,-3.71,0.72,0.51,False,False,False,False,False,False,0,A,close
+trend_A2-8_stop,10dma trail 20d,False,-145699.0,-45418.0,-30.08,-36.76,154.0,33.1,-16.66,-4.29,-29.14,-9.08,-3.22,0.04,False,False,False,False,False,False,0,A,stop
+trend_A2-8_stop,atr2 trail 20d,False,-145728.0,10423.0,-26.47,-37.66,129.0,30.2,-30.95,3.92,-29.15,2.08,-1.36,0.75,False,False,False,False,False,False,0,A,stop
+trend_A2-8_stop,atr3 trail 20d,False,-34355.0,45152.0,-2.71,-35.35,110.0,40.0,4.5,18.11,-6.87,9.03,0.48,1.84,False,False,False,False,False,False,0,A,stop
+trend_A2-8_stop,atr4 trail 20d,False,39602.0,15528.0,25.57,-27.04,105.0,43.8,-12.33,14.32,7.92,3.11,1.14,1.8,True,False,False,False,False,False,1,A,stop
+trend_A2-8_stop,fixed 10d,False,-110572.0,56939.0,-11.56,-29.41,144.0,49.3,-22.44,7.92,-22.11,11.39,-0.57,1.05,False,False,False,False,False,False,0,A,stop
+trend_A2-8_stop,fixed 20d,False,40144.0,26479.0,32.66,-28.31,104.0,45.2,-9.78,21.15,8.03,5.3,1.13,1.92,True,False,False,False,False,False,1,A,stop
+trend_A2-8_w60_close,10dma trail 20d,False,-148547.0,-49419.0,-32.41,-36.24,184.0,28.8,-16.05,17.0,-29.71,-9.88,-3.53,-0.75,False,False,False,False,False,False,0,A,close
+trend_A2-8_w60_close,atr2 trail 20d,False,-112004.0,-54128.0,-32.52,-37.02,147.0,31.3,-23.64,33.13,-22.4,-10.83,-1.59,-0.53,False,False,False,False,False,False,0,A,close
+trend_A2-8_w60_close,atr3 trail 20d,False,-32128.0,67539.0,-14.94,-26.34,120.0,38.3,-16.8,29.98,-6.43,13.51,-0.16,0.38,False,False,False,False,False,False,0,A,close
+trend_A2-8_w60_close,atr4 trail 20d,False,-54646.0,16008.0,-20.41,-31.11,118.0,36.4,-21.49,33.44,-10.93,3.2,0.26,0.4,False,False,False,False,False,False,0,A,close
+trend_A2-8_w60_close,fixed 10d,False,-67274.0,2824.0,-14.93,-23.97,171.0,43.9,1.79,32.27,-13.45,0.56,-0.45,-0.71,False,False,False,False,False,False,0,A,close
+trend_A2-8_w60_close,fixed 20d,False,-44450.0,12157.0,-19.17,-30.05,115.0,38.3,-8.81,24.56,-8.89,2.43,0.35,0.42,False,False,False,False,False,False,0,A,close
+trend_A2-8_w60_stop,10dma trail 20d,False,-156229.0,-54090.0,-34.8,-38.37,137.0,31.4,-16.66,-4.29,-31.25,-10.82,-3.71,0.41,False,False,False,False,False,False,0,A,stop
+trend_A2-8_w60_stop,atr2 trail 20d,False,-147780.0,-8522.0,-29.57,-35.46,110.0,30.9,-30.95,3.92,-29.56,-1.7,-1.68,0.71,False,False,False,False,False,False,0,A,stop
+trend_A2-8_w60_stop,atr3 trail 20d,False,-115573.0,39196.0,-18.1,-30.68,99.0,38.4,4.5,18.11,-23.11,7.84,-0.14,1.95,False,False,False,False,False,False,0,A,stop
+trend_A2-8_w60_stop,atr4 trail 20d,False,-81231.0,64154.0,-2.81,-25.26,94.0,41.5,-12.33,14.32,-16.25,12.83,0.58,1.94,False,False,False,False,False,False,0,A,stop
+trend_A2-8_w60_stop,fixed 10d,False,-115057.0,44870.0,-16.65,-26.38,123.0,47.2,-22.44,7.92,-23.01,8.97,-0.53,1.13,False,False,False,False,False,False,0,A,stop
+trend_A2-8_w60_stop,fixed 20d,False,-76998.0,62062.0,2.12,-25.2,93.0,43.0,-9.78,21.15,-15.4,12.41,0.57,1.98,False,False,False,False,False,False,0,A,stop
+trend_A3-6_close,10dma trail 20d,True,-109716.0,-39623.0,-26.72,-31.06,152.0,27.6,-16.05,17.0,-21.94,-7.92,-1.48,-0.75,False,False,False,False,False,False,0,A,close
+trend_A3-6_close,atr2 trail 20d,True,-116872.0,8544.0,-25.25,-33.63,126.0,29.4,-23.64,33.13,-23.37,1.71,-0.68,0.18,False,False,False,False,False,False,0,A,close
+trend_A3-6_close,atr3 trail 20d,True,18324.0,8651.0,-3.41,-21.82,106.0,35.8,-16.8,29.98,3.66,1.73,0.2,0.37,True,False,False,False,False,False,1,A,close
+trend_A3-6_close,atr4 trail 20d,True,27057.0,56795.0,3.36,-21.38,102.0,36.3,-21.49,33.44,5.41,11.36,0.49,0.41,True,False,False,False,False,False,1,A,close
+trend_A3-6_close,fixed 10d,True,-63665.0,-38281.0,-22.63,-26.86,153.0,39.2,1.79,32.27,-12.73,-7.66,0.56,-0.34,False,False,False,False,False,False,0,A,close
+trend_A3-6_close,fixed 20d,True,22432.0,29543.0,-2.43,-21.93,105.0,37.1,-8.81,24.56,4.49,5.91,0.67,0.56,True,False,False,False,False,False,1,A,close
+trend_A3-6_stop,10dma trail 20d,True,-121572.0,-30331.0,-26.66,-31.73,110.0,28.2,-16.66,-4.29,-24.31,-6.07,-2.46,-0.01,False,False,False,False,False,False,0,A,stop
+trend_A3-6_stop,atr2 trail 20d,True,-111729.0,-12723.0,-26.15,-34.39,96.0,30.2,-30.95,3.92,-22.35,-2.54,-0.9,0.84,False,False,False,False,False,False,0,A,stop
+trend_A3-6_stop,atr3 trail 20d,True,-27846.0,29983.0,-5.79,-24.99,82.0,35.4,4.5,18.11,-5.57,6.0,0.2,1.03,False,False,False,False,False,False,0,A,stop
+trend_A3-6_stop,atr4 trail 20d,True,10748.0,24210.0,0.31,-21.14,80.0,35.0,-12.33,14.32,2.15,4.84,0.9,0.97,True,False,False,False,False,False,1,A,stop
+trend_A3-6_stop,fixed 10d,True,-49697.0,-47696.0,-19.08,-23.33,110.0,41.8,-22.44,7.92,-9.94,-9.54,0.24,0.78,False,False,False,False,False,False,0,A,stop
+trend_A3-6_stop,fixed 20d,True,36541.0,22120.0,4.38,-21.47,78.0,38.5,-9.78,21.15,7.31,4.42,0.94,1.35,True,False,False,False,False,False,1,A,stop
+trend_A3-6_w60_close,10dma trail 20d,False,-92203.0,-52538.0,-24.68,-28.89,130.0,26.2,-16.05,17.0,-18.44,-10.51,-1.18,-1.24,False,False,False,False,False,False,0,A,close
+trend_A3-6_w60_close,atr2 trail 20d,False,-91570.0,-30440.0,-26.3,-29.52,112.0,27.7,-23.64,33.13,-18.31,-6.09,-0.44,-0.8,False,False,False,False,False,False,0,A,close
+trend_A3-6_w60_close,atr3 trail 20d,False,-46372.0,-40971.0,-18.73,-21.95,93.0,37.6,-16.8,29.98,-9.27,-8.19,-0.01,-0.26,False,False,False,False,False,False,0,A,close
+trend_A3-6_w60_close,atr4 trail 20d,False,-43340.0,4799.0,-14.15,-17.55,92.0,34.8,-21.49,33.44,-8.67,0.96,0.37,-0.14,False,False,False,False,False,False,0,A,close
+trend_A3-6_w60_close,fixed 10d,False,-57201.0,-41593.0,-16.71,-21.31,128.0,39.8,1.79,32.27,-11.44,-8.32,0.89,-1.21,False,False,False,False,False,False,0,A,close
+trend_A3-6_w60_close,fixed 20d,False,-42765.0,-1586.0,-15.07,-18.42,93.0,35.5,-8.81,24.56,-8.55,-0.32,0.55,-0.02,False,False,False,False,False,False,0,A,close
+trend_A3-6_w60_stop,10dma trail 20d,False,-122933.0,-71458.0,-33.49,-36.08,101.0,26.7,-16.66,-4.29,-24.59,-14.29,-2.66,-0.28,False,False,False,False,False,False,0,A,stop
+trend_A3-6_w60_stop,atr2 trail 20d,False,-95340.0,-53051.0,-29.4,-33.1,83.0,32.5,-30.95,3.92,-19.07,-10.61,-1.25,0.13,False,False,False,False,False,False,0,A,stop
+trend_A3-6_w60_stop,atr3 trail 20d,False,-95194.0,-3055.0,-26.68,-31.76,74.0,35.1,4.5,18.11,-19.04,-0.61,-0.44,0.64,False,False,False,False,False,False,0,A,stop
+trend_A3-6_w60_stop,atr4 trail 20d,False,-45042.0,8725.0,-19.07,-26.94,74.0,32.4,-12.33,14.32,-9.01,1.75,0.47,0.64,False,False,False,False,False,False,0,A,stop
+trend_A3-6_w60_stop,fixed 10d,False,-36861.0,-40819.0,-15.5,-20.63,94.0,41.5,-22.44,7.92,-7.37,-8.16,0.39,0.31,False,False,False,False,False,False,0,A,stop
+trend_A3-6_w60_stop,fixed 20d,False,-34339.0,21921.0,-17.55,-25.0,73.0,35.6,-9.78,21.15,-6.87,4.38,0.52,0.95,False,False,False,False,False,False,0,A,stop
+trend_A4-8_close,10dma trail 20d,False,-100678.0,-78014.0,-27.38,-33.71,179.0,30.2,-16.05,17.0,-20.14,-15.6,-2.51,-1.44,False,False,False,False,False,False,0,A,close
+trend_A4-8_close,atr2 trail 20d,False,-88180.0,-27959.0,-26.49,-35.07,144.0,31.2,-23.64,33.13,-17.64,-5.59,-1.46,-0.18,False,False,False,False,False,False,0,A,close
+trend_A4-8_close,atr3 trail 20d,False,50129.0,-5151.0,-7.26,-26.89,124.0,36.3,-16.8,29.98,10.03,-1.03,-0.27,-0.21,False,False,False,False,False,False,0,A,close
+trend_A4-8_close,atr4 trail 20d,False,79377.0,296.0,13.79,-24.68,115.0,39.1,-21.49,33.44,15.88,0.06,-0.06,-0.08,True,False,False,False,False,False,1,A,close
+trend_A4-8_close,fixed 10d,False,4856.0,-100130.0,-12.58,-25.01,166.0,41.6,1.79,32.27,0.97,-20.03,-0.59,-1.21,False,False,False,False,False,False,0,A,close
+trend_A4-8_close,fixed 20d,False,99208.0,18511.0,19.81,-24.54,113.0,40.7,-8.81,24.56,19.84,3.7,0.0,-0.07,True,False,False,False,False,False,1,A,close
+trend_A4-8_stop,10dma trail 20d,False,-93450.0,25677.0,-11.14,-27.69,122.0,36.1,-16.66,-4.29,-18.69,5.14,-2.39,0.33,False,False,False,False,False,False,0,A,stop
+trend_A4-8_stop,atr2 trail 20d,False,-69525.0,-28039.0,-15.53,-27.18,108.0,34.3,-30.95,3.92,-13.91,-5.61,-0.88,1.22,False,False,False,False,False,False,0,A,stop
+trend_A4-8_stop,atr3 trail 20d,False,69876.0,22817.0,26.06,-23.95,92.0,43.5,4.5,18.11,13.98,4.56,0.2,1.71,True,False,False,False,False,False,1,A,stop
+trend_A4-8_stop,atr4 trail 20d,False,133320.0,3678.0,36.57,-20.43,89.0,42.7,-12.33,14.32,26.66,0.74,0.71,1.57,True,False,False,False,False,False,1,A,stop
+trend_A4-8_stop,fixed 10d,False,-49486.0,-22765.0,-6.28,-21.33,121.0,46.3,-22.44,7.92,-9.9,-4.55,-0.34,0.89,False,False,False,False,False,False,0,A,stop
+trend_A4-8_stop,fixed 20d,False,149374.0,18131.0,44.12,-20.42,87.0,46.0,-9.78,21.15,29.87,3.63,0.73,1.55,True,False,False,False,False,False,1,A,stop
+trend_A4-8_w60_close,10dma trail 20d,False,-94952.0,-46946.0,-23.22,-28.33,151.0,30.5,-16.05,17.0,-18.99,-9.39,-2.22,-1.18,False,False,False,False,False,False,0,A,close
+trend_A4-8_w60_close,atr2 trail 20d,False,-88152.0,-42617.0,-32.92,-37.89,129.0,29.5,-23.64,33.13,-17.63,-8.52,-0.99,-0.27,False,False,False,False,False,False,0,A,close
+trend_A4-8_w60_close,atr3 trail 20d,False,-15326.0,-15172.0,-15.83,-22.39,109.0,33.0,-16.8,29.98,-3.07,-3.03,-0.05,-0.21,False,False,False,False,False,False,0,A,close
+trend_A4-8_w60_close,atr4 trail 20d,False,9079.0,-12719.0,-10.56,-22.87,103.0,35.9,-21.49,33.44,1.82,-2.54,0.23,-0.18,False,False,False,False,False,False,0,A,close
+trend_A4-8_w60_close,fixed 10d,False,-46599.0,-50145.0,-16.07,-22.14,143.0,42.0,1.79,32.27,-9.32,-10.03,-0.25,-1.11,False,False,False,False,False,False,0,A,close
+trend_A4-8_w60_close,fixed 20d,False,9263.0,-5055.0,-10.84,-23.11,103.0,35.9,-8.81,24.56,1.85,-1.01,0.27,-0.18,False,False,False,False,False,False,0,A,close
+trend_A4-8_w60_stop,10dma trail 20d,False,-94441.0,7901.0,-11.62,-25.95,104.0,35.6,-16.66,-4.29,-18.89,1.58,-2.11,0.55,False,False,False,False,False,False,0,A,stop
+trend_A4-8_w60_stop,atr2 trail 20d,False,-79318.0,-16447.0,-18.07,-25.02,91.0,36.3,-30.95,3.92,-15.86,-3.29,-0.73,1.19,False,False,False,False,False,False,0,A,stop
+trend_A4-8_w60_stop,atr3 trail 20d,False,-4237.0,30080.0,5.22,-18.44,82.0,42.7,4.5,18.11,-0.85,6.02,0.2,1.71,False,False,False,False,False,False,0,A,stop
+trend_A4-8_w60_stop,atr4 trail 20d,False,32112.0,10519.0,8.93,-18.83,80.0,43.8,-12.33,14.32,6.42,2.1,0.83,1.55,True,False,False,False,False,False,1,A,stop
+trend_A4-8_w60_stop,fixed 10d,False,-62515.0,20763.0,-7.14,-18.29,102.0,46.1,-22.44,7.92,-12.5,4.15,-0.12,1.09,False,False,False,False,False,False,0,A,stop
+trend_A4-8_w60_stop,fixed 20d,False,36949.0,20421.0,6.8,-16.2,80.0,43.8,-9.78,21.15,7.39,4.08,0.83,1.52,True,False,False,False,False,False,1,A,stop
+trend_B1-2.5atr_close,10dma trail 20d,False,-17831.0,63206.0,20.68,-22.02,195.0,36.4,-16.05,17.0,-3.57,12.64,-1.91,-0.39,False,False,False,False,False,False,0,B,close
+trend_B1-2.5atr_close,atr2 trail 20d,False,-17452.0,103537.0,14.26,-18.44,160.0,39.4,-23.64,33.13,-3.49,20.71,-1.68,0.62,False,False,False,False,False,False,0,B,close
+trend_B1-2.5atr_close,atr3 trail 20d,False,52334.0,136220.0,17.59,-24.41,133.0,41.4,-16.8,29.98,10.47,27.24,-0.14,0.06,True,False,False,False,False,False,1,B,close
+trend_B1-2.5atr_close,atr4 trail 20d,False,89947.0,103390.0,38.49,-25.6,125.0,42.4,-21.49,33.44,17.99,20.68,0.04,-0.09,True,False,False,False,False,False,1,B,close
+trend_B1-2.5atr_close,fixed 10d,False,-8399.0,87319.0,18.42,-26.04,188.0,46.3,1.79,32.27,-1.68,17.46,-0.71,-0.03,False,False,False,False,False,False,0,B,close
+trend_B1-2.5atr_close,fixed 20d,False,84530.0,115924.0,37.83,-25.6,123.0,42.3,-8.81,24.56,16.91,23.18,0.13,-0.09,True,False,False,False,False,False,1,B,close
+trend_B1-2.5atr_stop,10dma trail 20d,False,-85245.0,47652.0,-3.51,-28.34,140.0,40.7,-16.66,-4.29,-17.05,9.53,-2.25,0.33,False,False,False,False,False,False,0,B,stop
+trend_B1-2.5atr_stop,atr2 trail 20d,False,-111152.0,-21679.0,-23.21,-30.1,123.0,33.3,-30.95,3.92,-22.23,-4.34,-1.7,0.67,False,False,False,False,False,False,0,B,stop
+trend_B1-2.5atr_stop,atr3 trail 20d,False,-51227.0,48826.0,7.28,-33.28,104.0,43.3,4.5,18.11,-10.25,9.77,-0.1,0.86,False,False,False,False,False,False,0,B,stop
+trend_B1-2.5atr_stop,atr4 trail 20d,False,36105.0,34363.0,21.67,-24.97,99.0,44.4,-12.33,14.32,7.22,6.87,0.27,0.53,True,False,False,False,False,False,1,B,stop
+trend_B1-2.5atr_stop,fixed 10d,False,-58558.0,55532.0,0.07,-25.67,135.0,48.1,-22.44,7.92,-11.71,11.11,-0.84,1.06,False,False,False,False,False,False,0,B,stop
+trend_B1-2.5atr_stop,fixed 20d,False,12062.0,55183.0,18.91,-24.97,97.0,44.3,-9.78,21.15,2.41,11.04,0.31,0.58,True,False,False,False,False,False,1,B,stop
+trend_B1-2.5atr_w60_close,10dma trail 20d,False,-38439.0,50355.0,4.13,-21.26,176.0,33.0,-16.05,17.0,-7.69,10.07,-1.59,-0.62,False,False,False,False,False,False,0,B,close
+trend_B1-2.5atr_w60_close,atr2 trail 20d,False,-40974.0,106778.0,7.74,-18.99,138.0,38.4,-23.64,33.13,-8.19,21.36,-1.41,-0.1,False,False,False,False,False,False,0,B,close
+trend_B1-2.5atr_w60_close,atr3 trail 20d,False,-22876.0,98066.0,15.13,-23.01,120.0,39.2,-16.8,29.98,-4.58,19.61,-0.06,-0.44,False,False,False,False,False,False,0,B,close
+trend_B1-2.5atr_w60_close,atr4 trail 20d,False,-19834.0,97797.0,13.36,-22.06,117.0,37.6,-21.49,33.44,-3.97,19.56,0.07,-0.58,False,False,False,False,False,False,0,B,close
+trend_B1-2.5atr_w60_close,fixed 10d,False,-50583.0,10347.0,-6.96,-21.05,168.0,41.7,1.79,32.27,-10.12,2.07,-0.61,-0.59,False,False,False,False,False,False,0,B,close
+trend_B1-2.5atr_w60_close,fixed 20d,False,-13193.0,111539.0,14.89,-20.83,116.0,38.8,-8.81,24.56,-2.64,22.31,0.14,-0.6,False,False,False,False,False,False,0,B,close
+trend_B1-2.5atr_w60_stop,10dma trail 20d,False,-114437.0,34433.0,-11.51,-28.98,125.0,36.8,-16.66,-4.29,-22.89,6.89,-2.0,0.23,False,False,False,False,False,False,0,B,stop
+trend_B1-2.5atr_w60_stop,atr2 trail 20d,False,-125938.0,-1322.0,-18.28,-27.14,104.0,36.5,-30.95,3.92,-25.19,-0.26,-1.61,0.31,False,False,False,False,False,False,0,B,stop
+trend_B1-2.5atr_w60_stop,atr3 trail 20d,False,-70713.0,86220.0,4.36,-25.27,93.0,44.1,4.5,18.11,-14.14,17.24,-0.07,0.68,False,False,False,False,False,False,0,B,stop
+trend_B1-2.5atr_w60_stop,atr4 trail 20d,False,-55001.0,74097.0,5.8,-21.39,90.0,43.3,-12.33,14.32,-11.0,14.82,0.2,0.46,False,False,False,False,False,False,0,B,stop
+trend_B1-2.5atr_w60_stop,fixed 10d,False,-109665.0,105677.0,-3.78,-28.7,118.0,48.3,-22.44,7.92,-21.93,21.14,-0.97,0.77,False,False,False,False,False,False,0,B,stop
+trend_B1-2.5atr_w60_stop,fixed 20d,False,-44322.0,90155.0,11.33,-20.72,90.0,44.4,-9.78,21.15,-8.86,18.03,0.23,0.49,False,False,False,False,False,False,0,B,stop
+trend_B1.5-3atr_close,10dma trail 20d,True,-41445.0,43717.0,0.97,-20.34,173.0,31.8,-16.05,17.0,-8.29,8.74,-1.22,0.74,False,False,False,False,False,False,0,B,close
+trend_B1.5-3atr_close,atr2 trail 20d,True,-58920.0,17570.0,-0.96,-22.6,147.0,35.4,-23.64,33.13,-11.78,3.51,-1.5,0.99,False,False,False,False,False,False,0,B,close
+trend_B1.5-3atr_close,atr3 trail 20d,True,-104743.0,32330.0,0.75,-30.67,123.0,35.8,-16.8,29.98,-20.95,6.47,-1.13,0.59,False,False,False,False,False,False,0,B,close
+trend_B1.5-3atr_close,atr4 trail 20d,True,-119305.0,11178.0,-13.69,-28.94,124.0,36.3,-21.49,33.44,-23.86,2.24,-1.19,0.27,False,False,False,False,False,False,0,B,close
+trend_B1.5-3atr_close,fixed 10d,True,-54323.0,24767.0,-7.12,-19.72,165.0,39.4,1.79,32.27,-10.86,4.95,-1.43,0.66,False,False,False,False,False,False,0,B,close
+trend_B1.5-3atr_close,fixed 20d,True,-115384.0,10102.0,-14.75,-28.32,124.0,35.5,-8.81,24.56,-23.08,2.02,-1.2,0.16,False,False,False,False,False,False,0,B,close
+trend_B1.5-3atr_stop,10dma trail 20d,True,-97153.0,-30727.0,-21.12,-23.0,119.0,37.8,-16.66,-4.29,-19.43,-6.15,-1.97,0.54,False,False,False,False,False,False,0,B,stop
+trend_B1.5-3atr_stop,atr2 trail 20d,True,-106148.0,-3745.0,-16.59,-24.7,106.0,34.0,-30.95,3.92,-21.23,-0.75,-2.08,0.76,False,False,False,False,False,False,0,B,stop
+trend_B1.5-3atr_stop,atr3 trail 20d,True,-117869.0,42506.0,-11.65,-29.97,91.0,36.3,4.5,18.11,-23.57,8.5,-1.08,0.53,False,False,False,False,False,False,0,B,stop
+trend_B1.5-3atr_stop,atr4 trail 20d,True,-116743.0,22180.0,-13.9,-29.1,90.0,36.7,-12.33,14.32,-23.35,4.44,-0.94,0.22,False,False,False,False,False,False,0,B,stop
+trend_B1.5-3atr_stop,fixed 10d,True,-76476.0,19443.0,-10.09,-20.29,117.0,46.2,-22.44,7.92,-15.3,3.89,-1.52,0.8,False,False,False,False,False,False,0,B,stop
+trend_B1.5-3atr_stop,fixed 20d,True,-123819.0,27838.0,-16.2,-30.32,90.0,36.7,-9.78,21.15,-24.76,5.57,-1.01,0.04,False,False,False,False,False,False,0,B,stop
+trend_B1.5-3atr_w60_close,10dma trail 20d,False,-15157.0,36588.0,15.57,-15.36,147.0,32.7,-16.05,17.0,-3.03,7.32,-0.66,0.78,False,False,False,False,False,False,0,B,close
+trend_B1.5-3atr_w60_close,atr2 trail 20d,False,-34202.0,40152.0,0.61,-19.17,126.0,34.1,-23.64,33.13,-6.84,8.03,-1.1,0.47,False,False,False,False,False,False,0,B,close
+trend_B1.5-3atr_w60_close,atr3 trail 20d,False,-52003.0,41822.0,0.09,-20.95,110.0,36.4,-16.8,29.98,-10.4,8.36,-0.53,0.22,False,False,False,False,False,False,0,B,close
+trend_B1.5-3atr_w60_close,atr4 trail 20d,False,-69469.0,37925.0,-6.71,-24.56,107.0,35.5,-21.49,33.44,-13.89,7.59,-0.76,-0.19,False,False,False,False,False,False,0,B,close
+trend_B1.5-3atr_w60_close,fixed 10d,False,-41332.0,49794.0,0.16,-18.48,141.0,43.3,1.79,32.27,-8.27,9.96,-1.01,0.61,False,False,False,False,False,False,0,B,close
+trend_B1.5-3atr_w60_close,fixed 20d,False,-82203.0,39881.0,-6.01,-24.32,106.0,35.8,-8.81,24.56,-16.44,7.98,-0.77,-0.32,False,False,False,False,False,False,0,B,close
+trend_B1.5-3atr_w60_stop,10dma trail 20d,False,-53391.0,35732.0,-1.6,-14.85,101.0,39.6,-16.66,-4.29,-10.68,7.15,-1.21,0.48,False,False,False,False,False,False,0,B,stop
+trend_B1.5-3atr_w60_stop,atr2 trail 20d,False,-66525.0,-10424.0,-11.08,-17.94,90.0,35.6,-30.95,3.92,-13.31,-2.08,-1.43,0.11,False,False,False,False,False,False,0,B,stop
+trend_B1.5-3atr_w60_stop,atr3 trail 20d,False,-40942.0,30004.0,6.23,-18.08,78.0,39.7,4.5,18.11,-8.19,6.0,-0.26,-0.06,False,False,False,False,False,False,0,B,stop
+trend_B1.5-3atr_w60_stop,atr4 trail 20d,False,-59481.0,24266.0,-8.76,-20.1,78.0,38.5,-12.33,14.32,-11.9,4.85,-0.38,-0.32,False,False,False,False,False,False,0,B,stop
+trend_B1.5-3atr_w60_stop,fixed 10d,False,-50751.0,42154.0,-0.57,-16.81,99.0,47.5,-22.44,7.92,-10.15,8.43,-1.19,0.44,False,False,False,False,False,False,0,B,stop
+trend_B1.5-3atr_w60_stop,fixed 20d,False,-65388.0,35570.0,-10.55,-21.19,78.0,38.5,-9.78,21.15,-13.08,7.11,-0.45,-0.52,False,False,False,False,False,False,0,B,stop
+trend_B2-4atr_close,10dma trail 20d,False,-61452.0,67241.0,2.73,-23.27,129.0,28.7,-16.05,17.0,-12.29,13.45,-0.25,1.6,False,False,False,False,False,False,0,B,close
+trend_B2-4atr_close,atr2 trail 20d,False,-60205.0,89915.0,14.1,-27.6,115.0,36.5,-23.64,33.13,-12.04,17.98,0.28,1.81,False,False,False,False,False,False,0,B,close
+trend_B2-4atr_close,atr3 trail 20d,False,-73539.0,24255.0,2.54,-27.87,104.0,32.7,-16.8,29.98,-14.71,4.85,0.4,1.22,False,False,False,False,False,False,0,B,close
+trend_B2-4atr_close,atr4 trail 20d,False,-99046.0,53.0,-6.96,-31.53,102.0,32.4,-21.49,33.44,-19.81,0.01,0.1,1.02,False,False,False,False,False,False,0,B,close
+trend_B2-4atr_close,fixed 10d,False,-90227.0,14401.0,-14.5,-26.59,129.0,34.9,1.79,32.27,-18.05,2.88,-0.75,2.03,False,False,False,False,False,False,0,B,close
+trend_B2-4atr_close,fixed 20d,False,-93282.0,4453.0,-4.81,-30.58,101.0,32.7,-8.81,24.56,-18.66,0.89,0.12,0.92,False,False,False,False,False,False,0,B,close
+trend_B2-4atr_stop,10dma trail 20d,False,-61822.0,65662.0,0.59,-17.57,84.0,35.7,-16.66,-4.29,-12.36,13.13,-1.16,1.33,False,False,False,False,False,False,0,B,stop
+trend_B2-4atr_stop,atr2 trail 20d,False,-88007.0,61395.0,-3.68,-21.43,78.0,32.1,-30.95,3.92,-17.6,12.28,-0.42,1.46,False,False,False,False,False,False,0,B,stop
+trend_B2-4atr_stop,atr3 trail 20d,False,-105418.0,55986.0,-1.64,-30.04,71.0,32.4,4.5,18.11,-21.08,11.2,-0.19,0.9,False,False,False,False,False,False,0,B,stop
+trend_B2-4atr_stop,atr4 trail 20d,False,-120291.0,55218.0,-6.74,-32.71,71.0,33.8,-12.33,14.32,-24.06,11.04,-0.38,0.55,False,False,False,False,False,False,0,B,stop
+trend_B2-4atr_stop,fixed 10d,False,-92662.0,74911.0,-2.85,-21.5,78.0,43.6,-22.44,7.92,-18.53,14.98,-1.02,2.08,False,False,False,False,False,False,0,B,stop
+trend_B2-4atr_stop,fixed 20d,False,-120905.0,50804.0,-9.06,-32.83,70.0,32.9,-9.78,21.15,-24.18,10.16,-0.38,0.34,False,False,False,False,False,False,0,B,stop
+trend_B2-4atr_w60_close,10dma trail 20d,False,-47397.0,66527.0,5.78,-21.86,119.0,28.6,-16.05,17.0,-9.48,13.31,-0.12,1.57,False,False,False,False,False,False,0,B,close
+trend_B2-4atr_w60_close,atr2 trail 20d,False,-48538.0,78022.0,14.93,-26.77,105.0,37.1,-23.64,33.13,-9.71,15.6,0.36,1.16,False,False,False,False,False,False,0,B,close
+trend_B2-4atr_w60_close,atr3 trail 20d,False,-69320.0,60338.0,2.79,-28.94,94.0,33.0,-16.8,29.98,-13.86,12.07,0.6,0.61,False,False,False,False,False,False,0,B,close
+trend_B2-4atr_w60_close,atr4 trail 20d,False,-94970.0,37609.0,-6.63,-32.54,93.0,32.3,-21.49,33.44,-18.99,7.52,0.28,0.41,False,False,False,False,False,False,0,B,close
+trend_B2-4atr_w60_close,fixed 10d,False,-81164.0,31168.0,-9.65,-26.84,116.0,36.2,1.79,32.27,-16.23,6.23,-0.67,1.84,False,False,False,False,False,False,0,B,close
+trend_B2-4atr_w60_close,fixed 20d,False,-88162.0,42699.0,-4.06,-31.43,92.0,32.6,-8.81,24.56,-17.63,8.54,0.3,0.29,False,False,False,False,False,False,0,B,close
+trend_B2-4atr_w60_stop,10dma trail 20d,False,-33993.0,69756.0,7.84,-13.51,77.0,36.4,-16.66,-4.29,-6.8,13.95,-0.61,1.07,False,False,False,False,False,False,0,B,stop
+trend_B2-4atr_w60_stop,atr2 trail 20d,False,-62041.0,37400.0,-1.93,-17.5,72.0,34.7,-30.95,3.92,-12.41,7.48,0.02,0.46,False,False,False,False,False,False,0,B,stop
+trend_B2-4atr_w60_stop,atr3 trail 20d,False,-63734.0,19234.0,1.62,-23.35,65.0,33.8,4.5,18.11,-12.75,3.85,0.36,-0.0,False,False,False,False,False,False,0,B,stop
+trend_B2-4atr_w60_stop,atr4 trail 20d,False,-79966.0,17614.0,-3.64,-26.29,65.0,35.4,-12.33,14.32,-15.99,3.52,0.14,-0.27,False,False,False,False,False,False,0,B,stop
+trend_B2-4atr_w60_stop,fixed 10d,False,-76286.0,64045.0,-0.85,-19.37,71.0,43.7,-22.44,7.92,-15.26,12.81,-0.75,1.48,False,False,False,False,False,False,0,B,stop
+trend_B2-4atr_w60_stop,fixed 20d,False,-81023.0,13424.0,-6.06,-26.47,64.0,34.4,-9.78,21.15,-16.2,2.68,0.13,-0.51,False,False,False,False,False,False,0,B,stop
+trend_C1.5atr-6_close,10dma trail 20d,True,-24782.0,-40027.0,-12.63,-12.66,49.0,34.7,-16.05,17.0,-4.96,-8.01,-0.99,-1.97,False,False,False,False,False,False,0,C,close
+trend_C1.5atr-6_close,atr2 trail 20d,True,-9554.0,-25076.0,-8.24,-9.15,41.0,34.1,-23.64,33.13,-1.91,-5.02,-1.08,-1.69,False,False,False,False,True,False,1,C,close
+trend_C1.5atr-6_close,atr3 trail 20d,True,6139.0,-31738.0,-6.1,-10.88,40.0,37.5,-16.8,29.98,1.23,-6.35,-0.21,-1.24,False,False,False,False,False,False,0,C,close
+trend_C1.5atr-6_close,atr4 trail 20d,True,7271.0,-2594.0,-0.01,-7.06,40.0,35.0,-21.49,33.44,1.45,-0.52,-0.17,-0.13,False,False,False,False,True,False,1,C,close
+trend_C1.5atr-6_close,fixed 10d,True,4240.0,3339.0,1.55,-6.39,47.0,48.9,1.79,32.27,0.85,0.67,0.34,-0.13,True,False,False,False,True,False,2,C,close
+trend_C1.5atr-6_close,fixed 20d,True,7271.0,7951.0,2.1,-7.06,39.0,38.5,-8.81,24.56,1.45,1.59,-0.17,-0.03,True,False,False,False,True,False,2,C,close
+trend_C1.5atr-6_stop,10dma trail 20d,True,-24246.0,-28139.0,-10.18,-10.18,28.0,35.7,-16.66,-4.29,-4.85,-5.63,-1.52,-1.7,False,False,False,False,False,False,0,C,stop
+trend_C1.5atr-6_stop,atr2 trail 20d,True,-33333.0,-20612.0,-10.53,-10.53,27.0,29.6,-30.95,3.92,-6.67,-4.12,-2.5,-1.39,False,False,False,False,False,False,0,C,stop
+trend_C1.5atr-6_stop,atr3 trail 20d,True,-17257.0,-9239.0,-5.24,-9.62,26.0,38.5,4.5,18.11,-3.45,-1.85,-0.47,-0.65,False,False,False,False,True,False,1,C,stop
+trend_C1.5atr-6_stop,atr4 trail 20d,True,-19796.0,-2012.0,-4.31,-9.69,26.0,34.6,-12.33,14.32,-3.96,-0.4,-0.58,-0.41,False,False,False,False,True,False,1,C,stop
+trend_C1.5atr-6_stop,fixed 10d,True,-8367.0,-1714.0,-2.04,-6.66,28.0,57.1,-22.44,7.92,-1.67,-0.34,-0.25,-0.27,False,False,False,False,True,False,1,C,stop
+trend_C1.5atr-6_stop,fixed 20d,True,-19796.0,13823.0,-1.28,-9.69,26.0,38.5,-9.78,21.15,-3.96,2.76,-0.58,0.04,False,False,False,False,True,False,1,C,stop
+trend_C1.5atr-6_w60_close,10dma trail 20d,False,-10235.0,-38830.0,-9.73,-9.76,38.0,34.2,-16.05,17.0,-2.05,-7.77,-0.68,-2.38,False,False,False,False,True,False,1,C,close
+trend_C1.5atr-6_w60_close,atr2 trail 20d,False,8053.0,-46521.0,-9.26,-11.92,35.0,28.6,-23.64,33.13,1.61,-9.3,-0.62,-2.97,False,False,False,False,False,False,0,C,close
+trend_C1.5atr-6_w60_close,atr3 trail 20d,False,5632.0,-31186.0,-6.09,-10.27,34.0,38.2,-16.8,29.98,1.13,-6.24,-0.73,-1.69,False,False,False,False,False,False,0,C,close
+trend_C1.5atr-6_w60_close,atr4 trail 20d,False,6726.0,-1527.0,0.06,-9.89,34.0,35.3,-21.49,33.44,1.35,-0.31,-0.65,-0.26,False,False,False,False,True,False,1,C,close
+trend_C1.5atr-6_w60_close,fixed 10d,False,17587.0,-756.0,3.38,-5.13,36.0,47.2,1.79,32.27,3.52,-0.15,0.67,-0.1,False,False,False,False,True,False,1,C,close
+trend_C1.5atr-6_w60_close,fixed 20d,False,6726.0,3648.0,1.09,-9.89,34.0,38.2,-8.81,24.56,1.35,0.73,-0.65,-0.14,True,False,False,False,True,False,2,C,close
+trend_C1.5atr-6_w60_stop,10dma trail 20d,False,-19555.0,-19849.0,-7.74,-8.2,19.0,31.6,-16.66,-4.29,-3.91,-3.97,-2.19,-1.82,False,False,False,False,True,False,1,C,stop
+trend_C1.5atr-6_w60_stop,atr2 trail 20d,False,-24681.0,-20587.0,-8.84,-10.04,19.0,21.1,-30.95,3.92,-4.94,-4.12,-3.8,-1.72,False,False,False,False,False,False,0,C,stop
+trend_C1.5atr-6_w60_stop,atr3 trail 20d,False,-35989.0,-7580.0,-8.62,-11.29,19.0,31.6,4.5,18.11,-7.2,-1.52,-4.08,-0.5,False,False,False,False,False,False,0,C,stop
+trend_C1.5atr-6_w60_stop,atr4 trail 20d,False,-38404.0,-202.0,-7.7,-11.74,19.0,26.3,-12.33,14.32,-7.68,-0.04,-4.1,-0.23,False,False,False,False,False,False,0,C,stop
+trend_C1.5atr-6_w60_stop,fixed 10d,False,-2982.0,6376.0,0.69,-4.69,19.0,57.9,-22.44,7.92,-0.6,1.28,-0.21,0.05,False,False,False,False,True,False,1,C,stop
+trend_C1.5atr-6_w60_stop,fixed 20d,False,-38404.0,15562.0,-4.8,-11.74,19.0,31.6,-9.78,21.15,-7.68,3.11,-4.1,0.27,False,False,False,False,False,False,0,C,stop
+trend_C1.5atr-8_close,10dma trail 20d,False,-67840.0,-66813.0,-23.32,-23.35,84.0,29.8,-16.05,17.0,-13.57,-13.36,-1.62,-2.34,False,False,False,False,False,False,0,C,close
+trend_C1.5atr-8_close,atr2 trail 20d,False,-3834.0,-47891.0,-10.42,-16.79,72.0,31.9,-23.64,33.13,-0.77,-9.58,-0.62,-1.94,False,False,False,False,False,False,0,C,close
+trend_C1.5atr-8_close,atr3 trail 20d,False,28246.0,-17841.0,-1.32,-14.45,68.0,38.2,-16.8,29.98,5.65,-3.57,-0.11,-1.55,False,False,False,False,False,False,0,C,close
+trend_C1.5atr-8_close,atr4 trail 20d,False,42018.0,-9781.0,2.52,-13.8,67.0,38.8,-21.49,33.44,8.4,-1.96,0.0,-0.96,False,False,False,False,False,False,0,C,close
+trend_C1.5atr-8_close,fixed 10d,False,-3367.0,-31975.0,-5.68,-11.65,85.0,40.0,1.79,32.27,-0.67,-6.4,0.07,-0.66,False,False,False,False,False,False,0,C,close
+trend_C1.5atr-8_close,fixed 20d,False,40254.0,-5952.0,2.96,-14.08,66.0,40.9,-8.81,24.56,8.05,-1.19,-0.02,-0.89,False,False,False,False,False,False,0,C,close
+trend_C1.5atr-8_stop,10dma trail 20d,False,-52158.0,-51654.0,-19.68,-19.89,48.0,29.2,-16.66,-4.29,-10.43,-10.33,-2.72,-1.52,False,False,False,False,False,False,0,C,stop
+trend_C1.5atr-8_stop,atr2 trail 20d,False,-24095.0,-8070.0,-6.38,-10.88,40.0,30.0,-30.95,3.92,-4.82,-1.61,-1.08,-0.81,False,False,False,False,False,False,0,C,stop
+trend_C1.5atr-8_stop,atr3 trail 20d,False,-9923.0,2336.0,-1.52,-12.48,40.0,35.0,4.5,18.11,-1.98,0.47,-0.72,-0.66,False,False,False,False,False,False,0,C,stop
+trend_C1.5atr-8_stop,atr4 trail 20d,False,10834.0,2532.0,2.76,-11.92,40.0,35.0,-12.33,14.32,2.17,0.51,-0.36,-0.68,True,False,False,False,False,False,1,C,stop
+trend_C1.5atr-8_stop,fixed 10d,False,328.0,-29845.0,-5.91,-12.37,47.0,44.7,-22.44,7.92,0.07,-5.97,-0.13,-0.34,False,False,False,False,False,False,0,C,stop
+trend_C1.5atr-8_stop,fixed 20d,False,10834.0,17057.0,5.74,-9.88,40.0,37.5,-9.78,21.15,2.17,3.41,-0.36,-0.31,True,False,False,False,True,False,2,C,stop
+trend_C1.5atr-8_w60_close,10dma trail 20d,False,-47899.0,-93384.0,-22.17,-22.19,74.0,27.0,-16.05,17.0,-9.58,-18.68,-1.26,-2.56,False,False,False,False,False,False,0,C,close
+trend_C1.5atr-8_w60_close,atr2 trail 20d,False,24447.0,-45278.0,-6.17,-16.67,65.0,32.3,-23.64,33.13,4.89,-9.06,-0.15,-2.43,False,False,False,False,False,False,0,C,close
+trend_C1.5atr-8_w60_close,atr3 trail 20d,False,29686.0,-47217.0,-5.71,-16.34,55.0,36.4,-16.8,29.98,5.94,-9.44,-0.32,-1.79,False,False,False,False,False,False,0,C,close
+trend_C1.5atr-8_w60_close,atr4 trail 20d,False,41789.0,-62085.0,-4.06,-15.87,55.0,38.2,-21.49,33.44,8.36,-12.42,-0.17,-1.08,False,False,False,False,False,False,0,C,close
+trend_C1.5atr-8_w60_close,fixed 10d,False,16113.0,-27262.0,-0.91,-11.48,73.0,39.7,1.79,32.27,3.22,-5.45,0.49,-1.06,False,False,False,False,False,False,0,C,close
+trend_C1.5atr-8_w60_close,fixed 20d,False,40021.0,-60742.0,-3.98,-15.79,55.0,40.0,-8.81,24.56,8.0,-12.15,-0.2,-1.0,False,False,False,False,False,False,0,C,close
+trend_C1.5atr-8_w60_stop,10dma trail 20d,False,-47247.0,-47235.0,-18.05,-18.27,38.0,26.3,-16.66,-4.29,-9.45,-9.45,-3.35,-1.69,False,False,False,False,False,False,0,C,stop
+trend_C1.5atr-8_w60_stop,atr2 trail 20d,False,-11902.0,-19396.0,-6.11,-11.79,34.0,26.5,-30.95,3.92,-2.38,-3.88,-0.86,-1.01,False,False,False,False,False,False,0,C,stop
+trend_C1.5atr-8_w60_stop,atr3 trail 20d,False,-33127.0,-19726.0,-10.21,-16.26,33.0,27.3,4.5,18.11,-6.63,-3.95,-1.88,-0.69,False,False,False,False,False,False,0,C,stop
+trend_C1.5atr-8_w60_stop,atr4 trail 20d,False,-12399.0,-20343.0,-6.48,-12.98,33.0,27.3,-12.33,14.32,-2.48,-4.07,-1.13,-0.66,False,False,False,False,False,False,0,C,stop
+trend_C1.5atr-8_w60_stop,fixed 10d,False,14315.0,-15212.0,-0.27,-10.31,38.0,47.4,-22.44,7.92,2.86,-3.04,0.11,-0.65,False,False,False,False,False,False,0,C,stop
+trend_C1.5atr-8_w60_stop,fixed 20d,False,-12399.0,-19056.0,-6.26,-13.14,32.0,28.1,-9.78,21.15,-2.48,-3.81,-1.13,-0.32,False,False,False,False,False,False,0,C,stop
+trend_C1atr-6_close,10dma trail 20d,False,-20089.0,-10926.0,-6.12,-6.12,16.0,25.0,-16.05,17.0,-4.02,-2.19,-1.09,-1.41,False,False,False,False,True,False,1,C,close
+trend_C1atr-6_close,atr2 trail 20d,False,-12459.0,-7349.0,-3.93,-5.51,15.0,26.7,-23.64,33.13,-2.49,-1.47,-0.64,-0.68,False,False,False,False,True,False,1,C,close
+trend_C1atr-6_close,atr3 trail 20d,False,-17595.0,-1945.0,-3.9,-5.9,15.0,40.0,-16.8,29.98,-3.52,-0.39,-1.07,-0.12,False,False,False,False,True,False,1,C,close
+trend_C1atr-6_close,atr4 trail 20d,False,-13136.0,-4908.0,-3.59,-5.44,15.0,33.3,-21.49,33.44,-2.63,-0.98,-0.83,-0.33,False,False,False,False,True,False,1,C,close
+trend_C1atr-6_close,fixed 10d,False,-8530.0,7576.0,-0.22,-3.23,15.0,46.7,1.79,32.27,-1.71,1.52,-0.72,0.5,False,False,False,False,True,False,1,C,close
+trend_C1atr-6_close,fixed 20d,False,-13136.0,127.0,-2.61,-5.44,15.0,40.0,-8.81,24.56,-2.63,0.03,-0.83,0.01,False,False,False,False,True,False,1,C,close
+trend_C1atr-6_stop,10dma trail 20d,False,-29309.0,-13002.0,-8.31,-8.31,10.0,10.0,-16.66,-4.29,-5.86,-2.6,-3.72,-1.57,False,False,False,False,True,False,1,C,stop
+trend_C1atr-6_stop,atr2 trail 20d,False,-26728.0,-9467.0,-7.14,-7.14,10.0,20.0,-30.95,3.92,-5.35,-1.89,-2.9,-0.84,False,False,False,False,True,False,1,C,stop
+trend_C1atr-6_stop,atr3 trail 20d,False,-37014.0,-4186.0,-8.18,-8.94,10.0,30.0,4.5,18.11,-7.4,-0.84,-3.12,-0.26,False,False,False,False,True,False,1,C,stop
+trend_C1atr-6_stop,atr4 trail 20d,False,-37014.0,-7128.0,-8.72,-8.94,10.0,20.0,-12.33,14.32,-7.4,-1.43,-3.12,-0.47,False,False,False,False,True,False,1,C,stop
+trend_C1atr-6_stop,fixed 10d,False,-27762.0,-2347.0,-5.99,-6.53,10.0,30.0,-22.44,7.92,-5.55,-0.47,-1.6,-0.18,False,False,False,False,True,False,1,C,stop
+trend_C1atr-6_stop,fixed 20d,False,-37014.0,-6225.0,-8.56,-8.94,10.0,20.0,-9.78,21.15,-7.4,-1.25,-3.12,-0.41,False,False,False,False,True,False,1,C,stop
+trend_C1atr-6_w60_close,10dma trail 20d,False,-4758.0,-10926.0,-3.12,-4.51,14.0,28.6,-16.05,17.0,-0.95,-2.19,-0.41,-1.41,False,False,False,False,True,False,1,C,close
+trend_C1atr-6_w60_close,atr2 trail 20d,False,4600.0,-7349.0,-0.57,-5.4,13.0,30.8,-23.64,33.13,0.92,-1.47,-0.0,-0.68,False,False,False,False,True,False,1,C,close
+trend_C1atr-6_w60_close,atr3 trail 20d,False,487.0,-1945.0,-0.3,-5.57,13.0,46.2,-16.8,29.98,0.1,-0.39,-0.41,-0.12,False,False,False,False,True,False,1,C,close
+trend_C1atr-6_w60_close,atr4 trail 20d,False,5190.0,-4908.0,0.04,-5.08,13.0,38.5,-21.49,33.44,1.04,-0.98,-0.19,-0.33,False,False,False,False,True,False,1,C,close
+trend_C1atr-6_w60_close,fixed 10d,False,2350.0,7576.0,2.0,-2.57,13.0,53.8,1.79,32.27,0.47,1.52,-0.18,0.5,True,False,False,False,True,False,2,C,close
+trend_C1atr-6_w60_close,fixed 20d,False,5190.0,127.0,1.05,-5.08,13.0,46.2,-8.81,24.56,1.04,0.03,-0.19,0.01,True,False,False,False,True,False,2,C,close
+trend_C1atr-6_w60_stop,10dma trail 20d,False,-19727.0,-13002.0,-6.45,-6.45,9.0,11.1,-16.66,-4.29,-3.95,-2.6,-3.59,-1.57,False,False,False,False,True,False,1,C,stop
+trend_C1atr-6_w60_stop,atr2 trail 20d,False,-17287.0,-9467.0,-5.28,-6.04,9.0,22.2,-30.95,3.92,-3.46,-1.89,-2.46,-0.84,False,False,False,False,True,False,1,C,stop
+trend_C1atr-6_w60_stop,atr3 trail 20d,False,-24836.0,-4186.0,-5.77,-7.3,9.0,33.3,4.5,18.11,-4.97,-0.84,-2.61,-0.26,False,False,False,False,True,False,1,C,stop
+trend_C1atr-6_w60_stop,atr4 trail 20d,False,-24836.0,-7128.0,-6.32,-7.3,9.0,22.2,-12.33,14.32,-4.97,-1.43,-2.61,-0.47,False,False,False,False,True,False,1,C,stop
+trend_C1atr-6_w60_stop,fixed 10d,False,-15350.0,-2347.0,-3.53,-4.83,9.0,33.3,-22.44,7.92,-3.07,-0.47,-1.03,-0.18,False,False,False,False,True,False,1,C,stop
+trend_C1atr-6_w60_stop,fixed 20d,False,-24836.0,-6225.0,-6.15,-7.3,9.0,22.2,-9.78,21.15,-4.97,-1.25,-2.61,-0.41,False,False,False,False,True,False,1,C,stop
+trend_C2atr-6_close,10dma trail 20d,False,-36495.0,-40027.0,-14.76,-15.07,55.0,34.5,-16.05,17.0,-7.3,-8.01,-1.44,-1.97,False,False,False,False,False,False,0,C,close
+trend_C2atr-6_close,atr2 trail 20d,False,-26507.0,-25076.0,-11.43,-11.75,46.0,32.6,-23.64,33.13,-5.3,-5.02,-1.81,-1.69,False,False,False,False,False,False,0,C,close
+trend_C2atr-6_close,atr3 trail 20d,False,-17053.0,-32764.0,-10.6,-11.53,45.0,33.3,-16.8,29.98,-3.41,-6.55,-0.43,-1.27,False,False,False,False,False,False,0,C,close
+trend_C2atr-6_close,atr4 trail 20d,False,-3654.0,-3601.0,-2.38,-7.91,44.0,34.1,-21.49,33.44,-0.73,-0.72,-0.25,-0.16,False,False,False,False,True,False,1,C,close
+trend_C2atr-6_close,fixed 10d,False,-24038.0,2682.0,-4.3,-7.98,54.0,42.6,1.79,32.27,-4.81,0.54,-0.11,-0.15,False,False,False,False,True,False,1,C,close
+trend_C2atr-6_close,fixed 20d,False,-3654.0,6837.0,-0.32,-7.91,43.0,37.2,-8.81,24.56,-0.73,1.37,-0.25,-0.05,False,False,False,False,True,False,1,C,close
+trend_C2atr-6_stop,10dma trail 20d,False,-25938.0,-28139.0,-10.52,-10.67,31.0,35.5,-16.66,-4.29,-5.19,-5.63,-1.86,-1.7,False,False,False,False,False,False,0,C,stop
+trend_C2atr-6_stop,atr2 trail 20d,False,-40751.0,-20612.0,-11.95,-12.16,30.0,26.7,-30.95,3.92,-8.15,-4.12,-3.24,-1.39,False,False,False,False,False,False,0,C,stop
+trend_C2atr-6_stop,atr3 trail 20d,False,-31899.0,-9239.0,-8.09,-10.68,29.0,34.5,4.5,18.11,-6.38,-1.85,-0.93,-0.67,False,False,False,False,False,False,0,C,stop
+trend_C2atr-6_stop,atr4 trail 20d,False,-28141.0,-2012.0,-6.02,-11.13,29.0,34.5,-12.33,14.32,-5.63,-0.4,-0.81,-0.44,False,False,False,False,False,False,0,C,stop
+trend_C2atr-6_stop,fixed 10d,False,-14266.0,-666.0,-2.98,-7.46,31.0,54.8,-22.44,7.92,-2.85,-0.13,-0.72,-0.23,False,False,False,False,True,False,1,C,stop
+trend_C2atr-6_stop,fixed 20d,False,-28141.0,13823.0,-3.05,-11.13,29.0,37.9,-9.78,21.15,-5.63,2.76,-0.81,0.02,False,False,False,False,False,False,0,C,stop
+trend_C2atr-6_w60_close,10dma trail 20d,False,-22383.0,-38830.0,-11.99,-12.31,43.0,32.6,-16.05,17.0,-4.48,-7.77,-1.24,-2.38,False,False,False,False,False,False,0,C,close
+trend_C2atr-6_w60_close,atr2 trail 20d,False,-7330.0,-46334.0,-11.96,-13.88,39.0,28.2,-23.64,33.13,-1.47,-9.27,-1.36,-2.96,False,False,False,False,False,False,0,C,close
+trend_C2atr-6_w60_close,atr3 trail 20d,False,-14477.0,-32270.0,-10.04,-12.59,38.0,34.2,-16.8,29.98,-2.9,-6.45,-1.57,-1.72,False,False,False,False,False,False,0,C,close
+trend_C2atr-6_w60_close,atr4 trail 20d,False,-17150.0,-2731.0,-4.89,-12.75,38.0,31.6,-21.49,33.44,-3.43,-0.55,-1.55,-0.28,False,False,False,False,False,False,0,C,close
+trend_C2atr-6_w60_close,fixed 10d,False,-10171.0,-1471.0,-2.35,-7.06,42.0,40.5,1.79,32.27,-2.03,-0.29,-0.26,-0.12,False,False,False,False,True,False,1,C,close
+trend_C2atr-6_w60_close,fixed 20d,False,-17150.0,2488.0,-3.94,-12.75,38.0,34.2,-8.81,24.56,-3.43,0.5,-1.55,-0.17,False,False,False,False,False,False,0,C,close
+trend_C2atr-6_w60_stop,10dma trail 20d,False,-20257.0,-19849.0,-7.88,-8.06,21.0,33.3,-16.66,-4.29,-4.05,-3.97,-2.56,-1.82,False,False,False,False,True,False,1,C,stop
+trend_C2atr-6_w60_stop,atr2 trail 20d,False,-29460.0,-20587.0,-9.75,-10.09,21.0,19.0,-30.95,3.92,-5.89,-4.12,-4.59,-1.72,False,False,False,False,False,False,0,C,stop
+trend_C2atr-6_w60_stop,atr3 trail 20d,False,-45349.0,-8314.0,-10.56,-11.81,21.0,28.6,4.5,18.11,-9.07,-1.66,-5.03,-0.53,False,False,False,False,False,False,0,C,stop
+trend_C2atr-6_w60_stop,atr4 trail 20d,False,-51110.0,-1012.0,-10.39,-12.94,21.0,23.8,-12.33,14.32,-10.22,-0.2,-5.15,-0.26,False,False,False,False,False,False,0,C,stop
+trend_C2atr-6_w60_stop,fixed 10d,False,-9162.0,7387.0,-0.39,-4.67,21.0,52.4,-22.44,7.92,-1.83,1.48,-0.87,0.1,False,False,False,False,True,False,1,C,stop
+trend_C2atr-6_w60_stop,fixed 20d,False,-51110.0,14747.0,-7.58,-12.94,21.0,28.6,-9.78,21.15,-10.22,2.95,-5.15,0.24,False,False,False,False,False,False,0,C,stop
+trend_D2-8_close,10dma trail 20d,False,-117849.0,16889.0,-19.44,-28.09,170.0,28.2,-16.05,17.0,-23.57,3.38,-3.5,0.6,False,False,False,False,False,False,0,D,close
+trend_D2-8_close,atr2 trail 20d,False,-73499.0,5620.0,-17.13,-24.81,123.0,29.3,-23.64,33.13,-14.7,1.12,-2.62,1.17,False,False,False,False,False,False,0,D,close
+trend_D2-8_close,atr3 trail 20d,False,-85435.0,-737.0,-19.21,-25.62,109.0,26.6,-16.8,29.98,-17.09,-0.15,-1.82,1.04,False,False,False,False,False,False,0,D,close
+trend_D2-8_close,atr4 trail 20d,False,-62788.0,-6338.0,-13.97,-20.94,108.0,28.7,-21.49,33.44,-12.56,-1.27,-1.71,0.97,False,False,False,False,False,False,0,D,close
+trend_D2-8_close,fixed 10d,False,-39583.0,24545.0,-3.11,-15.81,143.0,37.1,1.79,32.27,-7.92,4.91,-2.03,0.27,False,False,False,False,False,False,0,D,close
+trend_D2-8_close,fixed 20d,False,-64771.0,-6996.0,-14.43,-21.2,108.0,28.7,-8.81,24.56,-12.95,-1.4,-1.62,0.82,False,False,False,False,False,False,0,D,close
+trend_D2-8_stop,10dma trail 20d,False,-65557.0,8316.0,-11.99,-17.96,103.0,31.1,-16.66,-4.29,-13.11,1.66,-1.78,0.72,False,False,False,False,False,False,0,D,stop
+trend_D2-8_stop,atr2 trail 20d,False,-84483.0,7907.0,-16.68,-22.39,87.0,28.7,-30.95,3.92,-16.9,1.58,-2.23,1.16,False,False,False,False,False,False,0,D,stop
+trend_D2-8_stop,atr3 trail 20d,False,-45138.0,28766.0,-8.41,-21.65,76.0,31.6,4.5,18.11,-9.03,5.75,-0.82,1.27,False,False,False,False,False,False,0,D,stop
+trend_D2-8_stop,atr4 trail 20d,False,-38696.0,22259.0,-5.92,-20.9,76.0,31.6,-12.33,14.32,-7.74,4.45,-0.57,1.08,False,False,False,False,False,False,0,D,stop
+trend_D2-8_stop,fixed 10d,False,-61081.0,-10801.0,-14.01,-21.81,95.0,37.9,-22.44,7.92,-12.22,-2.16,-2.13,0.49,False,False,False,False,False,False,0,D,stop
+trend_D2-8_stop,fixed 20d,False,-35862.0,22463.0,-5.21,-21.11,76.0,32.9,-9.78,21.15,-7.17,4.49,-0.53,0.86,False,False,False,False,False,False,0,D,stop
+trend_D2-8_w60_close,10dma trail 20d,False,-82513.0,-56450.0,-25.9,-27.74,140.0,25.7,-16.05,17.0,-16.5,-11.29,-2.56,0.43,False,False,False,False,False,False,0,D,close
+trend_D2-8_w60_close,atr2 trail 20d,False,-39775.0,-34183.0,-15.65,-20.89,103.0,28.2,-23.64,33.13,-7.95,-6.84,-1.64,0.8,False,False,False,False,False,False,0,D,close
+trend_D2-8_w60_close,atr3 trail 20d,False,-69101.0,-37922.0,-21.57,-27.05,95.0,24.2,-16.8,29.98,-13.82,-7.58,-1.68,0.92,False,False,False,False,False,False,0,D,close
+trend_D2-8_w60_close,atr4 trail 20d,False,-83144.0,-44216.0,-25.4,-30.62,93.0,24.7,-21.49,33.44,-16.63,-8.84,-1.67,0.69,False,False,False,False,False,False,0,D,close
+trend_D2-8_w60_close,fixed 10d,False,-38028.0,-29520.0,-13.28,-19.58,118.0,35.6,1.79,32.27,-7.61,-5.9,-1.36,0.08,False,False,False,False,False,False,0,D,close
+trend_D2-8_w60_close,fixed 20d,False,-85092.0,-44817.0,-23.74,-29.05,93.0,24.7,-8.81,24.56,-17.02,-8.96,-1.57,0.5,False,False,False,False,False,False,0,D,close
+trend_D2-8_w60_stop,10dma trail 20d,False,-36143.0,54609.0,2.79,-11.48,77.0,35.1,-16.66,-4.29,-7.23,10.92,-0.94,1.13,False,False,False,False,False,False,0,D,stop
+trend_D2-8_w60_stop,atr2 trail 20d,False,-69550.0,69806.0,-3.31,-18.36,67.0,29.9,-30.95,3.92,-13.91,13.96,-1.45,1.51,False,False,False,False,False,False,0,D,stop
+trend_D2-8_w60_stop,atr3 trail 20d,False,-55977.0,48669.0,-2.6,-17.22,61.0,34.4,4.5,18.11,-11.2,9.73,-1.08,1.76,False,False,False,False,False,False,0,D,stop
+trend_D2-8_w60_stop,atr4 trail 20d,False,-58824.0,41310.0,-2.49,-19.4,61.0,34.4,-12.33,14.32,-11.76,8.26,-0.94,1.54,False,False,False,False,False,False,0,D,stop
+trend_D2-8_w60_stop,fixed 10d,False,-58759.0,25421.0,-7.31,-18.55,73.0,38.4,-22.44,7.92,-11.75,5.08,-1.74,0.82,False,False,False,False,False,False,0,D,stop
+trend_D2-8_w60_stop,fixed 20d,False,-54871.0,41534.0,-1.63,-18.66,61.0,36.1,-9.78,21.15,-10.97,8.31,-0.87,1.26,False,False,False,False,False,False,0,D,stop
+trend_D3-6_close,10dma trail 20d,True,-74346.0,43086.0,-7.36,-21.48,101.0,26.7,-16.05,17.0,-14.87,8.62,-1.29,1.06,False,False,False,False,False,False,0,D,close
+trend_D3-6_close,atr2 trail 20d,True,-84976.0,47099.0,-11.85,-23.32,87.0,26.4,-23.64,33.13,-17.0,9.42,-1.91,1.06,False,False,False,False,False,False,0,D,close
+trend_D3-6_close,atr3 trail 20d,True,-76175.0,40574.0,-11.34,-24.17,78.0,25.6,-16.8,29.98,-15.24,8.11,-0.66,0.66,False,False,False,False,False,False,0,D,close
+trend_D3-6_close,atr4 trail 20d,True,-76591.0,37076.0,-11.28,-23.23,78.0,29.5,-21.49,33.44,-15.32,7.42,-0.69,0.6,False,False,False,False,False,False,0,D,close
+trend_D3-6_close,fixed 10d,True,-39122.0,30887.0,-1.85,-17.41,93.0,35.5,1.79,32.27,-7.82,6.18,-0.7,0.71,False,False,False,False,False,False,0,D,close
+trend_D3-6_close,fixed 20d,True,-78220.0,36088.0,-11.83,-23.47,78.0,29.5,-8.81,24.56,-15.64,7.22,-0.56,0.58,False,False,False,False,False,False,0,D,close
+trend_D3-6_stop,10dma trail 20d,True,-39991.0,31751.0,-2.24,-13.31,60.0,31.7,-16.66,-4.29,-8.0,6.35,-0.66,0.95,False,False,False,False,False,False,0,D,stop
+trend_D3-6_stop,atr2 trail 20d,True,-63776.0,37623.0,-7.64,-17.67,56.0,32.1,-30.95,3.92,-12.76,7.52,-0.68,1.13,False,False,False,False,False,False,0,D,stop
+trend_D3-6_stop,atr3 trail 20d,True,-60093.0,32248.0,-6.44,-20.75,53.0,32.1,4.5,18.11,-12.02,6.45,0.32,0.74,False,False,False,False,False,False,0,D,stop
+trend_D3-6_stop,atr4 trail 20d,True,-59455.0,28724.0,-6.89,-19.56,53.0,32.1,-12.33,14.32,-11.89,5.74,0.32,0.65,False,False,False,False,False,False,0,D,stop
+trend_D3-6_stop,fixed 10d,True,-40512.0,18933.0,-4.65,-16.04,59.0,40.7,-22.44,7.92,-8.1,3.79,-0.38,0.81,False,False,False,False,False,False,0,D,stop
+trend_D3-6_stop,fixed 20d,True,-56001.0,24701.0,-6.99,-19.73,53.0,32.1,-9.78,21.15,-11.2,4.94,0.38,0.57,False,False,False,False,False,False,0,D,stop
+trend_D3-6_w60_close,10dma trail 20d,False,-21845.0,11794.0,-2.04,-13.43,74.0,28.4,-16.05,17.0,-4.37,2.36,-0.17,0.17,False,False,False,False,False,False,0,D,close
+trend_D3-6_w60_close,atr2 trail 20d,False,-48303.0,23441.0,-7.95,-16.57,65.0,26.2,-23.64,33.13,-9.66,4.69,-1.03,-0.03,False,False,False,False,False,False,0,D,close
+trend_D3-6_w60_close,atr3 trail 20d,False,-39920.0,13611.0,-8.59,-16.71,61.0,26.2,-16.8,29.98,-7.98,2.72,-0.72,-0.39,False,False,False,False,False,False,0,D,close
+trend_D3-6_w60_close,atr4 trail 20d,False,-44299.0,10172.0,-9.26,-16.46,61.0,27.9,-21.49,33.44,-8.86,2.03,-0.93,-0.47,False,False,False,False,False,False,0,D,close
+trend_D3-6_w60_close,fixed 10d,False,-9165.0,7559.0,-0.08,-11.73,67.0,35.8,1.79,32.27,-1.83,1.51,-0.2,-0.45,False,False,False,False,False,False,0,D,close
+trend_D3-6_w60_close,fixed 20d,False,-46369.0,9243.0,-9.83,-16.74,61.0,27.9,-8.81,24.56,-9.27,1.85,-0.77,-0.5,False,False,False,False,False,False,0,D,close
+trend_D3-6_w60_stop,10dma trail 20d,False,-12873.0,21237.0,1.51,-9.27,41.0,34.1,-16.66,-4.29,-2.57,4.25,0.13,0.71,False,False,False,False,True,False,1,D,stop
+trend_D3-6_w60_stop,atr2 trail 20d,False,-34945.0,28360.0,-3.23,-12.79,39.0,30.8,-30.95,3.92,-6.99,5.67,-0.09,0.76,False,False,False,False,False,False,0,D,stop
+trend_D3-6_w60_stop,atr3 trail 20d,False,-28468.0,20324.0,-1.95,-12.71,39.0,35.9,4.5,18.11,-5.69,4.06,0.21,0.47,False,False,False,False,False,False,0,D,stop
+trend_D3-6_w60_stop,atr4 trail 20d,False,-40289.0,16961.0,-5.01,-13.76,39.0,33.3,-12.33,14.32,-8.06,3.39,-0.04,0.37,False,False,False,False,False,False,0,D,stop
+trend_D3-6_w60_stop,fixed 10d,False,-20007.0,10087.0,-2.08,-11.37,41.0,41.5,-22.44,7.92,-4.0,2.02,-0.04,0.32,False,False,False,False,False,False,0,D,stop
+trend_D3-6_w60_stop,fixed 20d,False,-35954.0,13041.0,-4.83,-13.76,39.0,33.3,-9.78,21.15,-7.19,2.61,0.06,0.25,False,False,False,False,False,False,0,D,stop
+trend_D4-8_close,10dma trail 20d,False,-83226.0,2871.0,-16.26,-22.13,154.0,27.9,-16.05,17.0,-16.65,0.57,-2.9,0.24,False,False,False,False,False,False,0,D,close
+trend_D4-8_close,atr2 trail 20d,False,-64338.0,4225.0,-14.51,-22.38,117.0,30.8,-23.64,33.13,-12.87,0.84,-2.09,0.88,False,False,False,False,False,False,0,D,close
+trend_D4-8_close,atr3 trail 20d,False,-64572.0,10191.0,-17.91,-23.36,102.0,28.4,-16.8,29.98,-12.91,2.04,-1.37,0.61,False,False,False,False,False,False,0,D,close
+trend_D4-8_close,atr4 trail 20d,False,-69328.0,4576.0,-17.46,-22.93,104.0,26.9,-21.49,33.44,-13.87,0.92,-1.4,0.55,False,False,False,False,False,False,0,D,close
+trend_D4-8_close,fixed 10d,False,-21654.0,19026.0,0.27,-13.1,131.0,39.7,1.79,32.27,-4.33,3.81,-1.58,-0.05,False,False,False,False,False,False,0,D,close
+trend_D4-8_close,fixed 20d,False,-91292.0,3896.0,-21.78,-26.97,103.0,27.2,-8.81,24.56,-18.26,0.78,-1.31,0.39,False,False,False,False,False,False,0,D,close
+trend_D4-8_stop,10dma trail 20d,False,-69124.0,-13458.0,-16.39,-21.63,98.0,29.6,-16.66,-4.29,-13.82,-2.69,-1.9,0.4,False,False,False,False,False,False,0,D,stop
+trend_D4-8_stop,atr2 trail 20d,False,-73051.0,1707.0,-15.42,-21.22,83.0,28.9,-30.95,3.92,-14.61,0.34,-2.3,0.9,False,False,False,False,False,False,0,D,stop
+trend_D4-8_stop,atr3 trail 20d,False,-44810.0,21468.0,-8.13,-21.58,73.0,31.5,4.5,18.11,-8.96,4.29,-0.85,0.88,False,False,False,False,False,False,0,D,stop
+trend_D4-8_stop,atr4 trail 20d,False,-48548.0,14988.0,-7.9,-22.59,73.0,30.1,-12.33,14.32,-9.71,3.0,-0.73,0.69,False,False,False,False,False,False,0,D,stop
+trend_D4-8_stop,fixed 10d,False,-59556.0,-25486.0,-16.17,-21.54,92.0,35.9,-22.44,7.92,-11.91,-5.1,-2.28,0.16,False,False,False,False,False,False,0,D,stop
+trend_D4-8_stop,fixed 20d,False,-45754.0,15208.0,-7.38,-22.8,73.0,31.5,-9.78,21.15,-9.15,3.04,-0.69,0.46,False,False,False,False,False,False,0,D,stop
+trend_D4-8_w60_close,10dma trail 20d,False,-49014.0,-50247.0,-20.47,-22.44,126.0,27.0,-16.05,17.0,-9.8,-10.05,-1.87,0.21,False,False,False,False,False,False,0,D,close
+trend_D4-8_w60_close,atr2 trail 20d,False,-22728.0,-28513.0,-12.51,-17.94,95.0,29.5,-23.64,33.13,-4.55,-5.7,-1.18,0.69,False,False,False,False,False,False,0,D,close
+trend_D4-8_w60_close,atr3 trail 20d,False,-52324.0,-33560.0,-17.78,-23.54,87.0,25.3,-16.8,29.98,-10.46,-6.71,-1.23,0.64,False,False,False,False,False,False,0,D,close
+trend_D4-8_w60_close,atr4 trail 20d,False,-67421.0,-39870.0,-21.89,-27.35,85.0,25.9,-21.49,33.44,-13.48,-7.97,-1.23,0.4,False,False,False,False,False,False,0,D,close
+trend_D4-8_w60_close,fixed 10d,False,-18694.0,-23643.0,-8.5,-15.16,108.0,37.0,1.79,32.27,-3.74,-4.73,-0.91,-0.06,False,False,False,False,False,False,0,D,close
+trend_D4-8_w60_close,fixed 20d,False,-69459.0,-40519.0,-20.15,-25.73,85.0,25.9,-8.81,24.56,-13.89,-8.1,-1.13,0.21,False,False,False,False,False,False,0,D,close
+trend_D4-8_w60_stop,10dma trail 20d,False,-33387.0,42270.0,1.12,-10.94,73.0,34.2,-16.66,-4.29,-6.68,8.45,-1.01,0.95,False,False,False,False,False,False,0,D,stop
+trend_D4-8_w60_stop,atr2 trail 20d,False,-66533.0,60166.0,-4.41,-17.85,64.0,29.7,-30.95,3.92,-13.31,12.03,-1.52,1.42,False,False,False,False,False,False,0,D,stop
+trend_D4-8_w60_stop,atr3 trail 20d,False,-50266.0,56181.0,0.1,-16.19,59.0,35.6,4.5,18.11,-10.05,11.24,-1.08,1.51,False,False,False,False,False,False,0,D,stop
+trend_D4-8_w60_stop,atr4 trail 20d,False,-52896.0,48499.0,0.23,-18.31,59.0,35.6,-12.33,14.32,-10.58,9.7,-0.94,1.28,False,False,False,False,False,False,0,D,stop
+trend_D4-8_w60_stop,fixed 10d,False,-58922.0,22380.0,-7.85,-18.59,70.0,37.1,-22.44,7.92,-11.78,4.48,-1.84,0.66,False,False,False,False,False,False,0,D,stop
+trend_D4-8_w60_stop,fixed 20d,False,-49278.0,48725.0,1.02,-17.62,59.0,37.3,-9.78,21.15,-9.86,9.74,-0.87,1.0,False,False,False,False,False,False,0,D,stop

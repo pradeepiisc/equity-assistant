@@ -1,0 +1,634 @@
+  s1 IEX transcript 135.9s
+  s1 BLACKBUCK transcript 62.3s
+  s1 IBULLSLTD results 167.9s
+  s1 IBULLSLTD press_release 122.2s
+  s1 BCONCEPTS results 275.8s
+  s1 TEGA results 336.7s
+  s1 AURIONPRO transcript 331.7s
+  s1 IVALUE results 262.3s
+  s1 PROTEAN results 191.0s
+  s1 IVALUE press_release 198.5s
+  s1 AJMERA transcript 268.4s
+  s1 CPPLUS results 378.7s
+  s1 BELLACASA results 201.8s
+  s1 CPPLUS press_release 174.0s
+  s1 MOBIKWIK transcript 222.7s
+  s1 VIKRAN results 287.0s
+  s1 RPTECH results 264.6s
+  s1 RPTECH press_release 293.3s
+  s1 RPTECH press_release 0.1s
+  s1 RPTECH press_release 0.1s
+  s1 KINGFA press_release 109.1s
+  s1 DBREALTY results 296.8s
+  s1 TECHD press_release 98.4s
+  s1 GODREJAGRO results 286.7s
+  s1 GODREJAGRO results 0.1s
+  s1 GODREJAGRO press_release 250.1s
+  s1 GODREJAGRO press_release 0.1s
+  s1 SUPRIYA results 185.8s
+  s1 SUPRIYA presentation 218.3s
+  s1 KMEW results 197.4s
+  s1 ANAWIL results 160.3s
+  s1 NUVAMA results 391.4s
+  s1 NUVAMA press_release 386.1s
+  s1 SUDARSCHEM results 339.6s
+  s1 SUDARSCHEM press_release 322.9s
+  s1 SUDARSCHEM press_release 0.2s
+  s1 ROSSTECH presentation 189.2s
+  s1 WSTCSTPAPR results 312.6s
+  s1 DENTALKART results 145.2s
+  s1 DEEPINDS transcript 339.0s
+  s1 BLUSPRING results 256.0s
+  s1 TBI results 232.6s
+  s1 BCONCEPTS presentation 254.5s
+  s1 RAIN results 226.6s
+  s1 KILITCH results 328.0s
+  s1 RAIN results 144.4s
+  s1 VISHNU results 47.6s
+  s1 RBZJEWEL transcript 178.0s
+  s1 BEWLTD results 195.3s
+  s1 ROSSTECH results 52.1s
+  s1 SHALBY transcript 259.0s
+  s1 AMANTA transcript 297.8s
+  s1 RELTD transcript 247.2s
+  s1 SUNLITE transcript 300.2s
+  s1 HIRECT results 281.4s
+  s1 DENTALKART presentation 214.4s
+  s1 INDSWFTLAB transcript 252.6s
+  s1 MATRIMONY press_release 180.0s
+  s1 HIRECT presentation 220.2s
+  s1 AVIENCE results 119.2s
+  s1 THEJO results 279.4s
+  s1 VINYAS results 233.1s
+  s1 ALLCARGO transcript 215.7s
+  s1 NPST results 152.3s
+  s1 TSFINV results 190.5s
+  s1 RAIN results 202.7s
+  s1 IIFL press_release 185.8s
+  s1 TEGA transcript 220.9s
+  s1 LOKESHMACH results 161.4s
+  s1 MANINDS results 280.8s
+  s1 ICELCO press_release 256.3s
+  s1 STOVEKRAFT transcript 294.5s
+  s1 MVELECTRO results 238.6s
+  s1 APEX results 171.7s
+  s1r CARYSIL presentation 283.0s
+  s1rr CARYSIL presentation 107.6s
+  s1r IEX transcript 266.4s
+  s1rr IEX transcript 120.0s
+  s1r BLACKBUCK transcript 117.8s
+  s1rr BLACKBUCK transcript 54.2s
+  s1r IBULLSLTD results 269.8s
+  s1rr IBULLSLTD results 131.9s
+  s1r IBULLSLTD press_release 101.2s
+  s1rr IBULLSLTD press_release 29.6s
+  s1r BCONCEPTS results 238.0s
+  s1rr BCONCEPTS results 147.2s
+  s1r TEGA results 295.8s
+  s1rr TEGA results 106.7s
+  s1r AURIONPRO transcript 293.7s
+  s1rr AURIONPRO transcript 106.7s
+  s1r IVALUE results 259.4s
+  s1rr IVALUE results 124.3s
+  s1r PROTEAN results 160.5s
+  s1rr PROTEAN results 77.7s
+  s1r IVALUE press_release 140.7s
+  s1rr IVALUE press_release 33.1s
+  s1r AJMERA transcript 229.1s
+  s1rr AJMERA transcript 97.3s
+  s1r CPPLUS results 323.1s
+  s1rr CPPLUS results 133.9s
+  s1r BELLACASA results 154.5s
+  s1rr BELLACASA results 76.4s
+  s1r CPPLUS press_release 152.0s
+  s1rr CPPLUS press_release 48.8s
+  s1r MOBIKWIK transcript 189.4s
+  s1rr MOBIKWIK transcript 91.1s
+  s1r VIKRAN results 273.8s
+  s1rr VIKRAN results 101.3s
+  s1r RPTECH results 276.4s
+  s1rr RPTECH results 110.7s
+  s1r RPTECH press_release 256.5s
+  s1rr RPTECH press_release 18.5s
+  s1r RPTECH press_release 0.2s
+  s1rr RPTECH press_release 0.1s
+  s1r RPTECH press_release 0.2s
+  s1rr RPTECH press_release 0.1s
+  s1r KINGFA press_release 111.8s
+  s1rr KINGFA press_release 53.1s
+  s1r DBREALTY results 295.8s
+  s1rr DBREALTY results 110.2s
+  s1r TECHD press_release 90.6s
+  s1rr TECHD press_release 39.8s
+  s1r GODREJAGRO results 254.5s
+  s1rr GODREJAGRO results 139.8s
+  s1r GODREJAGRO results 0.1s
+  s1rr GODREJAGRO results 0.1s
+  s1r GODREJAGRO press_release 287.8s
+  s1rr GODREJAGRO press_release 62.7s
+  s1r GODREJAGRO press_release 0.1s
+  s1rr GODREJAGRO press_release 0.3s
+  s1r SUPRIYA results 159.8s
+  s1rr SUPRIYA results 86.2s
+  s1r SUPRIYA presentation 220.2s
+  s1rr SUPRIYA presentation 89.5s
+  s1r KMEW results 210.5s
+  s1rr KMEW results 105.7s
+  s1r ANAWIL results 177.1s
+  s1rr ANAWIL results 84.7s
+  s1r NUVAMA results 421.2s
+  s1rr NUVAMA results 255.1s
+  s1r NUVAMA press_release 431.3s
+  s1rr NUVAMA press_release 43.2s
+  s1r SUDARSCHEM results 382.4s
+  s1rr SUDARSCHEM results 190.4s
+  s1r SUDARSCHEM press_release 375.5s
+  s1rr SUDARSCHEM press_release 86.5s
+  s1r SUDARSCHEM press_release 0.1s
+  s1rr SUDARSCHEM press_release 0.1s
+  s1r ROSSTECH presentation 223.1s
+  s1rr ROSSTECH presentation 75.1s
+  s1r WSTCSTPAPR results 335.9s
+  s1rr WSTCSTPAPR results 176.2s
+  s1r DENTALKART results 143.3s
+  s1rr DENTALKART results 74.1s
+  s1r DEEPINDS transcript 344.6s
+  s1rr DEEPINDS transcript 173.1s
+  s1r BLUSPRING results 278.5s
+  s1rr BLUSPRING results 168.1s
+  s1r TBI results 263.7s
+  s1rr TBI results 125.3s
+  s1r BCONCEPTS presentation 228.3s
+  s1rr BCONCEPTS presentation 70.8s
+  s1r RAIN results 249.4s
+  s1rr RAIN results 158.8s
+  s1r KILITCH results 376.9s
+  s1rr KILITCH results 188.9s
+  s1r RAIN results 146.3s
+  s1rr RAIN results 55.7s
+  s1r VISHNU results 49.0s
+  s1rr VISHNU results 12.1s
+  s1r RBZJEWEL transcript 202.9s
+  s1rr RBZJEWEL transcript 80.4s
+  s1r BEWLTD results 148.4s
+  s1rr BEWLTD results 66.3s
+  s1r ROSSTECH results 45.6s
+  s1rr ROSSTECH results 11.8s
+  s1r SHALBY transcript 270.1s
+  s1rr SHALBY transcript 111.9s
+  s1r AMANTA transcript 343.7s
+  s1rr AMANTA transcript 104.9s
+  s1r RELTD transcript 349.7s
+  s1rr RELTD transcript 115.2s
+  s1r SUNLITE transcript 257.8s
+  s1rr SUNLITE transcript 100.4s
+  s1r HIRECT results 273.5s
+  s1rr HIRECT results 114.6s
+  s1r DENTALKART presentation 212.6s
+  s1rr DENTALKART presentation 76.6s
+  s1r INDSWFTLAB transcript 242.6s
+  s1rr INDSWFTLAB transcript 77.1s
+  s1r MATRIMONY press_release 177.1s
+  s1rr MATRIMONY press_release 54.8s
+  s1r HIRECT presentation 210.5s
+  s1rr HIRECT presentation 82.1s
+  s1r AVIENCE results 121.0s
+  s1rr AVIENCE results 51.3s
+  s1r THEJO results 285.9s
+  s1rr THEJO results 109.3s
+  s1r VINYAS results 231.9s
+  s1rr VINYAS results 125.0s
+  s1r ALLCARGO transcript 125.6s
+  s1rr ALLCARGO transcript 29.9s
+  s1r NPST results 105.5s
+  s1rr NPST results 40.2s
+  s1r TSFINV results 142.7s
+  s1rr TSFINV results 90.6s
+  s1r RAIN results 124.6s
+  s1rr RAIN results 64.5s
+  s1r IIFL press_release 151.1s
+  s1rr IIFL press_release 106.1s
+  s1r TEGA transcript 181.2s
+  s1rr TEGA transcript 79.7s
+  s1r LOKESHMACH results 141.8s
+  s1rr LOKESHMACH results 188.3s
+  s1r MANINDS results 385.8s
+  s1rr MANINDS results 95.7s
+  s1r ICELCO press_release 195.8s
+  s1rr ICELCO press_release 82.5s
+  s1r STOVEKRAFT transcript 250.7s
+  s1rr STOVEKRAFT transcript 112.6s
+  s1r MVELECTRO results 190.1s
+  s1rr MVELECTRO results 72.7s
+  s1r APEX results 164.5s
+  s1rr APEX results 78.7s
+  think CARYSIL presentation 271.2s
+  think IEX transcript 269.9s
+  think BLACKBUCK transcript 194.4s
+  think IBULLSLTD results 274.5s
+  think IBULLSLTD press_release 190.1s
+  think BCONCEPTS results 279.5s
+  think TEGA results 268.8s
+  think AURIONPRO transcript 268.6s
+  think IVALUE results 280.2s
+  think PROTEAN results 250.8s
+  think IVALUE press_release 206.2s
+  think AJMERA transcript 242.7s
+  think CPPLUS results 255.6s
+  think BELLACASA results 203.8s
+  think CPPLUS press_release 172.4s
+  think MOBIKWIK transcript 220.2s
+  think VIKRAN results 239.7s
+  think RPTECH results 254.4s
+  think RPTECH press_release 255.2s
+  think RPTECH press_release 0.1s
+  think RPTECH press_release 0.1s
+  think KINGFA press_release 196.9s
+  think DBREALTY results 271.8s
+  think TECHD press_release 209.8s
+  think GODREJAGRO results 266.3s
+  think GODREJAGRO results 0.0s
+  think GODREJAGRO press_release 272.7s
+  think GODREJAGRO press_release 0.0s
+  think SUPRIYA results 272.2s
+  think SUPRIYA failed: ReadTimeout: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=600.0)
+  think KMEW results 231.8s
+  think ANAWIL results 204.4s
+  s1r TEGA results 0.1s
+  s1rr TEGA results 0.1s
+  think CARYSIL presentation 0.0s
+  think IEX transcript 0.0s
+  think IBULLSLTD results 0.0s
+  think IBULLSLTD press_release 0.0s
+  think BCONCEPTS results 0.0s
+  think TEGA results 0.1s
+  think AURIONPRO transcript 0.0s
+  think IVALUE results 0.0s
+  think PROTEAN results 0.0s
+  think IVALUE press_release 0.0s
+  think AJMERA transcript 0.0s
+  think CPPLUS results 0.0s
+  think CPPLUS press_release 0.0s
+  think MOBIKWIK transcript 0.0s
+  think VIKRAN results 0.0s
+  think RPTECH results 0.1s
+  think RPTECH press_release 0.1s
+  think RPTECH press_release 0.1s
+  think RPTECH press_release 0.1s
+  think KINGFA press_release 0.0s
+  think DBREALTY results 0.0s
+  think GODREJAGRO results 0.0s
+  think GODREJAGRO results 0.0s
+  think GODREJAGRO press_release 0.0s
+  think GODREJAGRO press_release 0.0s
+  think SUPRIYA results 0.0s
+  think CARYSIL failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  q8 CARYSIL presentation 519.3s
+  q8 IEX transcript 474.3s
+  q8 BLACKBUCK transcript 209.7s
+  q8 IBULLSLTD results 303.9s
+  q8 IBULLSLTD press_release 184.4s
+  q8 BCONCEPTS failed: RuntimeError: empty reply (think=None, num_predict=4000)
+  q8 TEGA results 364.7s
+  q8 AURIONPRO transcript 372.6s
+  q8 IVALUE results 299.9s
+  q8 PROTEAN results 236.6s
+  q8 IVALUE press_release 208.8s
+  q8 AJMERA transcript 523.6s
+  q8 CPPLUS results 413.4s
+  q8 BELLACASA results 227.2s
+  q8 CPPLUS press_release 327.9s
+  q8 MOBIKWIK transcript 420.1s
+  q8 VIKRAN results 413.1s
+  q8 RPTECH results 419.7s
+  q8 RPTECH press_release 351.5s
+  q8 RPTECH press_release 0.2s
+  q8 RPTECH press_release 0.2s
+  q8 KINGFA press_release 200.0s
+  q8 DBREALTY results 344.9s
+  q8 TECHD press_release 147.0s
+  q8 GODREJAGRO failed: RuntimeError: empty reply (think=None, num_predict=4000)
+  q8 GODREJAGRO failed: RuntimeError: empty reply (think=None, num_predict=4000)
+  q8 GODREJAGRO failed: RuntimeError: empty reply (think=None, num_predict=4000)
+  q8 GODREJAGRO failed: RuntimeError: empty reply (think=None, num_predict=4000)
+  q8 SUPRIYA results 344.2s
+  q8 SUPRIYA presentation 527.3s
+  q8 KMEW results 401.2s
+  q8 ANAWIL results 385.5s
+  q8 NUVAMA failed: RuntimeError: empty reply (think=None, num_predict=4000)
+  q8 NUVAMA failed: RuntimeError: empty reply (think=None, num_predict=4000)
+  q8 SUDARSCHEM failed: RuntimeError: empty reply (think=None, num_predict=4000)
+  q8 SUDARSCHEM failed: RuntimeError: empty reply (think=None, num_predict=4000)
+  q8 SUDARSCHEM failed: RuntimeError: empty reply (think=None, num_predict=4000)
+  q8 ROSSTECH presentation 479.7s
+  q8 WSTCSTPAPR failed: RuntimeError: empty reply (think=None, num_predict=4000)
+  q8 DENTALKART results 261.4s
+  q8 DEEPINDS failed: RuntimeError: empty reply (think=None, num_predict=4000)
+  q8 BLUSPRING failed: RuntimeError: empty reply (think=None, num_predict=4000)
+  q8 TBI results 315.4s
+  q8 BCONCEPTS presentation 500.3s
+  q8 RAIN failed: RuntimeError: empty reply (think=None, num_predict=4000)
+  q8 KILITCH failed: RuntimeError: empty reply (think=None, num_predict=4000)
+  q8 RAIN results 301.3s
+  q8 VISHNU results 87.6s
+  q8 RBZJEWEL transcript 369.5s
+  q8 BEWLTD results 228.0s
+  q8 ROSSTECH results 91.9s
+  q8 SHALBY transcript 494.5s
+  q8 AMANTA transcript 497.7s
+  q8 RELTD transcript 567.7s
+  q8 SUNLITE transcript 542.9s
+  q8 HIRECT results 358.0s
+  q8 DENTALKART presentation 568.3s
+  q8 INDSWFTLAB transcript 391.7s
+  q8 MATRIMONY press_release 249.4s
+  q8 HIRECT presentation 500.7s
+  q8 AVIENCE results 190.0s
+  q8 THEJO results 308.6s
+  q8 VINYAS failed: RuntimeError: empty reply (think=None, num_predict=4000)
+  q8 ALLCARGO transcript 404.4s
+  q8 NPST results 244.1s
+  q8 TSFINV results 329.4s
+  q8 RAIN results 322.1s
+  q8 IIFL press_release 245.0s
+  q8 TEGA transcript 432.9s
+  q8 LOKESHMACH results 269.0s
+  q8 MANINDS results 326.5s
+  q8 ICELCO press_release 308.0s
+  q8 STOVEKRAFT failed: RuntimeError: empty reply (think=None, num_predict=4000)
+  q8 MVELECTRO results 283.7s
+  q8 APEX results 268.8s
+  think CARYSIL presentation 507.5s
+  think IEX failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think IBULLSLTD results 406.8s
+  think IBULLSLTD press_release 306.8s
+  think BCONCEPTS failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think TEGA failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think AURIONPRO transcript 351.8s
+  think IVALUE failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think PROTEAN results 343.8s
+  think IVALUE press_release 260.1s
+  think AJMERA transcript 306.3s
+  think CPPLUS failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think CPPLUS press_release 358.9s
+  think MOBIKWIK transcript 276.9s
+  think VIKRAN failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think RPTECH failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think RPTECH press_release 502.8s
+  think RPTECH press_release 0.1s
+  think RPTECH press_release 0.1s
+  think KINGFA press_release 432.4s
+  think DBREALTY results 507.6s
+  think GODREJAGRO failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think GODREJAGRO failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think GODREJAGRO failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think GODREJAGRO failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think SUPRIYA failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think SUPRIYA presentation 381.7s
+  think KMEW failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think ANAWIL results 276.9s
+  think NUVAMA failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think NUVAMA failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think SUDARSCHEM results 422.8s
+  think SUDARSCHEM press_release 488.9s
+  think SUDARSCHEM press_release 0.1s
+  think ROSSTECH failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think WSTCSTPAPR results 534.6s
+  think DENTALKART failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think DEEPINDS failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think BLUSPRING failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think TBI results 324.7s
+  think BCONCEPTS presentation 376.2s
+  think RAIN failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think KILITCH results 457.5s
+  think RAIN failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think VISHNU results 58.2s
+  think RBZJEWEL transcript 279.9s
+  think BEWLTD results 311.3s
+  think ROSSTECH results 67.4s
+  think SHALBY transcript 308.7s
+  think AMANTA failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think RELTD failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think SUNLITE failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think HIRECT failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think DENTALKART failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think INDSWFTLAB transcript 431.1s
+  think MATRIMONY press_release 188.5s
+  think HIRECT presentation 318.3s
+  think AVIENCE failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think THEJO results 441.6s
+  think VINYAS failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think ALLCARGO transcript 300.3s
+  think NPST results 264.1s
+  think TSFINV failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think RAIN failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think IIFL press_release 263.3s
+  think TEGA failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think LOKESHMACH results 520.3s
+  think MANINDS failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think ICELCO press_release 317.3s
+  think STOVEKRAFT failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think MVELECTRO failed: RuntimeError: empty reply (think=medium, num_predict=10000)
+  think APEX results 449.2s
+{
+ "arms": {
+  "q8": {
+   "model": "qwen3.8:27b-q8_0",
+   "read": 58,
+   "failed": 17,
+   "already": 0
+  },
+  "think": {
+   "model": "qwen3.8:27b",
+   "read": 38,
+   "failed": 34,
+   "already": 3
+  }
+ }
+}
+[LLM][CONFIG] client=client_gpt52_azure model=gpt-5.2-chat endpoint=https://arun-mlow8j4t-eastus2.openai.azure.com/ api_version=2025-03-01-preview max_completion_tokens=4096 temperature=default(1)
+  graded CARYSIL presentation
+  graded IEX transcript
+  graded BLACKBUCK transcript
+  graded IBULLSLTD results
+  graded IBULLSLTD press_release
+  graded IBULLSLTD results
+  graded ZTECH press_release
+  graded BCONCEPTS results
+  graded GHCLTEXTIL results
+  graded DANISH presentation
+  graded GHCLTEXTIL results
+  graded GHCLTEXTIL presentation
+  graded SAFARI results
+  graded TEGA results
+  graded APOLLOPIPE results
+  graded APOLLOPIPE presentation
+  graded AKUMS transcript
+  graded MARINE press_release
+  graded AURIONPRO transcript
+  graded TRACXN transcript
+  graded TEGA presentation
+  graded KINGFA results
+  graded IVALUE results
+  graded IVALUE presentation
+  graded PROTEAN results
+  graded IVALUE press_release
+  graded AJMERA transcript
+  graded PROTEAN presentation
+  graded PROTEAN press_release
+  graded IVALUE press_release
+  graded HCC presentation
+  graded CPPLUS results
+  graded CPPLUS presentation
+  graded BELLACASA results
+  graded CPPLUS press_release
+  graded IRMENERGY transcript
+  graded ARMANFIN presentation
+  graded MOBIKWIK transcript
+  graded VIKRAN results
+  graded VIKRAN press_release
+  graded VIKRAN presentation
+  graded RPTECH results
+  graded GHCLTEXTIL press_release
+  graded RPTECH press_release
+  graded RPTECH press_release
+  graded RPTECH press_release
+  graded BELLACASA results
+  graded KINGFA press_release
+  graded RPTECH press_release
+  graded RPTECH presentation
+  graded DBREALTY results
+  graded ADVAIT transcript
+  graded RELTD press_release
+  graded TECHD press_release
+  graded GODREJAGRO results
+  graded GODREJAGRO results
+  graded GODREJAGRO press_release
+  graded GODREJAGRO press_release
+  graded GODREJAGRO press_release
+  graded GODREJAGRO presentation
+  graded FRACTAL results
+  graded MEDIASSIST transcript
+  graded SHAILY transcript
+  graded SUPRIYA results
+  graded INFINIUM results
+  graded SUPRIYA presentation
+  graded ROSSTECH results
+  graded KMEW results
+  graded ANAWIL results
+  graded KMEW presentation
+  graded NUVAMA results
+  graded NUVAMA press_release
+  graded SUDARSCHEM results
+  graded SUDARSCHEM press_release
+  graded VMARCIND results
+  graded SUDARSCHEM press_release
+  graded NUVAMA presentation
+  graded ROSSTECH presentation
+  graded WSTCSTPAPR results
+  graded SUDARSCHEM presentation
+  graded HMAAGRO transcript
+  graded TECHD results
+  graded RKFORGE transcript
+  graded SYRMA transcript
+  graded TECHD press_release
+  graded DENTALKART results
+  graded UDS transcript
+  graded DEEPINDS transcript
+  graded ARIS transcript
+  graded ANAWIL press_release
+  graded BLUSPRING results
+  graded BLUSPRING press_release
+  graded SUPRIYA press_release
+  graded BLUSPRING presentation
+  graded TBI results
+  graded BCONCEPTS presentation
+  graded RAIN results
+  graded KILITCH results
+  graded RAIN results
+  graded RAIN results
+  graded MOBIKWIK press_release
+  graded VISHNU results
+  graded VMARCIND presentation
+  graded BLUSPRING results
+  graded RBZJEWEL transcript
+  graded SARDAEN transcript
+  graded BEWLTD results
+  graded CAPACITE transcript
+  graded ROSSTECH results
+  graded INOXINDIA transcript
+  graded SHALBY transcript
+  graded QPOWER transcript
+  graded ANAWIL presentation
+  graded TECHD press_release
+  graded AFFORDABLE press_release
+  graded AMANTA transcript
+  graded CARYSIL transcript
+  graded WHIRLPOOL results
+  graded XPROINDIA transcript
+  graded WHIRLPOOL press_release
+  graded RELTD transcript
+  graded VISHNU press_release
+  graded SUNLITE transcript
+  graded HIRECT results
+  graded MATRIMONY results
+  graded DENTALKART presentation
+  graded INDSWFTLAB transcript
+  graded MATRIMONY press_release
+  graded MATRIMONY press_release
+  graded QUADFUTURE results
+  graded WEBELSOLAR transcript
+  graded IFBIND transcript
+  graded HIRECT presentation
+  graded HIRECT press_release
+  graded BLS transcript
+  graded AVIENCE results
+  graded MATRIMONY presentation
+  graded APOLLOPIPE transcript
+  graded VISHNU transcript
+  graded HARIOMPIPE transcript
+  graded PROTEAN press_release
+  graded THEJO results
+  graded THEJO press_release
+  graded PROTEAN transcript
+  graded GHCLTEXTIL transcript
+  graded UTKARSHBNK transcript
+  graded AEQUS results
+  graded VINYAS results
+  graded ALLCARGO transcript
+  graded MPSLTD results
+  graded DENTALKART transcript
+  graded NPST results
+  graded NAMOEWASTE results
+  graded SHALPAINTS press_release
+  graded TSFINV results
+  graded ICELCO results
+  graded NPST presentation
+  graded RAIN results
+  graded PARAGMILK transcript
+  graded ICELCO press_release
+  graded IIFL press_release
+  graded IIFL press_release
+  graded ROSSTECH transcript
+  graded MBEL transcript
+  graded TEGA transcript
+  graded GODREJAGRO transcript
+  graded VINYAS presentation
+  graded NAMOEWASTE press_release
+  graded LOKESHMACH results
+  graded MANINDS results
+  graded GEOJITFSL press_release
+  graded MANINDS results
+  graded ICELCO press_release
+  graded STOVEKRAFT transcript
+  graded JAINREC transcript
+  graded MVELECTRO results
+  graded ARDEE results
+  graded ARDEE presentation
+  graded APEX results
+{
+ "graded": 179,
+ "failed": 0,
+ "total": 179
+}
+/Users/pradeep.bansal1/Documents/learning/equity-assistant/data/tracker/evals/backtest/config-report.md
