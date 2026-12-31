@@ -136,6 +136,17 @@ def breakouts_card():
         conn.close()
 
 
+@router.get("/quality/{sid}")
+def quality_stock(sid: str):
+    """Business quality: our grade (quality.py) and FF Master Tracker's view (ff_master.py) when FF tracks the stock."""
+    from . import ff_master, quality
+    conn = _db()
+    try:
+        return {"ours": quality.get(conn, sid), "ff": ff_master.get(conn, sid), "rule": quality.rule_info()}
+    finally:
+        conn.close()
+
+
 @router.get("/stocks")
 def stocks(scope: str = Query("all")):
     conn = _db()

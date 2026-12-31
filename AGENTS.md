@@ -103,3 +103,30 @@
   `data/ff-notes/knowledge/**` and `data/video-notes/*/knowledge/**`), house evidence (`tracker/agent/house_evidence.md` —
   update it when a back-test changes a finding), signal tags scored against the price + post-mortems every 10 sessions
   (`tracker/agent/learn.py`), useful / noise on every event (`event_ratings`).
+
+## FF Master Tracker (company page → "FF tracker" tab, since 31 Dec 2026)
+- `tracker/ff_master.py` pulls FF's members' Master Tracker (mastertracker.financiallyfree.in `/api/stocks/tracked` +
+  `/api/valuation/fy-targets`) once a week in the tick (`jobs.ff_master_job`), only when the member cookie file
+  `data/tracker/ff/cookies.txt` exists (Netscape export for financiallyfree.in only; re-export when the event
+  "FF Master Tracker: login needed" shows). Raw JSON snapshots also land in `data/tracker/ff/` — member data, git-ignored.
+- Tables `ff_mt_stocks` / `ff_mt_quarters` / `ff_mt_targets` / `ff_mt_quality_log`. Labels are FF's own (quality
+  good/moderate/poor = FF's AI grade from ROCE, growth, stability, debt, cash flow; quarter green/white/red = beat/neutral/missed
+  guidance; white also covers "no guidance to judge"). The tracker computes the CAGR to each target (to 31 Mar of its FY, matches FF's column within ~0.1 pt) and the
+  V-score (base CAGR in 5-pt bands). FF prices are never alert levels.
+- `python -m tracker ff-master [--fetch | --file DIR]`; tests `python -m unittest tests.test_ff_master`; API `/api/t/ff/<sid>`.
+
+## Business quality — our own grade (company page → "Quality" tab, since 31 Dec 2026)
+- `tracker/quality.py`: Screener company page (consolidated, else standalone; cached 30 days in
+  `data/tracker/quality/screener/`) → annual series → the figures FF's reasons quote (ROCE 5y median, revenue 3y/5y CAGR,
+  PAT 5y CAGR, cumulative CFO/PAT 5y, D/E, loss years, promoter holding) → gates: Poor on any red flag (negative
+  cumulative CFO or CFO/PAT ≤ 10 %, 2+ loss years in 5, ROCE < 9 %, D/E > 2), Good when ROCE ≥ 18 % and revenue CAGR
+  ≥ 18 % and CFO/PAT ≥ 80 % with no loss year, else Moderate (thresholds fitted; lenders skip the CFO / D/E gates).
+  Table `quality_grades`; the tick grades one followed stock at a time (`jobs.quality_job`, only once
+  `data/tracker/quality/rule.json` exists). Screener throttles anonymous reads (~1 page / 10–25 s).
+- `tracker/quality_validate.py` (`python -m tracker quality --validate`): FF's graded stocks split 75 / 25 per grade by a
+  hash of the symbol; part 1 picks how each figure is worked out on the 75 % and scores it on the 25 %; part 2 fits the
+  rule's thresholds on the 75 % and scores the label on the 25 % → `data/tracker/evals/quality-validation-<date>.md` and
+  `rule.json`. FF admin overrides are left out. Result 31 Dec 2026 (193 AI grades, 144 fit / 49 held out): numbers match
+  FF within tolerance for revenue 5y CAGR 21/28, CFO/PAT 18/19, D/E 13/18, ROCE 12/35 (23/35 within 2.5 pt — FF's ROCE
+  is not Screener's row); label agreement 78 % fit, **69 % held out** (always-Moderate 61 %); no FF-Poor graded Good.
+  Tests `python -m unittest tests.test_quality`.

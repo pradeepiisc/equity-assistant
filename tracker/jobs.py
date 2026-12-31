@@ -631,6 +631,12 @@ def _tick(push: bool, force: bool) -> list[str]:
     res = local_model_job()
     if res:
         ran.append(res)
+    res = ff_master_job()
+    if res:
+        ran.append(res)
+    res = quality_job()
+    if res:
+        ran.append(res)
     transcripts_ready_check()
     alerts_job(push=push)       # cheap: picks up new events and filings the AI read just settled to medium/high
     return ran
@@ -798,6 +804,35 @@ def local_model_job() -> str | None:
                 res_str = f"profiles:{sum(1 for p in res['profiles'] if p.get('written'))}"
         localllm.unload(settings)
         return res_str
+
+
+def ff_master_job() -> str | None:
+    """FF Master Tracker pull (ff_master.py): weekly, only once the member cookie file exists; never holds the tick."""
+    from . import ff_master
+    if not ff_master.COOKIES.exists():
+        return None
+    try:
+        with session() as conn:
+            if not ff_master.due(conn):
+                return None
+            res = ff_master.run(conn)
+    except Exception as exc:
+        return f"ff_master:failed {exc.__class__.__name__}"
+    return f"ff_master:{res.get('stocks', 0)} stocks" if res.get("ok") else f"ff_master:{res.get('error', 'failed')[:60]}"
+
+
+def quality_job() -> str | None:
+    """Our business-quality grade (quality.py): one followed stock a tick, new ones first, then any older than 30 days.
+    Waits for the rule fitted on FF's grades (data/tracker/quality/rule.json, `python -m tracker quality --validate`)."""
+    from . import quality
+    if not (TRACKER_DIR / "quality" / "rule.json").exists():
+        return None
+    try:
+        with session() as conn:
+            res = quality.refresh(conn, limit=1)
+    except Exception as exc:
+        return f"quality:failed {exc.__class__.__name__}"
+    return f"quality:{','.join(res['sids'])}" if res["sids"] else None
 
 
 def profiles_job():

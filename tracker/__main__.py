@@ -22,6 +22,8 @@ Tracker CLI.
   python -m tracker breadth [--grid]         # holdings' market breadth: regime, washouts, 12-month back-test
   python -m tracker breakouts [--backtest]   # Today's breakout card (followed stocks under 0.5%) / its back-test
   python -m tracker portfolio-history [--rebuild]   # your real portfolio day by day, from tradebooks + daily Kite saves
+  python -m tracker ff-master [--fetch | --file DIR]   # FF Master Tracker: quality grades, verdicts, targets (weekly)
+  python -m tracker quality --validate | --grade SID … | --refresh N   # our business-quality grade vs FF's
   python -m tracker status
 """
 from __future__ import annotations
@@ -61,6 +63,15 @@ def main(argv: list[str] | None = None) -> int:
     sph = sub.add_parser("portfolio-history", help="your real portfolio day by day (tradebooks in data/tracker/tradebook/ "
                                                    "+ the daily Kite saves) and the reconciliation")
     sph.add_argument("--rebuild", action="store_true", help="rebuild even if no input changed")
+    sff = sub.add_parser("ff-master", help="FF Master Tracker → the tracker: pull (cookie in data/tracker/ff/cookies.txt) "
+                                           "or load saved JSON, then list what FF holds for followed stocks")
+    sff.add_argument("--fetch", action="store_true", help="pull the feeds now")
+    sff.add_argument("--file", help="load the newest saved master-*.json in this folder instead of pulling")
+    sq = sub.add_parser("quality", help="business quality Good / Moderate / Poor from Screener numbers; "
+                                        "--validate fits the rule on 75%% of FF's grades and tests the rest")
+    sq.add_argument("--validate", action="store_true")
+    sq.add_argument("--grade", nargs="*", metavar="SID")
+    sq.add_argument("--refresh", type=int, metavar="N", help="grade the N most overdue followed stocks")
     sbo = sub.add_parser("breakouts", help="breakouts in followed stocks under 0.5% of the portfolio, and the back-test")
     sbo.add_argument("--backtest", action="store_true")
     sbr = sub.add_parser("breadth", help="holdings' market breadth: regime (Deploy / Hold / Hold cash) and its back-test")
@@ -174,6 +185,37 @@ def main(argv: list[str] | None = None) -> int:
         print(_json.dumps(kv_get(conn, "pf_history"), ensure_ascii=False, indent=1, default=str))
         latest = technicals.latest_trading_day(conn)
         breadth.refresh(conn, latest.isoformat() if latest else None)
+        return 0
+    if args.cmd == "ff-master":
+        from pathlib import Path as _Path
+        from . import ff_master
+        from .db import session
+        with session() as conn:
+            if args.fetch or args.file:
+                print(ff_master.run(conn, ff_master.load_files(_Path(args.file)) if args.file else None))
+            rows = [r for r in ff_master.summary(conn) if r["sid"]]
+        for r in sorted(rows, key=lambda r: (r["quality"] or "z", -(r["base_cagr"] or -999))):
+            v = "" if r["vscore"] is None else f"V{r['vscore']} {r['base_cagr']:+.1f}%"
+            print(f"{r['sid']:<12} {(r['quality'] or '-'):<9} {(r['last_quarter'] or ''):<7} "
+                  f"{(r['last_verdict'] or ''):<7} {v:<14} {r['status'] or ''}")
+        print(f"{len(rows)} followed stocks in FF's Master Tracker")
+        return 0
+    if args.cmd == "quality":
+        import json as _json
+        from . import quality, quality_validate
+        from .db import session
+        with session() as conn:
+            if args.validate:
+                res = quality_validate.run(conn)
+                path = quality_validate.save(res)
+                print(_json.dumps({k: res[k] for k in ("stocks", "train", "test", "with_numbers", "train_acc", "test_acc",
+                                                       "baseline_test_acc", "rule", "chosen")}, indent=1, default=str))
+                print(_json.dumps(res["part1"], indent=1, default=str))
+                print("report:", path)
+            for sid in args.grade or []:
+                print(_json.dumps(quality.grade_stock(conn, sid), ensure_ascii=False, default=str))
+            if args.refresh:
+                print(quality.refresh(conn, args.refresh))
         return 0
     if args.cmd == "breakouts":
         from . import breakouts

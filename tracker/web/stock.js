@@ -7,16 +7,18 @@ import { ScoreTab, Action } from './priorities.js';
 import { CompanyNotes } from './notes.js';
 import { CompanyDetail } from './companies.js';
 import { ObservationTab } from './brief.js';
+import { QualityTab } from './ff.js';
 
 const RANGES = [['3M', 63], ['6M', 126], ['1Y', 250], ['All', 9999]];
 const TABS = [['obs', 'Observations'], ['fin', 'Financials & estimates'], ['timeline', 'Timeline'], ['score', 'Score'], ['orders', 'Orders'], ['outlook', 'Concall & outlook'],
-              ['holding', 'Shareholding & deals'], ['notes', 'Notes'], ['research', 'Reports']];
+              ['holding', 'Shareholding & deals'], ['notes', 'Notes'], ['research', 'Reports'], ['quality', 'Quality']];
 const qlabel = q => { const [y, m] = q.split('-'); return `${['', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][+m]} ${y.slice(2)}`; };
 
 export function StockPage({ sid, version, tab: initialTab }) {
   const { data, error, loading, reload } = useApi(`/stock/${encodeURIComponent(sid)}`, [sid, version]);
   const chart = useApi(`/stock/${encodeURIComponent(sid)}/chart?days=400`, [sid]);
   const score = useApi(`/score/${encodeURIComponent(sid)}`, [sid, version]);
+  const quality = useApi(`/quality/${encodeURIComponent(sid)}`, [sid, version]);   // our grade + FF Master Tracker (quality.py, ff_master.py)
   const [tab, setTab] = useState(initialTab || 'obs');
 
   if (error) return html`<div class="card"><p class="err">Couldn't load ${sid}: ${error.message}</p><a href="#/companies">← Companies</a></div>`;
@@ -97,6 +99,7 @@ export function StockPage({ sid, version, tab: initialTab }) {
       ${tab === 'holding' && html`<${Holding} data=${data} />`}
       ${tab === 'notes' && html`<${NotesTab} mentions=${data.mentions} sid=${s.sid} />`}
       ${tab === 'research' && html`<${Reports} r=${r} />`}
+      ${tab === 'quality' && html`<${QualityTab} q=${quality.data} />`}
     </div>`;
 }
 
