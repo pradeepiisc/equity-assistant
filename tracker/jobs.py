@@ -71,10 +71,11 @@ def _universe(conn, http: Http | None = None) -> dict:
     from . import notes
     notes.index(conn)
     summary = universe.sync_universe(conn, settings["accounts"])
+    from .discovery import not_only_sql
     # back-fill any stock without price history from the cached bhavcopy files
     # (new holdings, watchlist entries or note mentions — however they were added)
     missing = [r["sid"] for r in conn.execute(
-        "SELECT s.sid FROM stocks s WHERE NOT EXISTS (SELECT 1 FROM prices p WHERE p.exch = s.price_exch "
+        f"SELECT s.sid FROM stocks s WHERE {not_only_sql('s')} AND NOT EXISTS (SELECT 1 FROM prices p WHERE p.exch = s.price_exch "
         "AND (p.code = COALESCE(CASE WHEN s.price_exch='NSE' THEN s.nse_symbol ELSE s.bse_code END, '') "
         "OR p.isin = s.isin))")]
     if missing and conn.execute("SELECT 1 FROM trading_days WHERE rows > 0 LIMIT 1").fetchone():
@@ -631,6 +632,27 @@ def _tick(push: bool, force: bool) -> list[str]:
     res = local_model_job()
     if res:
         ran.append(res)
+    res = ff_login_job()
+    if res:
+        ran.append(res)
+    res = ff_master_job()
+    if res:
+        ran.append(res)
+    res = quality_job()
+    if res:
+        ran.append(res)
+    res = quality_recheck_job()
+    if res:
+        ran.append(res)
+    res = ff_concall_job()
+    if res:
+        ran.append(res)
+    res = ff_orders_job()
+    if res:
+        ran.append(res)
+    res = ff_mood_job()
+    if res:
+        ran.append(res)
     transcripts_ready_check()
     alerts_job(push=push)       # cheap: picks up new events and filings the AI read just settled to medium/high
     return ran
@@ -798,6 +820,160 @@ def local_model_job() -> str | None:
                 res_str = f"profiles:{sum(1 for p in res['profiles'] if p.get('written'))}"
         localllm.unload(settings)
         return res_str
+
+
+def ff_login_job() -> str | None:
+    """Keeps the FF member login alive once a day (ff_client.keep_alive): a fresh tool cookie, the 30-day login token
+    pushed on, cookies.txt written back. Only once the cookie file exists."""
+    from . import ff_client
+    if not ff_client.COOKIES.exists():
+        return None
+    try:
+        with session() as conn:
+            res = ff_client.keep_alive(conn)
+    except Exception as exc:
+        return f"ff_login:failed {exc.__class__.__name__}"
+    if res is None:
+        return None
+    return "ff_login:renewed" if res.get("ok") else f"ff_login:{res.get('error', 'failed')[:60]}"
+
+
+def ff_master_job() -> str | None:
+    """FF Master Tracker pull (ff_master.py): weekly, only once the member cookie file exists; never holds the tick."""
+    from . import ff_master
+    if not ff_master.COOKIES.exists():
+        return None
+    try:
+        with session() as conn:
+            if not ff_master.due(conn):
+                return None
+            res = ff_master.run(conn)
+    except Exception as exc:
+        return f"ff_master:failed {exc.__class__.__name__}"
+    return f"ff_master:{res.get('stocks', 0)} stocks" if res.get("ok") else f"ff_master:{res.get('error', 'failed')[:60]}"
+
+
+def quality_job() -> str | None:
+    """Our business-quality grade (quality.py): one followed stock a tick, new ones first, then any older than 30 days.
+    Waits for the rule fitted on FF's grades (data/tracker/quality/rule.json, `python -m tracker quality --validate`)."""
+    from . import quality
+    if not (TRACKER_DIR / "quality" / "rule.json").exists():
+        return None
+    try:
+        with session() as conn:
+            res = quality.refresh(conn, limit=1)
+    except Exception as exc:
+        return f"quality:failed {exc.__class__.__name__}"
+    if res["sids"]:
+        return f"quality:{','.join(res['sids'])}"
+    try:                                     # nothing to grade: keep the Screener pages of FF's other stocks fresh
+        with session() as conn:
+            done = quality.refresh_ff_pages(conn, limit=1)
+    except Exception as exc:
+        return f"quality_pages:failed {exc.__class__.__name__}"
+    return f"quality_pages:{','.join(done)}" if done else None
+
+
+def quality_recheck_job() -> str | None:
+    """Weekly re-check of our quality rule against FF's grades (quality_validate.weekly, ~30 s): report + proposal;
+    the rule in use changes only with `python -m tracker quality --adopt`."""
+    from . import quality_validate
+    if not quality_validate.RULE.exists():
+        return None
+    try:
+        with session() as conn:
+            if not conn.execute("SELECT 1 FROM sqlite_master WHERE name='ff_mt_stocks'").fetchone() \
+                    or not quality_validate.due(conn):
+                return None
+            res = quality_validate.weekly(conn)
+    except Exception as exc:
+        return f"quality_recheck:failed {exc.__class__.__name__}"
+    return f"quality_recheck:{res['live_test_acc']}"
+
+
+def ff_concall_job() -> str | None:
+    """FF's concall matrix as the benchmark for our Concall board (ff_concall.py): weekly, twice a week in results
+    months, only once the member cookie file exists; every pull is re-validated. Between pulls, one queued transcript
+    re-read a tick (capped per pull, back-fill LLM budget)."""
+    from . import ff_concall
+    if not ff_concall.COOKIES.exists():
+        return None
+    try:
+        with session() as conn:
+            if ff_concall.due(conn):
+                res = ff_concall.run(conn)
+                if not res.get("ok"):
+                    return f"ff_concall:{res.get('error', 'failed')[:60]}"
+                return f"ff_concall:{res['cells']} cells, held-out agree {res.get('test_agree_pct')}%"
+            r = ff_concall.reread_one(conn)
+    except Exception as exc:
+        return f"ff_concall:failed {exc.__class__.__name__}"
+    if r and r.get("added") is not None:
+        return f"ff_concall_reread:{r['sid']}+{r['added']}"
+    return None
+
+
+def ff_orders_job() -> str | None:
+    """FF Order Tracking (ff_orders.py) and the discovery universe (discovery.py). Weekly, once the member cookie file
+    exists: the pull, FF's companies into the discovery universe, the re-read queue and the validation report. Every
+    tick (our own pipeline, no cookie needed): discovery companies' order filings (and order-book companies' results
+    and presentations) from the market-wide feed, up to three of FF's source filings re-read (≤ 25 s, back-fill LLM
+    budget), and every 10 minutes one Screener page of an FF company (our own revenue and market cap)."""
+    import time as _time
+    from . import discovery, ff_orders
+    out = []
+    try:
+        with session() as conn:
+            if ff_orders.COOKIES.exists() and ff_orders.due(conn):
+                res = ff_orders.run(conn)
+                out.append(f"ff_orders:{res.get('companies')} cos, {res.get('orders')} orders" if res.get("ok")
+                           else f"ff_orders:{str(res.get('error', 'failed'))[:60]}")
+            settings = load_settings()
+            r = discovery.orders_from_feed(conn, settings, http=_http(), since_days=3, xbrl_limit=5)
+            conn.commit()
+            if r["new_companies"] or r["queued_orders"] or r["xbrl"] or r["queued_books"]:
+                out.append(f"discovery:+{r['new_companies']} cos {r['queued_orders']} order pdfs {r['xbrl']} xbrl "
+                           f"{r['queued_books']} books")
+            t0 = _time.monotonic()
+            rr = ff_orders.reread(conn, settings, limit=3, deadline=lambda: _time.monotonic() - t0 < 25)
+            if rr["done"] or rr["failed"]:
+                out.append(f"ff_reread:{rr['done']} read {rr['held_left']} left")
+            last = (kv_get(conn, "ff_orders_page_at") or {}).get("at")
+            if not last or (now_ist() - datetime.fromisoformat(last)).total_seconds() > 600:
+                kv_set(conn, "ff_orders_page_at", {"at": now_ist().isoformat(timespec="seconds")})
+                conn.commit()
+                ff_orders.refresh_pages(conn, limit=1)
+    except Exception as exc:
+        out.append(f"ff_orders:failed {exc.__class__.__name__}")
+    return " ".join(out) or None
+
+
+def ff_mood_job() -> str | None:
+    """FF Market Mood (ff_mood.py): our own whole-market breadth rebuilt whenever the bhavcopy cache has a new session
+    (no cookie needed; NSE's market-cap file for the day is fetched first), FF's numbers pulled after 19:45 IST while
+    the member cookie exists (login-needed event when FF refuses it), and the weekly validation in the evening."""
+    from . import ff_mood, ff_mood_validate
+    out = []
+    try:
+        with session() as conn:
+            last = ff_mood.panel_last()
+            M = None
+            if ff_mood.rebuild_due(conn, last):
+                M = ff_mood.mats()
+                ff_mood.mcap_sync(_http(), list(M["C"].index))
+                M = ff_mood.mats()
+                r = ff_mood.rebuild(conn, M)
+                out.append(f"mkt_breadth:{r['last']}")
+            if ff_mood.pull_due(conn, last):
+                r = ff_mood.run(conn)
+                out.append(f"ff_mood:{r.get('last_d')}" if r.get("ok") else f"ff_mood:{str(r.get('error'))[:50]}")
+            if ff_mood.validate_due(conn):
+                v = ff_mood_validate.run(conn, M)
+                out.append(f"ff_mood_check:{v.get('score_mae')}" if v.get("score_mae") is not None
+                           else f"ff_mood_check:{str(v.get('error', 'skipped'))[:50]}")
+    except Exception as exc:
+        out.append(f"ff_mood:failed {exc.__class__.__name__}")
+    return " ".join(out) or None
 
 
 def profiles_job():

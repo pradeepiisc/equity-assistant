@@ -120,7 +120,13 @@ def market():
     conn = _db()
     try:
         latest = technicals.latest_trading_day(conn)
-        return breadth.get(conn, latest.isoformat() if latest else None)
+        out = breadth.get(conn, latest.isoformat() if latest else None)
+        try:
+            from . import ff_mood
+            out["market"] = ff_mood.strip(conn)       # whole market: FF's mood next to our rebuild (observations)
+        except Exception:
+            out["market"] = None
+        return out
     finally:
         conn.close()
 
@@ -132,6 +138,34 @@ def breakouts_card():
     try:
         latest = technicals.latest_trading_day(conn)
         return breakouts.get(conn, latest.isoformat() if latest else None)
+    finally:
+        conn.close()
+
+
+@router.get("/quality/{sid}")
+def quality_stock(sid: str):
+    """Business quality: our grade (quality.py) and FF Master Tracker's view (ff_master.py) when FF tracks the stock."""
+    from . import ff_master, quality
+    conn = _db()
+    try:
+        return {"ours": quality.get(conn, sid), "ff": ff_master.get(conn, sid), "rule": quality.rule_info()}
+    finally:
+        conn.close()
+
+
+@router.get("/ff")
+def ff_list():
+    """#/ff page: every stock in FF's Master Tracker (Tracker and Valuation views) with our own quality grade,
+    the rule in use and the weekly re-check history."""
+    from . import ff_master, quality, quality_validate
+    conn = _db()
+    try:
+        out = ff_master.table(conn)
+        out["rule"] = quality.rule_info()
+        out["proposal"] = (json.loads(quality_validate.PROPOSED.read_text())
+                           if quality_validate.PROPOSED.exists() else None)
+        out["history"] = kv_get(conn, quality_validate.HISTORY) or []
+        return out
     finally:
         conn.close()
 

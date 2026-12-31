@@ -4,7 +4,11 @@ import { html, useState, useEffect, useMemo, useRef } from 'https://unpkg.com/ht
 import { useApi, fmt, Empty, sortRows } from './ui.js';
 
 const WINDOWS = [['3M', 3], ['6M', 6], ['1Y', 12]];
-const SCOPES = [['all', 'All tracked'], ['portfolio', 'Portfolio'], ['watchlist', 'Watchlist']];
+const SCOPES = [['all', 'All tracked'], ['portfolio', 'Portfolio'], ['watchlist', 'Watchlist'], ['discovery', 'Discovery'],
+  ['universe', 'All companies']];
+const VERDICT = { agree: 'agrees with FF', 'ours-wrong': 'FF\'s figure is in the filing, ours is not', 'FF-wrong': 'our figure is in the filing FF cites, FF\'s is not',
+  'different-definition': 'both figures are in the filing: another date, segment or measure', unresolved: 'not settled by the filing text yet',
+  unchecked: 'not checked yet', 'not checked': 'FF only, not checked against a filing yet' };
 const KIND = { presentation: 'Investor presentation', transcript: 'Concall transcript', results: 'Results', order_win: 'Order-win filing',
   press_release: 'Press release', capacity: 'Capacity filing', acquisition: 'Acquisition filing', meet: 'Analyst meet' };
 const PAGE = 25;
@@ -103,6 +107,30 @@ function Quote({ p }) {
     </div></div>`;
 }
 
+// FF Order Tracking's reading of one company, quarter by quarter next to ours.
+function FfReading({ ff }) {
+  if (!ff) return null;
+  const sh = ff.shown || {};
+  const rows = ff.series.slice().reverse();
+  return html`<details class="ff-reading" open=${!!sh.differs}>
+    <summary class="small"><b>FF Order Tracking</b> · latest ${fmt.cr(ff.value_cr)} ${ff.as_of ? `as of ${fmt.date(ff.as_of, true)}` : '(undated)'}
+      ${sh.differs ? html`<span class="ff-differs"> ≠ ours ${sh.diff_pct > 0 ? '+' : ''}${sh.diff_pct}% — ${VERDICT[sh.verdict] || sh.verdict}</span>` : sh.source === 'both' ? html`<span class="up"> · agrees with ours</span>` : null}
+      · shown: <b>${sh.source === 'ff' ? 'FF\'s figure' : sh.source === 'both' ? 'ours (agrees)' : 'ours'}</b>
+      · ${WINDOWS.map(([l, m]) => html`${l} <${Growth} v=${ff[`g${m}`]} /> `)} · book ÷ revenue ${ff.book_to_revenue != null ? ff.book_to_revenue.toFixed(2) + '×' : '—'}
+      <span class="muted">(FF's revenue FY${ff.revenue_year || '?'} ${ff.revenue_basis || ''})</span></summary>
+    <div class="tablewrap"><table class="t small">
+      <thead><tr><th>Quarter</th><th class="n">FF</th><th class="n">Ours</th><th class="n">Diff</th><th>Check</th><th>FF's source</th></tr></thead>
+      <tbody>${rows.map(r => html`<tr>
+        <td class="nowrap">${r.quarter} <span class="tiny muted">${fmt.date(r.ff_as_of, true)}${r.kind === 'history' ? ' · carried' : ''}</span></td>
+        <td class="n">${fmt.cr(r.ff_value_cr)}</td><td class="n">${r.ours_value_cr != null ? fmt.cr(r.ours_value_cr) : html`<span class="muted">—</span>`}</td>
+        <td class="n ${r.diff_pct != null && Math.abs(r.diff_pct) > 5 ? 'ff-differs' : 'muted'}">${r.diff_pct != null ? `${r.diff_pct > 0 ? '+' : ''}${r.diff_pct}%` : ''}</td>
+        <td class="small">${r.verdict ? (VERDICT[r.verdict] || r.verdict) : html`<span class="muted">FF only</span>`}</td>
+        <td class="nowrap">${r.source_url ? html`<a href=${r.source_url} target="_blank" rel="noopener">filing ↗</a>` : '—'}</td></tr>`)}</tbody>
+    </table></div>
+    <div class="tiny muted">FF figures are another reading of the filings, not alert levels. "Carried" = an older figure FF's entry repeats from its source.</div>
+  </details>`;
+}
+
 function useEscape(onClose) {
   useEffect(() => {
     const on = e => e.key === 'Escape' && onClose();
@@ -129,7 +157,7 @@ export function ObOverlay({ sid, onClose }) {
         <button class="btn" ref=${close} onClick=${onClose} aria-label="Close">✕</button>
       </div>
       ${!data ? html`<div class="muted" style="padding:20px 0">Loading…</div>` : !data.bars.length
-        ? html`<${Empty}>No verified order-book figure for this stock yet.<//>` : html`
+        ? html`<${Empty}>No verified order-book figure of ours for this stock yet.<//><${FfReading} ff=${data.ff} />` : html`
         <div class="tiles" style="margin:12px 0">
           <div class="card tile"><div class="label">Latest order book</div><div class="value">${fmt.cr(data.latest.value_cr)}</div>
             <div class="sub">as of ${fmt.date(data.latest.as_of, true)}</div></div>
@@ -144,6 +172,7 @@ export function ObOverlay({ sid, onClose }) {
         <div class="card-title">Order book by quarter <span class="muted">₹ Cr · latest figure in each quarter · select a bar for its source</span></div>
         <${ObBars} bars=${data.bars} selected=${sel} onSelect=${setSel} />
         <${Quote} p=${sel != null ? data.bars[sel] : data.latest} />
+        <${FfReading} ff=${data.ff} />
         <details style="margin-top:12px"><summary class="small">Every figure found (${data.all.length})</summary>
           <div class="tablewrap"><table class="t small">
             <thead><tr><th>As of</th><th class="n">Order book</th><th>Scope</th><th>Check</th><th>Source</th><th>Quote</th></tr></thead>
@@ -158,9 +187,27 @@ export function ObOverlay({ sid, onClose }) {
     </div></div>`;
 }
 
+// FF Order Tracking's reading next to ours: its figure, its date, and a mark where the two differ (> 5 %).
+export function FfCell({ r }) {
+  const f = r.ff, sh = r.shown || {};
+  if (!f) return html`<span class="muted" title="FF Order Tracking has no order book for this company">—</span>`;
+  const at = sh.ff_at && sh.source !== 'ff' && sh.ff_at.value_cr !== f.value_cr ? sh.ff_at : null;
+  return html`<span class="num">${fmt.cr(f.value_cr)}</span>
+    ${sh.differs ? html`<span class="ff-differs" title=${`differs ${sh.diff_pct > 0 ? '+' : ''}${sh.diff_pct}% (ours vs FF, same quarter) — ${VERDICT[sh.verdict] || sh.verdict}`}> ≠</span>` : null}
+    <div class="tiny muted">${f.as_of ? fmt.date(f.as_of, true) : 'undated'}${at ? ` · FF for our quarter ${fmt.cr(at.value_cr)}` : ''}</div>`;
+}
+
+function SourceTag({ r }) {
+  const sh = r.shown || {};
+  if (r.ff_only) return html`<span class="ff-tag" title="FF's figure; no filing of ours read for it yet">FF only, not checked</span>`;
+  if (sh.source === 'ff') return html`<span class="ff-tag" title=${sh.newer === 'ff' ? 'FF has a newer quarter than ours' : `FF's figure: ${VERDICT[sh.verdict] || sh.verdict}`}>FF</span>`;
+  if (sh.source === 'both') return html`<span class="ff-tag ok" title="ours and FF's agree within 5 %">✓ FF</span>`;
+  return null;
+}
+
 // ── Order books ──────────────────────────────────────────────────────────
 const OB_COLS = [['name', 'Company', false], ['g', 'Growth', true], ['order_book_cr', 'Order book', true],
-  ['revenue_cr', 'Revenue (TTM)', true], ['book_to_revenue', 'Book / revenue', true], ['mcap_cr', 'Market cap', true],
+  ['ff_value', 'FF', true], ['revenue_cr', 'Revenue (FY)', true], ['book_to_revenue', 'Book / revenue', true], ['mcap_cr', 'Market cap', true],
   ['as_of', 'As of', false], ['updated', 'Last updated', false], ['hist', 'Order-book history', false]];
 
 export function OrderBooksPage({ params, version }) {
@@ -177,10 +224,10 @@ export function OrderBooksPage({ params, version }) {
   useEffect(() => setPage(0), [win, scope, minBook, minMcap, q, sort]);
 
   const rows = useMemo(() => {
-    let r = (data ? data.rows : []).map(x => ({ ...x, g: x[`g${win}`] }));
+    let r = (data ? data.rows : []).map(x => ({ ...x, g: x[`g${win}`], ff_value: x.ff ? x.ff.value_cr : null }));
     if (minBook) r = r.filter(x => x.order_book_cr >= Number(minBook));
     if (minMcap) r = r.filter(x => x.mcap_cr != null && x.mcap_cr >= Number(minMcap));
-    if (q) { const s = q.toLowerCase(); r = r.filter(x => `${x.sid} ${x.name} ${x.nse || ''} ${x.bse || ''} ${x.sector || ''}`.toLowerCase().includes(s)); }
+    if (q) { const s = q.toLowerCase(); r = r.filter(x => `${x.sid || ''} ${x.name} ${x.nse || ''} ${x.bse || ''} ${x.sector || ''}`.toLowerCase().includes(s)); }
     return sortRows(r, sort.key === 'hist' ? 'points' : sort.key, sort.dir);
   }, [data, win, minBook, minMcap, q, sort]);
   const gainers = rows.filter(r => r.g != null).sort((a, b) => b.g - a.g).slice(0, 8);
@@ -191,7 +238,7 @@ export function OrderBooksPage({ params, version }) {
     ${key === 'g' ? `Growth (${months(win)})` : label}${sort.key === key ? (sort.dir === 'desc' ? ' ↓' : ' ↑') : ''}</th>`;
 
   return html`
-    <div class="page-head"><h1>Order books</h1><span class="muted">tracked stocks · from exchange filings (NSE) and the PDFs already on disk</span></div>
+    <div class="page-head"><h1>Order books</h1><span class="muted">${scope === 'universe' || scope === 'discovery' ? 'every company with an order book, ours or FF\'s' : 'tracked stocks'} · from exchange filings (NSE, BSE), with FF Order Tracking's reading next to ours${data && data.ff_pulled ? ` (FF pulled ${fmt.date(data.ff_pulled, true)})` : ''}</span></div>
     <${AiBanner}>Figures whose quote is not in the PDF are left out.<//>
     <div class="filters">
       <div class="seg" aria-label="growth window">${WINDOWS.map(([l, m]) => html`<button class=${win === m ? 'on' : ''} onClick=${() => setWin(m)}>${l}</button>`)}</div>
@@ -203,7 +250,7 @@ export function OrderBooksPage({ params, version }) {
 
     ${gainers.length ? html`<div class="card" style="margin-bottom:12px">
       <h2>Top gainers <span class="muted">order-book growth, last ${months(win)}</span></h2>
-      <div class="gainers">${gainers.map((r, i) => html`<button class="gcard" onClick=${() => setOpen(r.sid)}>
+      <div class="gainers">${gainers.map((r, i) => html`<button class="gcard" onClick=${() => r.sid && setOpen(r.sid)}>
         <div class="row"><span class="muted small num">#${i + 1}</span><span class="spacer"></span><${Growth} v=${r.g} /></div>
         <div class="gname" title=${r.name}>${r.name}</div><div class="tiny muted">${r.nse || r.bse || r.sid}</div>
         <div class="row" style="align-items:flex-end;margin-top:6px"><${Spark} hist=${r.history} w=${70} h=${24} />
@@ -215,27 +262,28 @@ export function OrderBooksPage({ params, version }) {
         <table class="t">
           <thead><tr>${OB_COLS.map(th)}</tr></thead>
           <tbody>${shown.map(r => html`<tr>
-            <td><a href="#/stock/${encodeURIComponent(r.sid)}" class="sym">${r.name}</a>
-              <span class="cname">${codes(r)}${r.in_portfolio ? ' · held' : ''}</span></td>
+            <td>${r.sid ? html`<a href="#/stock/${encodeURIComponent(r.sid)}" class="sym">${r.name}</a>` : html`<span class="sym">${r.name}</span>`}
+              <span class="cname">${codes(r)}${r.in_portfolio ? ' · held' : !r.followed && r.sid ? ' · discovery' : ''}</span></td>
             <td class="n"><${Growth} v=${r.g} /></td>
             <td class="n">${r.orders_only ? html`<span class="muted" title="no order book on record: not disclosed, or its figure was not found in the PDF">not disclosed</span>
               <div class="small"><a href=${`#/orders?view=feed&win=12&q=${encodeURIComponent(r.name)}`}
                 title=${`${r.orders_since_n} dated order${r.orders_since_n > 1 ? 's' : ''} won since ${fmt.date(r.orders_from, true)}, each counted once`}>+${fmt.cr(r.orders_since_cr)} won in 1Y</a></div>`
-              : html`${fmt.cr(r.order_book_cr)}${r.verified < 1 ? html`<span class="muted" title="approximate match in the PDF"> ≈</span>` : ''}
+              : html`${fmt.cr(r.order_book_cr)}${r.verified != null && r.verified < 1 ? html`<span class="muted" title="approximate match in the PDF"> ≈</span>` : ''} <${SourceTag} r=${r} />
               ${r.orders_since_n ? html`<div class="small muted" title=${`last disclosed ${fmt.cr(r.order_book_cr)} + ${r.orders_since_n} order(s) won since ${fmt.date(r.as_of, true)} (before execution)`}>≈ ${fmt.cr(r.book_est_cr)} incl. +${fmt.cr(r.orders_since_cr)} since</div>` : null}`}</td>
-            <td class="n" title=${r.revenue_label}>${fmt.cr(r.revenue_cr)}<div class="tiny muted">${r.revenue_label.split(' · ')[1] || ''}</div></td>
+            <td class="n"><${FfCell} r=${r} /></td>
+            <td class="n" title=${r.revenue_label}>${fmt.cr(r.revenue_cr)}<div class="tiny muted">${(r.revenue_label || '').split(' · ').filter(Boolean).slice(0, 2).join(' · ')}</div></td>
             <td class="n">${r.book_to_revenue != null ? r.book_to_revenue.toFixed(2) + '×' : '—'}</td>
             <td class="n">${fmt.cr(r.mcap_cr)}</td>
             <td class="nowrap">${fmt.date(r.as_of, true)}</td>
             <td class="nowrap muted">${fmt.date(r.updated, true)}</td>
-            <td>${r.orders_only ? html`<span class="muted">—</span>` : html`<div class="row" style="gap:8px"><${Spark} hist=${r.history} onClick=${() => setOpen(r.sid)} />
+            <td>${r.orders_only ? html`<span class="muted">—</span>` : html`<div class="row" style="gap:8px"><${Spark} hist=${r.history} onClick=${() => r.sid && setOpen(r.sid)} />
               <span class="small num">${fmt.cr(r.order_book_cr).replace(' Cr', '')}</span></div>`}</td>
           </tr>`)}</tbody>
         </table>
         ${!rows.length && !loading ? html`<${Empty}>${data && data.rows.length ? 'No company matches these filters.' : 'No order-book figures yet.'}<//>` : null}
       </div>
       <div class="pager row small">
-        <span class="muted">${data ? `${rows.filter(r => !r.orders_only).length} of ${data.tracked} tracked stocks have an order book on record` : ''}${rows.some(r => r.orders_only) ? ` · ${rows.filter(r => r.orders_only).length} more have won orders in the last year without one` : ''}${data && data.pending_docs ? ` · ${fmt.num(data.pending_docs)} documents still to read (within the daily LLM budget)` : ''}</span>
+        <span class="muted">${data ? `${rows.filter(r => !r.orders_only && !r.ff_only).length} of ${data.tracked} companies have an order book of ours on record` : ''}${data && data.ff_only ? ` · ${data.ff_only} FF only, not checked` : ''}${data && data.differs ? ` · ${data.differs} differ from FF by more than 5 %` : ''}${data && data.ff_rereads_left ? ` · ${fmt.num(data.ff_rereads_left)} of FF's source filings still to re-read` : ''}${rows.some(r => r.orders_only) ? ` · ${rows.filter(r => r.orders_only).length} more have won orders in the last year without one` : ''}${data && data.pending_docs ? ` · ${fmt.num(data.pending_docs)} documents still to read (within the daily LLM budget)` : ''}</span>
         <span class="spacer"></span>
         ${pages > 1 ? html`<button class="btn" disabled=${page === 0} onClick=${() => setPage(page - 1)}>‹ Prev</button>
           <span class="num">${page + 1} / ${pages}</span>
@@ -348,14 +396,15 @@ export function StockOrderBook({ sid }) {
   return html`<div class="stack">
     <${AiBanner} />
     <div class="card"><h2>Order book <span class="muted">from filings and presentations · ₹ Cr</span></h2>
-      ${!d ? html`<div class="muted small">Loading…</div>` : !d.bars.length ? html`<${Empty}>No verified order-book figure yet. It appears when a presentation, concall or press release stating one is read.<//>` : html`
+      ${!d ? html`<div class="muted small">Loading…</div>` : !d.bars.length ? html`<${Empty}>No verified order-book figure of ours yet. It appears when a presentation, concall or press release stating one is read.<//><${FfReading} ff=${d.ff} />` : html`
         <div class="row wrap small" style="gap:16px;margin-bottom:6px">
           <span>Latest <b>${fmt.cr(d.latest.value_cr)}</b> as of ${fmt.date(d.latest.as_of, true)}</span>
           ${WINDOWS.map(([l, m]) => html`<span>${l} <${Growth} v=${d.growth[m] ? d.growth[m].pct : null} /></span>`)}
           <span>Book / revenue <b>${d.book_to_revenue != null ? d.book_to_revenue.toFixed(2) + '×' : '—'}</b> <span class="muted">(${d.revenue.label})</span></span>
         </div>
         <${ObBars} bars=${d.bars} selected=${sel} onSelect=${setSel} height=${170} />
-        <${Quote} p=${sel != null ? d.bars[sel] : d.latest} />`}
+        <${Quote} p=${sel != null ? d.bars[sel] : d.latest} />
+        <${FfReading} ff=${d.ff} />`}
     </div>
     <div class="card"><h2>Orders <span class="muted">named contracts found in filings</span></h2>
       ${orders.data && orders.data.rows.length ? html`<${OrderFeed} orders=${orders.data.rows} showCompany=${false} />` : html`<${Empty}>No individual orders found yet.<//>`}

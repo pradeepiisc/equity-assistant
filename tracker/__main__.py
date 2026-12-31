@@ -22,6 +22,11 @@ Tracker CLI.
   python -m tracker breadth [--grid]         # holdings' market breadth: regime, washouts, 12-month back-test
   python -m tracker breakouts [--backtest]   # Today's breakout card (followed stocks under 0.5%) / its back-test
   python -m tracker portfolio-history [--rebuild]   # your real portfolio day by day, from tradebooks + daily Kite saves
+  python -m tracker ff-master [--fetch | --file DIR]   # FF Master Tracker: quality grades, verdicts, targets (weekly)
+  python -m tracker ff-concall [--fetch | --file DIR | --validate | --adopt | --reread N]   # FF concall matrix as our benchmark
+  python -m tracker ff-orders [--fetch | --file DIR | --validate | --reread N [--books] | --feed]   # FF Order Tracking vs ours
+  python -m tracker ff-mood [--fetch | --file DIR | --rebuild | --validate | --adopt]   # FF Market Mood vs our rebuild
+  python -m tracker quality --validate | --weekly | --adopt | --grade SID … | --refresh N   # our grade vs FF's
   python -m tracker status
 """
 from __future__ import annotations
@@ -61,6 +66,39 @@ def main(argv: list[str] | None = None) -> int:
     sph = sub.add_parser("portfolio-history", help="your real portfolio day by day (tradebooks in data/tracker/tradebook/ "
                                                    "+ the daily Kite saves) and the reconciliation")
     sph.add_argument("--rebuild", action="store_true", help="rebuild even if no input changed")
+    sff = sub.add_parser("ff-master", help="FF Master Tracker → the tracker: pull (cookie in data/tracker/ff/cookies.txt) "
+                                           "or load saved JSON, then list what FF holds for followed stocks")
+    sff.add_argument("--fetch", action="store_true", help="pull the feeds now")
+    sff.add_argument("--file", help="load the newest saved master-*.json in this folder instead of pulling")
+    sfc = sub.add_parser("ff-concall", help="FF's concall guidance matrix as the benchmark for our Concall board: pull, "
+                                            "store, validate (75/25 by symbol), propose a tag rule")
+    sfc.add_argument("--fetch", action="store_true", help="pull the matrix now (all nine quarters on the first pull)")
+    sfc.add_argument("--file", help="load the newest saved matrix-off*.json.gz of each offset in this folder")
+    sfc.add_argument("--validate", action="store_true", help="re-validate now: report + rule proposal (not adopted)")
+    sfc.add_argument("--adopt", action="store_true", help="approve the proposed tag rule: the board uses it from now on")
+    sfc.add_argument("--reread", type=int, metavar="N", help="re-read up to N queued transcripts now (LLM, back-fill budget)")
+    sfo = sub.add_parser("ff-orders", help="FF Order Tracking: pull order books and orders, add FF's companies to the discovery "
+                                           "universe, validate ours (75/25 by symbol), re-read FF's source filings ourselves")
+    sfo.add_argument("--fetch", action="store_true", help="pull the feeds now")
+    sfo.add_argument("--file", help="load the newest saved raw feeds (timeline-*, orders-* …) in this folder")
+    sfo.add_argument("--validate", action="store_true", help="validate now and write the report")
+    sfo.add_argument("--reread", type=int, metavar="N", help="read up to N of FF's source filings ourselves (back-fill budget)")
+    sfo.add_argument("--books", action="store_true", help="with --reread: order-book sources only")
+    sfo.add_argument("--feed", action="store_true", help="read discovery companies' filings from the market-wide feed now")
+    sfm = sub.add_parser("ff-mood", help="FF Market Mood: pull FF's whole-market breadth, rebuild it from the NSE panel, "
+                                         "validate ours (first 75%% of days fit, last 25%% held out)")
+    sfm.add_argument("--fetch", action="store_true", help="pull FF's feeds now")
+    sfm.add_argument("--file", help="load the newest saved raw feeds (mood-*, rsi-*, breadth-* …) in this folder")
+    sfm.add_argument("--rebuild", action="store_true", help="rebuild our whole-market breadth now (market-cap files first)")
+    sfm.add_argument("--validate", action="store_true", help="validate now: report + definitions proposal (not adopted)")
+    sfm.add_argument("--adopt", action="store_true", help="make the proposed definitions the ones in use, then rebuild")
+    sq = sub.add_parser("quality", help="business quality Good / Moderate / Poor from Screener numbers; "
+                                        "--validate fits the rule on 75%% of FF's grades and tests the rest")
+    sq.add_argument("--validate", action="store_true", help="refit on FF's grades: report + proposal (not adopted)")
+    sq.add_argument("--weekly", action="store_true", help="the weekly re-check now: change since last week, FF grade changes")
+    sq.add_argument("--adopt", action="store_true", help="make the latest proposal the rule in use; re-grade all")
+    sq.add_argument("--grade", nargs="*", metavar="SID")
+    sq.add_argument("--refresh", type=int, metavar="N", help="grade the N most overdue followed stocks")
     sbo = sub.add_parser("breakouts", help="breakouts in followed stocks under 0.5% of the portfolio, and the back-test")
     sbo.add_argument("--backtest", action="store_true")
     sbr = sub.add_parser("breadth", help="holdings' market breadth: regime (Deploy / Hold / Hold cash) and its back-test")
@@ -174,6 +212,121 @@ def main(argv: list[str] | None = None) -> int:
         print(_json.dumps(kv_get(conn, "pf_history"), ensure_ascii=False, indent=1, default=str))
         latest = technicals.latest_trading_day(conn)
         breadth.refresh(conn, latest.isoformat() if latest else None)
+        return 0
+    if args.cmd == "ff-master":
+        from pathlib import Path as _Path
+        from . import ff_master
+        from .db import session
+        with session() as conn:
+            if args.fetch or args.file:
+                print(ff_master.run(conn, ff_master.load_files(_Path(args.file)) if args.file else None))
+            rows = [r for r in ff_master.summary(conn) if r["sid"]]
+        for r in sorted(rows, key=lambda r: (r["quality"] or "z", -(r["base_cagr"] or -999))):
+            v = "" if r["vscore"] is None else f"V{r['vscore']} {r['base_cagr']:+.1f}%"
+            print(f"{r['sid']:<12} {(r['quality'] or '-'):<9} {(r['last_quarter'] or ''):<7} "
+                  f"{(r['last_verdict'] or ''):<7} {v:<14} {r['status'] or ''}")
+        print(f"{len(rows)} followed stocks in FF's Master Tracker")
+        return 0
+    if args.cmd == "ff-concall":
+        import json as _json
+        from pathlib import Path as _Path
+        from . import ff_concall
+        from .db import session
+        with session() as conn:
+            if args.fetch or args.file:
+                res = ff_concall.run(conn, ff_concall.load_files(_Path(args.file)) if args.file else None)
+                print(_json.dumps(res, indent=1, default=str))
+            elif args.validate:
+                res = ff_concall.run_validation(conn)
+                if res.get("ok"):
+                    print("report:", ff_concall.save(conn, res))
+                    print(_json.dumps(ff_concall._summary(res), indent=1, default=str))
+                else:
+                    print(res)
+            if args.adopt:
+                print(_json.dumps(ff_concall.adopt(), indent=1))
+            for _ in range(args.reread or 0):
+                r = ff_concall.reread_one(conn)
+                print(r)
+                if not r or r.get("deferred"):
+                    break
+            if not (args.fetch or args.file or args.validate or args.adopt or args.reread):
+                print(_json.dumps({"fetch": ff_concall.kv_get(conn, ff_concall.FETCH_KV),
+                                   "last_report": (ff_concall.kv_get(conn, ff_concall.HISTORY_KV) or [None])[-1],
+                                   "rereads": ff_concall.reread_status(conn)}, indent=1, default=str))
+        return 0
+    if args.cmd == "ff-orders":
+        import json as _json
+        from pathlib import Path as _Path
+        from . import discovery, ff_orders, ff_orders_validate
+        from .config import load_settings as _ls
+        from .db import kv_get as _kv, session
+        with session() as conn:
+            if args.fetch or args.file:
+                res = ff_orders.run(conn, ff_orders.load_dir(_Path(args.file)) if args.file else None)
+                res["unresolved"] = res.get("unresolved", [])[:20]
+                print(_json.dumps(res, indent=1, default=str))
+            elif args.validate:
+                res = ff_orders_validate.run(conn)
+                print("report:", res.get("path"))
+                print(_json.dumps(ff_orders_validate._summary(res), indent=1, default=str))
+            if args.reread:
+                print(ff_orders.reread(conn, _ls(), limit=args.reread, kinds=ff_orders.BOOK_KINDS if args.books else None))
+            if args.feed:
+                from .config import USER_AGENT as _UA
+                from .util import Http as _Http
+                print(discovery.orders_from_feed(conn, _ls(), http=_Http(_UA, min_interval=1.0), since_days=30))
+            if not (args.fetch or args.file or args.validate or args.reread or args.feed):
+                print(_json.dumps({"fetch": _kv(conn, "ff_orders_fetch"),
+                                   "last_report": (_kv(conn, "ff_orders_validation_history") or [None])[-1]},
+                                  indent=1, default=str))
+        return 0
+    if args.cmd == "ff-mood":
+        import json as _json
+        from pathlib import Path as _Path
+        from . import ff_mood, ff_mood_validate
+        from .db import kv_get as _kv, session
+        with session() as conn:
+            if args.fetch or args.file:
+                res = ff_mood.run(conn, ff_mood.load_dir(_Path(args.file)) if args.file else None)
+                print(_json.dumps(res, indent=1, default=str))
+            if args.adopt:
+                print(_json.dumps(ff_mood.adopt(), indent=1, default=str))
+            if args.rebuild or args.adopt:
+                from .config import USER_AGENT as _UA
+                from .util import Http as _Http
+                M = ff_mood.mats()
+                ff_mood.mcap_sync(_Http(_UA, min_interval=1.0), list(M["C"].index), log=print)
+                print(ff_mood.rebuild(conn, ff_mood.mats()))
+            if args.validate:
+                res = ff_mood_validate.run(conn)
+                print("report:", res.get("report") or res.get("error"))
+                print(_json.dumps(ff_mood_validate.summary(res) if res.get("date") else res, indent=1, default=str))
+            if not (args.fetch or args.file or args.rebuild or args.validate or args.adopt):
+                print(_json.dumps({"fetch": _kv(conn, "ff_mood_fetch"), "strip": ff_mood.strip(conn),
+                                   "last_report": (_kv(conn, "ff_mood_validation_history") or [None])[-1]},
+                                  indent=1, default=str))
+        return 0
+    if args.cmd == "quality":
+        import json as _json
+        from . import quality, quality_validate
+        from .db import session
+        with session() as conn:
+            if args.validate:
+                res = quality_validate.run(conn)
+                path = quality_validate.save(res)
+                print(_json.dumps({k: res[k] for k in ("stocks", "train", "test", "with_numbers", "train_acc", "test_acc",
+                                                       "baseline_test_acc", "rule", "chosen")}, indent=1, default=str))
+                print(_json.dumps(res["part1"], indent=1, default=str))
+                print("report:", path, "| proposal:", quality_validate.PROPOSED, "(adopt with --adopt)")
+            if args.weekly:
+                print(_json.dumps(quality_validate.weekly(conn), indent=1, default=str))
+            if args.adopt:
+                print(_json.dumps(quality_validate.adopt(conn), indent=1, default=str))
+            for sid in args.grade or []:
+                print(_json.dumps(quality.grade_stock(conn, sid), ensure_ascii=False, default=str))
+            if args.refresh:
+                print(quality.refresh(conn, args.refresh))
         return 0
     if args.cmd == "breakouts":
         from . import breakouts

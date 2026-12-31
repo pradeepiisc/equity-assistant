@@ -136,7 +136,8 @@ def fetch_day(http: Http, exch: str, d: date) -> tuple[str, list[dict]]:
 def tracked_keys(conn: sqlite3.Connection) -> dict[str, dict[str, str]]:
     """{'NSE': {code_or_isin: sid}, 'BSE': {...}} for stocks priced on each exchange."""
     keys: dict[str, dict[str, str]] = {"NSE": {}, "BSE": {}}
-    for s in conn.execute("SELECT sid, isin, nse_symbol, bse_code, price_exch FROM stocks"):
+    from .discovery import not_only_sql
+    for s in conn.execute(f"SELECT sid, isin, nse_symbol, bse_code, price_exch FROM stocks WHERE {not_only_sql()}"):
         exch = s["price_exch"]
         if exch not in keys:
             continue

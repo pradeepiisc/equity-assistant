@@ -20,13 +20,95 @@ from .util import now_ist
 router = APIRouter()
 
 SCOPES = {"portfolio": "s.in_portfolio=1", "watchlist": "s.in_watchlist=1", "notes": "s.in_notes=1",
-          "all": "(s.in_portfolio=1 OR s.in_watchlist=1 OR s.in_notes=1)"}
+          "all": "(s.in_portfolio=1 OR s.in_watchlist=1 OR s.in_notes=1)",
+          # discovery.py: companies followed only for discovery (FF's companies, new order-filers)
+          "discovery": "(COALESCE(s.in_discovery,0)=1 AND COALESCE(s.in_portfolio,0)=0 AND COALESCE(s.in_watchlist,0)=0 "
+                       "AND COALESCE(s.in_notes,0)=0)",
+          "universe": "(s.in_portfolio=1 OR s.in_watchlist=1 OR s.in_notes=1 OR COALESCE(s.in_discovery,0)=1)"}
 
 
 def _scope(scope: str) -> str:
     if scope not in SCOPES:
-        raise HTTPException(400, "scope must be all|portfolio|watchlist|notes")
+        raise HTTPException(400, "scope must be all|portfolio|watchlist|notes|discovery|universe")
     return SCOPES[scope]
+
+
+# ── FF Order Tracking next to ours: one shown figure (ff_orders.py, ff_orders_validate.py) ──
+
+def _ff_context(conn) -> dict:
+    from . import ff_orders, ff_orders_validate
+    from .db import kv_get
+    ff_orders_validate.ensure(conn)
+    view = ff_orders.view(conn)
+    checks = {}
+    for r in conn.execute("SELECT * FROM ff_ot_checks"):
+        checks[(r["sid"], r["ff_as_of"], round(r["ff_value"], 2))] = dict(r)
+    return {"by_sid": {v["sid"]: v for v in view.values() if v["sid"]},
+            "unmapped": [v for v in view.values() if not v["sid"]],
+            "checks": checks, "flip": bool((kv_get(conn, "ff_orders_flip") or {}).get("flip")),
+            "fund": {r["sid"]: dict(r) for r in conn.execute("SELECT * FROM ob_fundamentals")}}
+
+
+def _ff_part(v: dict | None) -> dict | None:
+    if not v or not v.get("latest"):
+        return None
+    lt = v["latest"]
+    return {"value_cr": lt["value_cr"], "as_of": lt.get("shown_as_of"), "dated_by": lt.get("dated_by"),
+            "verified": bool(v.get("verified")), "g3": v["g3"], "g6": v["g6"], "g12": v["g12"],
+            "book_to_revenue": v["book_to_revenue"], "revenue_cr": v["revenue_cr"], "revenue_year": v["revenue_year"],
+            "revenue_basis": v["revenue_basis"], "mcap_cr": v["mcap_cr"], "source_url": lt.get("source_url"),
+            "quote": lt.get("quote"), "updated": (v.get("updated") or "")[:10] or None,
+            "history": [{"q": p["quarter"], "v": p["value_cr"], "as_of": p["as_of"]} for p in v["series"]]}
+
+
+def decide(sid: str, ours: dict | None, v: dict | None, ctx: dict) -> dict:
+    """The figure the dashboard shows. Same quarter: ours when within the tolerance (we hold the quote) or when
+    triage finds FF wrong (or our pipeline has reached parity and triage does not find ours wrong), else FF's.
+    Different quarters: the newer one. Returns {value_cr, as_of, source: ours|both|ff, differs, diff_pct, verdict,
+    ff_at}."""
+    from . import ff_orders, ff_orders_validate as fv
+    ffp = _ff_part(v)
+    if not ffp:
+        return {"value_cr": ours["value_cr"] if ours else None, "as_of": ours["as_of"] if ours else None,
+                "source": "ours" if ours else None, "differs": False, "diff_pct": None, "verdict": None}
+    if not ours:
+        return {"value_cr": ffp["value_cr"], "as_of": ffp["as_of"], "source": "ff", "differs": False, "diff_pct": None,
+                "verdict": "not checked"}
+    oq = ff_orders.quarter_end(date.fromisoformat(ours["as_of"]))
+    at = next((p for p in reversed(v["series"]) if p["q_end"] == oq.isoformat()), None)   # FF's figure for our quarter
+    out = {"value_cr": ours["value_cr"], "as_of": ours["as_of"], "source": "ours", "differs": False, "diff_pct": None,
+           "verdict": None, "ff_at": at and {"value_cr": at["value_cr"], "as_of": at["as_of"]}}
+    if at:
+        d = fv.pct(ours["value_cr"], at["value_cr"])
+        out["diff_pct"] = round(d, 1)
+        chk = ctx["checks"].get((sid, at["as_of"], round(at["value_cr"], 2)))
+        if abs(d) <= fv.TOL:
+            out["source"], out["verdict"] = "both", "agree"
+        else:
+            out["differs"] = True
+            out["verdict"] = chk["verdict"] if chk else "unchecked"
+            if not (out["verdict"] == "FF-wrong" or (ctx["flip"] and out["verdict"] != "ours-wrong")):
+                out.update(value_cr=at["value_cr"], as_of=at["as_of"], source="ff")
+    ff_q = ffp["as_of"] and ff_orders.quarter_end(date.fromisoformat(ffp["as_of"]))
+    if ff_q and ff_q > oq:                       # FF has a newer quarter than ours: show it, say ours is older
+        out.update(value_cr=ffp["value_cr"], as_of=ffp["as_of"], source="ff", newer="ff")
+    return out
+
+
+def _revenue_fy(conn, s, ctx: dict, ffp: dict | None, followed: bool) -> dict:
+    """FF's revenue column, our own way: the latest full FY from the Screener page (consolidated, else standalone),
+    else FF's figure (named), else our trailing 12 months."""
+    f = ctx["fund"].get(s["sid"])
+    if f and f["revenue_cr"]:
+        return {"value": f["revenue_cr"], "label": f"FY{f['revenue_year']} · {f['revenue_basis'] or ''} · Screener",
+                "source": "ours"}
+    if ffp and ffp["revenue_cr"]:
+        return {"value": ffp["revenue_cr"], "label": f"FY{ffp['revenue_year']} · {ffp['revenue_basis'] or ''} · FF",
+                "source": "ff"}
+    if followed:
+        rev = metrics.revenue(conn, s)
+        return {"value": rev["value"], "label": rev["label"], "source": "ours"}
+    return {"value": None, "label": "—", "source": None}
 
 
 def _link(p: dict) -> str | None:
@@ -110,50 +192,102 @@ def _orders_only_row(conn, s, since: str, won: dict) -> dict:
 
 @router.get("/orderbooks")
 def orderbooks(scope: str = "all"):
+    from . import ff_orders
     conn = connect()
     try:
         stocks = conn.execute(f"SELECT s.*, t.close, t.d AS price_d FROM stocks s LEFT JOIN technicals t USING(sid) "
                               f"WHERE {_scope(scope)}").fetchall()
         series = metrics.ob_points(conn, [s["sid"] for s in stocks])
+        ctx = _ff_context(conn)
         year_ago = (now_ist().date() - timedelta(days=ORDERS_ONLY_DAYS)).isoformat()
         with_orders = {r[0] for r in conn.execute("SELECT DISTINCT sid FROM orders WHERE dated=1 AND value_cr > 0 "
                                                   "AND announced_on > ?", (year_ago,))}
         rows = []
         for s in stocks:
+            followed = bool(s["in_portfolio"] or s["in_watchlist"] or s["in_notes"])
             pts = series.get(s["sid"])
+            v = ctx["by_sid"].get(s["sid"])
+            ffp = _ff_part(v)
             if not pts:
-                if s["sid"] in with_orders:
-                    won = orders_since(conn, s["sid"], year_ago)
-                    if won["n"]:
-                        rows.append(_orders_only_row(conn, s, year_ago, won))
+                won = orders_since(conn, s["sid"], year_ago) if s["sid"] in with_orders else {"n": 0}
+                if not ffp and not won["n"]:
+                    continue
+                if not ffp:
+                    rows.append({**_orders_only_row(conn, s, year_ago, won), "ff": None, "shown": None})
+                    continue
+                rows.append(_ff_only_row(conn, s, ffp, ctx, won if won["n"] else None, year_ago, followed))
                 continue
             last = pts[-1]
-            rev = metrics.revenue(conn, s)
-            mcap = metrics.market_cap(conn, s, s["close"])
+            rev = _revenue_fy(conn, s, ctx, ffp, followed)
+            mcap = metrics.market_cap(conn, s, s["close"]) if followed else \
+                ((ctx["fund"].get(s["sid"]) or {}).get("mcap_cr") or (ffp or {}).get("mcap_cr"))
             bars = metrics.quarter_bars(pts)
             g = {f"g{m}": metrics.growth(pts, m) for m in (3, 6, 12)}
             since = orders_since(conn, s["sid"], last["as_of"])
             updated = max((p.get("filed_at") or p.get("created_at") or "") for p in pts)[:10] or None
+            shown = decide(s["sid"], last, v, ctx)
+            gg = {k: (x["pct"] if x else None) for k, x in g.items()}
+            if shown["source"] == "ff" and ffp:
+                gg = {f"g{m}": ffp[f"g{m}"] for m in (3, 6, 12)}
+            value = shown["value_cr"]
             rows.append({
                 "sid": s["sid"], "name": s["name"], "nse": s["nse_symbol"], "bse": s["bse_code"], "sector": s["sector"],
-                "in_portfolio": bool(s["in_portfolio"]), "in_watchlist": bool(s["in_watchlist"]),
-                "order_book_cr": last["value_cr"], "as_of": last["as_of"], "verified": last["verified"],
+                "in_portfolio": bool(s["in_portfolio"]), "in_watchlist": bool(s["in_watchlist"]), "followed": followed,
+                "order_book_cr": value, "as_of": shown["as_of"], "verified": last["verified"] if shown["source"] != "ff" else None,
+                "ours": {"value_cr": last["value_cr"], "as_of": last["as_of"], "verified": last["verified"]},
                 "orders_since_cr": since["value_cr"] or None, "orders_since_n": since["n"],
-                "book_est_cr": round(last["value_cr"] + since["value_cr"], 2) if since["n"] else None,
+                "book_est_cr": round(last["value_cr"] + since["value_cr"], 2) if since["n"] and shown["source"] != "ff" else None,
                 "updated": max(updated or "", since["last"] or "") or None,
                 "revenue_cr": rev["value"], "revenue_label": rev["label"],
-                "book_to_revenue": round(last["value_cr"] / rev["value"], 2) if rev["value"] else None,
+                "book_to_revenue": round(value / rev["value"], 2) if rev["value"] and value else None,
                 "mcap_cr": mcap, "points": len(pts),
                 "history": [{"q": b["quarter"], "v": b["value_cr"], "as_of": b["as_of"]} for b in bars],
-                **{k: (v["pct"] if v else None) for k, v in g.items()},
+                **gg, "ff": ffp, "shown": shown,
             })
+        if scope == "universe":                    # FF companies we could not match to a listed company
+            for v in ctx["unmapped"]:
+                ffp = _ff_part(v)
+                if ffp:
+                    rows.append({"sid": None, "name": v["name"], "nse": v["nse"], "bse": v["bse"], "sector": None,
+                                 "in_portfolio": False, "in_watchlist": False, "followed": False, "ff_only": True,
+                                 "order_book_cr": ffp["value_cr"], "as_of": ffp["as_of"], "verified": None,
+                                 "revenue_cr": ffp["revenue_cr"], "revenue_label": f"FY{ffp['revenue_year']} · FF",
+                                 "book_to_revenue": ffp["book_to_revenue"], "mcap_cr": ffp["mcap_cr"], "points": 0,
+                                 "history": ffp["history"], "updated": ffp["updated"],
+                                 "g3": ffp["g3"], "g6": ffp["g6"], "g12": ffp["g12"], "ff": ffp,
+                                 "shown": {"value_cr": ffp["value_cr"], "as_of": ffp["as_of"], "source": "ff",
+                                           "differs": False, "verdict": "not checked"}})
         tracked = conn.execute(f"SELECT COUNT(*) FROM stocks s WHERE {_scope(scope)}").fetchone()[0]
         pending = conn.execute("SELECT COUNT(*) FROM documents WHERE status IN ('queued','prepared')").fetchone()[0]
-        return {"rows": rows, "tracked": tracked, "pending_docs": pending,
+        held = conn.execute("SELECT COUNT(*) FROM documents WHERE status='held' AND backfill=?", (ff_orders.REREAD,)).fetchone()[0]
+        return {"rows": rows, "tracked": tracked, "pending_docs": pending, "ff_rereads_left": held,
                 "orders_only": sum(1 for r in rows if r.get("orders_only")),
+                "ff_only": sum(1 for r in rows if r.get("ff_only")),
+                "differs": sum(1 for r in rows if (r.get("shown") or {}).get("differs")),
+                "ff_pulled": (conn.execute("SELECT MAX(fetched_at) FROM ff_ot_companies").fetchone()[0] or "")[:10] or None,
                 "as_of": now_ist().isoformat(timespec="seconds")}
     finally:
         conn.close()
+
+
+def _ff_only_row(conn, s, ffp: dict, ctx: dict, won: dict | None, since: str, followed: bool) -> dict:
+    """A company with FF's order book and none of ours: FF's figures, marked "FF only, not checked"."""
+    rev = _revenue_fy(conn, s, ctx, ffp, followed)
+    mcap = (metrics.market_cap(conn, s, s["close"]) if followed else None) or \
+        (ctx["fund"].get(s["sid"]) or {}).get("mcap_cr") or ffp["mcap_cr"]
+    return {
+        "sid": s["sid"], "name": s["name"], "nse": s["nse_symbol"], "bse": s["bse_code"], "sector": s["sector"],
+        "in_portfolio": bool(s["in_portfolio"]), "in_watchlist": bool(s["in_watchlist"]), "followed": followed,
+        "ff_only": True, "order_book_cr": ffp["value_cr"], "as_of": ffp["as_of"], "verified": None, "ours": None,
+        "orders_since_cr": won["value_cr"] if won else None, "orders_since_n": won["n"] if won else 0,
+        "orders_from": since if won else None, "book_est_cr": None, "updated": ffp["updated"],
+        "revenue_cr": rev["value"], "revenue_label": rev["label"],
+        "book_to_revenue": round(ffp["value_cr"] / rev["value"], 2) if rev["value"] else ffp["book_to_revenue"],
+        "mcap_cr": mcap, "points": 0, "history": ffp["history"],
+        "g3": ffp["g3"], "g6": ffp["g6"], "g12": ffp["g12"], "ff": ffp,
+        "shown": {"value_cr": ffp["value_cr"], "as_of": ffp["as_of"], "source": "ff", "differs": False,
+                  "verdict": "not checked"},
+    }
 
 
 @router.get("/orderbook/{sid}")
@@ -173,8 +307,9 @@ def orderbook(sid: str):
         for e in everything:
             e["quarter"] = metrics.fy_quarter(date.fromisoformat(e["as_of"]))
         rev = metrics.revenue(conn, s)
+        ff = _ff_stock(conn, sid, pts)
         return {
-            "sid": sid, "name": s["name"], "nse": s["nse_symbol"], "bse": s["bse_code"],
+            "sid": sid, "name": s["name"], "nse": s["nse_symbol"], "bse": s["bse_code"], "ff": ff,
             "bars": [_point(p) for p in metrics.quarter_bars(pts)],
             "points": [_point(p) for p in pts],
             "all": [{**_point(e), "scope": e["scope"], "used": (e["as_of"], e.get("doc_id"), e["method"]) in used}
@@ -186,6 +321,31 @@ def orderbook(sid: str):
         }
     finally:
         conn.close()
+
+
+def _ff_stock(conn, sid: str, pts: list[dict]) -> dict | None:
+    """FF's reading of one company: its latest figure, its series by quarter next to ours (difference and the
+    triage verdict), its growth and book ÷ revenue, and the shown figure."""
+    ctx = _ff_context(conn)
+    v = ctx["by_sid"].get(sid)
+    ffp = _ff_part(v)
+    if not ffp:
+        return None
+    ours_q = {b["quarter"]: b for b in metrics.quarter_bars(pts)}
+    rows = []
+    for p in v["series"]:
+        o = ours_q.get(p["quarter"])
+        d = None
+        verdict = None
+        if o:
+            from . import ff_orders_validate as fv
+            d = round(fv.pct(o["value_cr"], p["value_cr"]), 1)
+            chk = ctx["checks"].get((sid, p["as_of"], round(p["value_cr"], 2)))
+            verdict = "agree" if abs(d) <= fv.TOL else (chk["verdict"] if chk else "unchecked")
+        rows.append({"quarter": p["quarter"], "q_end": p["q_end"], "ff_value_cr": p["value_cr"], "ff_as_of": p["as_of"],
+                     "kind": p["kind"], "source_url": p["source_url"], "quote": p["quote"],
+                     "ours_value_cr": o["value_cr"] if o else None, "diff_pct": d, "verdict": verdict})
+    return {**ffp, "series": rows, "shown": decide(sid, pts[-1] if pts else None, v, ctx)}
 
 
 # ── individual orders ───────────────────────────────────────────────────────

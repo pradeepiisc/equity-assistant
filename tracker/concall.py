@@ -12,6 +12,10 @@ Sources, best first — every figure keeps the sentence it came from:
 A note or report line becomes a figure only when one clause names the metric and its number (parse_line), and only for
 a quarter the filings left empty; every line is also kept as the quarter's headline statement. Read-only; no LLM.
 
+With FF's concall analysis (build(with_ff=...), ff_concall.py; the owner's rule): where FF has a figure for a cell, the
+cell shows FF's figure and FF's own raised / lowered / maintained / new tag; where FF has none, our own reading stays.
+Our reading of a cell FF also has is kept among the cell's other figures and checked against FF (ff_concall.annotate).
+
 The quarter of a figure is the quarter the call discusses (the document's period, else the last quarter ended two
 weeks before it was filed): Q2 FY27 for a call in November 2026. A ₹ Cr revenue / PAT / EBITDA target for a whole year
 is shown as growth over the last reported year ("derived"; a CAGR when the gap is 2–3 years).
@@ -25,7 +29,7 @@ import sqlite3
 from collections import defaultdict
 from datetime import date, timedelta
 
-from .config import COMPANIES_DIR
+from .config import COMPANIES_DIR, TRACKER_DIR
 from .documents import file_link
 from .results import norm_period, plausible, quarter_of
 
@@ -50,6 +54,32 @@ METRICS = {
 }
 DERIVE_FIELD = {"revenue": "sales", "pat": "pat", "ebitda": "ebitda"}     # history()'s annual field for a ₹ Cr target
 SKIP_KINDS = ("credit_rating", "fund_raising", "litigation")
+
+# How a figure's status is worked out against the company's earlier word. These are today's settings; ff_concall.py fits
+# them on FF's concall tags and writes a proposal to data/tracker/concall/ff_rule.json, which the board uses only once
+# approved there ("approved": true, `python -m tracker ff-concall --adopt`).
+#   tol_pct / tol_bps / tol_cr — how far the mid may move and still be "maintained" (₹ Cr: a share of the earlier mid)
+#   cmp      — "mid": compare the mids; "bounds": both ends within the tolerance → maintained, ends moving one way → that way
+#   max_gap  — how many quarters back an earlier figure still counts; older than that the figure is "new"
+#   roll_gap — the last quarter's main figure stands in for the same metric with another target year, this many back
+#   before   — "same_key": same metric, scope and target year (else the rolled main figure); "same_tag": same metric and
+#              scope, any target year; "prev_main": the main figure of the latest earlier quarter, whatever its metric
+#   derive_cr — a ₹ Cr full-year target is shown and compared as growth over the last reported year
+RULE = {"tol_pct": 0.5, "tol_bps": 5, "tol_cr": 0.02, "cmp": "mid", "max_gap": 4, "roll_gap": 2, "before": "same_key",
+        "derive_cr": True}
+RULE_FILE = TRACKER_DIR / "concall" / "ff_rule.json"
+
+
+def active_rule() -> dict:
+    """The approved rule from ff_rule.json, else today's settings."""
+    try:
+        d = json.loads(RULE_FILE.read_text())
+    except (OSError, ValueError):
+        return dict(RULE)
+    if d.get("approved") and isinstance(d.get("rule"), dict):
+        return {**RULE, **{k: v for k, v in d["rule"].items() if k in RULE}}
+    return dict(RULE)
+
 
 SOURCES = {   # kind → (rank, label)
     "transcript": (0, "Concall transcript"), "meet": (1, "Analyst meet"), "presentation": (1, "Investor presentation"),
@@ -443,11 +473,11 @@ def _key(f: dict) -> tuple:
     return (f["bucket"], f["tag"], f["class"], (f["segment"] or "total").lower(), f["t_key"])
 
 
-def finish(f: dict, annual: dict[int, dict]) -> dict:
+def finish(f: dict, annual: dict[int, dict], rule: dict | None = None) -> dict:
     """Display value, the number it sorts and compares by, and a ₹ Cr target's growth over the last reported year."""
     f["derived"] = None
     lo, hi, kind = f["low"], f["high"], f["kind"]
-    if kind == "cr" and not f["segment"] and f["t_kind"] == "FY":
+    if kind == "cr" and not f["segment"] and f["t_kind"] == "FY" and (rule or RULE)["derive_cr"] and f["metric"] in DERIVE_FIELD:
         field = DERIVE_FIELD[f["metric"]]
         bases = [y for y, a in annual.items() if y < f["t_fy"] and (a.get(field) or 0) > 0]
         if bases and f["t_fy"] - max(bases) <= 3:
@@ -472,10 +502,20 @@ def finish(f: dict, annual: dict[int, dict]) -> dict:
     return f
 
 
-def compare(a: dict, b: dict) -> str:
+def compare(a: dict, b: dict, rule: dict | None = None) -> str:
+    r = rule or RULE
     if a["mid"] is None or b["mid"] is None:
         return "maintained" if a["value"] == b["value"] else "changed"
-    tol = 5 if a["class"] == "bps" else 0.5 if a["class"] == "pct" else max(abs(b["mid"]) * 0.02, 0.01)
+    tol = r["tol_bps"] if a["class"] == "bps" else r["tol_pct"] if a["class"] == "pct" else max(abs(b["mid"]) * r["tol_cr"], 0.01)
+    if r["cmp"] == "bounds" and a["class"] == b["class"]:
+        ends = [(x, y) for x, y in ((a.get("lo_v"), b.get("lo_v")), (a.get("hi_v"), b.get("hi_v"))) if x is not None and y is not None]
+        if ends:
+            up = any(x - y > tol for x, y in ends)
+            down = any(x - y < -tol for x, y in ends)
+            if up != down:
+                return "raised" if up else "lowered"
+            if not up:
+                return "maintained"
     d = a["mid"] - b["mid"]
     return "raised" if d > tol else "lowered" if d < -tol else "maintained"
 
@@ -485,7 +525,7 @@ def _pick(fs: list[dict], q: str) -> list[dict]:
     best source, a verified quote; one copy of the same figure (a transcript's and a presentation's). A later filing
     in the quarter that states the same metric, year and scope differently — a corrected transcript, an updated
     presentation — supersedes the earlier figure, which goes to the end marked superseded."""
-    fs = sorted(fs, key=lambda f: (bool(f["segment"]), f["rank"], period_distance(q, f["t_fy"], f["t_kind"]),
+    fs = sorted(fs, key=lambda f: (not f.get("ff_lead"), bool(f["segment"]), f["rank"], period_distance(q, f["t_fy"], f["t_kind"]),
                                    f["src"]["rank"], -(f["verified"] or 0)))
     out, seen = [], set()
     for f in fs:
@@ -494,21 +534,26 @@ def _pick(fs: list[dict], q: str) -> list[dict]:
             seen.add(k)
             out.append(f)
     on = lambda f: f["src"].get("on") or ""
+    mine = lambda f: f["src"].get("kind") != "ff"        # FF's figures neither supersede ours nor are superseded
     newest: dict[tuple, str] = {}
     for f in out:
-        newest[_key(f)] = max(newest.get(_key(f), ""), on(f))
+        if mine(f):
+            newest[_key(f)] = max(newest.get(_key(f), ""), on(f))
     for f in out:
-        f["superseded"] = on(f) < newest[_key(f)]
+        f["superseded"] = mine(f) and on(f) < newest[_key(f)]
     return [f for f in out if not f["superseded"]] + [f for f in out if f["superseded"]]
 
 
 def _public(f: dict) -> dict:
     keep = ("value", "tag", "mid", "status", "vs", "period", "segment", "derived", "quote", "text", "conf", "delivered", "class",
             "superseded",
-            "bucket")
+            "bucket", "lo_v", "hi_v")
     out = {k: f.get(k) for k in keep}
     out["volume"] = f["tag"] == "volume"
     out["src"] = {k: f["src"].get(k) for k in ("kind", "label", "link", "page", "on", "title")}
+    if f["src"].get("kind") == "ff":
+        out["ff"] = {"text": f.get("ff_text"), "basis_q": f.get("ff_basis_q"), "derived": f.get("ff_derived"),
+                     "main": bool(f.get("ff_main"))}
     return out
 
 
@@ -525,12 +570,31 @@ def _delivered(f: dict, annual: dict[int, dict]) -> dict | None:
             "opm": "EBITDA margin"}[field], "verdict": "met" if act >= floor - 0.5 else "missed"}
 
 
-def assemble(figs: list[dict], heads: list[dict], annual: dict[str, dict[int, dict]]) -> dict[str, dict]:
+def _earlier(f: dict, fs0: dict, qn: int, b: str, seen_figs: list[dict], prev_primary: dict, rule: dict):
+    """(the earlier figure this one is compared with, whether it is the last quarter's main figure standing in)."""
+    gap, k = rule["max_gap"], _key(f)
+    if rule["before"] == "prev_main":
+        p = prev_primary.get(b)
+        return (p, False) if p and 0 < qn - q_num(p["q"]) <= gap else (None, False)
+    if rule["before"] == "same_tag":
+        k = k[:4]
+        prev = next((g for g in reversed(seen_figs) if _key(g)[:4] == k and 0 < qn - q_num(g["q"]) <= gap), None)
+    else:
+        prev = next((g for g in reversed(seen_figs) if _key(g) == k and 0 < qn - q_num(g["q"]) <= gap), None)
+    if prev is None and f is fs0:
+        p = prev_primary.get(b)
+        if p and 0 < qn - q_num(p["q"]) <= min(rule["roll_gap"], gap) and (p["tag"], p["class"], p["segment"]) == (f["tag"], f["class"], f["segment"]):
+            return p, True
+    return prev, False
+
+
+def assemble(figs: list[dict], heads: list[dict], annual: dict[str, dict[int, dict]], rule: dict | None = None) -> dict[str, dict]:
     """Per company: {quarter: {bucket: cell}} with each figure's status against the company's earlier word, and the
     quarter's headline statements. Note and report figures fill only a cell the filings left empty."""
+    rule = {**RULE, **(rule or {})}
     by: dict[str, dict[str, dict[str, list]]] = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))
     for f in figs:
-        by[f["cid"]][f["q"]][f["bucket"]].append(finish(f, annual.get(f["cid"]) or {}))
+        by[f["cid"]][f["q"]][f["bucket"]].append(finish(f, annual.get(f["cid"]) or {}, rule))
     hd: dict[str, dict[str, list]] = defaultdict(lambda: defaultdict(list))
     for h in sorted(heads, key=lambda h: h["src"]["rank"]):
         lst = hd[h["cid"]][h["q"]]
@@ -543,6 +607,7 @@ def assemble(figs: list[dict], heads: list[dict], annual: dict[str, dict[int, di
         cells: dict[str, dict] = {}
         seen_figs: list[dict] = []          # every figure of earlier quarters, latest last
         prev_primary: dict[str, dict] = {}
+        main_at: dict[tuple, dict] = {}     # (quarter, bucket) → the cell's main figure
         for q in quarters:
             qn = q_num(q)
             row = {}
@@ -556,23 +621,30 @@ def assemble(figs: list[dict], heads: list[dict], annual: dict[str, dict[int, di
                     if f["superseded"]:
                         f["status"], f["vs"], f["delivered"] = "superseded", None, None
                         continue
-                    k = _key(f)
-                    prev = next((g for g in reversed(seen_figs) if _key(g) == k and 0 < qn - q_num(g["q"]) <= 4), None)
-                    rolled = False
-                    if prev is None and f is fs[0]:
-                        p = prev_primary.get(b)
-                        if p and 0 < qn - q_num(p["q"]) <= 2 and (p["tag"], p["class"], p["segment"]) == (f["tag"], f["class"], f["segment"]):
-                            prev, rolled = p, True
-                    f["status"] = compare(f, prev) if prev else "new"
+                    prev, rolled = _earlier(f, fs[0], qn, b, seen_figs, prev_primary, rule)
+                    if prev is not None and rule["before"] == "prev_main" and f is not fs[0]:
+                        prev = None if _key(prev)[:4] != _key(f)[:4] else prev
+                    f["status"] = compare(f, prev, rule) if prev else "new"
                     f["vs"] = {"q": prev["q"], "value": prev["value"], "period": prev["period"], "rolled": rolled} if prev else None
+                    if f.get("ff_main") and f.get("ff_status") in ("raised", "lowered", "maintained", "new"):
+                        f["status"] = f["ff_status"]          # FF's own tag for FF's figure
+                        p = main_at.get((f.get("ff_basis_q"), b)) if f["status"] != "new" else None
+                        f["vs"] = None if f["status"] == "new" else {
+                            "q": f.get("ff_basis_q") or (prev or {}).get("q"), "value": (p or prev or {}).get("value"),
+                            "period": (p or prev or {}).get("period"), "rolled": False}
                     f["delivered"] = _delivered(f, annual.get(cid) or {})
                 pub = _public(fs[0])
                 pub["others"] = [_public(f) for f in fs[1:8]]
                 pub["n_others"] = len(fs) - 1
                 row[b] = pub
                 prev_primary[b] = fs[0]
-            seen_figs.extend(f for b in BUCKETS for f in (by[cid][q].get(b) or [])
-                             if f.get("status") not in (None, "superseded"))
+                main_at[(q, b)] = fs[0]
+            for b in BUCKETS:
+                fq = [f for f in (by[cid][q].get(b) or []) if f.get("status") not in (None, "superseded")]
+                lead = main_at.get((q, b))
+                if lead is not None and lead.get("ff_main"):      # FF's figure is the cell's word: compared with first
+                    fq = [f for f in fq if f is not lead] + [lead]
+                seen_figs.extend(fq)
             if row:
                 cells[q] = row
         out[cid] = {"cells": cells, "heads": {q: v[:8] for q, v in hd.get(cid, {}).items()}}
@@ -590,7 +662,9 @@ def _actuals(h: dict) -> tuple[dict, dict[int, dict]]:
     return qa, annual
 
 
-def build(conn: sqlite3.Connection) -> dict:
+def build(conn: sqlite3.Connection, rule: dict | None = None, with_ff: str | None = None) -> dict:
+    """The board. with_ff: None = our own reading only (what ff_concall validates); "mapped" = FF's figure first in each
+    cell of the stocks we have, ours where FF has none; "all" = also the companies only FF covers."""
     from . import model
 
     stocks = {r["sid"]: r for r in conn.execute(
@@ -601,6 +675,13 @@ def build(conn: sqlite3.Connection) -> dict:
     ff, fh, extra = from_files(by_folder)
     figs += nf + ff
     heads = nh + fh
+    ff_names: dict[str, tuple] = {}
+    n_ff = 0
+    if with_ff:
+        from . import ff_concall
+        ffs, ff_names = ff_concall.board_figures(conn, universe=with_ff == "all")
+        n_ff = len(ffs)
+        figs += ffs
 
     cids = {f["cid"] for f in figs} | {h["cid"] for h in heads}
     qacts, annual = {}, {}
@@ -612,7 +693,8 @@ def build(conn: sqlite3.Connection) -> dict:
             qacts[cid], annual[cid] = _actuals(model.history(conn, s))
         except Exception:            # a broken Screener file must not take the board down
             qacts[cid], annual[cid] = {}, {}
-    board = assemble(figs, heads, annual)
+    rule = rule or active_rule()
+    board = assemble(figs, heads, annual, rule)
 
     rows, allq = [], set()
     for cid, b in board.items():
@@ -621,8 +703,10 @@ def build(conn: sqlite3.Connection) -> dict:
         s = stocks.get(cid)
         allq |= set(b["cells"])
         rows.append({
-            "id": cid, "sid": s["sid"] if s else None, "name": (s["name"] if s else None) or extra.get(cid) or cid,
-            "nse": s["nse_symbol"] if s else None, "bse": s["bse_code"] if s else None, "sector": s["sector"] if s else None,
+            "id": cid, "sid": s["sid"] if s else None,
+            "name": (s["name"] if s else None) or extra.get(cid) or (ff_names.get(cid) or (None,))[0] or cid,
+            "nse": s["nse_symbol"] if s else (ff_names.get(cid) or (None, None))[1], "bse": s["bse_code"] if s else None,
+            "sector": s["sector"] if s else None, "ff_universe": cid.startswith("ff:"),
             "held": bool(s and s["in_portfolio"]), "watch": bool(s and s["in_watchlist"]),
             "tracked": bool(s and (s["in_portfolio"] or s["in_watchlist"] or s["in_notes"])),
             "close": s["close"] if s else None, "chg_pct": s["chg_pct"] if s else None,
@@ -638,7 +722,7 @@ def build(conn: sqlite3.Connection) -> dict:
     for r in rows:
         for q in r["cells"]:
             counts[q] += 1
-    return {"quarters": quarters, "latest": quarters[-1] if quarters else None, "rows": rows,
+    return {"quarters": quarters, "latest": quarters[-1] if quarters else None, "rows": rows, "rule": rule,
             "per_quarter": {q: counts.get(q, 0) for q in quarters},
-            "sources": {"guidance": sum(1 for f in figs if f["src"]["rank"] < 4), "notes": len(nf), "files": len(ff),
-                        "headlines": len(heads)}}
+            "sources": {"guidance": sum(1 for f in figs if 0 <= f["src"]["rank"] < 4 and f["src"].get("kind") != "ff"),
+                        "notes": len(nf), "files": len(ff), "ff": n_ff, "headlines": len(heads)}}
