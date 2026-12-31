@@ -1,31 +1,31 @@
-*Updated: 2026-12-18*
+*Updated: 2026-12-30*
 ## 🎯 Deployment Candidates
 *Bullish trend + allocation < 2% — consider increasing position*
 
 | Stock | Trend | Alloc% | LTP | DMA40 | DMA100 | Sector | SME |
 |---|---|---|---|---|---|---|---|
-| NEWJAISA | 🟢 Strong Bullish | 0.3% | ₹19.2 | ₹17 | ₹17 | — | 🏷️ |
-| THOMASCOTT | 🟢 Strong Bullish | 0.3% | ₹350.4 | ₹312 | ₹292 | Textiles - Apparel |  |
-| BAJAJHCARE | 🟢 Strong Bullish | 0.3% | ₹477.0 | ₹343 | ₹335 | — |  |
-| UDS | 🟢 Strong Bullish | 0.5% | ₹227.5 | ₹214 | ₹212 | — |  |
-| DELTACORP | 🔵 Bullish Pullback | 0.5% | ₹74.3 | ₹77 | ₹70 | — |  |
-| YATHARTH | 🟢 Strong Bullish | 0.5% | ₹1131.2 | ₹1052 | ₹997 | Healthcare - Hospitals |  |
-| ASMTEC | 🟢 Strong Bullish | 0.5% | ₹6983.1 | ₹6345 | ₹5984 | Engineering Services - Te |  |
-| ANGELONE | 🟢 Strong Bullish | 0.6% | ₹402.7 | ₹349 | ₹316 | — |  |
-| DFPL | 🔵 Bullish Pullback | 0.6% | ₹30.0 | ₹33 | ₹26 | — |  |
-| KHADIM | 🟢 Strong Bullish | 0.6% | ₹127.9 | ₹121 | ₹114 | — |  |
-| NUVAMA | 🔵 Bullish Pullback | 0.7% | ₹1783.8 | ₹1800 | ₹1766 | Financial Services - Weal |  |
-| DUGLOBAL | 🟢 Strong Bullish | 0.7% | ₹29.1 | ₹25 | ₹24 | Visa Processing - Governm | 🏷️ |
-| PARTYCRUS | 🟢 Strong Bullish | 0.9% | ₹91.0 | ₹91 | ₹90 | — | 🏷️ |
-| MOBIKWIK | 🟢 Strong Bullish | 0.9% | ₹220.3 | ₹218 | ₹211 | — |  |
-| TIPSMUSIC | 🔵 Bullish Pullback | 1.0% | ₹751.5 | ₹781 | ₹711 | — |  |
-| SYRMA | 🟢 Strong Bullish | 1.0% | ₹1708.5 | ₹1553 | ₹1552 | Electronics Manufacturing |  |
-| DIACABS | 🟢 Strong Bullish | 1.0% | ₹416.9 | ₹369 | ₹360 | — |  |
-| BHEL | 🟢 Strong Bullish | 1.0% | ₹454.8 | ₹424 | ₹424 | — |  |
-| FAZE3Q | 🟢 Strong Bullish | 1.1% | ₹686.4 | ₹546 | ₹505 | — | 🏷️ |
-| RKFORGE | 🟢 Strong Bullish | 1.1% | ₹924.7 | ₹763 | ₹730 | — |  |
-| RATNAVEER | 🟢 Strong Bullish | 1.2% | ₹513.2 | ₹409 | ₹333 | — |  |
-| PVRINOX | 🟢 Strong Bullish | 1.2% | ₹1712.7 | ₹1617 | ₹1390 | Entertainment - Multiplex |  |
-| AKUMS | 🟢 Strong Bullish | 1.4% | ₹937.5 | ₹780 | ₹764 | — |  |
-| WELSPUNLIV | 🟢 Strong Bullish | 1.5% | ₹290.9 | ₹262 | ₹224 | — |  |
-| SHAILY | 🟢 Strong Bullish | 1.6% | ₹3799.5 | ₹3234 | ₹3214 | Industrial Plastics & Eng |  |
+| NEWJAISA | 🟢 Strong Bullish | 0.3% | ₹17.6 | ₹17 | ₹17 | — | 🏷️ |
+| THOMASCOTT | 🔵 Bullish Pullback | 0.3% | ₹304.1 | ₹320 | ₹293 | Textiles - Apparel |  |
+| URBANCO | 🟢 Strong Bullish | 0.5% | ₹199.3 | ₹181 | ₹167 | — |  |
+| IVALUE | 🟢 Strong Bullish | 0.6% | ₹315.1 | ₹255 | ₹247 | — |  |
+| ASMTEC | 🟢 Strong Bullish | 0.6% | ₹6867.0 | ₹6467 | ₹6136 | Engineering Services - Te |  |
+| BAJAJHCARE | 🟢 Strong Bullish | 0.6% | ₹489.6 | ₹373 | ₹346 | — |  |
+| ANGELONE | 🟢 Strong Bullish | 0.6% | ₹374.2 | ₹366 | ₹322 | — |  |
+| SHALPAINTS | 🟢 Strong Bullish | 0.7% | ₹114.4 | ₹112 | ₹94 | — |  |
+| DUGLOBAL | 🟢 Strong Bullish | 0.7% | ₹27.0 | ₹26 | ₹24 | Visa Processing - Governm | 🏷️ |
+| KHADIM | 🟢 Strong Bullish | 0.7% | ₹134.2 | ₹124 | ₹117 | — |  |
+| NUVAMA | 🔵 Bullish Pullback | 0.7% | ₹1782.2 | ₹1809 | ₹1763 | Financial Services - Weal |  |
+| PROTEAN | 🟢 Strong Bullish | 0.8% | ₹686.8 | ₹687 | ₹623 | — |  |
+| AJAXENGG | 🟢 Strong Bullish | 0.8% | ₹735.9 | ₹619 | ₹591 | — |  |
+| TIPSMUSIC | 🔵 Bullish Pullback | 0.8% | ₹757.3 | ₹782 | ₹717 | — |  |
+| BHEL | 🔵 Bullish Pullback | 1.0% | ₹426.0 | ₹433 | ₹426 | — |  |
+| SYRMA | 🟢 Strong Bullish | 1.1% | ₹1709.0 | ₹1575 | ₹1574 | Electronics Manufacturing |  |
+| INOXINDIA | 🟢 Strong Bullish | 1.1% | ₹2620.0 | ₹2258 | ₹2125 | — |  |
+| FAZE3Q | 🟢 Strong Bullish | 1.1% | ₹630.4 | ₹588 | ₹514 | — | 🏷️ |
+| INFINIUM | 🔵 Bullish Pullback | 1.1% | ₹284.8 | ₹299 | ₹281 | — | 🏷️ |
+| XPROINDIA | 🟢 Strong Bullish | 1.2% | ₹1262.8 | ₹1200 | ₹1162 | Specialty Films & Packagi |  |
+| RKFORGE | 🟢 Strong Bullish | 1.4% | ₹882.1 | ₹810 | ₹747 | — |  |
+| AKUMS | 🟢 Strong Bullish | 1.4% | ₹894.0 | ₹821 | ₹783 | — |  |
+| PVRINOX | 🔵 Bullish Pullback | 1.4% | ₹1617.3 | ₹1648 | ₹1424 | Entertainment - Multiplex |  |
+| PARAGMILK | 🔵 Bullish Pullback | 1.8% | ₹337.6 | ₹341 | ₹290 | — |  |
+| SHAILY | 🟢 Strong Bullish | 1.8% | ₹3808.4 | ₹3375 | ₹3269 | Industrial Plastics & Eng |  |

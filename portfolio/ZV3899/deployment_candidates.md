@@ -1,31 +1,31 @@
-*Updated: 2026-12-18*
+*Updated: 2026-12-31*
 ## 🎯 Deployment Candidates
 *Bullish trend + allocation < 2% — consider increasing position*
 
 | Stock | Trend | Alloc% | LTP | DMA40 | DMA100 | Sector | SME |
 |---|---|---|---|---|---|---|---|
-| QUICKHEAL | 🟢 Strong Bullish | 0.1% | ₹301.6 | ₹172 | ₹157 | — |  |
-| SEJALLTD | 🔵 Bullish Pullback | 0.2% | ₹828.0 | ₹873 | ₹771 | — |  |
-| NEWJAISA | 🟢 Strong Bullish | 0.2% | ₹19.2 | ₹17 | ₹17 | — | 🏷️ |
-| DCBBANK | 🔵 Bullish Pullback | 0.2% | ₹213.6 | ₹214 | ₹209 | — |  |
-| HMAAGRO | 🟢 Strong Bullish | 0.2% | ₹38.6 | ₹33 | ₹27 | — |  |
-| HONASA | 🟢 Strong Bullish | 0.2% | ₹572.3 | ₹506 | ₹483 | — |  |
-| AJMERA | 🔵 Bullish Pullback | 0.3% | ₹135.6 | ₹140 | ₹128 | — |  |
-| BAJAJHCARE | 🟢 Strong Bullish | 0.3% | ₹477.0 | ₹343 | ₹335 | — |  |
-| MOBIKWIK | 🟢 Strong Bullish | 0.3% | ₹220.3 | ₹218 | ₹211 | — |  |
-| ALIVUS | 🟢 Strong Bullish | 0.3% | ₹1454.9 | ₹1417 | ₹1372 | — |  |
-| AARTIPHARM | 🟢 Strong Bullish | 0.3% | ₹1240.0 | ₹1014 | ₹909 | — |  |
-| ONWARDTEC | 🔵 Bullish Pullback | 0.3% | ₹334.4 | ₹365 | ₹326 | — |  |
-| FRACTAL | 🟢 Strong Bullish | 0.3% | ₹859.5 | ₹805 | ₹792 | — |  |
-| AMANTA | 🟢 Strong Bullish | 0.3% | ₹202.6 | ₹201 | ₹190 | — |  |
-| BHEL | 🟢 Strong Bullish | 0.3% | ₹454.8 | ₹424 | ₹424 | — |  |
-| ACUTAAS | 🟢 Strong Bullish | 0.3% | ₹4251.0 | ₹3982 | ₹3533 | Specialty Chemicals |  |
-| UDS | 🟢 Strong Bullish | 0.3% | ₹227.5 | ₹214 | ₹212 | — |  |
-| ANGELONE | 🟢 Strong Bullish | 0.4% | ₹402.7 | ₹349 | ₹316 | — |  |
-| CYIENT | 🟢 Strong Bullish | 0.4% | ₹1471.3 | ₹1228 | ₹1104 | — |  |
-| FREDUN | 🟢 Strong Bullish | 0.4% | ₹1777.4 | ₹1606 | ₹1459 | — |  |
-| MARINE | 🔵 Bullish Pullback | 0.4% | ₹423.9 | ₹427 | ₹405 | — |  |
-| DUGLOBAL | 🟢 Strong Bullish | 0.4% | ₹29.1 | ₹25 | ₹24 | Visa Processing - Governm | 🏷️ |
-| VINYAS | 🟢 Strong Bullish | 0.5% | ₹1521.7 | ₹1481 | ₹1469 | — | 🏷️ |
-| MACPOWER | 🟢 Strong Bullish | 0.5% | ₹2525.0 | ₹2260 | ₹2020 | — |  |
-| MBEL | 🟢 Strong Bullish | 0.5% | ₹290.7 | ₹280 | ₹275 | Engineering - Industrial  |  |
+| SUPREMEENG | 🟢 Strong Bullish | 0.1% | ₹8.5 | ₹7 | ₹5 | — |  |
+| QUICKHEAL | 🟢 Strong Bullish | 0.1% | ₹217.5 | ₹193 | ₹164 | — |  |
+| XPROINDIA | 🟢 Strong Bullish | 0.2% | ₹1251.2 | ₹1208 | ₹1163 | Specialty Films & Packagi |  |
+| NEWJAISA | 🟢 Strong Bullish | 0.2% | ₹18.0 | ₹17 | ₹17 | — | 🏷️ |
+| ZOTA | 🟢 Strong Bullish | 0.2% | ₹1404.0 | ₹1324 | ₹1260 | — |  |
+| HMAAGRO | 🔵 Bullish Pullback | 0.2% | ₹33.2 | ₹36 | ₹28 | — |  |
+| AARTIPHARM | 🟢 Strong Bullish | 0.3% | ₹1168.7 | ₹1078 | ₹949 | — |  |
+| BLS | 🟢 Strong Bullish | 0.3% | ₹277.1 | ₹241 | ₹237 | Business Process Outsourc |  |
+| ONWARDTEC | 🔵 Bullish Pullback | 0.3% | ₹336.1 | ₹353 | ₹330 | — |  |
+| FRACTAL | 🟢 Strong Bullish | 0.3% | ₹850.1 | ₹823 | ₹795 | — |  |
+| ALIVUS | 🟢 Strong Bullish | 0.3% | ₹1565.0 | ₹1450 | ₹1399 | — |  |
+| UDS | 🟢 Strong Bullish | 0.3% | ₹226.9 | ₹217 | ₹213 | — |  |
+| ANGELONE | 🟢 Strong Bullish | 0.4% | ₹385.0 | ₹368 | ₹323 | — |  |
+| ACUTAAS | 🟢 Strong Bullish | 0.4% | ₹4261.0 | ₹4138 | ₹3627 | Specialty Chemicals |  |
+| SAFARI | 🟢 Strong Bullish | 0.4% | ₹1598.3 | ₹1505 | ₹1456 | — |  |
+| CYIENT | 🟢 Strong Bullish | 0.4% | ₹1433.9 | ₹1284 | ₹1152 | — |  |
+| FREDUN | 🟢 Strong Bullish | 0.4% | ₹1691.2 | ₹1665 | ₹1514 | — |  |
+| DUGLOBAL | 🟢 Strong Bullish | 0.4% | ₹27.0 | ₹26 | ₹24 | Visa Processing - Governm | 🏷️ |
+| BHEL | 🟢 Strong Bullish | 0.4% | ₹443.2 | ₹434 | ₹427 | — |  |
+| MACPOWER | 🟢 Strong Bullish | 0.5% | ₹2431.7 | ₹2357 | ₹2098 | — |  |
+| MBEL | 🔵 Bullish Pullback | 0.5% | ₹284.7 | ₹285 | ₹274 | Engineering - Industrial  |  |
+| VINYAS | 🟢 Strong Bullish | 0.5% | ₹1500.1 | ₹1493 | ₹1490 | — | 🏷️ |
+| HONASA | 🟢 Strong Bullish | 0.5% | ₹582.0 | ₹531 | ₹492 | — |  |
+| PROTEAN | 🟢 Strong Bullish | 0.5% | ₹690.7 | ₹689 | ₹624 | — |  |
+| NUVAMA | 🔵 Bullish Pullback | 0.6% | ₹1787.3 | ₹1809 | ₹1764 | Financial Services - Weal |  |

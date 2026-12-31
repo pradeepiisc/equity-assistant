@@ -1,149 +1,257 @@
 {
   "day": [
     {
-      "symbol": "AWHCL",
-      "exchange": "NSE",
-      "quantity": 15,
-      "buy_price": 350.44,
+      "symbol": "SATTRIX",
+      "exchange": "BSE",
+      "quantity": 500,
+      "buy_price": 302,
       "sell_price": 0,
-      "pnl": -137.15,
+      "pnl": 2000,
       "product": "CNC"
     },
     {
-      "symbol": "BLS",
+      "symbol": "AEROFLEX",
+      "exchange": "NSE",
+      "quantity": 5,
+      "buy_price": 510,
+      "sell_price": 0,
+      "pnl": -105.25,
+      "product": "CNC"
+    },
+    {
+      "symbol": "ARIS",
+      "exchange": "NSE",
+      "quantity": 72,
+      "buy_price": 184.59,
+      "sell_price": 0,
+      "pnl": 184.85,
+      "product": "CNC"
+    },
+    {
+      "symbol": "CUB",
+      "exchange": "NSE",
+      "quantity": -250,
+      "buy_price": 0,
+      "sell_price": 192.13,
+      "pnl": 387.5,
+      "product": "CNC"
+    },
+    {
+      "symbol": "DANISH",
+      "exchange": "NSE",
+      "quantity": -150,
+      "buy_price": 0,
+      "sell_price": 881,
+      "pnl": 1290,
+      "product": "CNC"
+    },
+    {
+      "symbol": "DELTACORP",
+      "exchange": "NSE",
+      "quantity": -581,
+      "buy_price": 0,
+      "sell_price": 75.63,
+      "pnl": 1555.39,
+      "product": "CNC"
+    },
+    {
+      "symbol": "HFCL",
       "exchange": "NSE",
       "quantity": 100,
-      "buy_price": 286.38,
+      "buy_price": 173.31,
       "sell_price": 0,
-      "pnl": 382,
+      "pnl": -632,
       "product": "CNC"
     },
     {
-      "symbol": "GANESHCP",
+      "symbol": "PARAGMILK",
       "exchange": "NSE",
-      "quantity": -14,
+      "quantity": 50,
+      "buy_price": 349.26,
+      "sell_price": 0,
+      "pnl": -580.7,
+      "product": "CNC"
+    },
+    {
+      "symbol": "QUADFUTURE",
+      "exchange": "NSE",
+      "quantity": 8,
+      "buy_price": 462.61,
+      "sell_price": 0,
+      "pnl": -105.7,
+      "product": "CNC"
+    },
+    {
+      "symbol": "RELIGARE",
+      "exchange": "NSE",
+      "quantity": 32,
+      "buy_price": 235.44,
+      "sell_price": 0,
+      "pnl": -166.4,
+      "product": "CNC"
+    },
+    {
+      "symbol": "SKYWAYS",
+      "exchange": "NSE",
+      "quantity": 840,
+      "buy_price": 119.18,
+      "sell_price": 0,
+      "pnl": -4280.22,
+      "product": "CNC"
+    },
+    {
+      "symbol": "STARHEALTH",
+      "exchange": "NSE",
+      "quantity": 5,
+      "buy_price": 648.05,
+      "sell_price": 0,
+      "pnl": -141.25,
+      "product": "CNC"
+    },
+    {
+      "symbol": "UDS",
+      "exchange": "NSE",
+      "quantity": -225,
       "buy_price": 0,
-      "sell_price": 157.98,
-      "pnl": -2.52,
+      "sell_price": 218.02,
+      "pnl": -141.12,
       "product": "CNC"
     },
     {
-      "symbol": "HPL",
+      "symbol": "UGROCAP",
       "exchange": "NSE",
-      "quantity": 31,
-      "buy_price": 302.25,
-      "sell_price": 0,
-      "pnl": 78.43,
-      "product": "CNC"
-    },
-    {
-      "symbol": "MARINE",
-      "exchange": "NSE",
-      "quantity": -100,
+      "quantity": -600,
       "buy_price": 0,
-      "sell_price": 418.57,
-      "pnl": -532.9,
-      "product": "CNC"
-    },
-    {
-      "symbol": "RAYMONDLSL",
-      "exchange": "NSE",
-      "quantity": 24,
-      "buy_price": 626.5,
-      "sell_price": 0,
-      "pnl": 86.4,
-      "product": "CNC"
-    },
-    {
-      "symbol": "SHALBY",
-      "exchange": "NSE",
-      "quantity": -96,
-      "buy_price": 0,
-      "sell_price": 133.32,
-      "pnl": 119.19,
-      "product": "CNC"
-    },
-    {
-      "symbol": "UNICHEMLAB",
-      "exchange": "NSE",
-      "quantity": 100,
-      "buy_price": 578.85,
-      "sell_price": 0,
-      "pnl": -255.0,
+      "sell_price": 71.83,
+      "pnl": 1008,
       "product": "CNC"
     }
   ],
   "net": [
     {
-      "symbol": "AWHCL",
-      "exchange": "NSE",
-      "quantity": 15,
-      "buy_price": 350.44,
+      "symbol": "SATTRIX",
+      "exchange": "BSE",
+      "quantity": 500,
+      "buy_price": 302,
       "sell_price": 0,
-      "pnl": -137.15,
+      "pnl": 2000,
       "product": "CNC"
     },
     {
-      "symbol": "BLS",
+      "symbol": "AEROFLEX",
+      "exchange": "NSE",
+      "quantity": 5,
+      "buy_price": 510,
+      "sell_price": 0,
+      "pnl": -105.25,
+      "product": "CNC"
+    },
+    {
+      "symbol": "ARIS",
+      "exchange": "NSE",
+      "quantity": 72,
+      "buy_price": 184.59,
+      "sell_price": 0,
+      "pnl": 184.85,
+      "product": "CNC"
+    },
+    {
+      "symbol": "CUB",
+      "exchange": "NSE",
+      "quantity": -250,
+      "buy_price": 0,
+      "sell_price": 192.13,
+      "pnl": 387.5,
+      "product": "CNC"
+    },
+    {
+      "symbol": "DANISH",
+      "exchange": "NSE",
+      "quantity": -150,
+      "buy_price": 0,
+      "sell_price": 881,
+      "pnl": 1290,
+      "product": "CNC"
+    },
+    {
+      "symbol": "DELTACORP",
+      "exchange": "NSE",
+      "quantity": -581,
+      "buy_price": 0,
+      "sell_price": 75.63,
+      "pnl": 1555.39,
+      "product": "CNC"
+    },
+    {
+      "symbol": "HFCL",
       "exchange": "NSE",
       "quantity": 100,
-      "buy_price": 286.38,
+      "buy_price": 173.31,
       "sell_price": 0,
-      "pnl": 382,
+      "pnl": -632,
       "product": "CNC"
     },
     {
-      "symbol": "GANESHCP",
+      "symbol": "PARAGMILK",
       "exchange": "NSE",
-      "quantity": -14,
+      "quantity": 50,
+      "buy_price": 349.26,
+      "sell_price": 0,
+      "pnl": -580.7,
+      "product": "CNC"
+    },
+    {
+      "symbol": "QUADFUTURE",
+      "exchange": "NSE",
+      "quantity": 8,
+      "buy_price": 462.61,
+      "sell_price": 0,
+      "pnl": -105.7,
+      "product": "CNC"
+    },
+    {
+      "symbol": "RELIGARE",
+      "exchange": "NSE",
+      "quantity": 32,
+      "buy_price": 235.44,
+      "sell_price": 0,
+      "pnl": -166.4,
+      "product": "CNC"
+    },
+    {
+      "symbol": "SKYWAYS",
+      "exchange": "NSE",
+      "quantity": 840,
+      "buy_price": 119.18,
+      "sell_price": 0,
+      "pnl": -4280.22,
+      "product": "CNC"
+    },
+    {
+      "symbol": "STARHEALTH",
+      "exchange": "NSE",
+      "quantity": 5,
+      "buy_price": 648.05,
+      "sell_price": 0,
+      "pnl": -141.25,
+      "product": "CNC"
+    },
+    {
+      "symbol": "UDS",
+      "exchange": "NSE",
+      "quantity": -225,
       "buy_price": 0,
-      "sell_price": 157.98,
-      "pnl": -2.52,
+      "sell_price": 218.02,
+      "pnl": -141.12,
       "product": "CNC"
     },
     {
-      "symbol": "HPL",
+      "symbol": "UGROCAP",
       "exchange": "NSE",
-      "quantity": 31,
-      "buy_price": 302.25,
-      "sell_price": 0,
-      "pnl": 78.43,
-      "product": "CNC"
-    },
-    {
-      "symbol": "MARINE",
-      "exchange": "NSE",
-      "quantity": -100,
+      "quantity": -600,
       "buy_price": 0,
-      "sell_price": 418.57,
-      "pnl": -532.9,
-      "product": "CNC"
-    },
-    {
-      "symbol": "RAYMONDLSL",
-      "exchange": "NSE",
-      "quantity": 24,
-      "buy_price": 626.5,
-      "sell_price": 0,
-      "pnl": 86.4,
-      "product": "CNC"
-    },
-    {
-      "symbol": "SHALBY",
-      "exchange": "NSE",
-      "quantity": -96,
-      "buy_price": 0,
-      "sell_price": 133.32,
-      "pnl": 119.19,
-      "product": "CNC"
-    },
-    {
-      "symbol": "UNICHEMLAB",
-      "exchange": "NSE",
-      "quantity": 100,
-      "buy_price": 578.85,
-      "sell_price": 0,
-      "pnl": -255.0,
+      "sell_price": 71.83,
+      "pnl": 1008,
       "product": "CNC"
     }
   ]

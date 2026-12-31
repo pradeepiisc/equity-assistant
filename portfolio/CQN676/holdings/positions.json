@@ -1,4 +1,42 @@
 {
-  "day": [],
-  "net": []
+  "day": [
+    {
+      "symbol": "AEROFLEX",
+      "exchange": "NSE",
+      "quantity": 111,
+      "buy_price": 491.92,
+      "sell_price": 0,
+      "pnl": -329.3,
+      "product": "CNC"
+    },
+    {
+      "symbol": "SKYWAYS",
+      "exchange": "NSE",
+      "quantity": 438,
+      "buy_price": 114.88,
+      "sell_price": 0,
+      "pnl": -351.03,
+      "product": "CNC"
+    }
+  ],
+  "net": [
+    {
+      "symbol": "AEROFLEX",
+      "exchange": "NSE",
+      "quantity": 111,
+      "buy_price": 491.92,
+      "sell_price": 0,
+      "pnl": -329.3,
+      "product": "CNC"
+    },
+    {
+      "symbol": "SKYWAYS",
+      "exchange": "NSE",
+      "quantity": 438,
+      "buy_price": 114.88,
+      "sell_price": 0,
+      "pnl": -351.03,
+      "product": "CNC"
+    }
+  ]
 }

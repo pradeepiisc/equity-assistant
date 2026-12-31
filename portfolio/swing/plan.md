@@ -1,6 +1,6 @@
-# Swing plan — Mon 21 Dec
+# Swing plan — Fri 01 Jan
 
-From the close of Fri 18 Dec · made 2026-12-18 18:15 · book ₹5,00,000 in 5 slots since Mon 30 Nov · a GTT on every candidate
+From the close of Thu 31 Dec · made 2026-12-31 18:00 · book ₹5,00,000 in 5 slots since Mon 30 Nov · a GTT on every candidate
 
 A buy counts only once you record it (`bought`) — until then the book holds nothing and every slot is free.
 
@@ -14,27 +14,30 @@ Free slots: 5 · cash usable: ₹4,99,752 · one slot ≈ ₹99,950
 
 | # | Stock | GTT | Trigger = limit | Qty | ≈ ₹ | Close | RSI-2 | Below close | Then sell ≤ |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 1 | DELTACORP | modify (was 70.55 × 1416) | 69.87 | 1430 | ₹99,914 | 74.35 | 1.7 | -6.0% | 72.67 |
-| 2 | SAGILITY | modify (was 42.26 × 2365) | 41.79 | 2391 | ₹99,920 | 43.05 | 3.7 | -2.9% | 43.47 |
+| 1 | ATHERENERG | modify (was 2028.7 × 49) | 2023.4 | 49 | ₹99,147 | 2097.7 | 1.3 | -3.5% | 2104.4 |
+| 2 | HMAAGRO | modify (was 31.71 × 3152) | 30.65 | 3261 | ₹99,950 | 33.19 | 1.6 | -7.6% | 31.88 |
+| 3 | AVALON | add | 1985.7 | 50 | ₹99,285 | 2098 | 3.9 | -5.3% | 2065.2 |
+| 4 | XPROINDIA | add | 1181 | 84 | ₹99,204 | 1251.2 | 6 | -5.6% | 1228.3 |
+| 5 | ARIS | add | 167.72 | 595 | ₹99,793 | 180.79 | 7 | -7.2% | 174.43 |
+| 6 | SAFARI | add | 1538.5 | 64 | ₹98,464 | 1602.4 | 8.6 | -4.0% | 1600.1 |
 
-**Next in line — NOT recommendations.** The rule buys only when RSI-2 is below 10; these have RSI-2 of 12.7 or more, so they don't qualify and no GTT is placed. They are listed only so the top 10 is complete for later evaluation.
+More candidates than free slots: once 5 have filled, the cash is used and later triggers are rejected — that's intended (it needs an account holding only this book).
+
+**Next in line — NOT recommendations.** The rule buys only when RSI-2 is below 10; these have RSI-2 of 10.2 or more, so they don't qualify and no GTT is placed. They are listed only so the top 10 is complete for later evaluation.
 
 | Stock | RSI-2 (needs < 10) | Close | Above 200 DMA | Would-be GTT if it qualified |
 |---|---:|---:|---:|---:|
-| GHCLTEXTIL | 12.7 | 142.45 | +28.4% | 135.29 |
-| BALUFORGE | 15.4 | 509.15 | +4.4% | 490.25 |
-| EIMCOELECO | 20 | 2736.9 | +38.3% | 2611.7 |
-| LOTUSDEV | 20.3 | 229.46 | +29.9% | 220.27 |
-| TIPSMUSIC | 24.2 | 751.5 | +13.2% | 721 |
-| MARINE | 26.4 | 423.9 | +34.0% | 399.05 |
-| DEEPINDS | 26.9 | 621.85 | +9.6% | 597.2 |
-| QUADFUTURE | 30.5 | 440.35 | +14.6% | 417.95 |
+| DELTACORP | 10.2 | 72.7 | +6.9% | 68.98 |
+| AARTIPHARM | 14.5 | 1168.7 | +43.1% | 1121.2 |
+| TIPSMUSIC | 18 | 755.95 | +12.3% | 729.15 |
+| APOLLO | 21.6 | 406.2 | +8.6% | 391.75 |
 
-Delete these buy GTTs from the last plan: KMEW, CYIENTDLM, MARINE.
+Delete these buy GTTs from the last plan: GHCLTEXTIL, YATHARTH, MARINE, AEROENTER, BHEL, ACUTAAS, AJMERA, AMANTA.
 
-## 3. What happened on Fri 18 Dec (from the day's prices)
+## 3. What happened on Thu 31 Dec (from the day's prices)
 
-- No fills.
+- **ATHERENERG**: the GTT (49 @ 2028.7) would have triggered, about 2028.76 — **not counted** until you run `python -m swing.live bought ATHERENERG 49 PRICE`
+- **HMAAGRO**: the GTT (3152 @ 31.71) would have triggered, about 31.72 — **not counted** until you run `python -m swing.live bought HMAAGRO 3152 PRICE`
 
 **Fri 11 Dec**
 
@@ -73,15 +76,15 @@ Equity ₹4,99,752 (-0.0%) · cash usable next session ₹4,99,752 · open 0 · 
 | IIFL | 02 Dec | 10 Dec | −₹2,534 | -7.2% | you sold |
 | AJMERA | 10 Dec | 11 Dec | ₹104 | +0.2% | 5dma |
 
-Market: the small-cap index is below its 20 DMA; 50% of liquid stocks are above their 50 DMA.
+Market: the small-cap index is below its 20 DMA; 37% of liquid stocks are above their 50 DMA.
 
 ---
 
 If your fills differ from the plan, record them — the next plan then follows your real positions:
 
-    .venv/bin/python -m swing.live bought SYM QTY PRICE [--date YYYY-MM-DD]   # the only way a buy enters the book
-    .venv/bin/python -m swing.live sold SYM PRICE [--date YYYY-MM-DD]
-    .venv/bin/python -m swing.live holding SYM     # a sale above that didn't happen
-    .venv/bin/python -m swing.live undo            # forget the last correction
+    python -m swing.live bought SYM QTY PRICE [--date YYYY-MM-DD]   # the only way a buy enters the book
+    python -m swing.live sold SYM PRICE [--date YYYY-MM-DD]
+    python -m swing.live holding SYM     # a sale above that didn't happen
+    python -m swing.live undo            # forget the last correction
 
 Rule (back-tested Nov 2024–Nov 2026 on your 100: ₹1 lakh in 3 slots +66%, ₹5 lakh in 5 slots of ₹1 lakh +40%; worst drawdown −10% / −6%; ~84% winners; on the first 50 alone +38% / +24%): RSI-2 < 10 and above the 200 DMA → buy 1 ATR below the close; sell at the lower of +4% and the 5-DMA level, never below +0.5%; day 5 → sell at market. Tick sizes: ₹0.01 below ₹250, ₹0.05 to ₹1,000, ₹0.10 to ₹5,000.
