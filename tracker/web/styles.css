@@ -302,6 +302,15 @@ svg.breadth .sline { fill: none; stroke: var(--s3); stroke-width: 1.2; }
 .pf-stat.you b { font-size: 17px; }
 .pf-effects { display: flex; flex-wrap: wrap; gap: 4px 14px; }
 svg.breadth .aline { fill: none; stroke: var(--s1); stroke-width: 1.5; stroke-linejoin: round; }
+svg.breadth .mline { fill: none; stroke: var(--s2); stroke-width: 1.3; stroke-linejoin: round; }
+svg.breadth .mline2 { fill: none; stroke: var(--s2); stroke-width: 1.3; stroke-dasharray: 4 3; opacity: .8; }
+.lk i.k.aline, .tip i.k.aline { background: var(--s1); }
+.lk i.k.mline, .tip i.k.mline { background: var(--s2); }
+.lk i.k.mline2, .tip i.k.mline2 { background: repeating-linear-gradient(90deg, var(--s2) 0 4px, transparent 4px 7px); }
+.wm { margin: -2px 0 12px; padding-bottom: 10px; border-bottom: 1px solid var(--grid); }
+.wm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px 14px; margin: 6px 0; }
+.wm-cell { display: flex; flex-direction: column; gap: 3px; }
+.wm-cell b { font-variant-numeric: tabular-nums; }
 svg.breadth .thr { stroke: var(--axis); stroke-width: 1; stroke-dasharray: 3 3; }
 svg.breadth .wo { fill: var(--surface); stroke: var(--critical); stroke-width: 1.5; }
 svg.breadth .gbar { fill: var(--good); }

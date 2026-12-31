@@ -23,10 +23,44 @@ function distance(m, a50) {
   return `${pts(m.rule.hi - a50)} to Deploy · ${pts(a50 - m.rule.lo)} to Hold cash`;
 }
 
+// Whole market (ff_mood.py): FF's Market Mood next to our own rebuild from the NSE panel. Observations only.
+const UNIV = { main_mc500: 'NSE main-board stocks ≥ ₹500 cr', eq_mc500: 'NSE EQ stocks ≥ ₹500 cr',
+               all_mc500: 'NSE stocks ≥ ₹500 cr (with SME)', n500: 'Nifty 500 stocks' };
+const p1 = v => v == null ? '—' : `${(+v).toFixed(1)}%`;
+const moodCls = l => !l ? 'mid' : l.startsWith('Bull') ? 'up' : l.startsWith('Bear') ? 'dn' : 'mid';
+const bandCls = b => !b ? 'mid' : b.includes('Strong') ? 'up' : 'dn';
+
+function WholeMarket({ mk }) {
+  if (!mk || !mk.ours) return null;
+  const o = mk.ours, f = mk.ff, r = mk.rule || {}, ck = mk.check;
+  const ruleTxt = r.kind === 'below'
+    ? `FF's gauge: ≥${r.hi}% of stocks below their 200-day average reads "Bull", under ${r.lo}% "Bear", in between "Dull" (read from FF's page; FF has stated one label so far)`
+    : `FF's gauge on the % above the 200-day average: ≥${r.hi}% "Bull", under ${r.lo}% "Bear"`;
+  const gap = v => v == null ? '' : ` · ${v >= 0 ? '+' : '−'}${Math.abs(v).toFixed(1)} pt vs FF`;
+  return html`<div class="wm">
+    <div class="row" style="gap:8px;align-items:baseline"><b class="small">Whole market</b>
+      <span class="tiny muted">${(+mk.n).toLocaleString("en-IN")} ${UNIV[mk.universe] || mk.universe} · ${fmt.date(mk.d)}</span></div>
+    <div class="wm-grid">
+      ${f ? html`<div class="wm-cell"><span class="tiny muted">FF's mood</span>
+        <div><span class="reg ${moodCls(f.label)}">${f.label || '—'}</span> <b>${p1(f.score)}</b> <span class="tiny muted">below DMA200</span></div>
+        ${f.label_d && f.label_d !== f.d ? html`<span class="tiny muted">label as of ${fmt.date(f.label_d)}</span>` : null}</div>` : null}
+      <div class="wm-cell"><span class="tiny muted">Our rebuild</span>
+        <div><span class="reg ${moodCls(o.label)}">${o.label || '—'}</span> <b>${p1(o.score)}</b> <span class="tiny muted">below DMA200${gap(mk.gap)}</span></div></div>
+      <div class="wm-cell"><span class="tiny muted">Momentum: stocks with RSI(14) above 50</span>
+        <div><span class="reg ${bandCls(o.band)}">${o.band || '—'}</span> <b>${p1(o.momentum)}</b>
+          ${f && f.momentum != null ? html` <span class="tiny muted">FF ${p1(f.momentum)} · ${f.band_label || f.band}</span>` : null}</div></div>
+    </div>
+    <div class="tiny muted">${[`${p1(o.above50)} above their 50-day and ${p1(o.above200)} above their 200-day average.`, `${ruleTxt}.`,
+      ck ? `Our rebuild against FF on the held-out days (${fmt.date(ck.date)}): mood ${(+ck.score_mae).toFixed(1)} pt off, ${Math.round(ck.score_within2)}% of days within 2 pt; momentum ${(+ck.momentum_mae).toFixed(1)} pt off.` : '',
+      'FF values are shown for observation, never as alert levels.'].filter(Boolean).join(' ')}</div>
+  </div>`;
+}
+
 export function MarketCard({ version }) {
   const { data: m, loading } = useApi('/market', [version]);
   const [range, setRange] = useState(126);
   const [compare, setCompare] = useState(false);
+  const [whole, setWhole] = useState(false);
   const [acct, setAcct] = useState('ZV3899');
   if (!m || !m.rows) return html`<div class="card"><h2>Market breadth</h2><div class="muted small">${loading ? 'Loading…' : 'No price history yet.'}</div></div>`;
   const last = m.rows[m.rows.length - 1];
@@ -40,7 +74,9 @@ export function MarketCard({ version }) {
                     p: raw.p.slice(-range), e: raw.e.slice(-range), ch: raw.ch.slice(-range) } : null;
   const fz = raw && raw.frozen[String(range)];
   const bt = m.backtest || {}, btp = (raw && raw.backtest) || {};
+  const hasM = m.rows.some(r => r.m50 != null);
   return html`<div class="card">
+    <${WholeMarket} mk=${m.market} />
     <div class="row" style="margin-bottom:8px">
       <h2 style="margin:0" class="card-title">Market breadth <span class="muted">your ${m.stocks} holdings</span></h2>
       <div class="spacer"></div>
@@ -55,14 +91,18 @@ export function MarketCard({ version }) {
     ${names.length ? html`<div class="row" style="margin-top:10px;gap:8px"><span class="tiny muted">Account</span>
       <div class="seg seg-sm" role="tablist">${[...names, 'ALL'].map(a => html`<button role="tab" aria-selected=${pick === a}
         class=${pick === a ? 'on' : ''} onClick=${() => setAcct(a)}>${a === 'ALL' ? 'All' : a}</button>`)}</div></div>` : null}
-    <${BreadthChart} rows=${m.rows.slice(-range)} rule=${m.rule} A=${A} frozen=${fz} compare=${compare} />
+    <${BreadthChart} rows=${m.rows.slice(-range)} rule=${m.rule} A=${A} frozen=${fz} compare=${compare} whole=${whole && hasM} />
     <div class="chart-legend" style="margin:4px 0 0">
       <span class="lk"><i class="k bline"></i>${A ? A.name : 'Your money'}</span><span class="lk"><i class="k eline"></i>Same stocks, equal wt</span>
       ${compare ? html`<span class="lk"><i class="k fline"></i>Stopped trading</span><span class="lk"><i class="k sline"></i>Smallcap 250</span>` : null}
       <span class="spacer"></span>
       <label class="lk" title="Add: the portfolio as it stood at the start of the range, never traded; and the Nifty Smallcap 250">
         <input type="checkbox" checked=${compare} onChange=${e => setCompare(e.target.checked)} />compare</label>
+      ${hasM ? html`<label class="lk" title="Middle panel: the whole market's share of stocks above their 50- and 200-day average, next to your holdings'">
+        <input type="checkbox" checked=${whole} onChange=${e => setWhole(e.target.checked)} />whole market</label>` : null}
     </div>
+    ${whole && hasM ? html`<div class="chart-legend" style="margin:2px 0 0"><span class="lk"><i class="k aline"></i>Holdings above DMA50</span>
+      <span class="lk"><i class="k mline"></i>Market above DMA50</span><span class="lk"><i class="k mline2"></i>Market above DMA200</span></div>` : null}
     <div class="chart-legend" style="margin:2px 0 0">
       <span class="lk"><i class="sw up"></i>Deploy</span><span class="lk"><i class="sw mid"></i>Hold</span>
       <span class="lk"><i class="sw dn"></i>Hold cash</span><span class="lk"><span class="wo"></span>washout (≥${Math.round(m.rule.washout_red * 100)}% red)</span>
@@ -161,7 +201,7 @@ function Verdict({ rows, A, frozen }) {
   </div>`;
 }
 
-export function BreadthChart({ rows, rule, A, frozen, compare }) {
+export function BreadthChart({ rows, rule, A, frozen, compare, whole }) {
   const [hover, setHover] = useState(null);
   const svg = useRef();
   if (!rows.length) return null;
@@ -206,10 +246,11 @@ export function BreadthChart({ rows, rule, A, frozen, compare }) {
         return html`<text class="val" x=${W - Rp + 3} y=${a}>${lab(ps[n - 1])}</text>
           ${b != null ? html`<text x=${W - Rp + 3} y=${b}>${lab(es[n - 1])}</text>` : null}`;
       })()}
-      <text x=${L} y=${top2 - 4}>% of holdings above DMA50</text>
+      <text x=${L} y=${top2 - 4}>${whole ? '% above DMA50 — holdings · whole market (DMA50, DMA200 dashed)' : '% of holdings above DMA50'}</text>
       <line class="base" x1=${L} x2=${W - Rp} y1=${top2 + h2} y2=${top2 + h2} />
       ${[rule.hi, rule.lo].map(v => html`<line class="thr" x1=${L} x2=${W - Rp} y1=${y2(v)} y2=${y2(v)} />
         <text x=${W - Rp + 3} y=${y2(v) + 3}>${Math.round(v * 100)}%</text>`)}
+      ${whole ? html`<path class="mline2" d=${line(rows.map(r => r.m200), y2)} /><path class="mline" d=${line(rows.map(r => r.m50), y2)} />` : null}
       <path class="aline" d=${line(rows.map(r => r.a50), y2)} />
       <text x=${L} y=${top3 - 4}>Green − red, share of holdings</text>
       <line class="base" x1=${L} x2=${W - Rp} y1=${mid3} y2=${mid3} />
@@ -223,6 +264,8 @@ export function BreadthChart({ rows, rule, A, frozen, compare }) {
       <div class="t-row"><span>Green / red</span><b><span class="up">${hr.g}</span> / <span class="down">${hr.r}</span> of ${hr.n}</b></div>
       <div class="t-row"><span>Above DMA50</span><b>${pct0(hr.a50)}</b></div>
       <div class="t-row"><span>Above DMA20</span><b>${pct0(hr.a20)}</b></div>
+      ${whole && hr.m50 != null ? html`<div class="t-row"><span><i class="k mline"></i>Market above DMA50</span><b>${pct0(hr.m50)}</b></div>
+        <div class="t-row"><span><i class="k mline2"></i>Market above DMA200</span><b>${pct0(hr.m200)}</b></div>` : null}
       ${series.map(s => s.vals[hover] == null ? null : html`<div class="t-row"><span><i class=${`k ${s.cls}`}></i>${s.label}</span><b>${fmt.pct(s.vals[hover])}</b></div>`)}
     </div>` : null}
   </div>`;

@@ -252,3 +252,39 @@
   (value, as-of, ≠ when > 5 %), source tag, Discovery / All companies scopes, FF reading on the stock's Order book card.
 - CLI `python -m tracker ff-orders [--fetch | --file DIR | --validate | --reread N [--books] | --feed]`; tests
   `python -m unittest tests.test_ff_orders`.
+
+## FF Market Mood — the whole market on the Today card, and our own rebuild of it (since 1 Jan 2027)
+- Aim (owner): need FF no longer when the membership lapses (31 Dec 2027): our rebuild must reproduce FF's numbers by itself.
+  Observations only: FF values are never alert levels; no buy / sell wording. Owner's choices 1 Jan 2027: universe = whichever
+  fits FF per widget; show FF's mood AND ours; a combined regime stays shadow (never replaces the card's rule by itself).
+- `tracker/ff_mood.py` pulls tools-mmt.financiallyfree.in (`/api/mood`, `/api/rsi`, `/api/breadth`, `/api/widgets/<six>`)
+  through `ff_client` after 19:45 IST (FF updates ~19:30) until FF has the latest session; raw gz in `data/tracker/ff/mood/`
+  (member data, git-ignored). FF serves 375 sessions (from 27 Jun 2025; RSI 300) and states the mood label for its latest
+  day only, so `ff_mood_daily` (d, metric, value, label) keeps our own copy of the history and every label FF states.
+- What FF's numbers are (found 1 Jan 2027): mood score = % of stocks BELOW their 200-day average, on NSE main-board stocks
+  with market cap ≥ ₹500 cr and an EMA (not an SMA) over every day the stock has — FF's own count of stocks can be read off its
+  percentages (`ff_mood_validate.implied_count`: ~1,435 Jun 2025 → ~1,776 Dec 2026). Momentum = % of stocks with RSI(14)
+  (Wilder) above 50, on a wider universe incl. SME (~2,520 → ~3,100 stocks); FF's bands are fixed in its page script
+  (<25 Extreme Weak, <50 Weak, <75 Strong). Daily moves: EQ ≥ ₹100 cr. Mood label: FF's gauge cuts 35 / 65; its one label so
+  far (Bull Market at 67.5 % below) only fits reading the % BELOW (contrarian) — re-checked weekly against collected labels.
+- Our rebuild (`mkt_breadth_daily`, one row per session since Jan 2024, no cookie needed) from `swing.data.build()` plus SME
+  closes (`ff_mood.sme_panel()`, cached `data/tracker/mood/sme_panel.pkl`) and NSE market caps: the MCAP file of NSE's PR
+  archive, monthly snapshots + the last five sessions in `data/tracker/raw/mcap/` (`mcap_sync`); between snapshots a cap =
+  unadjusted close × shares. Definitions in use: `data/tracker/mood/defs.json` (else `DEFAULT_DEFS`).
+- Validation `python -m tracker ff-mood --validate` (`tracker/ff_mood_validate.py`, weekly from the tick after 20:00, ~2 min):
+  first 75 % of FF's sessions fit, last 25 % held out (by date: breadth is autocorrelated); per widget the best definition on
+  the fit days (DMA ties within 0.05 pt broken by FF's implied stock count), labels vs always-majority, and the four regimes
+  through `breadth.backtest(F, z=…)` (holdings only / FF's mood / our mood / holdings + market). Report
+  `data/tracker/evals/ff-mood-validation-<date>.md` with the change since the last; kv `ff_mood_validation_history`; proposal
+  `data/tracker/mood/defs-proposed.json`, made the one in use by `python -m tracker ff-mood --adopt` (old kept).
+  1 Jan 2027, held out (94 sessions): mood score 0.25 pt MAE, 100 % within 2 pt; DMA20 / 50 0.23 / 0.20; momentum ~3-4 pt (band
+  88 % vs always-majority 68 %); daily moves within 2 pt of the universe 99-100 %; 52-week counts ~7-9 stocks; overbought /
+  oversold ~30 stocks off (open); monthly trade 6 % (scale fitted, FF's moving average = 12 months).
+- Card: `/api/t/market` gains `market` (`ff_mood.strip`: FF's score / label / momentum next to ours, the gap, the last check)
+  and each row `m50` / `m200` (whole market % above DMA50 / 200, `ff_mood.chart_rows`); `breadth.VERSION` 5. `market.js`:
+  "Whole market" strip at the top of the card, "whole market" toggle overlays the two lines on the middle panel. A rebuild
+  drops kv `market_breadth` so the card picks up the new day.
+- Job `jobs.ff_mood_job` (tick, after `ff_orders_job`): rebuild when the bhavcopy cache has a new session (the day's MCAP file
+  first), FF pull when due (login-needed event `FF Market Mood: login needed` when FF refuses the cookie), weekly validation.
+  CLI `python -m tracker ff-mood [--fetch | --file DIR | --rebuild | --validate | --adopt]`; tests
+  `python -m unittest tests.test_ff_mood tests.test_breadth`.

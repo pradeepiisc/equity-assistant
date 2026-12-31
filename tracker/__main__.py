@@ -25,6 +25,7 @@ Tracker CLI.
   python -m tracker ff-master [--fetch | --file DIR]   # FF Master Tracker: quality grades, verdicts, targets (weekly)
   python -m tracker ff-concall [--fetch | --file DIR | --validate | --adopt | --reread N]   # FF concall matrix as our benchmark
   python -m tracker ff-orders [--fetch | --file DIR | --validate | --reread N [--books] | --feed]   # FF Order Tracking vs ours
+  python -m tracker ff-mood [--fetch | --file DIR | --rebuild | --validate | --adopt]   # FF Market Mood vs our rebuild
   python -m tracker quality --validate | --weekly | --adopt | --grade SID … | --refresh N   # our grade vs FF's
   python -m tracker status
 """
@@ -84,6 +85,13 @@ def main(argv: list[str] | None = None) -> int:
     sfo.add_argument("--reread", type=int, metavar="N", help="read up to N of FF's source filings ourselves (back-fill budget)")
     sfo.add_argument("--books", action="store_true", help="with --reread: order-book sources only")
     sfo.add_argument("--feed", action="store_true", help="read discovery companies' filings from the market-wide feed now")
+    sfm = sub.add_parser("ff-mood", help="FF Market Mood: pull FF's whole-market breadth, rebuild it from the NSE panel, "
+                                         "validate ours (first 75%% of days fit, last 25%% held out)")
+    sfm.add_argument("--fetch", action="store_true", help="pull FF's feeds now")
+    sfm.add_argument("--file", help="load the newest saved raw feeds (mood-*, rsi-*, breadth-* …) in this folder")
+    sfm.add_argument("--rebuild", action="store_true", help="rebuild our whole-market breadth now (market-cap files first)")
+    sfm.add_argument("--validate", action="store_true", help="validate now: report + definitions proposal (not adopted)")
+    sfm.add_argument("--adopt", action="store_true", help="make the proposed definitions the ones in use, then rebuild")
     sq = sub.add_parser("quality", help="business quality Good / Moderate / Poor from Screener numbers; "
                                         "--validate fits the rule on 75%% of FF's grades and tests the rest")
     sq.add_argument("--validate", action="store_true", help="refit on FF's grades: report + proposal (not adopted)")
@@ -271,6 +279,32 @@ def main(argv: list[str] | None = None) -> int:
             if not (args.fetch or args.file or args.validate or args.reread or args.feed):
                 print(_json.dumps({"fetch": _kv(conn, "ff_orders_fetch"),
                                    "last_report": (_kv(conn, "ff_orders_validation_history") or [None])[-1]},
+                                  indent=1, default=str))
+        return 0
+    if args.cmd == "ff-mood":
+        import json as _json
+        from pathlib import Path as _Path
+        from . import ff_mood, ff_mood_validate
+        from .db import kv_get as _kv, session
+        with session() as conn:
+            if args.fetch or args.file:
+                res = ff_mood.run(conn, ff_mood.load_dir(_Path(args.file)) if args.file else None)
+                print(_json.dumps(res, indent=1, default=str))
+            if args.adopt:
+                print(_json.dumps(ff_mood.adopt(), indent=1, default=str))
+            if args.rebuild or args.adopt:
+                from .config import USER_AGENT as _UA
+                from .util import Http as _Http
+                M = ff_mood.mats()
+                ff_mood.mcap_sync(_Http(_UA, min_interval=1.0), list(M["C"].index), log=print)
+                print(ff_mood.rebuild(conn, ff_mood.mats()))
+            if args.validate:
+                res = ff_mood_validate.run(conn)
+                print("report:", res.get("report") or res.get("error"))
+                print(_json.dumps(ff_mood_validate.summary(res) if res.get("date") else res, indent=1, default=str))
+            if not (args.fetch or args.file or args.rebuild or args.validate or args.adopt):
+                print(_json.dumps({"fetch": _kv(conn, "ff_mood_fetch"), "strip": ff_mood.strip(conn),
+                                   "last_report": (_kv(conn, "ff_mood_validation_history") or [None])[-1]},
                                   indent=1, default=str))
         return 0
     if args.cmd == "quality":

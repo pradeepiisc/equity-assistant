@@ -650,6 +650,9 @@ def _tick(push: bool, force: bool) -> list[str]:
     res = ff_orders_job()
     if res:
         ran.append(res)
+    res = ff_mood_job()
+    if res:
+        ran.append(res)
     transcripts_ready_check()
     alerts_job(push=push)       # cheap: picks up new events and filings the AI read just settled to medium/high
     return ran
@@ -942,6 +945,34 @@ def ff_orders_job() -> str | None:
                 ff_orders.refresh_pages(conn, limit=1)
     except Exception as exc:
         out.append(f"ff_orders:failed {exc.__class__.__name__}")
+    return " ".join(out) or None
+
+
+def ff_mood_job() -> str | None:
+    """FF Market Mood (ff_mood.py): our own whole-market breadth rebuilt whenever the bhavcopy cache has a new session
+    (no cookie needed; NSE's market-cap file for the day is fetched first), FF's numbers pulled after 19:45 IST while
+    the member cookie exists (login-needed event when FF refuses it), and the weekly validation in the evening."""
+    from . import ff_mood, ff_mood_validate
+    out = []
+    try:
+        with session() as conn:
+            last = ff_mood.panel_last()
+            M = None
+            if ff_mood.rebuild_due(conn, last):
+                M = ff_mood.mats()
+                ff_mood.mcap_sync(_http(), list(M["C"].index))
+                M = ff_mood.mats()
+                r = ff_mood.rebuild(conn, M)
+                out.append(f"mkt_breadth:{r['last']}")
+            if ff_mood.pull_due(conn, last):
+                r = ff_mood.run(conn)
+                out.append(f"ff_mood:{r.get('last_d')}" if r.get("ok") else f"ff_mood:{str(r.get('error'))[:50]}")
+            if ff_mood.validate_due(conn):
+                v = ff_mood_validate.run(conn, M)
+                out.append(f"ff_mood_check:{v.get('score_mae')}" if v.get("score_mae") is not None
+                           else f"ff_mood_check:{str(v.get('error', 'skipped'))[:50]}")
+    except Exception as exc:
+        out.append(f"ff_mood:failed {exc.__class__.__name__}")
     return " ".join(out) or None
 
 

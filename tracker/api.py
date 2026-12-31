@@ -120,7 +120,13 @@ def market():
     conn = _db()
     try:
         latest = technicals.latest_trading_day(conn)
-        return breadth.get(conn, latest.isoformat() if latest else None)
+        out = breadth.get(conn, latest.isoformat() if latest else None)
+        try:
+            from . import ff_mood
+            out["market"] = ff_mood.strip(conn)       # whole market: FF's mood next to our rebuild (observations)
+        except Exception:
+            out["market"] = None
+        return out
     finally:
         conn.close()
 

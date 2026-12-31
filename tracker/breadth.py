@@ -44,7 +44,7 @@ from .db import kv_get, kv_set
 from .util import now_ist
 
 KV = "market_breadth"
-VERSION = 4                       # bump when the payload changes, so the cached card is rebuilt
+VERSION = 5                       # bump when the payload changes, so the cached card is rebuilt
 LO, HI, CONFIRM = 0.40, 0.60, 2
 WASHOUT_RED = 0.80
 WINDOW = 250                      # sessions shown and back-tested (~12 months)
@@ -101,9 +101,10 @@ def frame(C: pd.DataFrame) -> pd.DataFrame:
 
 
 def backtest(F: pd.DataFrame, lo: float = LO, hi: float = HI, confirm: int = CONFIRM, window: int = WINDOW,
-             col: str = "basket") -> dict:
-    """Signal at close t, entry at close t+1: the next 5 / 20 sessions of `col` by regime, and the 100/50/0 book."""
-    z = regimes(F["above50"], lo, hi, confirm).dropna().iloc[-window:]
+             col: str = "basket", z: pd.Series | None = None) -> dict:
+    """Signal at close t, entry at close t+1: the next 5 / 20 sessions of `col` by regime, and the 100/50/0 book.
+    `z` (+1 / 0 / −1 per session) replaces the holdings DMA50 regime, e.g. a market regime (ff_mood_validate)."""
+    z = (regimes(F["above50"], lo, hi, confirm) if z is None else z.reindex(F.index)).dropna().iloc[-window:]
     b = F[col]
     fw = {h: (b.shift(-h - 1) / b.shift(-1) - 1).loc[z.index] for h in (5, 20)}
     day = (b.shift(-2) / b.shift(-1) - 1).loc[z.index].fillna(0)
@@ -159,6 +160,11 @@ def card(conn: sqlite3.Connection, C: pd.DataFrame | None = None) -> dict:
         since = (z[z.index > other.index.max()] if len(other) else z).index[0]
     r3 = lambda v: None if pd.isna(v) else round(float(v), 3)
     shown_days = [d.date().isoformat() for d in shown.index]
+    try:                                          # whole market % above DMA50 / DMA200 (ff_mood), for the chart toggle
+        from . import ff_mood
+        mk = ff_mood.chart_rows(conn, shown_days)
+    except Exception:
+        mk = {}
     col = lambda m, nd=5: [None if m.get(d) is None else round(float(m[d]), nd) for d in shown_days]
     accounts = {}
     for acct, a in ((pf or {}).get("accounts") or {}).items():
@@ -174,7 +180,8 @@ def card(conn: sqlite3.Connection, C: pd.DataFrame | None = None) -> dict:
         "rows": [{"d": d.date().isoformat(), "g": int(r.green), "r": int(r.red), "n": int(r.n), "net": r3(r.net),
                   "a20": r3(r.above20), "a50": r3(r.above50), "b": round(float(r.basket), 4),
                   "z": None if pd.isna(r.regime) else int(r.regime), "w": bool(r.washout),
-                  "sc": None if sc.get(dd) is None else round(sc[dd], 2)}
+                  "sc": None if sc.get(dd) is None else round(sc[dd], 2),
+                  "m50": (mk.get(dd) or {}).get("m50"), "m200": (mk.get(dd) or {}).get("m200")}
                  for dd, (d, r) in zip(shown_days, shown.iterrows())],
         "accounts": accounts, "pf_built": pf.get("built") if pf else None,
         "backtest": backtest(F),
