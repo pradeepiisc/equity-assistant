@@ -148,6 +148,15 @@ class MeasureTest(unittest.TestCase):
         U = fm.universe(M, "eq_mc500")
         self.assertEqual(int(U.iloc[-1].sum()), 36)                        # caps 500 … 4,000 cr
 
+    def test_listed_universe_leaves_out_permitted(self):
+        M = panel()
+        M["PERM"] = pd.DataFrame(False, index=M["C"].index, columns=M["C"].columns)
+        M["PERM"].iloc[-10:, :5] = True                                    # five stocks become 'Permitted' late on
+        U = fm.universe(M, "eq_listed")
+        self.assertEqual(int(U.iloc[0].sum()), 40)
+        self.assertEqual(int(U.iloc[-1].sum()), 35)
+        self.assertEqual(int(fm.universe(M, "eq").iloc[-1].sum()), 40)
+
     def test_rsi_extremes(self):
         M = panel()
         R = fm.rsi(M["C"], 14)

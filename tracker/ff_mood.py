@@ -112,6 +112,14 @@ UNIVERSES = {                     # name → (series, minimum market cap in ₹ 
     "eq_sme": {"series": ["EQ", "SM", "ST"]},
     "all_mc100": {"series": ["EQ", "BE", "BZ", "SM", "ST", "SZ"], "mcap": 100},
     "all_mc500": {"series": ["EQ", "BE", "BZ", "SM", "ST", "SZ"], "mcap": 500},
+    "all_listed": {"series": ["EQ", "BE", "BZ", "SM", "ST", "SZ"], "listed": True},
+    "all_listed_mc25": {"series": ["EQ", "BE", "BZ", "SM", "ST", "SZ"], "listed": True, "mcap": 25},
+    "all_listed_mc50": {"series": ["EQ", "BE", "BZ", "SM", "ST", "SZ"], "listed": True, "mcap": 50},
+    "all_mc50": {"series": ["EQ", "BE", "BZ", "SM", "ST", "SZ"], "mcap": 50},
+    "eq_sme_listed_mc50": {"series": ["EQ", "SM", "ST"], "listed": True, "mcap": 50},
+    "eq_listed": {"series": ["EQ"], "listed": True},
+    "main_listed": {"series": ["EQ", "BE", "BZ"], "listed": True},
+    "eq_listed_mc100": {"series": ["EQ"], "listed": True, "mcap": 100},
 }
 
 
@@ -251,11 +259,19 @@ def _mcap_file(d: date) -> Path:
     return MCAP_DIR / f"{d.strftime('%Y%m%d')}.csv.gz"
 
 
+def _has_category(p: Path) -> bool:
+    try:
+        return b"category" in gzip.decompress(p.read_bytes())[:200]
+    except OSError:
+        return False
+
+
 def mcap_fetch(http, d: date) -> bool:
-    """Keep symbol, series, market cap (₹) and close of one session from NSE's PR archive. False when NSE has none."""
+    """Keep symbol, series, market cap (₹), close and NSE's category (Listed / Permitted) of one session from NSE's PR
+    archive. False when NSE has none. A file from before the category was kept is fetched again."""
     from .corpactions import _pr_url
     p = _mcap_file(d)
-    if p.exists():
+    if p.exists() and _has_category(p):
         return True
     r = http.get(_pr_url(d))
     if r.status_code != 200 or r.content[:2] != b"PK":
@@ -267,14 +283,14 @@ def mcap_fetch(http, d: date) -> bool:
         text = z.read(name).decode("utf-8", errors="replace")
     out = io.StringIO()
     w = csv.writer(out)
-    w.writerow(["symbol", "series", "mcap", "close"])
+    w.writerow(["symbol", "series", "mcap", "close", "category"])
     for row in csv.DictReader(io.StringIO(text)):
         row = {(k or "").strip(): (v or "").strip() for k, v in row.items()}
         try:
             mc, cl = float(row.get("Market Cap(Rs.)") or "nan"), float(row.get("Close Price/Paid up value(Rs.)") or "nan")
         except ValueError:
             continue
-        w.writerow([row.get("Symbol"), row.get("Series"), mc, cl])
+        w.writerow([row.get("Symbol"), row.get("Series"), mc, cl, (row.get("Category") or "").strip()])
     MCAP_DIR.mkdir(parents=True, exist_ok=True)
     p.write_bytes(gzip.compress(out.getvalue().encode()))
     return True
@@ -293,7 +309,8 @@ def mcap_sync(http, sessions: list, every: str = "month", log=lambda *_: None) -
     want += days[-5:]
     got = 0
     for d in sorted(set(want)):
-        if not _mcap_file(d).exists():
+        f = _mcap_file(d)
+        if not f.exists() or not _has_category(f):
             ok = mcap_fetch(http, d)
             log(d, "mcap", "ok" if ok else "none")
             got += ok
@@ -313,6 +330,23 @@ def shares(index: pd.DatetimeIndex, columns) -> pd.DataFrame:
     S = pd.DataFrame(snaps).T.sort_index().reindex(columns=columns)
     S = S.reindex(S.index.union(index)).ffill().bfill().reindex(index)
     return S
+
+
+def permitted(index: pd.DatetimeIndex, columns) -> pd.DataFrame:
+    """True where NSE lists the stock as 'Permitted' (listed elsewhere, permitted to trade on NSE: ~244 such by Dec
+    2026, almost none before 2026) as of the latest snapshot on or before the day (before the first: the first)."""
+    snaps = {}
+    for p in sorted(MCAP_DIR.glob("*.csv.gz")):
+        df = pd.read_csv(io.BytesIO(gzip.decompress(p.read_bytes())))
+        if "category" not in df:
+            continue
+        df = df.drop_duplicates("symbol")
+        snaps[pd.Timestamp(p.name[:8])] = df.set_index("symbol")["category"].astype(str).str.startswith("Permitted")
+    if not snaps:
+        return pd.DataFrame(False, index=index, columns=columns)
+    P = pd.DataFrame(snaps).T.sort_index().reindex(columns=columns)
+    P = P.reindex(P.index.union(index)).ffill().bfill().reindex(index)
+    return P.fillna(False).astype(bool)
 
 
 # ── the panel and the measures ──────────────────────────────────────────────
@@ -370,6 +404,7 @@ def mats(P: dict | None = None, sme: bool = True) -> dict:
             M[k] = M[k].combine_first(Q[f].reindex(index=C.index))
     sh = shares(M["C"].index, M["C"].columns)
     M["MC"] = M["raw"] * sh / 1e7
+    M["PERM"] = permitted(M["C"].index, M["C"].columns)
     return M
 
 
@@ -380,6 +415,8 @@ def universe(M: dict, name: str) -> pd.DataFrame:
         cols = set(nifty500())
         return C.notna() & pd.DataFrame(np.broadcast_to(C.columns.isin(list(cols)), C.shape), index=C.index, columns=C.columns)
     m = M["S"].isin(spec["series"]) & C.notna()
+    if spec.get("listed") and "PERM" in M:
+        m &= ~M["PERM"]
     if spec.get("mcap"):
         m &= M["MC"] >= spec["mcap"]
     return m

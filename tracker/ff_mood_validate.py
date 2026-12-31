@@ -307,7 +307,8 @@ def run(conn: sqlite3.Connection, M: dict | None = None, write: bool = True) -> 
     U = {k: fm.universe(M, k) for k in fm.UNIVERSES}
     U = {k: v for k, v in U.items() if v.sum(axis=1).max() >= 10}
     C = M["C"]
-    R = {(n, m): fm.rsi(C, n, m) for n in (9, 14, 21) for m in ("wilder", "ema", "sma")}
+    R = {(n, m): fm.rsi(C, n, m) for n, m in [(9, "wilder"), (12, "wilder"), (13, "wilder"), (14, "wilder"), (21, "wilder"),
+                                              (14, "ema"), (14, "sma")]}
     res = {"at": now_ist().isoformat(timespec="seconds"), "date": now_ist().date().isoformat(),
            "fit_days": len(fit), "held_days": len(held),
            "fit_range": [fit[0].date().isoformat(), fit[-1].date().isoformat()],
