@@ -247,6 +247,7 @@ def run(conn: sqlite3.Connection) -> dict:
              for name, ss in (("train", train), ("test", test))}       # sorted: same folds every run
     rule, train_acc = fit(items["train"])
     live = live_rule_score(data, train, test)
+    ceiling = ff_numbers_ceiling(data, train, test, chosen)
     from . import quality_models
     models = quality_models.compare(items["train"], items["test"], rule,
                                     gates_fit=lambda it: fit(it, starts=6)[0])
@@ -261,6 +262,7 @@ def run(conn: sqlite3.Connection) -> dict:
         "default_rule_test_acc": _acc(q.Rule(), items["test"]),
         "live": live,
         "models": models,
+        "ceiling_test_acc": ceiling,
         "confusion_test": confusion(rule, items["test"]),
         "confusion_train": confusion(rule, items["train"]),
         "test_rows": [(s, data[s]["grade"], *q.grade(ours(data[s], chosen), rule), data[s]["summary"])
@@ -274,6 +276,25 @@ RULE = QDIR / "rule.json"
 PROPOSED = QDIR / "rule-proposed.json"
 HISTORY = "quality_validation_history"      # kv: one summary per run, for the week-over-week change
 EVERY_DAYS = 7
+
+
+def ff_numbers_ceiling(data: dict, train: set, test: set, chosen: dict) -> float | None:
+    """The gates rule refitted with FF's own figures wherever FF quotes them: how close the grade could get if our
+    numbers matched FF's exactly. Near our own score → the numbers aren't what limits the grade, the method is."""
+    def items(ss):
+        out = []
+        for s in sorted(ss):
+            m = ours(data[s], chosen)
+            if m is None:
+                continue
+            m = {**m, **{f: v for f, v in data[s]["ff_nums"].items() if f in FIGS and v is not None}}
+            out.append((m, data[s]["grade"]))
+        return out
+    tst = items(test)
+    if not tst:
+        return None
+    rule, _ = fit(items(train), starts=8)
+    return _acc(rule, tst)
 
 
 def live_rule_score(data: dict, train: set, test: set) -> dict | None:
@@ -355,6 +376,7 @@ def weekly(conn: sqlite3.Connection) -> dict:
              "proposed_test_acc": res["test_acc"], "proposed_train_acc": res["train_acc"],
              "live_test_acc": live.get("test_acc"), "live_train_acc": live.get("train_acc"),
              "baseline_test_acc": res["baseline_test_acc"],
+             "ceiling_test_acc": res.get("ceiling_test_acc"),
              "numbers_test": {f: r["test"]["share"] for f, r in res["part1"].items()},
              "models": {k: {"cv": v["cv"], "test": v["test"]} for k, v in res["models"]["models"].items()},
              "best_challenger": res["models"]["best_challenger"]}
@@ -404,7 +426,10 @@ def week_md(w: dict) -> str:
          "| Held-out agreement with FF | This week | Change since last check |", "|---|---|---|",
          f"| Rule in use (rule.json) | {pct(e['live_test_acc'])} | {delta('live_test_acc')} |",
          f"| Rule refitted this week (proposal) | {pct(e['proposed_test_acc'])} | {delta('proposed_test_acc')} |",
-         f"| Always Moderate | {pct(e['baseline_test_acc'])} | {delta('baseline_test_acc')} |", "",
+         f"| Always Moderate | {pct(e['baseline_test_acc'])} | {delta('baseline_test_acc')} |",
+         f"| Rule refitted with FF's own figures (ceiling for our numbers) | {pct(e.get('ceiling_test_acc'))} | "
+         f"{delta('ceiling_test_acc') if e.get('ceiling_test_acc') is not None and p and p.get('ceiling_test_acc') is not None else '—'} |", "",
+         "If the ceiling is close to the rule in use, better-matching numbers won't help much: the method is the limit.", "",
          "| Our numbers matching FF's (held out) | This week | Change |", "|---|---|---|",
          *[f"| {f} | {pct(v)} | {delta('numbers_test', f)} |" for f, v in e["numbers_test"].items()], "",
          "| Kind of model | Cross-validated on the 75 % | Held out | Change (held out) |", "|---|---|---|---|",

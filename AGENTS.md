@@ -154,6 +154,11 @@
   and a majority vote, on the same numbers and split, settings and the best challenger picked by 5-fold CV inside the 75 %
   (never by the held-out 25 %). In the weekly report and history; the event flags a challenger only when it beats the
   gates rule by ≥ 3 pt in CV and ≥ 2 pt held out. 31 Dec 2026: gates 73 % CV / 69 % held out; logistic 66 / 63, tree
-  65 / 65, kNN 64 / 74 (luck: low CV), vote 66 / 69 — with these figures the model kind isn't the limit; ROCE (34 % of
-  held-out matches) is.
+  65 / 65, kNN 64 / 74 (luck: low CV), vote 66 / 69.
+- ROCE search (31 Dec 2026, ~240 definitions: EBIT pbt+interest or op−dep × capital employed with/without investments,
+  CWIP, total assets × end/avg/opening × 3y/5y × median/mean × basis): ours (pbt+int over equity+reserves+borrowings at year
+  end, 5y median) is the best fit — 45 % within ±1 pt, median gap 1.2 pt; no one formula explains FF (some gaps, e.g.
+  Manorama 42 % vs ≤ 20 %, need different underlying financials). And it matters little: refitted with FF's own figures
+  the rule scores 71 % held out vs 69 % with ours (`ceiling_test_acc` in the weekly report). The limit is the method:
+  FF's grade is an AI's judgement beyond these figures; the next candidate is an AI grader on the same figures.
   Tests `python -m unittest tests.test_quality`.
