@@ -643,6 +643,9 @@ def _tick(push: bool, force: bool) -> list[str]:
     res = quality_recheck_job()
     if res:
         ran.append(res)
+    res = ff_concall_job()
+    if res:
+        ran.append(res)
     transcripts_ready_check()
     alerts_job(push=push)       # cheap: picks up new events and filings the AI read just settled to medium/high
     return ran
@@ -879,6 +882,28 @@ def quality_recheck_job() -> str | None:
     except Exception as exc:
         return f"quality_recheck:failed {exc.__class__.__name__}"
     return f"quality_recheck:{res['live_test_acc']}"
+
+
+def ff_concall_job() -> str | None:
+    """FF's concall matrix as the benchmark for our Concall board (ff_concall.py): weekly, twice a week in results
+    months, only once the member cookie file exists; every pull is re-validated. Between pulls, one queued transcript
+    re-read a tick (capped per pull, back-fill LLM budget)."""
+    from . import ff_concall
+    if not ff_concall.COOKIES.exists():
+        return None
+    try:
+        with session() as conn:
+            if ff_concall.due(conn):
+                res = ff_concall.run(conn)
+                if not res.get("ok"):
+                    return f"ff_concall:{res.get('error', 'failed')[:60]}"
+                return f"ff_concall:{res['cells']} cells, held-out agree {res.get('test_agree_pct')}%"
+            r = ff_concall.reread_one(conn)
+    except Exception as exc:
+        return f"ff_concall:failed {exc.__class__.__name__}"
+    if r and r.get("added") is not None:
+        return f"ff_concall_reread:{r['sid']}+{r['added']}"
+    return None
 
 
 def profiles_job():

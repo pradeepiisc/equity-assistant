@@ -168,3 +168,35 @@
   match FF 76 %. FF's own reasons switch windows (3y median, YoY, latest quarters), so ~70–75 % looks like the ceiling
   for any fixed method. 79 calls, ~0.8M tokens (≈ ₹150). Not wired into grading.
   Tests `python -m unittest tests.test_quality`.
+
+## FF Concall — FF's concall matrix as the benchmark for our Concall board (`#/concall`; since 31 Dec 2026)
+- Purpose (owner's rule): FF's table is the answer key for OUR pipeline (extract.py → guidance → concall.py), so it produces
+  the same Sales / Margin / Profit table with the same raised / lowered / maintained / new tags from each new or updated
+  concall, also where FF has none. FF never fills our cells (owner chose "beside ours only"); FF figures are never alert levels.
+- `tracker/ff_concall.py` pulls `tools.financiallyfree.in/concall/api/concall-analyses/matrix?quarters=4&period_offset=N&limit=5000`
+  through `ff_client` (first pull offsets 0 / 4 / 8 = the nine quarters FF keeps, from Q2 FY25; then offset 0). Raw gz in
+  `data/tracker/ff/concall/` (member data, git-ignored); `/concall/api/shortlist` is the member's own list (empty), saved raw only.
+  FF gives no NSE/BSE code: companies are mapped by the Screener slug in `company_url` (= NSE symbol or BSE code, via
+  `ff_master._sid_map`), then by name. Tables `ff_cc_companies`, `ff_cc_cells` (idx 0 = FF's cell, 1.. = its "others";
+  `first_seen` for timing), `ff_cc_rereads`; kv `ff_concall_fetch`, `ff_concall_validation_history`.
+- Validation after every pull (`python -m tracker ff-concall --validate`): companies split 75 / 25 by slug hash
+  (`quality_validate.split`). Numbers: FF's cell against ours, total to total, segments apart; agree = same unit and the ranges
+  overlap or the mids differ ≤ 1 pt (10 bps; 5 % for ₹ Cr); every miss gets a cause. Tags: our rule (`concall.RULE`: tol_pct /
+  tol_bps / tol_cr, cmp mid|bounds, max_gap, roll_gap, before same_key|same_tag|prev_main, derive_cr) is fitted on FF's own
+  figures of the 75 % and scored on the 25 % against always-"maintained". Report `data/tracker/evals/ff-concall-validation-<date>.md`;
+  proposal `data/tracker/concall/ff_rule.json` (`approved: false`; once one is approved, later fits go to `ff_rule-proposed.json`).
+  The board uses it only after `python -m tracker ff-concall --adopt` (`concall.active_rule()`).
+- Result 31 Dec 2026 (292 of 1,634 FF companies mapped; 208 / 84 fit / held out): numbers agree in 77.5 % of the held-out cells
+  both have, but we reproduce only 25 % of FF's held-out table. The gap is coverage ("no transcript read" 398 held-out misses,
+  "read, no figure" 45; extract.py's guidance metric list has no AUM / NIM / loan-book metrics). Tags on FF's figures, held out:
+  rule in use 80.2 %, fitted 89.2 %, always-maintained 24.8 %; the big step is `before: same_tag` (compare with the same metric
+  whatever its target year). End to end on our own figures 50.9 % → 54.5 % (missing quarters make our figures "new").
+- Re-reads (owner chose yes, capped): each pull queues up to 5 transcripts behind a disagreement or a missing figure (fit-set
+  followed stocks only, so the held-out score stays clean); between pulls the tick re-reads one per tick with a guidance-only
+  prompt that knows every `concall.METRICS` key (`reread_one`, back-fill budget, cache `<sha>_<model>_ffreread1`); new figures
+  go into `guidance`. FF's answer is never in the prompt. `--reread N` runs them now.
+- Board: a marker per cell (≈ agree / ≠ differs / FF = only FF has a figure), FF's text on hover and in the popover, Filters →
+  "FF benchmark" (Any / FF disagrees / Only FF has it) and "also companies only FF covers" (`/api/t/concall?ff=all`, FF universe
+  including unmapped companies), a header line with the held-out figures. `ff_concall.annotate` / `fingerprint` in `api_concall`.
+- Job `jobs.ff_concall_job` (tick, after `quality_recheck_job`): weekly, every 3.5 days in Jan/Feb/Apr/May/Jul/Aug/Oct/Nov, only
+  when `data/tracker/ff/cookies.txt` exists. Tests `python -m unittest tests.test_ff_concall tests.test_concall`.

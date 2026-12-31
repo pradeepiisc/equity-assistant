@@ -23,6 +23,7 @@ Tracker CLI.
   python -m tracker breakouts [--backtest]   # Today's breakout card (followed stocks under 0.5%) / its back-test
   python -m tracker portfolio-history [--rebuild]   # your real portfolio day by day, from tradebooks + daily Kite saves
   python -m tracker ff-master [--fetch | --file DIR]   # FF Master Tracker: quality grades, verdicts, targets (weekly)
+  python -m tracker ff-concall [--fetch | --file DIR | --validate | --adopt | --reread N]   # FF concall matrix as our benchmark
   python -m tracker quality --validate | --weekly | --adopt | --grade SID … | --refresh N   # our grade vs FF's
   python -m tracker status
 """
@@ -67,6 +68,13 @@ def main(argv: list[str] | None = None) -> int:
                                            "or load saved JSON, then list what FF holds for followed stocks")
     sff.add_argument("--fetch", action="store_true", help="pull the feeds now")
     sff.add_argument("--file", help="load the newest saved master-*.json in this folder instead of pulling")
+    sfc = sub.add_parser("ff-concall", help="FF's concall guidance matrix as the benchmark for our Concall board: pull, "
+                                            "store, validate (75/25 by symbol), propose a tag rule")
+    sfc.add_argument("--fetch", action="store_true", help="pull the matrix now (all nine quarters on the first pull)")
+    sfc.add_argument("--file", help="load the newest saved matrix-off*.json.gz of each offset in this folder")
+    sfc.add_argument("--validate", action="store_true", help="re-validate now: report + rule proposal (not adopted)")
+    sfc.add_argument("--adopt", action="store_true", help="approve the proposed tag rule: the board uses it from now on")
+    sfc.add_argument("--reread", type=int, metavar="N", help="re-read up to N queued transcripts now (LLM, back-fill budget)")
     sq = sub.add_parser("quality", help="business quality Good / Moderate / Poor from Screener numbers; "
                                         "--validate fits the rule on 75%% of FF's grades and tests the rest")
     sq.add_argument("--validate", action="store_true", help="refit on FF's grades: report + proposal (not adopted)")
@@ -201,6 +209,34 @@ def main(argv: list[str] | None = None) -> int:
             print(f"{r['sid']:<12} {(r['quality'] or '-'):<9} {(r['last_quarter'] or ''):<7} "
                   f"{(r['last_verdict'] or ''):<7} {v:<14} {r['status'] or ''}")
         print(f"{len(rows)} followed stocks in FF's Master Tracker")
+        return 0
+    if args.cmd == "ff-concall":
+        import json as _json
+        from pathlib import Path as _Path
+        from . import ff_concall
+        from .db import session
+        with session() as conn:
+            if args.fetch or args.file:
+                res = ff_concall.run(conn, ff_concall.load_files(_Path(args.file)) if args.file else None)
+                print(_json.dumps(res, indent=1, default=str))
+            elif args.validate:
+                res = ff_concall.run_validation(conn)
+                if res.get("ok"):
+                    print("report:", ff_concall.save(conn, res))
+                    print(_json.dumps(ff_concall._summary(res), indent=1, default=str))
+                else:
+                    print(res)
+            if args.adopt:
+                print(_json.dumps(ff_concall.adopt(), indent=1))
+            for _ in range(args.reread or 0):
+                r = ff_concall.reread_one(conn)
+                print(r)
+                if not r or r.get("deferred"):
+                    break
+            if not (args.fetch or args.file or args.validate or args.adopt or args.reread):
+                print(_json.dumps({"fetch": ff_concall.kv_get(conn, ff_concall.FETCH_KV),
+                                   "last_report": (ff_concall.kv_get(conn, ff_concall.HISTORY_KV) or [None])[-1],
+                                   "rereads": ff_concall.reread_status(conn)}, indent=1, default=str))
         return 0
     if args.cmd == "quality":
         import json as _json
