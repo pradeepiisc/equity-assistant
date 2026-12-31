@@ -485,6 +485,10 @@ MIGRATIONS = [  # columns added after a table first shipped (ALTER is a no-op er
     "CREATE TABLE IF NOT EXISTS zone_signals (sid TEXT NOT NULL, d TEXT NOT NULL, ts TEXT, price REAL, zone TEXT, "
     "situation TEXT, verdict TEXT, data TEXT, rule TEXT, ai TEXT, ai_ts TEXT, sig TEXT, PRIMARY KEY (sid, d))",
     # zones.py: each stock's zone, signals, the rule's and the AI's verdict, latest reading of the day
+    # events_archive: accounted-for events moved out of the live feed by jobs.prune_events (same columns, no indexes)
+    "CREATE TABLE IF NOT EXISTS events_archive (id INTEGER PRIMARY KEY, sid TEXT, ts TEXT NOT NULL, d TEXT NOT NULL, "
+    "kind TEXT NOT NULL, type TEXT NOT NULL, severity TEXT NOT NULL, title TEXT, detail TEXT, value_cr REAL, "
+    "url TEXT, source TEXT, data TEXT, backfill INTEGER DEFAULT 0, dedupe TEXT, created_at TEXT)",
 ]
 
 

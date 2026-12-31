@@ -119,6 +119,28 @@ def prices_job(days: int | None = None, until=None):
     return _run("prices", _prices)
 
 
+def prune_events(conn, days: int = 7) -> dict:
+    """Move accounted-for events older than `days` into events_archive and drop them from the live feed.
+
+    Accounted for = the data already lives in its own table: technical/price/note/movers/system snapshots,
+    deals and shareholding (their tables hold the rows), and filings whose document was extracted
+    (documents / results_reviews / orders). Insider, SAST, pledge and never-extracted filings stay.
+    """
+    cutoff = (now_ist() - timedelta(days=days)).date().isoformat()
+    absorbed = (
+        "events.kind IN ('technical','price','note','movers','system','deal','shareholding','valuation','policy') "
+        "OR EXISTS(SELECT 1 FROM documents d WHERE d.event_id=events.id AND d.status IN ('extracted','duplicate','irrelevant')) "
+        "OR (events.type='results' AND EXISTS(SELECT 1 FROM results_reviews r WHERE r.event_id=events.id)) "
+        "OR (events.type='order_win' AND EXISTS(SELECT 1 FROM orders o WHERE o.event_id=events.id))"
+    )
+    moved = conn.execute(
+        f"INSERT OR IGNORE INTO events_archive SELECT * FROM events WHERE d < ? AND ({absorbed})",
+        (cutoff,)).rowcount
+    dropped = conn.execute(
+        f"DELETE FROM events WHERE d < ? AND ({absorbed})", (cutoff,)).rowcount
+    return {"archived": moved, "deleted": dropped}
+
+
 def signals_job():
     def _signals(conn):
         cfg = load_settings()["technicals"]
@@ -141,6 +163,10 @@ def signals_job():
             res["breakouts"] = breakouts.refresh(conn, latest.isoformat() if latest else None)
         except Exception as exc:                       # the card must never hold the signals job back
             res["breakouts"] = f"failed: {exc.__class__.__name__}: {exc}"
+        try:
+            res["events_pruned"] = prune_events(conn)
+        except Exception as exc:                       # pruning must never hold the signals job back
+            res["events_pruned"] = f"failed: {exc.__class__.__name__}: {exc}"
         kv_set(conn, "signals_at", now_ist().isoformat(timespec="seconds"))
         return res
     return _run("signals", _signals)
