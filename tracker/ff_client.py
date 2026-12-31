@@ -11,13 +11,23 @@ tools-auto. and tools-ot.). The file is git-ignored with the rest of data/tracke
   login_needed_event(conn, "Market Mood", exc)    # one low tracker event a day per tool
 
 A refused login (HTTP 401 / 403, or an HTML sign-in page where JSON was expected) raises LoginNeeded: re-export the
-cookies. Each tool's own module keeps its tables, its schedule and its parsing; this file only fetches.
+cookies.
+
+Staying logged in (renew(): inside every opener(), and once a day from the tick): FF's tool cookie `ff_session` lasts
+about 12 hours, but the site's login token (`__Secure-next-auth.session-token`) lasts 30 days and is pushed 30 days further on
+every visit. renew() asks www.financiallyfree.in for the session (which renews the token), drops an `ff_session` that
+is about to expire, opens a tools page (which issues a fresh one) and writes the cookies back to the file. So one
+export keeps working as long as the tracker runs at least once a month and nobody signs this browser session out.
+
+Each tool's own module keeps its tables, its schedule and its parsing; this file only fetches.
 """
 from __future__ import annotations
 
 import gzip
 import http.cookiejar
 import json
+import os
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -31,18 +41,75 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML
       "Chrome/131.0 Safari/537.36")
 
 
+WWW = "https://www.financiallyfree.in"
+RENEW_PAGE = "/tools/master-tracker"     # any tools page: it issues ff_session when the browser has none
+TOKEN = "__Secure-next-auth.session-token"
+TOOL_COOKIE = "ff_session"
+
+
 class LoginNeeded(Exception):
     """The cookie is missing or FF no longer accepts it: export cookies.txt again."""
 
 
-def opener(cookies: Path | None = None):
-    """A urllib opener carrying the member cookie."""
+def opener(cookies: Path | None = None, fresh: bool = True):
+    """A urllib opener carrying the member cookie. fresh=True renews the login first (renew()): the tool cookie lasts
+    only ~12 hours, so every pull starts with a fresh one."""
+    cookies = cookies or COOKIES
+    if not cookies.exists():
+        raise LoginNeeded(f"no cookie file at {cookies}")
+    if fresh:
+        renew(cookies)
+    jar = http.cookiejar.MozillaCookieJar(str(cookies))
+    jar.load(ignore_discard=True, ignore_expires=True)
+    return urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
+
+
+def renew(cookies: Path | None = None, min_left_hours: float = 12) -> dict:
+    """Keep the member login alive and the tool cookie fresh; save the cookies back. Raises LoginNeeded when FF no
+    longer knows this login (signed out, or the 30-day token ran out): then export cookies.txt again."""
     cookies = cookies or COOKIES
     if not cookies.exists():
         raise LoginNeeded(f"no cookie file at {cookies}")
     jar = http.cookiejar.MozillaCookieJar(str(cookies))
     jar.load(ignore_discard=True, ignore_expires=True)
-    return urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
+    for c in list(jar):                                   # an ff_session about to run out: let the site issue a new one
+        if c.name == TOOL_COOKIE and c.expires and c.expires - time.time() < min_left_hours * 3600:
+            jar.clear(c.domain, c.path, c.name)
+    op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
+    sess = get(op, WWW, "/api/auth/session")
+    if not (isinstance(sess, dict) and sess.get("user")):
+        raise LoginNeeded("FF no longer knows this login (signed out, or not used for 30 days)")
+    with op.open(urllib.request.Request(WWW + RENEW_PAGE, headers={"User-Agent": UA}), timeout=60) as r:
+        r.read()
+    tmp = cookies.with_suffix(".tmp")
+    jar.save(str(tmp), ignore_discard=True, ignore_expires=True)
+    os.chmod(tmp, 0o600)
+    os.replace(tmp, cookies)
+    until = {c.name: c.expires for c in jar if c.name in (TOKEN, TOOL_COOKIE)}
+    iso = lambda t: time.strftime("%Y-%m-%dT%H:%M:%S", time.localtime(t)) if t else None
+    return {"login_until": iso(until.get(TOKEN)), "tool_cookie_until": iso(until.get(TOOL_COOKIE)),
+            "has_tool_cookie": TOOL_COOKIE in until}
+
+
+def keep_alive(conn, every_hours: float = 20) -> dict | None:
+    """The tick's daily renew(): None when not due or no cookie file; a refused login raises one event a day."""
+    from datetime import datetime
+    from .db import kv_get, kv_set
+    if not COOKIES.exists():
+        return None
+    st = kv_get(conn, "ff_login") or {}
+    if st.get("at") and (now_ist() - datetime.fromisoformat(st["at"])).total_seconds() < every_hours * 3600:
+        return None
+    ts = now_ist().isoformat(timespec="seconds")
+    try:
+        res = {"ok": True, **renew()}
+    except LoginNeeded as exc:
+        res = {"ok": False, "error": str(exc)}
+        login_needed_event(conn, "login", exc, source="ff_login")
+    except Exception as exc:                       # network: try again next tick-day
+        res = {"ok": False, "error": f"{exc.__class__.__name__}: {exc}"}
+    kv_set(conn, "ff_login", {"at": ts, **res})
+    return res
 
 
 def get(op, base: str, path: str, timeout: int = 60, as_json: bool = True):

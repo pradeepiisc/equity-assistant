@@ -95,7 +95,7 @@ def _get(opener, path: str) -> object:
 
 def fetch(cookies: Path | None = None) -> dict:
     """Pull both feeds with the member cookie; save the raw JSON; return {name: data}."""
-    opener = ff_client.opener(cookies)
+    opener = ff_client.opener(cookies)                # renews first: fresh ff_session, login token pushed 30 days on
     out = {name: _get(opener, path) for name, path in FEEDS.items()}
     FF_DIR.mkdir(parents=True, exist_ok=True)
     stamp = now_ist().strftime("%Y-%m-%d")

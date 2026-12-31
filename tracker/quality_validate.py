@@ -243,10 +243,13 @@ def run(conn: sqlite3.Connection) -> dict:
     chosen, rep1 = part1(data, train, test)
     best_rm, cv = pick_roce_for_grade(data, train, chosen)
     chosen["roce_med5"] = ("consolidated", 0, best_rm)
-    items = {name: [(m, data[s]["grade"]) for s in ss if (m := ours(data[s], chosen)) is not None]
-             for name, ss in (("train", train), ("test", test))}
+    items = {name: [(m, data[s]["grade"]) for s in sorted(ss) if (m := ours(data[s], chosen)) is not None]
+             for name, ss in (("train", train), ("test", test))}       # sorted: same folds every run
     rule, train_acc = fit(items["train"])
     live = live_rule_score(data, train, test)
+    from . import quality_models
+    models = quality_models.compare(items["train"], items["test"], rule,
+                                    gates_fit=lambda it: fit(it, starts=6)[0])
     res = {
         "stocks": len(rows), "train": len(train), "test": len(test),
         "with_numbers": {k: len(v) for k, v in items.items()},
@@ -257,6 +260,7 @@ def run(conn: sqlite3.Connection) -> dict:
         "baseline_test_acc": sum(g == "moderate" for _, g in items["test"]) / len(items["test"]) if items["test"] else None,
         "default_rule_test_acc": _acc(q.Rule(), items["test"]),
         "live": live,
+        "models": models,
         "confusion_test": confusion(rule, items["test"]),
         "confusion_train": confusion(rule, items["train"]),
         "test_rows": [(s, data[s]["grade"], *q.grade(ours(data[s], chosen), rule), data[s]["summary"])
@@ -341,7 +345,8 @@ def due(conn: sqlite3.Connection) -> bool:
 
 def weekly(conn: sqlite3.Connection) -> dict:
     """The weekly re-check: validate, compare with the last run and the rule in use, report, propose."""
-    hist = kv_get(conn, HISTORY) or []
+    today = now_ist().date().isoformat()
+    hist = [h for h in (kv_get(conn, HISTORY) or []) if h.get("date") != today]    # a re-run replaces today's entry
     prev = hist[-1] if hist else None
     res = run(conn)
     live = res.get("live") or {}
@@ -350,12 +355,23 @@ def weekly(conn: sqlite3.Connection) -> dict:
              "proposed_test_acc": res["test_acc"], "proposed_train_acc": res["train_acc"],
              "live_test_acc": live.get("test_acc"), "live_train_acc": live.get("train_acc"),
              "baseline_test_acc": res["baseline_test_acc"],
-             "numbers_test": {f: r["test"]["share"] for f, r in res["part1"].items()}}
+             "numbers_test": {f: r["test"]["share"] for f, r in res["part1"].items()},
+             "models": {k: {"cv": v["cv"], "test": v["test"]} for k, v in res["models"]["models"].items()},
+             "best_challenger": res["models"]["best_challenger"]}
     changes = grade_changes(conn, prev and prev.get("at"))
     week = {"entry": entry, "prev": prev, "changes": changes}
     path = save(res, week)
     kv_set(conn, HISTORY, (hist + [entry])[-104:])
+    pct = lambda x: "—" if x is None else f"{x * 100:.0f}%"
     gain = (entry["proposed_test_acc"] or 0) - (entry["live_test_acc"] or 0)
+    bc = entry["best_challenger"]
+    bcm, gm = entry["models"].get(bc) or {}, entry["models"].get("gates") or {}
+    model_note = ""
+    if bcm.get("cv") is not None and gm.get("cv") is not None and bcm["cv"] - gm["cv"] >= 0.03 \
+            and (bcm.get("test") or 0) - (entry["live_test_acc"] or 0) >= 0.02:
+        model_note = (f" A different kind of model ({bc}) does better both in cross-validation "
+                      f"({pct(bcm['cv'])} vs {pct(gm['cv'])}) and held out ({pct(bcm['test'])}): worth a session to "
+                      f"look at switching the grade to it.")
     pct = lambda x: "—" if x is None else f"{x * 100:.0f}%"
     add_event(conn, sid=None, ts=entry["at"], kind="system", type="quality_recheck", severity="low",
               title=f"Business quality vs FF: rule in use {pct(entry['live_test_acc'])} held out",
@@ -363,7 +379,7 @@ def weekly(conn: sqlite3.Connection) -> dict:
                       f"refitted {pct(entry['proposed_test_acc'])}, always-Moderate {pct(entry['baseline_test_acc'])}; "
                       f"{len(changes)} FF grade change(s) since the last check. Report {path}."
                       + (" The refitted rule does better: review it, then `python -m tracker quality --adopt`."
-                         if gain >= 0.02 else "")),
+                         if gain >= 0.02 else "") + model_note),
               dedupe=f"quality_recheck:{entry['date']}", source="quality_validate")
     conn.commit()
     return {**entry, "changes": len(changes), "report": path}
@@ -378,6 +394,10 @@ def week_md(w: dict) -> str:
         if a is None or b is None:
             return "—"
         return f"{(a - b) * 100:+.0f} pt"
+    def delta_model(k):
+        a = (e.get("models") or {}).get(k, {}).get("test")
+        b = ((p or {}).get("models") or {}).get(k, {}).get("test")
+        return "—" if a is None or b is None else f"{(a - b) * 100:+.0f} pt"
     L = [f"# Weekly re-check, {e['date']}", "",
          f"Previous check: {p['date'] if p else 'none (first run)'}. FF grades this week: {e['stocks']} "
          f"({e['train']} fit / {e['test']} held out).", "",
@@ -387,6 +407,11 @@ def week_md(w: dict) -> str:
          f"| Always Moderate | {pct(e['baseline_test_acc'])} | {delta('baseline_test_acc')} |", "",
          "| Our numbers matching FF's (held out) | This week | Change |", "|---|---|---|",
          *[f"| {f} | {pct(v)} | {delta('numbers_test', f)} |" for f, v in e["numbers_test"].items()], "",
+         "| Kind of model | Cross-validated on the 75 % | Held out | Change (held out) |", "|---|---|---|---|",
+         *[f"| {k}{' (in use)' if k == 'gates' else ''}{' ← best challenger' if k == e.get('best_challenger') else ''} | "
+           f"{pct(v['cv'])} | {pct(v['test'])} | {delta_model(k)} |" for k, v in (e.get("models") or {}).items()], "",
+         "The challenger is picked by its cross-validated score, never by the held-out one. With 49 held-out stocks "
+         "one stock is 2 points, so gaps under ~5 points are noise.", "",
          "The proposal is in data/tracker/quality/rule-proposed.json. It is not used until you run "
          "`python -m tracker quality --adopt` (the old rule is kept as rule-<time>.json).", "",
          f"## FF grade changes since the last check ({len(ch)})", ""]
@@ -435,6 +460,15 @@ def report_md(r: dict, d: str) -> str:
           "| FF \\ ours | good | moderate | poor | not graded |", "|---|---|---|---|---|"]
     for g, row in r["confusion_test"].items():
         L.append(f"| {g} | " + " | ".join(str(row[p]) for p in (*GRADES, "not graded")) + " |")
+    mo = r.get("models") or {}
+    if mo:
+        L += ["", "## Other kinds of model on the same numbers (quality_models.py)", "",
+              "Settings picked by 5-fold cross-validation inside the 75 %; the held-out 25 % only reports.", "",
+              "| Model | Settings | Cross-validated | Held out |", "|---|---|---|---|",
+              *[f"| {k} | {v.get('params') or ''} | {pct(v['cv'])} | {pct(v['test'])} |" for k, v in mo["models"].items()],
+              "", f"Always the commonest grade: {pct(mo.get('majority_test'))} held out.", "",
+              "The decision tree, as rules (counts good/moderate/poor in the fitting set):", "",
+              *[f"- {x}" for x in (mo["models"].get("tree") or {}).get("rules", [])]]
     L += ["", "## Held-out stocks", "", "| Stock | FF | Ours | Our reason | FF's reason |", "|---|---|---|---|---|"]
     for sym, ffg, og, why, summ in r["test_rows"]:
         mark = "" if og == ffg else " ✗"

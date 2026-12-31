@@ -169,5 +169,53 @@ class ClientTest(unittest.TestCase):
             ff_client.opener(Path("/nonexistent/cookies.txt"))
 
 
+class RenewTest(unittest.TestCase):
+    def _cookie_file(self, tmp):
+        import time
+        from pathlib import Path
+        p = Path(tmp) / "cookies.txt"
+        soon, later = int(time.time()) + 3600, int(time.time()) + 20 * 86400
+        p.write_text("# Netscape HTTP Cookie File\n"
+                     f"#HttpOnly_.financiallyfree.in\tTRUE\t/\tTRUE\t{soon}\tff_session\told\n"
+                     f"#HttpOnly_www.financiallyfree.in\tFALSE\t/\tTRUE\t{later}\t__Secure-next-auth.session-token\ttok\n")
+        return p
+
+    def test_signed_out_raises_and_leaves_the_file(self):
+        import tempfile
+        from unittest import mock
+        from tracker import ff_client
+        with tempfile.TemporaryDirectory() as tmp:
+            p = self._cookie_file(tmp)
+            before = p.read_text()
+            with mock.patch.object(ff_client, "get", return_value={}), \
+                    mock.patch.object(ff_client.urllib.request, "build_opener", return_value=object()):
+                with self.assertRaises(ff_client.LoginNeeded):
+                    ff_client.renew(p)
+            self.assertEqual(p.read_text(), before)
+
+    def test_renew_drops_expiring_tool_cookie_and_saves_privately(self):
+        import os
+        import tempfile
+        from unittest import mock
+        from tracker import ff_client
+
+        class R:
+            def read(self): return b""
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+
+        class Op:
+            def open(self, req, timeout=0): return R()
+
+        with tempfile.TemporaryDirectory() as tmp:
+            p = self._cookie_file(tmp)
+            with mock.patch.object(ff_client, "get", return_value={"user": {"name": "x"}}), \
+                    mock.patch.object(ff_client.urllib.request, "build_opener", return_value=Op()):
+                res = ff_client.renew(p)
+            self.assertFalse(res["has_tool_cookie"])          # expiring in 1 h: dropped (the real site issues a new one)
+            self.assertIn("session-token", p.read_text())
+            self.assertEqual(os.stat(p).st_mode & 0o777, 0o600)
+
+
 if __name__ == "__main__":
     unittest.main()

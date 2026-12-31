@@ -631,6 +631,9 @@ def _tick(push: bool, force: bool) -> list[str]:
     res = local_model_job()
     if res:
         ran.append(res)
+    res = ff_login_job()
+    if res:
+        ran.append(res)
     res = ff_master_job()
     if res:
         ran.append(res)
@@ -807,6 +810,22 @@ def local_model_job() -> str | None:
                 res_str = f"profiles:{sum(1 for p in res['profiles'] if p.get('written'))}"
         localllm.unload(settings)
         return res_str
+
+
+def ff_login_job() -> str | None:
+    """Keeps the FF member login alive once a day (ff_client.keep_alive): a fresh tool cookie, the 30-day login token
+    pushed on, cookies.txt written back. Only once the cookie file exists."""
+    from . import ff_client
+    if not ff_client.COOKIES.exists():
+        return None
+    try:
+        with session() as conn:
+            res = ff_client.keep_alive(conn)
+    except Exception as exc:
+        return f"ff_login:failed {exc.__class__.__name__}"
+    if res is None:
+        return None
+    return "ff_login:renewed" if res.get("ok") else f"ff_login:{res.get('error', 'failed')[:60]}"
 
 
 def ff_master_job() -> str | None:

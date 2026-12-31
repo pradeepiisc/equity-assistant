@@ -120,7 +120,12 @@
   the cached bhavcopy.
 - Shared FF access for every FF tool: `tracker/ff_client.py` (`opener()`, `get(op, base, path)` with the tool's own Referer,
   `save_raw(tool, name, data)` → `data/tracker/ff/<tool>/`, `login_needed_event()`; an HTML page where JSON was expected
-  raises `LoginNeeded`). `ff_master` re-exports `COOKIES`, `UA`, `LoginNeeded` from it. Prompts for the other FF tools
+  raises `LoginNeeded`). `ff_master` re-exports `COOKIES`, `UA`, `LoginNeeded` from it.
+- Staying logged in: FF's tool cookie `ff_session` lasts ~12 h, the site's login token
+  (`__Secure-next-auth.session-token`) 30 days, pushed on by every visit. `ff_client.renew()` (inside every `opener()`,
+  and daily from the tick via `jobs.ff_login_job` → `keep_alive`, kv `ff_login`) renews the token, gets a fresh
+  `ff_session` from a tools page and writes cookies.txt back (mode 600). One export lasts as long as the tracker runs at
+  least monthly and the browser login isn't signed out; "FF login: login needed" means export again. Prompts for the other FF tools
   (git-ignored): `data/tracker/ff/integration-prompts-2026-12-31.md`.
 
 ## Business quality — our own grade (company page → "Quality" tab, since 31 Dec 2026)
@@ -145,4 +150,10 @@
   re-grading. `--validate` refits now, `--weekly` runs the re-check now. When no followed stock needs grading, the tick
   re-reads one stale Screener page of an FF stock we don't follow (`quality.refresh_ff_pages`), so the check uses current
   numbers.
+- Other kinds of model (`tracker/quality_models.py`, plain numpy): logistic regression, a small decision tree, k-nearest
+  and a majority vote, on the same numbers and split, settings and the best challenger picked by 5-fold CV inside the 75 %
+  (never by the held-out 25 %). In the weekly report and history; the event flags a challenger only when it beats the
+  gates rule by ≥ 3 pt in CV and ≥ 2 pt held out. 31 Dec 2026: gates 73 % CV / 69 % held out; logistic 66 / 63, tree
+  65 / 65, kNN 64 / 74 (luck: low CV), vote 66 / 69 — with these figures the model kind isn't the limit; ROCE (34 % of
+  held-out matches) is.
   Tests `python -m unittest tests.test_quality`.

@@ -160,5 +160,24 @@ class WeeklyTest(unittest.TestCase):
                 qv.QDIR, qv.RULE, qv.PROPOSED = old
 
 
+class ModelsTest(unittest.TestCase):
+    def test_compare_picks_by_cv_and_is_repeatable(self):
+        from tracker import quality_models as qm
+        def item(i):
+            roce = 5 + (i * 7) % 30
+            g = "good" if roce >= 25 else "poor" if roce < 10 else "moderate"
+            return ({"roce_med5": roce, "roce_last": roce, "rev_cagr3": 10, "rev_cagr5": 12, "pat_cagr5": 12,
+                     "cfo_pat5": 90, "fcf_pos5": 3, "loss_years5": 0, "de": 0.3, "promoter": 60, "promoter_chg": 0,
+                     "opm_sd": 2, "is_bank": False}, g)
+        tr, te = [item(i) for i in range(60)], [item(i) for i in range(60, 80)]
+        a = qm.compare(tr, te)
+        b = qm.compare(tr, te)
+        self.assertEqual(a, b)                                    # same input, same answer
+        self.assertNotIn("gates", a["models"])
+        self.assertGreaterEqual(a["models"]["tree"]["test"], 0.9)  # a one-number rule: the tree finds it
+        self.assertEqual(a["best_challenger"], max(a["models"], key=lambda k: a["models"][k]["cv"]))
+        self.assertTrue(any("roce" in r for r in a["models"]["tree"]["rules"]))
+
+
 if __name__ == "__main__":
     unittest.main()
