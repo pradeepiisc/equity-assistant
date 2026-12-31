@@ -684,3 +684,4 @@ table.t.bo tr.bo-off td { opacity: .6; }
 td.cg-cell.empty.ffonly { cursor: help; }
 .cg-ffsum { margin-top: -2px; }
 .cg-ff.src { margin: 0 4px 0 0; background: var(--accent-wash); color: var(--accent); cursor: default; }
+.cg-ff.held { background: color-mix(in srgb, var(--critical) 14%, transparent); color: var(--critical-text); cursor: help; }

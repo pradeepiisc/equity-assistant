@@ -42,7 +42,7 @@ def concall_board(ff: str | None = None):
         if not c or c["key"] != key:
             ours = concall.build(conn)
             board = concall.build(conn, with_ff="all" if everyone else "mapped")
-            c = _cache[everyone] = {"key": key, "data": ff_concall.annotate(conn, board, ours)}
+            c = _cache[everyone] = {"key": key, "data": ff_concall.annotate(conn, board, ours, universe=everyone)}
         return c["data"]
     finally:
         conn.close()

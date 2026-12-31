@@ -525,7 +525,7 @@ def _pick(fs: list[dict], q: str) -> list[dict]:
     best source, a verified quote; one copy of the same figure (a transcript's and a presentation's). A later filing
     in the quarter that states the same metric, year and scope differently — a corrected transcript, an updated
     presentation — supersedes the earlier figure, which goes to the end marked superseded."""
-    fs = sorted(fs, key=lambda f: (not f.get("ff_main"), bool(f["segment"]), f["rank"], period_distance(q, f["t_fy"], f["t_kind"]),
+    fs = sorted(fs, key=lambda f: (not f.get("ff_lead"), bool(f["segment"]), f["rank"], period_distance(q, f["t_fy"], f["t_kind"]),
                                    f["src"]["rank"], -(f["verified"] or 0)))
     out, seen = [], set()
     for f in fs:

@@ -193,7 +193,7 @@ def ours(q, lo, hi, cid="A", period="FY27"):
 def ffmain(q, lo, hi, tag, basis_q=None, cid="A"):
     m = {"metric": "revenue_growth", "kind": "pct", "low": lo, "high": hi, "dir": None, "period": "FY27", "scope": "total"}
     f = cc._figure(cid, q, m, {"kind": "ff", "rank": -1, "label": fc.LABEL, "link": None, "page": None, "on": None}, None, None, 1.0)
-    f.update(ff_main=True, ff_status=tag, ff_basis_q=basis_q, ff_text=f"{lo}-{hi}%")
+    f.update(ff_main=True, ff_lead=True, ff_status=tag, ff_basis_q=basis_q, ff_text=f"{lo}-{hi}%")
     return f
 
 
@@ -224,6 +224,53 @@ class Merge(unittest.TestCase):
         self.assertEqual(out["Q2 FY27"]["sales"]["check"]["ours"]["value"], "25%")
         self.assertEqual(out["Q3 FY27"]["sales"]["check"]["mark"], "missing")
         self.assertEqual(out["Q4 FY27"]["sales"]["check"]["mark"], "ours_only")
+
+
+def row(**k):
+    r = {"low": 10, "high": 12, "kind": "pct", "bucket": "sales", "period_text": "FY27", "detail": "", "derived": 0,
+         "numbers_match": 1, "quote_match": "exact", "quote": "we expect 10 to 12% growth"}
+    r.update(k)
+    return r
+
+
+class HeldBack(unittest.TestCase):
+    def test_doubts(self):
+        self.assertEqual(fc.doubts(row()), [])
+        self.assertEqual(fc.doubts(row(low=None, high=None)), [])                       # nothing to hold back
+        self.assertEqual(fc.doubts(row(detail="sequential growth next quarter")), ["not_annual"])
+        self.assertEqual(fc.doubts(row(period_text="Q4 FY26")), ["not_annual"])
+        self.assertEqual(fc.doubts(row(bucket="margin", period_text="Q4 FY26")), [])     # a quarter's margin is fine
+        self.assertEqual(fc.doubts(row(derived=1)), ["derived"])
+        self.assertEqual(fc.doubts(row(numbers_match=0, quote="about 10-12 percent")), [])   # FF's flag, but the number is there
+        self.assertEqual(fc.doubts(row(numbers_match=0, quote="double digit growth")), ["number_not_in_quote"])
+        self.assertEqual(fc.doubts(row(kind="bps", low=100, high=100, bucket="margin", numbers_match=0,
+                                       quote="margins up 1% next year")), [])               # 100 bps quoted as 1 %
+        self.assertEqual(fc.doubts(row(quote_match="not_found")), ["quote_not_found"])
+
+    def test_held_values_never_lead(self):
+        conn = db()
+        q = quarter(sales={**cell("10-15%"), "detail": "sequential growth"},
+                    margin={**cell("18-20% EBITDA", derived=True)},
+                    profit={**cell("20%"), "numbers_match": False, "source_quote": "PAT growth of 20 percent"})
+        fc.store(conn, {"payloads": [payload([{"company_id": 1, "company_name": "Acme", "market_cap_cr": 1,
+                                                "company_url": "https://www.screener.in/company/ACME/",
+                                                "quarters": {"202609": q}}])]})
+        figs, _ = fc.board_figures(conn)
+        self.assertEqual([f["bucket"] for f in figs], ["profit"])                         # the two doubtful ones left out
+        held = fc.held_cells(conn)
+        self.assertEqual(set(held), {("ACME", "Q2 FY27", "sales"), ("ACME", "Q2 FY27", "margin")})
+        board = {"rows": [{"id": "ACME", "sid": "ACME", "cells": {"Q2 FY27": {}}}]}
+        out = fc.annotate(conn, board, {"rows": []})
+        c = out["rows"][0]["cells"]["Q2 FY27"]["sales"]
+        self.assertTrue(c["empty"])
+        self.assertEqual((c["check"]["mark"], c["check"]["ff_text"]), ("ff_held", "10-15%"))
+        self.assertEqual(out["ff"]["marks"]["ff_held"], 2)
+
+    def test_segment_ff_figure_does_not_beat_ours(self):
+        seg = ffmain("Q1 FY27", 30, 30, "new")
+        seg.update(segment="Exports", ff_lead=False)
+        b = cc.assemble([seg, ours("Q1 FY27", 12, 14)], [], {})["A"]["cells"]["Q1 FY27"]["sales"]
+        self.assertEqual(b["src"]["kind"], "transcript")                                  # our company-wide figure leads
 
 
 class RuleGate(unittest.TestCase):

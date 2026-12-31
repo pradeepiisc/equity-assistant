@@ -289,6 +289,42 @@ def _as_figure(r, cid: str) -> dict | None:
     return f
 
 
+# ── FF values we do not use ─────────────────────────────────────────────────
+# Checked against our own transcript-verified reading (31 Dec 2026): FF disagrees with us in 19 % of the cells both have,
+# but in 42–52 % of these. Such a value is held back: never the cell's value, shown only as "FF's figure not used".
+_NOT_ANNUAL = re.compile(r"sequential|q-?o-?q|quarter[- ]on[- ]quarter|next quarter|following quarter|coming quarter", re.I)
+_Q_PERIOD = re.compile(r"^\s*(?:[QH][1-4]\b|next (?:one |two |2 |few |couple of )?quarters?\b)", re.I)
+DOUBT = {"not_annual": "a quarter's or sequential growth, not the year's guidance",
+         "derived": "FF worked the number out itself",
+         "number_not_in_quote": "the number is not in FF's own quote",
+         "quote_not_found": "FF's quote was not found in the transcript"}
+
+
+def _num_in_quote(r) -> bool:
+    """Every number of FF's value is in FF's quote (a bps change may be quoted in %: 100 bps = 1 %)."""
+    q = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", (r["quote"] or "").replace(",", ""))]
+    vals = [abs(v) for v in (r["low"], r["high"]) if v is not None]
+    alts = (lambda v: (v, v / 100)) if r["kind"] == "bps" else (lambda v: (v,))
+    return bool(q and vals) and all(any(abs(a - x) < 1e-6 for x in q for a in alts(v)) for v in vals)
+
+
+def doubts(r) -> list[str]:
+    """Why FF's value for this cell should not be used (empty = use it)."""
+    if r["low"] is None and r["high"] is None:
+        return []
+    out = []
+    about = f"{r['detail'] or ''} {r['period_text'] or ''}"
+    if r["bucket"] in ("sales", "profit") and (_Q_PERIOD.search(r["period_text"] or "") or _NOT_ANNUAL.search(about)):
+        out.append("not_annual")
+    if r["derived"]:
+        out.append("derived")
+    elif r["numbers_match"] == 0 and not _num_in_quote(r):
+        out.append("number_not_in_quote")
+    if r["quote_match"] == "not_found":
+        out.append("quote_not_found")
+    return out
+
+
 def _ff_rows(conn) -> list[sqlite3.Row]:
     ensure(conn)
     return conn.execute("SELECT c.*, k.slug, k.name AS co_name FROM ff_cc_cells c JOIN ff_cc_companies k USING(ff_id) "
@@ -335,13 +371,18 @@ def _ff_table(conn) -> dict:
         cid = r["sid"] or f"ff:{r['ff_id']}"
         cos.setdefault(cid, {"ff_id": r["ff_id"], "slug": r["slug"] or f"ID{r['ff_id']}", "name": r["co_name"], "sid": r["sid"]})
         k = (cid, r["quarter"], r["bucket"])
-        x = cells.setdefault(k, {"main": None, "others": [], "row": None})
+        x = cells.setdefault(k, {"main": None, "others": [], "row": None, "held": None, "held_fig": None})
         f = _as_figure(r, cid)
         if f:
             cc.finish(f, {}, {**cc.RULE, "derive_cr": False})
+        why = doubts(r)
         if r["idx"] == 0:
-            x["row"], x["main"] = r, f
-        elif f:
+            x["row"] = r
+            if why and f:
+                x["held"], x["held_fig"] = why, f      # not part of the answer key
+            else:
+                x["main"] = f
+        elif f and not why:
             x["others"].append(f)
     return {"cells": cells, "cos": cos}
 
@@ -448,7 +489,8 @@ def compare_tables(conn, board: dict, ff: dict, docs: dict) -> list[dict]:
                         rec["cause"] = "no transcript read"
                 elif o:
                     rec["status"] = "ours_only"
-                    rec["cause"] = "FF: not provided" if (cid, q) in ffq else "FF: no call this quarter"
+                    rec["cause"] = ("FF: value held back" if x and x.get("held") else
+                                    "FF: not provided" if (cid, q) in ffq else "FF: no call this quarter")
                 else:
                     continue
                 if fm:
@@ -615,8 +657,9 @@ def run_validation(conn: sqlite3.Connection, reread: bool = True) -> dict:
                       key=lambda x: (x[0], cc.q_num(x[1])))
     unmapped = conn.execute("SELECT name, slug, market_cap_cr FROM ff_cc_companies WHERE sid IS NULL "
                             "ORDER BY market_cap_cr DESC").fetchall()
+    held = held_stats(ff, _our_cells(board))
     res = {
-        "ok": True, "at": now_ist().isoformat(timespec="seconds"), "first_pull": first_pull,
+        "ok": True, "at": now_ist().isoformat(timespec="seconds"), "first_pull": first_pull, "held": held,
         "companies": len(ff["cos"]), "mapped": sum(1 for c in ff["cos"].values() if c["sid"]),
         "unmapped": len(unmapped), "unmapped_top": [dict(r) for r in unmapped[:40]],
         "split": {"train": len(train), "test": len(test),
@@ -637,6 +680,34 @@ def run_validation(conn: sqlite3.Connection, reread: bool = True) -> dict:
         res["rereads_queued"] = queue_rereads(conn, recs, train, docs, followed)
     res["rereads"] = reread_status(conn)
     return res
+
+
+def held_stats(ff: dict, ours: dict) -> dict:
+    """FF values held back, by reason, and how often they and the values we use disagree with our own reading."""
+    by = Counter()
+    held_n = held_diff = used_n = used_diff = 0
+    ex = []
+    for (cid, q, b), x in ff["cells"].items():
+        o = ours.get((cid, q, b)) if not cid.startswith("ff:") else None
+        if x.get("held"):
+            for w in x["held"]:
+                by[w] += 1
+            if o:
+                held_n += 1
+                om = _same_scope(o["all"], _seg(x["held_fig"])) or o["main"]
+                d = not agree(x["held_fig"], om)
+                held_diff += d
+                if d and len(ex) < 15:
+                    ex.append({"sid": cid, "q": q, "b": b, "ff": x["row"]["value"], "ours": om.get("value"),
+                               "why": ", ".join(DOUBT[w] for w in x["held"])})
+        elif x["main"] and o:
+            used_n += 1
+            om = _same_scope(o["all"], _seg(x["main"])) or o["main"]
+            used_diff += not agree(x["main"], om)
+    pct = lambda a, n: round(100 * a / n, 1) if n else None
+    return {"cells": sum(1 for x in ff["cells"].values() if x.get("held")), "by_reason": dict(by.most_common()),
+            "held_with_ours": held_n, "held_differ_pct": pct(held_diff, held_n),
+            "used_with_ours": used_n, "used_differ_pct": pct(used_diff, used_n), "examples": ex}
 
 
 def _examples(recs: list[dict], n: int = 12) -> list[dict]:
@@ -757,6 +828,15 @@ def report(res: dict, prev: dict | None) -> str:
     allc = set(n["causes"]["test"]) | set(n["causes"]["train"])
     for c in sorted(allc, key=lambda c: -n["causes"]["test"].get(c, 0)):
         L.append(f"| {c} | {n['causes']['test'].get(c, 0)} | ({n['causes']['train'].get(c, 0)}) | {fix.get(c, '')} |")
+    h = res.get("held") or {}
+    if h:
+        L += ["", "## FF values held back (never shown as a cell's value)", "",
+              f"- {h['cells']} FF cells held back. Reasons: " + ", ".join(f"{DOUBT.get(k, k)} {v}" for k, v in h["by_reason"].items()),
+              f"- Against our own reading: held-back FF values differ from ours in {_pct(h['held_differ_pct'])} of "
+              f"{h['held_with_ours']} cells; the FF values we use differ in {_pct(h['used_differ_pct'])} of {h['used_with_ours']}."]
+        if h.get("examples"):
+            L += ["", "| stock | quarter | row | FF (held back) | ours | why |", "|---|---|---|---|---|---|"]
+            L += [f"| {e['sid']} | {e['q']} | {e['b']} | {e['ff']} | {e['ours']} | {e['why']} |" for e in h["examples"]]
     L += ["", "## Tags: raised / lowered / maintained / new", "",
           "Our tag rule applied to FF's own figures (so only the rule is tested, not our extraction), fitted on the 75 % and "
           "scored on the 25 %. 'Before' = how often our rule compared with the same earlier quarter FF did.", "",
@@ -979,10 +1059,13 @@ def board_figures(conn: sqlite3.Connection, universe: bool = False) -> tuple[lis
         cid = r["sid"] or f"ff:{r['ff_id']}"
         names.setdefault(cid, (r["co_name"], r["slug"]))
         f = _as_figure(r, cid)
-        if not f:
-            continue
+        if not f or doubts(r):
+            continue                     # held back: annotate() shows it as "FF's figure not used"
         f["src"]["rank"] = -1 if r["idx"] == 0 else 0
         f["ff_main"] = r["idx"] == 0
+        # FF's figure leads the cell unless it is a segment's figure or a margin of unknown type: then a company-wide /
+        # typed figure of ours comes first, and FF's leads only a cell we have nothing better for
+        f["ff_lead"] = f["ff_main"] and not f["segment"] and f["tag"] != "type n/a"
         f["ff_status"] = r["direction"]
         f["ff_basis_q"] = r["basis_q"]
         f["ff_text"] = r["value"]
@@ -993,7 +1076,20 @@ def board_figures(conn: sqlite3.Connection, universe: bool = False) -> tuple[lis
     return figs, names
 
 
-def annotate(conn: sqlite3.Connection, board: dict, ours: dict) -> dict:
+def held_cells(conn, universe: bool = False) -> dict[tuple, dict]:
+    """{(cid, quarter, bucket): {'ff_text', 'why'}} for FF cell values held back (doubts())."""
+    out = {}
+    for r in _ff_rows(conn):
+        if r["idx"] != 0 or (not r["sid"] and not universe):
+            continue
+        why = doubts(r)
+        if why:
+            out[(r["sid"] or f"ff:{r['ff_id']}", r["quarter"], r["bucket"])] = {
+                "ff_text": r["value"], "why": "; ".join(DOUBT[w] for w in why)}
+    return out
+
+
+def annotate(conn: sqlite3.Connection, board: dict, ours: dict, universe: bool = False) -> dict:
     """Each cell of the merged board gets `check`: for a cell FF leads, how our own reading of it compares (agree |
     differs | missing — we have no figure) with our figure; for a cell only we have, 'ours_only' (FF has nothing, or
     'ff_blank' when FF looked at that call and gave no figure). `board["ff"]`: counts and the latest held-out report."""
@@ -1003,11 +1099,19 @@ def annotate(conn: sqlite3.Connection, board: dict, ours: dict) -> dict:
     mine = _our_cells(ours)
     blank = {(r["sid"], r["quarter"], r["bucket"]) for r in conn.execute(
         "SELECT sid, quarter, bucket FROM ff_cc_cells WHERE idx=0 AND sid IS NOT NULL AND low IS NULL AND high IS NULL")}
+    held = held_cells(conn, universe)
     marks = Counter()
     for r in board["rows"]:
         key = r.get("sid") or r["id"]
+        for (cid, q, b), h in held.items():          # a held-back FF value in a cell we have nothing for: an empty cell
+            if cid == key and b not in r["cells"].get(q, {}):
+                r["cells"].setdefault(q, {})[b] = {"empty": True, "bucket": b}
         for q, row in r["cells"].items():
             for b, c in row.items():
+                if (key, q, b) in held:
+                    c["check"] = {"mark": "ff_held", **held[(key, q, b)]}
+                    marks["ff_held"] += 1
+                    continue
                 o = mine.get((key, q, b))
                 if (c.get("ff") or {}).get("main"):
                     if o:
@@ -1018,7 +1122,13 @@ def annotate(conn: sqlite3.Connection, board: dict, ours: dict) -> dict:
                     else:
                         c["check"] = {"mark": "missing"}
                 else:
-                    c["check"] = {"mark": "ff_blank" if (key, q, b) in blank else "ours_only"}
+                    ffo = next((x for x in c.get("others") or [] if (x.get("ff") or {}).get("main")), None)
+                    if ffo:          # FF's figure is a segment's or a margin of unknown type: ours leads, FF's checked
+                        c["check"] = {"mark": "agree" if agree(c, ffo) else "differs", "lead": "ours",
+                                      "ff_text": ffo["ff"]["text"],
+                                      "why": "FF's figure is a segment's" if ffo.get("segment") else "FF's margin type is unknown"}
+                    else:
+                        c["check"] = {"mark": "ff_blank" if (key, q, b) in blank else "ours_only"}
                 marks[c["check"]["mark"]] += 1
     hist = kv_get(conn, HISTORY_KV) or []
     st = kv_get(conn, FETCH_KV) or {}

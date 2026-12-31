@@ -195,6 +195,16 @@
   whatever its target year). Our own tags where the numbers agree: 50.6 % (missing quarters make our figures "new").
   FF is not always right: HFCL Q3 FY26 FF "10-15 %" is Q4's sequential growth, ours "~20 % FY26" is the year's guidance — the
   "Our reading differs" filter lists such cells for a look.
+- Rule adopted 31 Dec 2026 (`ff_rule.json` approved: tol_bps 5, cmp bounds, max_gap 8, before same_tag, derive_cr).
+- Doubtful FF values are held back (owner's rule: never use a wrong FF value; `ff_concall.doubts`): a quarter's or sequential
+  growth given as sales/profit guidance (`not_annual`), a number FF worked out itself (`derived`), FF's own "numbers don't match"
+  flag when the number is not in FF's quote either (`number_not_in_quote`; 100 bps may be quoted as 1 %), and a quote FF couldn't
+  find (`quote_not_found`). Held values never lead a cell, aren't in the answer key, and show as "FF?" with the reason (filter
+  "FF held back"); our reading stays. 31 Dec 2026: 2,914 cells held (derived 1,445, not in quote 1,275, not annual 279); where
+  we also have a figure, held values differ from ours 40 % vs 14.5 % for the values used — but ~60 % of the held ones agree,
+  so some correct FF figures are lost where we have nothing. A segment's FF figure or a margin of unknown type doesn't beat our
+  company-wide figure (`ff_lead`); it is checked against ours instead. Held out after this: numbers 86.6 %, reproduced 29.2 %,
+  tags on FF's figures 86.8 % (always-maintained 26.7 %), our own tags 54.9 %.
 - Re-reads (owner chose yes, capped): each pull queues up to 5 transcripts behind a disagreement or a missing figure (fit-set
   followed stocks only, so the held-out score stays clean); between pulls the tick re-reads one per tick with a guidance-only
   prompt that knows every `concall.METRICS` key (`reread_one`, back-fill budget, cache `<sha>_<model>_ffreread1`); new figures
