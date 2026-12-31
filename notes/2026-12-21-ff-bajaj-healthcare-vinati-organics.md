@@ -1,0 +1,16 @@
+---
+title: "FF · Bajaj Health Care Ltd, Vinati Organics"
+source: https://www.youtube.com/watch?v=kaV_6LZAg50
+channel: Financially Free
+date: 2026-12-21
+---
+$VINATIORGA mention — FF (21 Dec 2026): business — A chemical company focused on import substitution, now shifting to derivatives, with no debt and strong market share.
+$VINATIORGA facts: Promoter buying of approximately 8.5 crore in November; Current stock PE is around 25; Products include Isobutyl Benzene, MTBE, ATBS, and Butyl Phenol; Approximately 65% global market share in key products; 60% of revenue comes from products where they are market leaders; Core segments growing at industry rate of 7-8%; Derivatives segment growing at 15-20% but contributing only 30-40% of revenue; Revenue stagnated around 2,000 crore previously; Margins climbed to nearly 31% due to low raw material prices, but sustainable margin is ~25%; FY27 growth expected at ~25% due to Ibuprofen price benefits; FY28 and FY29 growth expectation is around 20%; Revenue target of 4,000 crore by FY29; No debt on the company.
+$VINATIORGA triggers: Growth in derivatives segment (ATBS derivatives, antioxidants in Butene Phenol plastics); Price benefits in Ibuprofen chemicals in FY27.
+$VINATIORGA risks: Growth stagnation in core market leader segments; Margin normalization from 31% to 25%; New capex in derivatives is not large in scale; No longer in high-growth/breakthrough category.
+$VINATIORGA valuation: Current PE of 25; CAGR growth slowed to approximately 18%; PE of 25 after 3 years considered sustainable.
+$BAJAJHCARE avoid — FF (21 Dec 2026): business — A generic pharma company manufacturing APIs and formulations, shifting focus from domestic APIs to exports and formulations.
+$BAJAJHCARE facts: Stock price moved from around 300 to 460 in the last month; FY25 revenue mix: Domestic API 60%, API Export 22%, Formulation 16%; Q2 FY26 revenue mix: Domestic API 40%, API Export 35%, Formulation 23%; Guided EBITDA margin of 18-20% and growth of 10-15%; FY29 revenue target of 900-1000 crore with margin of 18-21%; Launched epilepsy drug Synobmate in September, contributing to formulation increase; Peptide plant in Sawli to go live in Q4 FY27 with 250 kg/year capacity, contributing 70-100 crore by FY29; Acquired Jain Rx from NCLT for 10 crore; Nashik capex to go live in Q1 FY28, guiding 200 crore sales over 2-3 years; Oncology API/formulation capex to go live in Q2, guiding 200 crore sales over 2-3 years; Past one-off losses include COVID inventory write-off and 32 crore loss from cancelled Middle East IP deal (originally 33 crore revenue booked in FY23).
+$BAJAJHCARE triggers: Ramp-up of Synobmate (epilepsy drug) demand; Peptide plant commissioning in Q4 FY27 and customer acquisition for GLP-1 contract manufacturing; Nashik formulation capex commissioning in Q1 FY28; Oncology API/formulation capex commissioning in Q2.
+$BAJAJHCARE risks: History of poor capital allocation and inability to turn around acquired assets/land; One-off losses from inventory write-offs and cancelled deals; Increased depreciation and interest from new capex projects; Does not fit the 'Todfod' framework.
+$BAJAJHCARE valuation: Reasonable PE of 22 considered; Bull case CAGR of 10-15% in next 1-2 years if peptide/oncology execution is successful.

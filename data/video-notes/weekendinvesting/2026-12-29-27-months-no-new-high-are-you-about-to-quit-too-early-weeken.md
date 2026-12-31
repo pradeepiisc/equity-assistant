@@ -1,0 +1,61 @@
+# 27 Months, No New High: Are You About to Quit Too Early? | Weekend Investing | Alok Jain
+
+- **Upload date:** 2026-12-29
+- **Video:** 27 Months, No New High: Are You About to Quit Too Early? | Weekend Investing | Alok Jain
+- **Channel:** WeekendInvesting
+- **URL:** https://www.youtube.com/watch?v=mwaS0RdZU-4
+- **Duration:** 10:10
+- **Source:** captions (hi-orig); translated with the local model, summarised by the local model — review before relying on numbers
+- **Companies covered:** REC, PFC, Eicher Motors, Trent
+
+## TL;DR
+- Nifty 500 has not reached new highs in 27 months, a pattern repeating every 40-50 years where new investors often exit before the next rally.
+- The index is 2.5% below its 52-week high, but approximately 30% of shares (81 shares) are below their 52-week highs, indicating pockets of strength and weakness.
+- Historical data shows that market rallies follow periods of significant outflows and account closures, such as the 2010-2013 period which preceded a 42% rise.
+- Recent equity fund inflows from domestic institutions have dropped from 38,000 crore to 7,000 crore in November 2026, with 102% of SIPs being stopped for every 100 new ones started.
+- Market returns are not linear; they come in chunks, with some years showing zero or negative returns followed by surges, averaging 12-14% long-term for Indian indices.
+- The Nifty 200 Momentum 30 Index has delivered 18.8% returns over 21 years, despite a maximum drawdown of 31.8% in the last two years.
+- Investors are advised to follow a process-based approach, including rotating stocks, limiting single-stock exposure to 5%, and maintaining a 5-10 year horizon.
+
+---
+## Full transcript (English)
+
+### [0:00:00]
+Hello friends, this video is particularly important for those new investors who have not seen the Nifty 500 reach new heights in the last 27 months. And this is a cycle that has been repeating for the last 40-50 years. Every time the market is sluggish and does not provide returns for a few years, most new investors give up and exit the market. And when the market rallies in the coming years, they return at very high prices. So, are you going to quit right before this rally? That is the question we want to answer based on our history. So, this is basically not advice; this is educational content, but it will give you a perspective of the market's past several decades. Disclaimer, as always, please read in full. And we have been in this range for quite some time. We are still below the peak; many times we tried to cross the peak but were not successful. The high for Nifty 500 was 24573. Then we went down 19% negative. Then we came back up. Then we fell 17% down once again. Now we are near 24,000, which is still below the high. So, many shares are not showing that kind of movement. The index is 2.5% below its 52-week high, but 81 shares, which is approximately 30% or more, are below their 52-week highs. And 134 shares are negative, while 108 shares are positive. So, as many shares are positive in 2026 [?], almost as many are negative too. And there are 40 shares that are up more than 50% in 2026 [?]. So, it is not that there is weakness everywhere. There are also some pockets of strength. Therefore, you do not need to buy the entire market. You need to buy shares, and the shares should be those that are in strength. Yes, it is not very easy to figure out which shares are strong, where to buy them, and where to exit. But once...
+
+### [0:02:00]
+Once you adopt a process, the results you see in that cycle will become very easy. So, near the highs, there is a lot of hope. Then, a sudden decline comes, and people get frustrated. Then they stop their SIPs and, you know, they sell off. Then the market goes up without you. Then you buy back at higher prices, and the same cycle is repeated again. So understand that the market has to go through this cycle; this is the principle of the market. I mean, take a step back and ask yourself why the market goes up and why it comes down? Because more money is coming into the market, it takes the market up. When more money goes out of the market, it pulls the market down. It is that simple. So, do you also want to fall into that category, where you pull your money out of the market and stay away from the market until it reaches new highs? We have seen this story many times over the last several decades: a long wait, then a rally; then a long wait, then a rally; and this has been the normal pattern in the market. Not just in the Indian market, but everywhere. So in 2012, after the 2003 to 2008 rally, 14,000 crore rupees flowed out of the market and 44 lakh accounts were closed. In that period from after 2008 until 2013, there was no significant net profit in terms of indices. 53 lakh traders stopped trading. Recently, the number of active clients decreased by 53 lakh, and on May 22-23, the equity inflow was only 3,000 crore rupees. So, 2012-13 was the period after which the market rallied, and then this period of 2023 was when the market rallied in 23-24, where people's patience gave up before the market did. And today we are in a similar situation where the equity fund inflow coming from domestic institutions is drying up. We have gone from 38,000 crore to 32,000 crore and then in November 2026 [?] to just 7,000 crore. For every 100 new SIPs started, 102% of SIPs are being stopped. Therefore...
+
+### [0:04:00]
+More are closing than starting. And we have seen the lowest equity inflow since May 2023. So, the exact same situation is being repeated where perhaps more and more people are getting frustrated with the market and are stopping their investments in the market as a portfolio decision. And whenever we have seen in the past, whether it was 2010 to 13, 15-16, or 21 to 23, the waiting period—and when does this waiting period end? It ends when the selling stops and buyers take control. So, when sufficient selling has occurred and everyone who had to sell has already sold, and only those remain who say, "We will not sell, we will stay with the market"—that is when the market rally begins.
+
+After the 2010 to 13 period, the market went up 42% between 13 and 15, then 60% in 16 to 18, and then recently between March 23 to September 24, it went up 55%, and I am talking about indices here. Stocks have gone up much more than the indices. Stocks like REC increased almost four times, PFC increased 3.5 times, Eicher Motors three times, and Trent 2.5 times. This happened when Nifty only grew by 31%. Therefore, only very selective winners will continue the rally, and in every rally, different sectors or different winners will emerge.
+
+Therefore, a decline in the market is normal. Look, we have to assimilate that a year or a few years of decline is not an unusual thing. It is not like that at all. You can see here that in the last 16 years, every second year has been up or down, up or down. So this is normal for markets. Having extreme volatility like 30-40% in the market is certainly not normal behavior; it is a once-in-a-decade situation. But going up or down by 10% year-on-year is very normal and we must accept it. Returns will come in chunks. It will come with sudden surges. It is not like a monthly salary or FD returns that will keep coming every month. There was nothing in 2015-16 for two years, then...
+
+### [0:06:00]
+The year '17 was a year of 29% growth. The year 2022 was a year of a 4% decline, then the year '23 was a year of 20% growth. The human brain is wired, or in the habit of thinking, that every year should yield 12%, 12%, 12% returns. It doesn't work like that. It will be like zero, zero, 30, minus 20, plus 50. Therefore, that straight-line expectation is never going to be fulfilled. The market will show you all kinds of volatility on the chart. But yes, in the long term, as long as the Indian economy is growing properly—which it is—we should get returns close to 12 to 14% on our index. Therefore, it is very important to know the nature of this market. It is very important to understand this. It is very easy to say, "I didn't make returns for two or three years, so the market is useless and I won't do anything in the market anymore." But it is important to understand what the returns have been over the last five years? What is the global impact of the position in which India stands in the world of AI? How are AI shares attracting capital right now? And of course, trees never reach the sky. At some point, even that wave changes. Therefore, fix your process. Do not worry about the market. Fix your process—are you mentally aligned with that process? Think for at least five years, sometimes up to 10 years. Keep an emergency fund separate and decide on asset allocation. We have talked a lot about how asset allocation can help you over the last two or three years. For example, in 2025, if you had done asset allocation, you would have received very good returns on your portfolio because gold had increased that year. Yes, in 2026, gold did not perform well, but this is only a one-year event that you are seeing. Over a 50-year period, gold's CAGR has probably been around 12.8 to 13%. Continue your SIP. Ensure that the instruments or options you are investing in are 'self-correcting' by nature. Do not panic over headline news. Follow the process, write down your rules, and just stay calm. That is the most important thing. Most money in the market is made or lost because of your behavior, not because of the earnings of the shares.
+
+### [0:08:00]
+Therefore, if your behavior is correct, if you are doing what you should be doing, I don't think anything can stop you from making money in the market. So, the answer to momentum investing is also that one way to invest is to stay with strength and exit during weakness. If you look at the Nifty 200 Momentum 30 Index, it has given a return of 18.8% over the last 21 years; if you look specifically at momentum strategies, they should perform even better than this. Nifty 50 is also at 13.6% per annum over the last 21 years, and the largest drawdown in the Nifty 200 Momentum 30 in the last two years has been approximately 31.8%. So, despite such drawdowns, returns are achieved if you wait long enough in that process.
+
+Therefore, there are six rules for a frustrating market:
+1. Follow the price.
+2. Do not believe anyone who says this stock will go up or that stock will go down. Ideally, do not watch TV for stock ideas.
+3. Rotate your stocks; remove the laggards and include the new winners.
+4. Exit based on rules. Whatever your exit rules may be, you can create 10,000 rules, but create a rulebook and follow it.
+5. Decide your portfolio size—how much do you want to allocate to one stock? It should not be more than 5% of your portfolio.
+6. Expect that stocks will go up and down; they will fluctuate. It is possible that you might exit a stock and then have to buy that same stock again. All of this will happen. Do not get emotional about it and let it complete a cycle.
+
+Ensure that the five-year period you are looking at includes a major bull run, which usually happens. If it doesn't happen in five years, then perhaps in seven or eight years, but not in five weeks or five months. And if you are not able to do this yourself, you can follow some of the momentum model portfolios of Weekend Investing. The link is provided in the description.
+
+So, tell us how you have endured your market frustration in such a market. How is your patience being tested? Will you let your rules pass this test? I will certainly wait for your comments. Please do subscribe to our channel. If you...
+
+### [0:10:00]
+If you like our content, please do like and share it. Do let us know how you would like us to improve our stories, and I will see you again very soon. Thank you. Goodbye.
+
+
+---
+## Doubts flagged by the extractor
+- The transcript mentions '2026' multiple times in the context of current market data (e.g., 'positive in 2026', 'November 2026'), which appears to be an ASR error for the current year (likely 2024 or 2025 given the context of '27 months' and recent history), but the text is preserved as spoken.
+- The specific date 'May 22-23' for equity inflow of 3,000 crore rupees is unclear regarding the year, likely referring to a recent period but not explicitly dated in the transcript.

@@ -1,0 +1,47 @@
+# End of Physical Cash? Inside RBI’s Programmable CBDC Push | Stock Market Weekly Review | Alok Jain
+
+- **Upload date:** 2026-12-19
+- **Video:** End of Physical Cash? Inside RBI’s Programmable CBDC Push | Stock Market Weekly Review | Alok Jain
+- **Channel:** WeekendInvesting
+- **URL:** https://www.youtube.com/watch?v=rXZwavRX85A
+- **Duration:** 8:15
+- **Source:** captions (hi-orig); translated with the local model, summarised by the local model — review before relying on numbers
+- **Companies covered:** Poly Medicure, BLS, Minda, Inox India, Aster DM, Patanjali, Shipping Corporation, PI Industries, Sterlite, Premier Energies, Oracle, Flex, Everpure, Jabil, AMD, Lennar, Chipotle, DR Horton, Bristol Myers Squibb
+
+## TL;DR
+- RBI is piloting programmable CBDC with 19 banks, aiming to control digital money usage and potentially replace physical cash.
+- Nifty consolidated near 25,700 for the fourth week, down 0.75% for the week, following a prior rally from 22,000 to 25,000.
+- S&P 500 formed a double bottom near 6,800 and rose 3.3%, while Nasdaq gained 5.5%.
+- Pharma sector led market momentum with a 5% gain, indicating a defensive market stance, while IT shares fell 4.4%.
+- FIIs invested Rs 65,000 crore and DIIs invested Rs 16,000 crore in the last 30 days, showing positive institutional inflows.
+- The market has spent 550 sessions below its all-time high, the highest count in the last decade and third highest in 26 years.
+- USD/INR remained stable around 92, and Brent Oil reached 90, while the Dollar Index stayed strong at 106.
+
+---
+## Full transcript (English)
+
+### [0:00:00]
+Hello friends. So, the RBI has been tweeting about this programmable CBDC for the last two days. So, Central Bank Digital Currency is a new thing. China is launching it in 2027, and India is also starting a pilot project which already includes 19 banks. And the objective of CBDC is essentially programmable money. Programmable money means, for example, if the government wants to provide subsidies to Jan Dhan accounts, they can program how it is used and when it will expire. So this is digital money, but controlled by the issuer. And if this gains momentum in the coming years, perhaps it will eventually replace physical currency in the future. So I just wanted to talk about this development that is happening and that could affect our lives in the future. Let's see where the markets were for the week ending December 18. All these case studies and analyses were conducted by our research desk. They were available on this blog, WhatsApp groups, and email newsletters. Do read some of these. It might help you gain some insight into the market. If you are a regular viewer, please do subscribe to the channel. Nifty was down this week, -0.75%, but for the last four weeks, we have been stuck near 25,700. Of course, before the last four weeks, we had made tremendous gains from 22,000 to 25,000 in four weeks. So perhaps we are just consolidating those gains because it isn't even falling. We are just consolidating those gains and waiting for the right opportunity to go up. S&P 500 has also formed a sort of double bottom near 6,800 and has turned upwards by 3.3% this week. So, a full correction in AI shares etc. Gold is not looking good right now, this week...
+
+### [0:02:00]
+-1.98%. Perhaps we have touched the bottom. Perhaps there is more room to go down. It is actually difficult to say. If we form a higher bottom and cross this pivot that we have created, then that is where you could say yes, perhaps a small uptrend has begun. In the macro pulse, USD INR is stable around 92. Brent Oil has bounced back again to reach 90. So, in that forgotten war, there are actually some more skirmishes happening. India VIX is down and the Dollar Index is at 106. So the Dollar Index is still very, very strong. And until that comes down, I don't think we will see the breakout we are looking for in Emerging Markets. In terms of the Dollar, Nasdaq was the best performer this week with a 5.5% gain, S&P 500 also had a good performance with 3.3%, and Japan also around 5%. In terms of the Dollar, India's performance was slightly negative. In the Global Index Momentum Score, the US has secured the top spot. Nifty is behind it, but still remains in the top four. Hang Seng, France, Australia, Germany—all these have slipped to the lower rungs. Therefore, the main movement in global markets is in the US, India, and to some extent the UK and Japan. Observing the benchmark indices, there was movement within 1% in Small Cap, Mid Cap, Nifty, Nifty Next 50, etc. So this week has been quite flat. Only Pharma saw exceptional movement which was up by approximately 5%, IT shares saw a decline of about 4.4%, and the Capital Market saw a movement of 2.4%. So these were some of the big movements. Pharma is now at the top in terms of sector momentum, and this tells us that the market is defensive. Whenever the market is in risk-on mode, Pharma is never at the top.
+
+### [0:04:00]
+So, Pharma is at the top, followed by Capital Markets, then Private Banks, Defense, Consumption shares, Financial Services, etc. This week, PSU Banks have fallen sharply. Real Estate has also fallen, and heavy declines have been seen in IT shares as well. And the worst situation is in Commodities, Oil & Gas, Infrastructure, Energy, and Metals; all of these are not performing well in terms of year-to-date momentum scores. In Nifty and Nifty Next 50, more than half of the shares were up, meaning 58% and 56% of shares were in the green. However, in the lower parts of the market—Mid Cap, Small Cap, and Micro Cap—declines outweighed gains everywhere. You can see this clearly in this chart: there are modest gains in the upper part of the market, but losses in the lower part. So, there isn't much movement on that front. The percentage of stocks outperforming the benchmark in Nifty and Nifty Next 50 is still good at 60% to 65%, but it is very poor in Small Caps. Only one-third of these Small Cap stocks are outperforming the Small Cap index. Less than half of the Mid Cap stocks are outperforming their benchmark. Therefore, significant stock-specific movement is being seen in Mid Caps and Small Caps. In terms of Strength and Weakness scores, we are close to 40% to 50% in terms of Golden Crosses, which is not bad. Overall strength is also between 20% to 30%, where, as you know, the price is above the 25 DMA, 50 [?], and above the 200 DMA. So, I would say this is also reasonable. It is not very good, but quite reasonable. This week's top gainers were Poly Medicure, BLS, Minda, Inox India, and Aster DM. And the top losers included Patanjali, Shipping Corporation, PI Industries, Sterlite, and Premier Energies. In the US as well, there was significant movement in Oracle, Flex, Everpure [?], Jabil, and AMD, and there were some large losses in Lennar, Chipotle, TEK [?]/Interactive [?], DR Horton, and Bristol Myers Squibb. So, the gainers and losers...
+
+### [0:06:00]
+In terms of [?], appropriate action is being taken everywhere. But in India, regarding large caps, there were some large caps that are still not performing that well. They might be excellent companies, but from a trend perspective right now, they are off the charts. In terms of the 200 DMA percentage, the entire market is almost split, where half the stocks are above the 200 DMA and half are below. Metals' performance is very poor; only 6% of metal stocks are above the 200 DMA. Whereas in Pharma, every pharma stock in the pharma index is above the 200 DMA, and Real Estate, Private Bank, and Consumer Durable Services stocks are also above 70%. Therefore, for any trade, most of your selections will come from this part of the market.
+
+FII, DII figures: FIIs are light buyers this week, not sellers. So it is not bad. The DII outlook is mixed. One day of selling, then two days of selling, then one day of buying, then one day of selling again. So DII inflow is currently decreasing a bit. When we look at the 30-day cumulative data, FIIs have invested 65,000 crore in the last 30 days and DIIs have invested 16,000 crore. So overall, both institutional money and domestic institutional money are currently coming in and are positive, which is not such a bad deal.
+
+The only factor of concern is that we have now spent 550 sessions below the all-time high, which is the highest in the last decade and the third highest in the last 26 years. You could say that after 2008, we spent almost five to six years to reach new highs; after 2003-04—sorry, after the Dot Com period—we spent almost five years to reach a new all-time high, and now we are at the third highest level. We have had corrections in the past, but we have generally recovered from them very quickly. This time we are at the third highest level, and hopefully, this will be resolved very soon.
+
+### [0:08:00]
+If you are interested in some momentum model portfolios, you can check the link. The link is provided in the description and you can view the products there. Thank you very much for watching. Have a great weekend and I will see you again very soon. Thank you, goodbye.
+
+
+---
+## Doubts flagged by the extractor
+- The specific company name 'TEK [?]/Interactive [?]' in the US losers list is unclear due to ASR garble.
+- The specific company name 'Everpure [?]' in the US gainers list is marked uncertain in the transcript, though likely Everpure.
+- The reference to '50 [?]' in the context of moving averages (25 DMA, 50 [?], 200 DMA) is unclear, likely referring to 50 DMA.

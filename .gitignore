@@ -51,3 +51,6 @@ portfolio/*/charts/
 data/ff-notes/raw/
 tracker/tracker.db
 .claude/
+
+# FF webinar transcripts (paid content, full text): only the notes in data/ff-notes/knowledge/ are kept
+data/ff-notes/webinar/

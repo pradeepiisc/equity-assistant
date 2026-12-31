@@ -1,6 +1,6 @@
 {
- "last_processed_url": "https://www.youtube.com/watch?v=EtrSpba_mRs",
- "last_processed_line": 127,
+ "last_processed_url": "https://www.youtube.com/watch?v=N3l811HUFZ4",
+ "last_processed_line": 136,
  "videos": {
   "SzIQMy8xOtc": {
    "url": "https://www.youtube.com/watch?v=SzIQMy8xOtc",
@@ -1831,6 +1831,170 @@
    "status": "members-locked",
    "reason": "members-only for level 'Freedom Peak' or higher; current membership lacks access",
    "checked_at": "2026-12-18"
+  },
+  "kaV_6LZAg50": {
+   "url": "https://www.youtube.com/watch?v=kaV_6LZAg50",
+   "title": "Bajaj Healthcare & Vinati Organics",
+   "channel": "Financially Free",
+   "duration_s": 781,
+   "upload_date": "20261221",
+   "status": "done",
+   "note_file": "2026-12-21-bajaj-healthcare-vinati-organics.md",
+   "tracker_note": "2026-12-21-ff-bajaj-healthcare-vinati-organics.md",
+   "knowledge_notes": [
+    "2026-12-21-import-substitution-vs-derivatives-growth.md",
+    "2026-12-21-capital-allocation-and-track-record.md"
+   ],
+   "companies": "Bajaj Health Care Ltd, Vinati Organics",
+   "processed_at": "2026-12-21",
+   "translator": "local model (video-notes)"
+  },
+  "xu-2ej6bcj0": {
+   "url": "https://www.youtube.com/watch?v=xu-2ej6bcj0",
+   "title": "Ratnaveer Engineering | Guidance at face value?",
+   "channel": "Financially Free",
+   "duration_s": 775,
+   "upload_date": "20261222",
+   "status": "done",
+   "note_file": "2026-12-22-ratnaveer-engineering-guidance-at-face-value.md",
+   "tracker_note": "2026-12-22-ff-ratnaveer-engineering-guidance-at-face-value.md",
+   "knowledge_notes": [
+    "2026-12-22-evaluating-management-guidance.md",
+    "2026-12-22-red-flags-in-valuation.md"
+   ],
+   "companies": "Optimus Electronics Limited, Vedantu Learning, JKS Commerce Education, Ratnavir Engineering, AGI Infra",
+   "processed_at": "2026-12-22",
+   "translator": "local model (video-notes)"
+  },
+  "uXb80IzH2fg": {
+   "url": "https://www.youtube.com/watch?v=uXb80IzH2fg",
+   "title": "Aeroflex| Ajax |Should you buy on capex ?",
+   "channel": "Financially Free",
+   "duration_s": 886,
+   "upload_date": "20261223",
+   "status": "done",
+   "note_file": "2026-12-23-aeroflex-ajax-should-you-buy-on-capex.md",
+   "tracker_note": "2026-12-23-ff-aeroflex-ajax-should-you-buy-on-capex.md",
+   "knowledge_notes": [
+    "2026-12-23-market-reaction-to-capacity-expansion.md",
+    "2026-12-23-evaluating-capacity-expansion-announcements.md"
+   ],
+   "companies": "Aeroflex Industries, Ajex Engineering",
+   "processed_at": "2026-12-24",
+   "translator": "local model (video-notes)"
+  },
+  "iJPyKuNDzII": {
+   "url": "https://www.youtube.com/watch?v=iJPyKuNDzII",
+   "title": "Aegis Logistics Ltd | Vinati Organics Ltd | MDR | Sambhv Steel",
+   "channel": "Financially Free",
+   "duration_s": 675,
+   "upload_date": "20261224",
+   "status": "done",
+   "note_file": "2026-12-24-aegis-logistics-ltd-vinati-organics-ltd-mdr-sambhv-steel.md",
+   "tracker_note": "2026-12-24-ff-aegis-logistics-ltd-vinati-organics-ltd-mdr-sambhv-steel.md",
+   "knowledge_notes": [
+    "2026-12-24-impact-of-regulatory-changes-on-fintech.md",
+    "2026-12-24-valuation-post-acquisition.md",
+    "2026-12-24-commodity-price-sensitivity.md"
+   ],
+   "companies": "Aegis Logistics, Vinati Organics, Paytm, Aeroflex Systems, Sambhav Steel",
+   "processed_at": "2026-12-25",
+   "translator": "local model (video-notes)"
+  },
+  "OyR5LOTnvvo": {
+   "url": "https://www.youtube.com/watch?v=OyR5LOTnvvo",
+   "title": "Everything I Learned From 14 Years of Investing (in 35 Minutes)",
+   "channel": "Financially Free",
+   "duration_s": 2159,
+   "upload_date": "20261225",
+   "status": "done",
+   "note_file": "2026-12-25-everything-i-learned-from-14-years-of-investing-in-35-minute.md",
+   "tracker_note": "2026-12-25-ff-everything-i-learned-from-14-years-of-investing-in-35-minute.md",
+   "knowledge_notes": [
+    "2026-12-25-techno-funda-process.md",
+    "2026-12-25-portfolio-allocation-strategy.md",
+    "2026-12-25-stock-selection-criteria.md",
+    "2026-12-25-valuation-and-narratives.md",
+    "2026-12-25-tools-and-data-sources.md"
+   ],
+   "companies": "Laurus Labs, Greaves Cotton, OneSource, Sheela Foam, Sunsera Engineering, Dynamatic Technologies, IGEL, Ather, Ola, Hero",
+   "processed_at": "2026-12-28",
+   "translator": "local model (video-notes)"
+  },
+  "pQd2M52044A": {
+   "url": "https://www.youtube.com/watch?v=pQd2M52044A",
+   "title": "Cybersecurity Opportunities | Are banks safe?",
+   "channel": "Financially Free",
+   "duration_s": 837,
+   "upload_date": "20261228",
+   "status": "done",
+   "note_file": "2026-12-28-cybersecurity-opportunities-are-banks-safe.md",
+   "tracker_note": "2026-12-28-ff-cybersecurity-opportunities-are-banks-safe.md",
+   "knowledge_notes": [
+    "2026-12-28-post-quantum-cryptography-pqc-migration.md",
+    "2026-12-28-cybersecurity-market-structure.md",
+    "2026-12-28-ai-impact-on-cybersecurity.md"
+   ],
+   "companies": "Bank of Maharashtra, Indian Bank, Palo Alto Networks, Cloudflare, CrowdStrike, Fortinet, E-mudra, Rubrik",
+   "processed_at": "2026-12-29",
+   "translator": "local model (video-notes)"
+  },
+  "BsZE-eIZprs": {
+   "url": "https://www.youtube.com/watch?v=BsZE-eIZprs",
+   "title": "Indian Cybersecurity Analysis",
+   "channel": "Financially Free",
+   "duration_s": 1109,
+   "upload_date": "20261229",
+   "status": "done",
+   "note_file": "2026-12-29-indian-cybersecurity-analysis.md",
+   "tracker_note": "2026-12-29-ff-indian-cybersecurity-analysis.md",
+   "knowledge_notes": [
+    "2026-12-29-niche-vs-commodity-cybersecurity-businesses.md",
+    "2026-12-29-impact-of-dpdp-act.md",
+    "2026-12-29-cyberattack-trends-in-india.md",
+    "2026-12-29-soc-compliance.md"
+   ],
+   "companies": "Tech Def Cyber Security, Critical Tech, AI Tripun software, Edtra, Subex, TC Infotech, Quick Heal, Meta Infotech, Valiant Communication, Triple A, Satrix, Tanla, I Value Solution, e-Mudhra",
+   "processed_at": "2026-12-29",
+   "translator": "local model (video-notes)"
+  },
+  "kKoQ7c4NEHQ": {
+   "url": "https://www.youtube.com/watch?v=kKoQ7c4NEHQ",
+   "title": "Sahajanand Medical &  US Cybersecurity",
+   "channel": "Financially Free",
+   "duration_s": 1021,
+   "upload_date": "20261230",
+   "status": "done",
+   "note_file": "2026-12-30-sahajanand-medical-us-cybersecurity.md",
+   "tracker_note": "2026-12-30-ff-sahajanand-medical-us-cybersecurity.md",
+   "knowledge_notes": [
+    "2026-12-30-market-mood-and-indicators.md",
+    "2026-12-30-product-mix-and-margin-improvement.md",
+    "2026-12-30-cybersecurity-and-ai-proxy.md"
+   ],
+   "companies": "Sahajanand Medical Technologies, A seal SQ Corp, A10 Networks, OneSpan",
+   "processed_at": "2026-12-30",
+   "translator": "local model (video-notes)"
+  },
+  "N3l811HUFZ4": {
+   "url": "https://www.youtube.com/watch?v=N3l811HUFZ4",
+   "title": "Biggest Learnings of 2026",
+   "channel": "Financially Free",
+   "duration_s": 1221,
+   "upload_date": "20261231",
+   "status": "done",
+   "note_file": "2026-12-31-biggest-learnings-of-2026.md",
+   "tracker_note": "2026-12-31-ff-biggest-learnings-of-2026.md",
+   "knowledge_notes": [
+    "2026-12-31-importance-of-position-sizing-and-timely-exits.md",
+    "2026-12-31-the-pareto-principle-in-investing.md",
+    "2026-12-31-impact-of-margin-trading-facility-mtf.md",
+    "2026-12-31-adhering-to-frameworks-and-tools.md",
+    "2026-12-31-theme-identification-and-bias.md"
+   ],
+   "companies": "SKM X, EBGNG, HFCL, Sterlite, Laurus Labs, Divi's Laboratories, Syrma, CP Plus, Epco Prefab, Kiri, Quality Pharma, Supriya Lifescience, Quality Power, Yash High Voltage, Apollo Micro, Modern Insulators, Rishabh Instruments, Pickardly Agro, Aman Finance, SG Finserve, Greaves Cotton, Kala Mandir, Supreme Power, Sigma Advans, MCX, BSE",
+   "processed_at": "2026-12-31",
+   "translator": "local model (video-notes)"
   }
  }
 }
