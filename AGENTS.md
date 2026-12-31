@@ -280,6 +280,10 @@
   1 Jan 2027, held out (94 sessions): mood score 0.25 pt MAE, 100 % within 2 pt; DMA20 / 50 0.23 / 0.20; momentum ~3-4 pt (band
   88 % vs always-majority 68 %); daily moves within 2 pt of the universe 99-100 %; 52-week counts ~7-9 stocks; overbought /
   oversold ~30 stocks off (open); monthly trade 6 % (scale fitted, FF's moving average = 12 months).
+  Second round (1 Jan 2027, defs v4): MCAP files keep NSE's category; ~245 "Permitted" stocks are left out where that fits
+  (`listed` universes). FF's momentum count matches listed stocks ≥ ₹25 cr but the value stays ~3.7 pt off held out (period,
+  method, partial day and lag all ruled out — likely Chartink's own data); 52-week counts on listed main-board stocks over 252
+  sessions are 100 % within 2 pt; overbought / oversold still ~30 off.
 - Card: `/api/t/market` gains `market` (`ff_mood.strip`: FF's score / label / momentum next to ours, the gap, the last check)
   and each row `m50` / `m200` (whole market % above DMA50 / 200, `ff_mood.chart_rows`); `breadth.VERSION` 5. `market.js`:
   "Whole market" strip at the top of the card, "whole market" toggle overlays the two lines on the middle panel. A rebuild
